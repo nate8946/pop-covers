@@ -1,0 +1,112 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a6d269fc34884864c3f0f914",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg?width=1200",
+  "note": "20241130 (G)I-dle MMA 2024 Red Carpet.jpg",
+  "source": "wikidata"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%28G%29I-DLE_in_Tacoma_%2853983212569%29.jpg/1280px-%28G%29I-DLE_in_Tacoma_%2853983212569%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:(G)I-DLE in Tacoma (53983212569).jpg",
+  "source": "commons"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/00108_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%28G%29I-DLE_Gaon_Awards_%28tweaked%29_%282%29.jpg/1280px-00108_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%28G%29I-DLE_Gaon_Awards_%28tweaked%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:00108 (\uc5ec\uc790)\uc544\uc774\ub4e4 (G)I-DLE Gaon Awards (tweaked) (2).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg/1280px-20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20241130 (G)I-dle MMA 2024 Red Carpet.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/20230911_%28G%29I-dle_Amsterdam_concert_120.jpg/1280px-20230911_%28G%29I-dle_Amsterdam_concert_120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20230911 (G)I-dle Amsterdam concert 120.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/220814_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_Monterrey_01.jpg/1280px-220814_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_Monterrey_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:220814 (G)I-DLE (\uc5ec\uc790)\uc544\uc774\ub4e4 at Just Me ( )I-dle World Tour in Monterrey 01.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Seoul._Can%27t_wait_to_see_%28G%29I-DLE_%2853854750580%29.jpg/1280px-Seoul._Can%27t_wait_to_see_%28G%29I-DLE_%2853854750580%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Seoul. Can't wait to see (G)I-DLE (53854750580).jpg",
+  "source": "commons"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%28G%29I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_08.jpg/1280px-%28G%29I-DLE_2020_%E5%8F%B0%E5%8D%97%E5%A5%BDYoung%E8%80%B6%E8%AA%95%E8%B7%A8%E5%B9%B4%E5%9F%8E_08.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:(G)I-DLE_2020_\u53f0\u5357\u597dYoung\u8036\u8a95\u8de8\u5e74\u57ce_08.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/220617_%28G%29I-dle_Seoul_Concert.jpg/1280px-220617_%28G%29I-dle_Seoul_Concert.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:220617_(G)I-dle_Seoul_Concert.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/220814_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_Monterrey_01.jpg/1280px-220814_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_Monterrey_01.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:220814_(G)I-DLE_(\uc5ec\uc790)\uc544\uc774\ub4e4_at_Just_Me_(_)I-dle_World_Tour_in_Monterrey_01.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%28G%29I-DLE_in_Tacoma_%2853982009622%29.jpg/1280px-%28G%29I-DLE_in_Tacoma_%2853982009622%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:(G)I-DLE_in_Tacoma_(53982009622).jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/190424_%EB%8D%94%ED%8C%A9%ED%8A%B8_%EB%AE%A4%EC%A7%81_%EC%96%B4%EC%9B%8C%EC%A6%88_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_%EC%97%AC%EC%9E%90%EC%95%84%EC%9D%B4%EB%93%A4.jpg/500px-190424_%EB%8D%94%ED%8C%A9%ED%8A%B8_%EB%AE%A4%EC%A7%81_%EC%96%B4%EC%9B%8C%EC%A6%88_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB_%EC%97%AC%EC%9E%90%EC%95%84%EC%9D%B4%EB%93%A4.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:190424_\ub354\ud329\ud2b8_\ubba4\uc9c1_\uc5b4\uc6cc\uc988_\ub808\ub4dc\uce74\ud3ab_\uc5ec\uc790\uc544\uc774\ub4e4.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/220617_%28G%29I-dle_Seoul_Concert.jpg/1280px-220617_%28G%29I-dle_Seoul_Concert.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:220617_(G)I-dle_Seoul_Concert.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/220814_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_Monterrey_01.jpg/1280px-220814_%28G%29I-DLE_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_at_Just_Me_%28_%29I-dle_World_Tour_in_Monterrey_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:220814_(G)I-DLE_(\uc5ec\uc790)\uc544\uc774\ub4e4_at_Just_Me_(_)I-dle_World_Tour_in_Monterrey_01.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg/1280px-20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:20241130_(G)I-dle_MMA_2024_Red_Carpet.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg/1280px-20241130_%28G%29I-dle_MMA_2024_Red_Carpet.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:20241130_(G)I-dle_MMA_2024_Red_Carpet.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2836%29.jpg/330px-6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2836%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:6\uc6d4_2\uc77c_(\uc5ec\uc790)\uc544\uc774\ub4e4_\ud32c\uc0ac\uc778\ud68c_(36).jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2855%29.jpg/330px-6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%2855%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:6\uc6d4_2\uc77c_(\uc5ec\uc790)\uc544\uc774\ub4e4_\ud32c\uc0ac\uc778\ud68c_(55).jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%281%29.jpg/330px-6%EC%9B%94_2%EC%9D%BC_%28%EC%97%AC%EC%9E%90%29%EC%95%84%EC%9D%B4%EB%93%A4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%281%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:6\uc6d4_2\uc77c_(\uc5ec\uc790)\uc544\uc774\ub4e4_\ud32c\uc0ac\uc778\ud68c_(1).jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Shuhua_on_the_way_to_Music_Bank_at_May_11%2C_2018.jpg/500px-Shuhua_on_the_way_to_Music_Bank_at_May_11%2C_2018.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Shuhua_on_the_way_to_Music_Bank_at_May_11,_2018.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Seo_Soo-jin_at_Dangsan_Fansign_on_May_18%2C_2018_%288%29.jpg/250px-Seo_Soo-jin_at_Dangsan_Fansign_on_May_18%2C_2018_%288%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Seo_Soo-jin_at_Dangsan_Fansign_on_May_18,_2018_(8).jpg",
+  "source": "wiki"
+ }
+}

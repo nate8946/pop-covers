@@ -1,0 +1,107 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f28334d02274b673b8201299",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/5d10e7d0b265dcbb25e7f47bd09e533f/1000x1000-000000-80-0-0.jpg",
+  "note": "Enhypen",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Enhypen_members.jpg?width=1200",
+  "note": "Enhypen members.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Enhyphen_Macy%27s_Thanksgiving_Day_Parade_2023_New_York_City.jpg/1280px-Enhyphen_Macy%27s_Thanksgiving_Day_Parade_2023_New_York_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Enhyphen Macy's Thanksgiving Day Parade 2023 New York City.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yang_Jung-won.jpg/1280px-Yang_Jung-won.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Yang Jung-won.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/211018_%EC%97%94%ED%95%98%EC%9D%B4%ED%94%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:211018 \uc5d4\ud558\uc774\ud508.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Small_shopping_carts.jpg/1280px-Small_shopping_carts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Small shopping carts.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E4%B8%BB%E5%A9%A6%E8%81%AF%E7%9B%9F%E7%92%B0%E5%A2%83%E4%BF%9D%E8%AD%B7%E5%9F%BA%E9%87%91%E6%9C%83_%E6%B1%9F%E5%A6%99%E7%91%A9_20151209.jpg/1280px-%E4%B8%BB%E5%A9%A6%E8%81%AF%E7%9B%9F%E7%92%B0%E5%A2%83%E4%BF%9D%E8%AD%B7%E5%9F%BA%E9%87%91%E6%9C%83_%E6%B1%9F%E5%A6%99%E7%91%A9_20151209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:\u4e3b\u5a66\u806f\u76df\u74b0\u5883\u4fdd\u8b77\u57fa\u91d1\u6703 \u6c5f\u5999\u7469 20151209.jpg",
+  "source": "commons"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Enhypen%2C_June_2026.jpg/1280px-Enhypen%2C_June_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Enhypen,_June_2026.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Enhyphen_Macy%27s_Thanksgiving_Day_Parade_2023_New_York_City.jpg/1280px-Enhyphen_Macy%27s_Thanksgiving_Day_Parade_2023_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Enhyphen_Macy's_Thanksgiving_Day_Parade_2023_New_York_City.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/ENHYPEN_220423.jpg/500px-ENHYPEN_220423.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:ENHYPEN_220423.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/241014_Enhypen.jpg/500px-241014_Enhypen.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:241014_Enhypen.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/ENHYPEN_220423.jpg/500px-ENHYPEN_220423.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:ENHYPEN_220423.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/JAY_%28ENHYPEN%29_220624.jpg/1280px-JAY_%28ENHYPEN%29_220624.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:JAY_(ENHYPEN)_220624.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sim_Jae-yun%2C_2022.jpg/1280px-Sim_Jae-yun%2C_2022.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Sim_Jae-yun,_2022.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/240408_Park_Sung-hoon_%282%29_%28cropped%29.jpg/330px-240408_Park_Sung-hoon_%282%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:240408_Park_Sung-hoon_(2)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SUNOO_%28ENHYPEN%29_220624.jpg/1280px-SUNOO_%28ENHYPEN%29_220624.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:SUNOO_(ENHYPEN)_220624.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/JUNGWON_%28ENHYPEN%29_220709.jpg/1280px-JUNGWON_%28ENHYPEN%29_220709.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:JUNGWON_(ENHYPEN)_220709.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Enhyphen_Macy%27s_Thanksgiving_Day_Parade_2023_New_York_City.jpg/250px-Enhyphen_Macy%27s_Thanksgiving_Day_Parade_2023_New_York_City.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Enhyphen_Macy's_Thanksgiving_Day_Parade_2023_New_York_City.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/211018_%EC%97%94%ED%95%98%EC%9D%B4%ED%94%88.jpg/250px-211018_%EC%97%94%ED%95%98%EC%9D%B4%ED%94%88.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:211018_\uc5d4\ud558\uc774\ud508.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/ENHYPEN_DEST7NED_DUNKIN_FANMEET_12.06.24.jpg/250px-ENHYPEN_DEST7NED_DUNKIN_FANMEET_12.06.24.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:ENHYPEN_DEST7NED_DUNKIN_FANMEET_12.06.24.jpg",
+  "source": "wiki"
+ }
+}

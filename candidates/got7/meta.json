@@ -1,0 +1,87 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517451636490d389e8d2ab96026e",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/163a1fbee9b5581d0311ddbead5c056d/1000x1000-000000-80-0-0.jpg",
+  "note": "GOT7",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Small_shopping_carts.jpg/1280px-Small_shopping_carts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Small shopping carts.jpg",
+  "source": "commons"
+ },
+ "04-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Got7_cheering_video_for_JYPE_16th_audition_01.jpg/1280px-Got7_cheering_video_for_JYPE_16th_audition_01.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Got7_cheering_video_for_JYPE_16th_audition_01.jpg",
+  "source": "wiki"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/KOCIS_Korea_Mnet_GOT7_01_%2812986919333%29.jpg/1280px-KOCIS_Korea_Mnet_GOT7_01_%2812986919333%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KOCIS_Korea_Mnet_GOT7_01_(12986919333).jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/GOT7_at_Korea_Sale_Festa.jpg/1280px-GOT7_at_Korea_Sale_Festa.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:GOT7_at_Korea_Sale_Festa.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Got7_performing_%22Begging_On_My_Knees%22%2C_Eyes_on_You_World_Tour_in_Hong_Kong%2C_24_August_2018.jpg/1280px-Got7_performing_%22Begging_On_My_Knees%22%2C_Eyes_on_You_World_Tour_in_Hong_Kong%2C_24_August_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Got7_performing_\"Begging_On_My_Knees\",_Eyes_on_You_World_Tour_in_Hong_Kong,_24_August_2018.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Got7_cheering_video_for_JYPE_16th_audition_01.jpg/1280px-Got7_cheering_video_for_JYPE_16th_audition_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Got7_cheering_video_for_JYPE_16th_audition_01.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/KOCIS_Korea_Mnet_GOT7_03_%2812986921453%29.jpg/1280px-KOCIS_Korea_Mnet_GOT7_03_%2812986921453%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:KOCIS_Korea_Mnet_GOT7_03_(12986921453).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/GOT7_at_Korea_Sale_Festa.jpg/1280px-GOT7_at_Korea_Sale_Festa.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:GOT7_at_Korea_Sale_Festa.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Got7-nanana-thumb.webp/500px-Got7-nanana-thumb.webp?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Got7-nanana-thumb.webp",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Got7_cheering_video_for_JYPE_16th_audition_01.jpg/1280px-Got7_cheering_video_for_JYPE_16th_audition_01.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Got7_cheering_video_for_JYPE_16th_audition_01.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/171013_GOT7_KBS_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8.jpg/500px-171013_GOT7_KBS_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:171013_GOT7_KBS_\ubba4\uc9c1\ubc45\ud06c_\ucd9c\uadfc\uae38.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Got7_cheering_video_for_JYPE_16th_audition_01.jpg/1280px-Got7_cheering_video_for_JYPE_16th_audition_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Got7_cheering_video_for_JYPE_16th_audition_01.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/KOCIS_Korea_Mnet_GOT7_01_%2812986919333%29.jpg/1280px-KOCIS_Korea_Mnet_GOT7_01_%2812986919333%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:KOCIS_Korea_Mnet_GOT7_01_(12986919333).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/KCON_2015_Got7.jpg/1280px-KCON_2015_Got7.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:KCON_2015_Got7.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/GOT7_at_Korea_Sale_Festa.jpg/1280px-GOT7_at_Korea_Sale_Festa.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:GOT7_at_Korea_Sale_Festa.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051745fbe9b7dc7d9a2295bd6022c",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/254f1f8b12256b9f4153bee44fefe41d/1000x1000-000000-80-0-0.jpg",
+  "note": "Junior H",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Junior_H_%40_El_Domo_Care_-_Monterrey%2C_2022.png?width=1200",
+  "note": "Junior H @ El Domo Care - Monterrey, 2022.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/JrHConcierto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:JrHConcierto.jpg",
+  "source": "commons"
+ }
+}

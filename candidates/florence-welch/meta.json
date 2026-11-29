@@ -1,0 +1,202 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174836eb0a7a82eb8f4133ee04d",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/03380466e2b2c6c681357f0de682b320/1000x1000-000000-80-0-0.jpg",
+  "note": "Florence + The Machine",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence_and_the_Machine.jpg?width=1200",
+  "note": "Florence and the Machine.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/FlorenceRAHProms110924_%285_of_76%29_%2853989732789%29.jpg/1280px-FlorenceRAHProms110924_%285_of_76%29_%2853989732789%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:FlorenceRAHProms110924 (5 of 76) (53989732789).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg/1280px-Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Florence and the Machine perfoming during the Dance Fever Tour in Chicago.jpg",
+  "source": "commons"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Florence_and_the_Machine_12_09_2018_-11_%2832834296408%29_%28cropped%29.jpg/1280px-Florence_and_the_Machine_12_09_2018_-11_%2832834296408%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_and_the_Machine_12_09_2018_-11_(32834296408)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Florence_and_the_machine_2007_London.jpg/1280px-Florence_and_the_machine_2007_London.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_and_the_machine_2007_London.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Florence_Welch.jpg/1280px-Florence_Welch.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_Welch.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Florence_and_the_Machine.jpg/500px-Florence_and_the_Machine.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_and_the_Machine.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Florence_and_the_Machine_%2822116118550%29.jpg/1280px-Florence_and_the_Machine_%2822116118550%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_and_the_Machine_(22116118550).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Florence_and_the_Machine_12_09_2018_-10_%2831767674227%29.jpg/1280px-Florence_and_the_Machine_12_09_2018_-10_%2831767674227%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_and_the_Machine_12_09_2018_-10_(31767674227).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/FATM_ABC.jpg/500px-FATM_ABC.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:FATM_ABC.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg/1280px-Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Florence_%2B_the_Machine_performing_at_Terminal_5%2C_New_York%2C_1.11.10.jpg/1280px-Florence_%2B_the_Machine_performing_at_Terminal_5%2C_New_York%2C_1.11.10.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_+_the_Machine_performing_at_Terminal_5,_New_York,_1.11.10.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Florence_Greek_Theater_2011.jpg/500px-Florence_Greek_Theater_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Florence_Greek_Theater_2011.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Florence_and_the_Machine_12_09_2018_-11_%2832834296408%29_%28cropped%29.jpg/1280px-Florence_and_the_Machine_12_09_2018_-11_%2832834296408%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_and_the_Machine_12_09_2018_-11_(32834296408)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/FATM_ABC.jpg/500px-FATM_ABC.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:FATM_ABC.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Anais_photography_Auckland_concert_Florence-And_The_Machine.jpg/1280px-Anais_photography_Auckland_concert_Florence-And_The_Machine.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Anais_photography_Auckland_concert_Florence-And_The_Machine.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Florence_and_the_Machine_at_Coachella.jpg/500px-Florence_and_the_Machine_at_Coachella.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_and_the_Machine_at_Coachella.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Florence_and_the_Machine_%2822117304699%29.jpg/1280px-Florence_and_the_Machine_%2822117304699%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_and_the_Machine_(22117304699).jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Florence_and_the_Machine_12_09_2018_-10_%2831767674227%29.jpg/1280px-Florence_and_the_Machine_12_09_2018_-10_%2831767674227%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_and_the_Machine_12_09_2018_-10_(31767674227).jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg/1280px-Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/FlorenceRAHProms110924_%2824_of_76%29_%2853989842875%29.jpg/1280px-FlorenceRAHProms110924_%2824_of_76%29_%2853989842875%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:FlorenceRAHProms110924_(24_of_76)_(53989842875).jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Florence_Greek_Theater_2011.jpg/500px-Florence_Greek_Theater_2011.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_Greek_Theater_2011.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Florence_Welch.jpg/1280px-Florence_Welch.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_Welch.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Florence_%2B_the_Machine_performing_at_Terminal_5%2C_New_York%2C_1.11.10.jpg/1280px-Florence_%2B_the_Machine_performing_at_Terminal_5%2C_New_York%2C_1.11.10.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Florence_+_the_Machine_performing_at_Terminal_5,_New_York,_1.11.10.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/FLORENCE_%2B_THE_MACHINE_-_25-6-15_-_Rock_Werchter%2C_Belgium_%2835319651032%29.jpg/1280px-FLORENCE_%2B_THE_MACHINE_-_25-6-15_-_Rock_Werchter%2C_Belgium_%2835319651032%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:FLORENCE_+_THE_MACHINE_-_25-6-15_-_Rock_Werchter,_Belgium_(35319651032).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Florence_Welch.jpg/1280px-Florence_Welch.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Florence_Welch.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Florence_and_the_Machine_%2822117304699%29.jpg/1280px-Florence_and_the_Machine_%2822117304699%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Florence_and_the_Machine_(22117304699).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Florence_and_the_Machine_at_Coachella.jpg/500px-Florence_and_the_Machine_at_Coachella.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Florence_and_the_Machine_at_Coachella.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Florence_%2B_The_Machine%2C_Auckland_-_2015_%2822803660377%29.jpg/1280px-Florence_%2B_The_Machine%2C_Auckland_-_2015_%2822803660377%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Florence_+_The_Machine,_Auckland_-_2015_(22803660377).jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Florence_and_the_machine_2007_London.jpg/1280px-Florence_and_the_machine_2007_London.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Florence_and_the_machine_2007_London.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/IsabellaSummers.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Datei:IsabellaSummers.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Anais_photography_Auckland_concert_Florence-And_The_Machine.jpg/1280px-Anais_photography_Auckland_concert_Florence-And_The_Machine.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Anais_photography_Auckland_concert_Florence-And_The_Machine.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Florence_and_the_Machine_12_09_2018_-10_%2831767674227%29.jpg/1280px-Florence_and_the_Machine_12_09_2018_-10_%2831767674227%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Florence_and_the_Machine_12_09_2018_-10_(31767674227).jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg/1280px-Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Florence_and_the_Machine_perfoming_during_the_Dance_Fever_Tour_in_Chicago.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Florence_Welch.jpg/1280px-Florence_Welch.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Florence_Welch.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Florence_and_the_Machine_at_Coachella.jpg/500px-Florence_and_the_Machine_at_Coachella.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Florence_and_the_Machine_at_Coachella.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/FlorenceRAHProms110924_%2831_of_76%29_%2853989417811%29.jpg/1280px-FlorenceRAHProms110924_%2831_of_76%29_%2853989417811%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:FlorenceRAHProms110924_(31_of_76)_(53989417811).jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/FLORENCE_%26_THE_MACHINE_Grandoozy_2018_%2845258466431%29.jpg/500px-FLORENCE_%26_THE_MACHINE_Grandoozy_2018_%2845258466431%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:FLORENCE_&_THE_MACHINE_Grandoozy_2018_(45258466431).jpg",
+  "source": "wiki"
+ }
+}

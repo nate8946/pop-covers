@@ -1,0 +1,92 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ff9ce914c873a6879cf78f38",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/c095600918a933a56803b23f9f4c824b/1000x1000-000000-80-0-0.jpg",
+  "note": "j-hope",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J-Hope_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png?width=1200",
+  "note": "J-Hope at W Korea Breast Cancer Campaign, 15 October 2025.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2025-03-26_J-Hope_performing_Dis-ease_in_San_Antonio.jpg/1280px-2025-03-26_J-Hope_performing_Dis-ease_in_San_Antonio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025-03-26 J-Hope performing Dis-ease in San Antonio.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/BTS_performing_%22DNA%22_during_the_Love_Yourself_concert_in_Nagoya%2C_13_January_2019_01.jpg/1280px-BTS_performing_%22DNA%22_during_the_Love_Yourself_concert_in_Nagoya%2C_13_January_2019_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BTS performing \"DNA\" during the Love Yourself concert in Nagoya, 13 January 2019 01.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2025-04-13_J-Hope_performing_Airplane_and_Airplane_pt._2_in_Manila.jpg/1280px-2025-04-13_J-Hope_performing_Airplane_and_Airplane_pt._2_in_Manila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025-04-13 J-Hope performing Airplane and Airplane pt. 2 in Manila.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/J-Hope_during_Hope_on_the_Stage_in_Manila.jpg/1280px-J-Hope_during_Hope_on_the_Stage_in_Manila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:J-Hope during Hope on the Stage in Manila.jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2025-03-26_J-Hope_performing_Dis-ease_in_San_Antonio.jpg/1280px-2025-03-26_J-Hope_performing_Dis-ease_in_San_Antonio.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2025-03-26_J-Hope_performing_Dis-ease_in_San_Antonio.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/180825-26_J-Hope_LOVE_YOURSELF_tour_in_Seoul_%283%29.jpg/500px-180825-26_J-Hope_LOVE_YOURSELF_tour_in_Seoul_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:180825-26_J-Hope_LOVE_YOURSELF_tour_in_Seoul_(3).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/J-Hope_at_the_2022_Fact_Music_Awards_on_October_8%2C_2022_%28cropped%29.jpg/1280px-J-Hope_at_the_2022_Fact_Music_Awards_on_October_8%2C_2022_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:J-Hope_at_the_2022_Fact_Music_Awards_on_October_8,_2022_(cropped).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/J-Hope_at_26th_Seoul_Music_Awards_02.jpg/500px-J-Hope_at_26th_Seoul_Music_Awards_02.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:J-Hope_at_26th_Seoul_Music_Awards_02.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/J-Hope_at_the_2022_Fact_Music_Awards_on_October_8%2C_2022_%28cropped%29.jpg/1280px-J-Hope_at_the_2022_Fact_Music_Awards_on_October_8%2C_2022_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:J-Hope_at_the_2022_Fact_Music_Awards_on_October_8,_2022_(cropped).jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/J-Hope_at_an_fansign_on_July_14%2C_2013.jpg/500px-J-Hope_at_an_fansign_on_July_14%2C_2013.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:J-Hope_at_an_fansign_on_July_14,_2013.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/180125_%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8_%EC%A0%9C%EC%9D%B4%ED%99%89.jpg/500px-180125_%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8_%EC%A0%9C%EC%9D%B4%ED%99%89.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:180125_\ubc29\ud0c4\uc18c\ub144\ub2e8_\uc81c\uc774\ud649.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/180825-26_J-Hope_LOVE_YOURSELF_tour_in_Seoul_%281%29_%28cropped%29.jpg/500px-180825-26_J-Hope_LOVE_YOURSELF_tour_in_Seoul_%281%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:180825-26_J-Hope_LOVE_YOURSELF_tour_in_Seoul_(1)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/%27Hope_on_the_Stage%27-Tour_in_Chicago.jpg/500px-%27Hope_on_the_Stage%27-Tour_in_Chicago.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:'Hope_on_the_Stage'-Tour_in_Chicago.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/J-Hope_for_Dispatch_White_Day_Special%2C_27_February_2019_01.jpg/1280px-J-Hope_for_Dispatch_White_Day_Special%2C_27_February_2019_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:J-Hope_for_Dispatch_White_Day_Special,_27_February_2019_01.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/J-Hope_for_BTS_5th_anniversary_party_in_LA_photoshoot_by_Dispatch%2C_May_2018_06.jpg/1280px-J-Hope_for_BTS_5th_anniversary_party_in_LA_photoshoot_by_Dispatch%2C_May_2018_06.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:J-Hope_for_BTS_5th_anniversary_party_in_LA_photoshoot_by_Dispatch,_May_2018_06.jpg",
+  "source": "wiki"
+ }
+}

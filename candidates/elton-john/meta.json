@@ -1,0 +1,652 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051740dc33a1c53bb58a84b45d6a7",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/38ac9f6685f8d07d9528d41503bf450f/1000x1000-000000-80-0-0.jpg",
+  "note": "Elton John",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elton_John_2023.jpg?width=1200",
+  "note": "Elton John 2023.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elton_John_at_St_Paul%27s_Cathedral%2C_London%2C_United_Kingdom_on_14_October_2024_%28cropped%29.jpg?width=1200",
+  "note": "Elton John at St Paul's Cathedral, London, United Kingdom on 14 October 2024 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame_cropped.jpg/1280px-Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John receiving his star on the Hollywood Walk of Fame cropped.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Popzanger_Elton_John_in_Nederland%2C_Bestanddeelnr_924-2771.jpg/1280px-Popzanger_Elton_John_in_Nederland%2C_Bestanddeelnr_924-2771.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Popzanger Elton John in Nederland, Bestanddeelnr 924-2771.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Elton_John_During_His_Farewell_Yellow_Brick_Road_World_Tour_%2830852159947%29.jpg/1280px-Elton_John_During_His_Farewell_Yellow_Brick_Road_World_Tour_%2830852159947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John During His Farewell Yellow Brick Road World Tour (30852159947).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-41_%2834932965092%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-41_%2834932965092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-41 (34932965092).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-38_%2834966551281%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-38_%2834966551281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-38 (34966551281).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-10_%2834932995322%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-10_%2834932995322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-10 (34932995322).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-22_%2834966584401%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-22_%2834966584401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-22 (34966584401).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Elton_John.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Elton John.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-15_%2835097107515%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-15_%2835097107515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-15 (35097107515).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sir_Elton_John_and_President_Barack_Obama.jpg/1280px-Sir_Elton_John_and_President_Barack_Obama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sir Elton John and President Barack Obama.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Elton_John_2011_Shankbone_2_%28cropped%29.JPG/1280px-Elton_John_2011_Shankbone_2_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John 2011 Shankbone 2 (cropped).JPG",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-25_%2835097096625%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-25_%2835097096625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-25 (35097096625).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Elton_John_Palmesus_2017-1.jpg/1280px-Elton_John_Palmesus_2017-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John Palmesus 2017-1.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Elton_John_in_Norway_5.jpg/1280px-Elton_John_in_Norway_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John in Norway 5.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Elton_John_performing%2C_2008_3.jpg/1280px-Elton_John_performing%2C_2008_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John performing, 2008 3.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-28_%2835097093795%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-28_%2835097093795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-28 (35097093795).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/20240320SM2925_%2853626073953%29.jpg/1280px-20240320SM2925_%2853626073953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20240320SM2925 (53626073953).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Elton_John_%288573989352%29.jpg/1280px-Elton_John_%288573989352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John (8573989352).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Elton_John_Singing_At_The_I%27m_With_Her_Concert_for_Hillary_Clinton_at_Radio_City_Music_Hall_%2825473539515%29.jpg/1280px-Elton_John_Singing_At_The_I%27m_With_Her_Concert_for_Hillary_Clinton_at_Radio_City_Music_Hall_%2825473539515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John Singing At The I'm With Her Concert for Hillary Clinton at Radio City Music Hall (25473539515).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-5_%2834966618381%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-5_%2834966618381%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-5 (34966618381).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-37_%2834287267873%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-37_%2834287267873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-37 (34287267873).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-29_%2835097093065%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-29_%2835097093065%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-29 (35097093065).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Elton_John_Hamburg_1972_1603720004.jpg/1280px-Elton_John_Hamburg_1972_1603720004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John Hamburg 1972 1603720004.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-20_%2834966590601%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-20_%2834966590601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John - Twickenham Stoop - Saturday 3rd June 2017 EltonTwicStoop030617-20 (34966590601).jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%27The_ghosts_of_100_songs...%27_%2828443798307%29.jpg/1280px-%27The_ghosts_of_100_songs...%27_%2828443798307%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:'The ghosts of 100 songs...' (28443798307).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/1988_Suzuki_Vitara_Elton_John_Model.jpg/1280px-1988_Suzuki_Vitara_Elton_John_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:1988 Suzuki Vitara Elton John Model.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/CBGB_2009_Pinball_Wizard.jpg/1280px-CBGB_2009_Pinball_Wizard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:CBGB 2009 Pinball Wizard.jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Elton_John_AIDS_Foundation.jpg/1280px-Elton_John_AIDS_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John AIDS Foundation.jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Elton_John_Piano%2C_National_Music_Centre.jpg/1280px-Elton_John_Piano%2C_National_Music_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John Piano, National Music Centre.jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Elton_John%27s_first_performance_in_Wales_at_Queen%27s_Hall%2C_Narberth.jpg/1280px-Elton_John%27s_first_performance_in_Wales_at_Queen%27s_Hall%2C_Narberth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton John's first performance in Wales at Queen's Hall, Narberth.jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Elton-john_2.jpg/1280px-Elton-john_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elton-john 2.jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/EltonJohnPiano.jpg/1280px-EltonJohnPiano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:EltonJohnPiano.jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/F3576_Paris_XI_et_XX_Boulevard_de_Menilmontant_rwk.jpg/1280px-F3576_Paris_XI_et_XX_Boulevard_de_Menilmontant_rwk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:F3576 Paris XI et XX Boulevard de Menilmontant rwk.jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Fisherman%E2%80%99s_Wharf_-_April_2018_%286179%29.jpg/1280px-Fisherman%E2%80%99s_Wharf_-_April_2018_%286179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fisherman\u2019s Wharf - April 2018 (6179).jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Gershwin_Prize_for_Popular_Song_honoree_Elton_John_looks_over_a_special_collections_display_of_Gershwin_sheet_music_in_the_Library_of_Congress_Main_Reading_Room%2C_March_19%2C_2024_-_1.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize for Popular Song honoree Elton John looks over a special collections display of Gershwin sheet music in the Library of Congress Main Reading Room, March 19, 2024 - 1.jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Gershwin_Prize_for_Popular_Song_honoree_Elton_John_looks_over_a_special_collections_display_of_Gershwin_sheet_music_in_the_Library_of_Congress_Main_Reading_Room%2C_March_19%2C_2024_-_2.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize for Popular Song honoree Elton John looks over a special collections display of Gershwin sheet music in the Library of Congress Main Reading Room, March 19, 2024 - 2.jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gershwin_Prize_for_Popular_Song_honoree_Elton_John_looks_over_a_special_collections_display_of_Gershwin_sheet_music_in_the_Library_of_Congress_Main_Reading_Room%2C_March_19%2C_2024_-_3.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize for Popular Song honoree Elton John looks over a special collections display of Gershwin sheet music in the Library of Congress Main Reading Room, March 19, 2024 - 3.jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gershwin_Prize_for_Popular_Song_honoree_Elton_John_looks_over_a_special_collections_display_of_Gershwin_sheet_music_in_the_Library_of_Congress_Main_Reading_Room%2C_March_19%2C_2024_-_4.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize for Popular Song honoree Elton John looks over a special collections display of Gershwin sheet music in the Library of Congress Main Reading Room, March 19, 2024 - 4.jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gershwin_Prize_for_Popular_Song_honoree_Elton_John_looks_over_a_special_collections_display_of_Gershwin_sheet_music_in_the_Library_of_Congress_Main_Reading_Room%2C_March_19%2C_2024_-_5.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize for Popular Song honoree Elton John looks over a special collections display of Gershwin sheet music in the Library of Congress Main Reading Room, March 19, 2024 - 5.jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Handprints_of_Elton_John_in_Olympiapark%2C_Munich.jpg/1280px-Handprints_of_Elton_John_in_Olympiapark%2C_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Handprints of Elton John in Olympiapark, Munich.jpg",
+  "source": "commons"
+ },
+ "45-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Man_reading_vinyl_record_%28Unsplash%29.jpg/1280px-Man_reading_vinyl_record_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Man reading vinyl record (Unsplash).jpg",
+  "source": "commons"
+ },
+ "46-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Moscow%2C_Bolotnaya_16..10_Nov_2010_01.JPG/1280px-Moscow%2C_Bolotnaya_16..10_Nov_2010_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Moscow, Bolotnaya 16..10 Nov 2010 01.JPG",
+  "source": "commons"
+ },
+ "47-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Moscow%2C_Bolotnaya_18..10_Nov_2010_01.JPG/1280px-Moscow%2C_Bolotnaya_18..10_Nov_2010_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Moscow, Bolotnaya 18..10 Nov 2010 01.JPG",
+  "source": "commons"
+ },
+ "48-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Moscow%2C_Bolotnaya_34G_Nov_2010_02.JPG/1280px-Moscow%2C_Bolotnaya_34G_Nov_2010_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Moscow, Bolotnaya 34G Nov 2010 02.JPG",
+  "source": "commons"
+ },
+ "49-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Not_the_Yellow_Brick_Road_-_geograph.org.uk_-_7343550.jpg/1280px-Not_the_Yellow_Brick_Road_-_geograph.org.uk_-_7343550.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Not the Yellow Brick Road - geograph.org.uk - 7343550.jpg",
+  "source": "commons"
+ },
+ "50-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%D0%9C%D1%83%D0%B7%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0_01_2006.jpg/1280px-%D0%9C%D1%83%D0%B7%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0_01_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:\u041c\u0443\u0437\u043f\u0440\u0430\u0432\u0434\u0430 01 2006.jpg",
+  "source": "commons"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Royal_Academy_of_Music.jpg/500px-Royal_Academy_of_Music.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Royal_Academy_of_Music.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Popzanger_Elton_John_in_Nederland_Elton_John_%2C_kop%2C_Bestanddeelnr_924-2765_%28cropped%29.jpg/1280px-Popzanger_Elton_John_in_Nederland_Elton_John_%2C_kop%2C_Bestanddeelnr_924-2765_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2765_(cropped).jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Elton_John_Hamburg_1972_1603720004.jpg/1280px-Elton_John_Hamburg_1972_1603720004.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_Hamburg_1972_1603720004.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Elton_John.jpg/500px-Elton_John.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Elton_john_cher_show_1975.JPG/500px-Elton_john_cher_show_1975.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_john_cher_show_1975.JPG",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Elton_John%E2%80%99s_shoes_%284%29_%2823219556921%29.jpg/1280px-Elton_John%E2%80%99s_shoes_%284%29_%2823219556921%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John\u2019s_shoes_(4)_(23219556921).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg/1280px-Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Elton_John_1.jpg/500px-Elton_John_1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_1.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Elton_John_in_1980s.jpg/500px-Elton_John_in_1980s.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_in_1980s.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Elton_John_costume.jpg/1280px-Elton_John_costume.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_costume.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg/500px-Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Westminster_Abbey_Interior_MOD_45152595.jpg/1280px-Westminster_Abbey_Interior_MOD_45152595.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Westminster_Abbey_Interior_MOD_45152595.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/President_Bill_Clinton_and_Prime_Minister_Tony_Blair_are_joined_on_stage_by_Elton_John_and_Stevie_Wonder.jpg/1280px-President_Bill_Clinton_and_Prime_Minister_Tony_Blair_are_joined_on_stage_by_Elton_John_and_Stevie_Wonder.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:President_Bill_Clinton_and_Prime_Minister_Tony_Blair_are_joined_on_stage_by_Elton_John_and_Stevie_Wonder.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Routemaster_bus_%281139836654%29.jpg/1280px-Routemaster_bus_%281139836654%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Routemaster_bus_(1139836654).jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Caesars_Palace_Las_Vegas_Nevada_8286720132_o.jpg/500px-Caesars_Palace_Las_Vegas_Nevada_8286720132_o.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Caesars_Palace_Las_Vegas_Nevada_8286720132_o.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/EltonJohnDianaConcert.JPG/500px-EltonJohnDianaConcert.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:EltonJohnDianaConcert.JPG",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Elton_John_%288183493581%29.jpg/500px-Elton_John_%288183493581%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_(8183493581).jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Elton_John_%40_Allstate_Arena%2C_Chicago_11-30-2013_%2811261271533%29.jpg/1280px-Elton_John_%40_Allstate_Arena%2C_Chicago_11-30-2013_%2811261271533%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_@_Allstate_Arena,_Chicago_11-30-2013_(11261271533).jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-14_%2834287287133%29.jpg/1280px-Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-14_%2834287287133%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_-_Twickenham_Stoop_-_Saturday_3rd_June_2017_EltonTwicStoop030617-14_(34287287133).jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Elton1.jpg/500px-Elton1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton1.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Glasto2023_%28381_of_468%29_%2853008343532%29.jpg/1280px-Glasto2023_%28381_of_468%29_%2853008343532%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Glasto2023_(381_of_468)_(53008343532).jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Elton_John_Rocketman_premiere_2019.jpg/1280px-Elton_John_Rocketman_premiere_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_Rocketman_premiere_2019.jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tree_lined_drive_to_Woodside_-_geograph.org.uk_-_555506.jpg/500px-Tree_lined_drive_to_Woodside_-_geograph.org.uk_-_555506.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tree_lined_drive_to_Woodside_-_geograph.org.uk_-_555506.jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Elton_John_November_2015.jpg/500px-Elton_John_November_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_November_2015.jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sir_Elton_John_and_President_Barack_Obama.jpg/1280px-Sir_Elton_John_and_President_Barack_Obama.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Sir_Elton_John_and_President_Barack_Obama.jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Elton_John_Singing_At_The_I%27m_With_Her_Concert_for_Hillary_Clinton_at_Radio_City_Music_Hall_%2825380672081%29.jpg/1280px-Elton_John_Singing_At_The_I%27m_With_Her_Concert_for_Hillary_Clinton_at_Radio_City_Music_Hall_%2825380672081%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_Singing_At_The_I'm_With_Her_Concert_for_Hillary_Clinton_at_Radio_City_Music_Hall_(25380672081).jpg",
+  "source": "wiki"
+ },
+ "78-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/P20220923AS-1670_%2852846989568%29.jpg/1280px-P20220923AS-1670_%2852846989568%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:P20220923AS-1670_(52846989568).jpg",
+  "source": "wiki"
+ },
+ "79-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Secretary_Kerry_and_Sir_Elton_John_%281%29.jpg/1280px-Secretary_Kerry_and_Sir_Elton_John_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Secretary_Kerry_and_Sir_Elton_John_(1).jpg",
+  "source": "wiki"
+ },
+ "80-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Elton_John_Bernie_Taupin_1971.JPG/500px-Elton_John_Bernie_Taupin_1971.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elton_John_Bernie_Taupin_1971.JPG",
+  "source": "wiki"
+ },
+ "81-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/President_Biden_presented_Sir_Elton_John_with_the_National_Humanities_Medal.jpg/500px-President_Biden_presented_Sir_Elton_John_with_the_National_Humanities_Medal.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:President_Biden_presented_Sir_Elton_John_with_the_National_Humanities_Medal.jpg",
+  "source": "wiki"
+ },
+ "82-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "83-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/EltonJohnPiano.jpg/1280px-EltonJohnPiano.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:EltonJohnPiano.jpg",
+  "source": "wiki"
+ },
+ "84-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Elton_John_Bernie_Taupin_1971.JPG/500px-Elton_John_Bernie_Taupin_1971.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_Bernie_Taupin_1971.JPG",
+  "source": "wiki"
+ },
+ "85-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Elton_John_US_Television_Special_1974.JPG/500px-Elton_John_US_Television_Special_1974.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_US_Television_Special_1974.JPG",
+  "source": "wiki"
+ },
+ "86-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Elton_john_rock_music_awards_1975.JPG/500px-Elton_john_rock_music_awards_1975.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_john_rock_music_awards_1975.JPG",
+  "source": "wiki"
+ },
+ "87-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Elton_John_in_1979_in_Mannheim.jpg/1280px-Elton_John_in_1979_in_Mannheim.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_in_1979_in_Mannheim.jpg",
+  "source": "wiki"
+ },
+ "88-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Elton_John_in_1980s.jpg/500px-Elton_John_in_1980s.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_in_1980s.jpg",
+  "source": "wiki"
+ },
+ "89-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg/500px-Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg",
+  "source": "wiki"
+ },
+ "90-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Elton_John_performing%2C_2008_1.jpg/500px-Elton_John_performing%2C_2008_1.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_performing,_2008_1.jpg",
+  "source": "wiki"
+ },
+ "91-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Elton_John_2011_Shankbone.JPG/1280px-Elton_John_2011_Shankbone.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_2011_Shankbone.JPG",
+  "source": "wiki"
+ },
+ "92-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Elton1.jpg/500px-Elton1.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton1.jpg",
+  "source": "wiki"
+ },
+ "93-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Glasto2023_%28460_of_468%29_%2853009315545%29.jpg/1280px-Glasto2023_%28460_of_468%29_%2853009315545%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Glasto2023_(460_of_468)_(53009315545).jpg",
+  "source": "wiki"
+ },
+ "94-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Elton_John_Rocketman_premiere_2019.jpg/1280px-Elton_John_Rocketman_premiere_2019.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_John_Rocketman_premiere_2019.jpg",
+  "source": "wiki"
+ },
+ "95-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Elton_john_cher_show_1975.JPG/500px-Elton_john_cher_show_1975.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elton_john_cher_show_1975.JPG",
+  "source": "wiki"
+ },
+ "96-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Rolls-Royce_Phantom_VI_Limousine.jpg/500px-Rolls-Royce_Phantom_VI_Limousine.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Rolls-Royce_Phantom_VI_Limousine.jpg",
+  "source": "wiki"
+ },
+ "97-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Secretary_Kerry_and_Sir_Elton_John_%281%29.jpg/1280px-Secretary_Kerry_and_Sir_Elton_John_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Secretary_Kerry_and_Sir_Elton_John_(1).jpg",
+  "source": "wiki"
+ },
+ "98-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "99-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Elton_John_%28cropped%29.jpg/500px-Elton_John_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_(cropped).jpg",
+  "source": "wiki"
+ },
+ "100-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Elton_john_cher_show_1975_%28cropped%29.JPG/330px-Elton_john_cher_show_1975_%28cropped%29.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_john_cher_show_1975_(cropped).JPG",
+  "source": "wiki"
+ },
+ "101-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg/1280px-Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg",
+  "source": "wiki"
+ },
+ "102-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg/500px-Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg",
+  "source": "wiki"
+ },
+ "103-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Elton_John_%288183493581%29.jpg/500px-Elton_John_%288183493581%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_(8183493581).jpg",
+  "source": "wiki"
+ },
+ "104-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Elton_John_Palmesus_2017-1.jpg/1280px-Elton_John_Palmesus_2017-1.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_Palmesus_2017-1.jpg",
+  "source": "wiki"
+ },
+ "105-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Elton_John_2022.jpg/330px-Elton_John_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_2022.jpg",
+  "source": "wiki"
+ },
+ "106-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Elton_John_Rocketman_premiere_2019.jpg/1280px-Elton_John_Rocketman_premiere_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_Rocketman_premiere_2019.jpg",
+  "source": "wiki"
+ },
+ "107-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sir_Elton_John_and_President_Barack_Obama.jpg/1280px-Sir_Elton_John_and_President_Barack_Obama.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Sir_Elton_John_and_President_Barack_Obama.jpg",
+  "source": "wiki"
+ },
+ "108-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Secretary_Kerry_and_Sir_Elton_John_%281%29.jpg/1280px-Secretary_Kerry_and_Sir_Elton_John_%281%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Secretary_Kerry_and_Sir_Elton_John_(1).jpg",
+  "source": "wiki"
+ },
+ "109-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Elton_John_in_1971_%28cropped_alt%29.jpg/500px-Elton_John_in_1971_%28cropped_alt%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Elton_John_in_1971_(cropped_alt).jpg",
+  "source": "wiki"
+ },
+ "110-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "111-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Popzanger_Elton_John_in_Nederland_Elton_John_%2C_kop%2C_Bestanddeelnr_924-2765_%28cropped%29.jpg/1280px-Popzanger_Elton_John_in_Nederland_Elton_John_%2C_kop%2C_Bestanddeelnr_924-2765_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2765_(cropped).jpg",
+  "source": "wiki"
+ },
+ "112-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg/1280px-Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Elton_John_receiving_his_star_on_the_Hollywood_Walk_of_Fame.jpg",
+  "source": "wiki"
+ },
+ "113-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg/500px-Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Elton_John_with_Luciano_Pavarotti_in_Modena_1996.jpg",
+  "source": "wiki"
+ },
+ "114-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/20240320SM2925_%28Elton_John_2024_Gershwin_Prize_for_Popular_Song_portrait_crop%29.jpg/1280px-20240320SM2925_%28Elton_John_2024_Gershwin_Prize_for_Popular_Song_portrait_crop%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:20240320SM2925_(Elton_John_2024_Gershwin_Prize_for_Popular_Song_portrait_crop).jpg",
+  "source": "wiki"
+ },
+ "115-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Elton_John_in_1971.jpg/500px-Elton_John_in_1971.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Elton_John_in_1971.jpg",
+  "source": "wiki"
+ },
+ "116-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_Childrens_Museum_of_Indianapolis_-_Elton_John_stage_hat_and_mask_-_detail.jpg/500px-The_Childrens_Museum_of_Indianapolis_-_Elton_John_stage_hat_and_mask_-_detail.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:The_Childrens_Museum_of_Indianapolis_-_Elton_John_stage_hat_and_mask_-_detail.jpg",
+  "source": "wiki"
+ },
+ "117-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Troubadour_02.jpg/1280px-Troubadour_02.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Troubadour_02.jpg",
+  "source": "wiki"
+ },
+ "118-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Elton_John_in_1980s.jpg/500px-Elton_John_in_1980s.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Elton_John_in_1980s.jpg",
+  "source": "wiki"
+ },
+ "119-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Elton_John%E2%80%99s_shoes_%288%29_%2823276015026%29.jpg/1280px-Elton_John%E2%80%99s_shoes_%288%29_%2823276015026%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Elton_John\u2019s_shoes_(8)_(23276015026).jpg",
+  "source": "wiki"
+ },
+ "120-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Elton_John_2011_Shankbone_2.JPG/1280px-Elton_John_2011_Shankbone_2.JPG?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Elton_John_2011_Shankbone_2.JPG",
+  "source": "wiki"
+ },
+ "121-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Life_Ball_2013_-_opening_show_045_Barbara_Eden_Elton_John_Cornelius_Obonya.jpg/1280px-Life_Ball_2013_-_opening_show_045_Barbara_Eden_Elton_John_Cornelius_Obonya.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Life_Ball_2013_-_opening_show_045_Barbara_Eden_Elton_John_Cornelius_Obonya.jpg",
+  "source": "wiki"
+ },
+ "122-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Rlton_John_Band_2012.jpg/1280px-Rlton_John_Band_2012.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Rlton_John_Band_2012.jpg",
+  "source": "wiki"
+ },
+ "123-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Elton_John_Hollywood_Walk_of_Fame_Star_%2851181284866%29.jpg/1280px-Elton_John_Hollywood_Walk_of_Fame_Star_%2851181284866%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Elton_John_Hollywood_Walk_of_Fame_Star_(51181284866).jpg",
+  "source": "wiki"
+ },
+ "124-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Munich_Olympic_Walk_of_Stars_Elton_John.jpg/1280px-Munich_Olympic_Walk_of_Stars_Elton_John.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Munich_Olympic_Walk_of_Stars_Elton_John.jpg",
+  "source": "wiki"
+ },
+ "125-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "126-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Elton_John_on_stage.jpg/500px-Elton_John_on_stage.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Elton_John_on_stage.jpg",
+  "source": "wiki"
+ },
+ "127-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Elton_John_Bernie_Taupin_1971.JPG/500px-Elton_John_Bernie_Taupin_1971.JPG?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Elton_John_Bernie_Taupin_1971.JPG",
+  "source": "wiki"
+ },
+ "128-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Elton_john_rock_music_awards_1975.JPG/500px-Elton_john_rock_music_awards_1975.JPG?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Elton_john_rock_music_awards_1975.JPG",
+  "source": "wiki"
+ },
+ "129-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Elton_John_in_1980s.jpg/500px-Elton_John_in_1980s.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Elton_John_in_1980s.jpg",
+  "source": "wiki"
+ },
+ "130-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Elton_John_%288183493581%29.jpg/500px-Elton_John_%288183493581%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Elton_John_(8183493581).jpg",
+  "source": "wiki"
+ }
+}

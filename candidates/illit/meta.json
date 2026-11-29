@@ -1,0 +1,37 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051745191923deb0a17fa49bf075b",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/354c66e1d78bd01eb9d236ce94913715/1000x1000-000000-80-0-0.jpg",
+  "note": "ILLIT ",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/250221_ILLIT.png?width=1200",
+  "note": "250221 ILLIT.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Illit_240326.jpg/1280px-Illit_240326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Illit 240326.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/241120_ILLIT.jpg/1280px-241120_ILLIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:241120 ILLIT.jpg",
+  "source": "commons"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Illit_240326.jpg/1280px-Illit_240326.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Illit_240326.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/ILLIT_Music_Bank_20240329.jpg/1280px-ILLIT_Music_Bank_20240329.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:ILLIT_Music_Bank_20240329.jpg",
+  "source": "wiki"
+ }
+}

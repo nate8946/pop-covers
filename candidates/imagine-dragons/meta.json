@@ -1,0 +1,347 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ab47d8dae2b24f5afe7f9d38",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/1ba025c23cae3dee14b51152990285fc/1000x1000-000000-80-0-0.jpg",
+  "note": "Imagine Dragons",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Imagine_Dragons%2C_Roundhouse%2C_London_%2835390234536%29.jpg?width=1200",
+  "note": "Imagine Dragons, Roundhouse, London (35390234536).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4283.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4283.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4217.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4217.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg/1280px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Uncasville CT - November 2017 - 2.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4302.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4302.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4225.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4225.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4225.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4506.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4506.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Imagine_Dragons_at_the_Forum_%2841765130430%29.jpg/1280px-Imagine_Dragons_at_the_Forum_%2841765130430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons at the Forum (41765130430).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4244.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4244.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4181.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4181.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4208.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4208.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4235.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4235.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4508.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4508.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4312.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4312.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4500.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4500.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg/1280px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Uncasville CT - November 2017 - 1.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4200.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4200.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4228.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4228.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4254.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4254.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_3.jpg/1280px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Uncasville CT - November 2017 - 3.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4388.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons - Superbloom Festival 2023 - DSC4388.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2017_LoveLoud_Fest.jpg/1280px-2017_LoveLoud_Fest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2017 LoveLoud Fest.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Dan_Reynolds1.jpg/1280px-Dan_Reynolds1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Dan Reynolds1.jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Daniel_Wayne_Sermon.jpg/1280px-Daniel_Wayne_Sermon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Daniel Wayne Sermon.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/DanReynolds_2017-10-03_%28cropped%29.jpg/1280px-DanReynolds_2017-10-03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:DanReynolds 2017-10-03 (cropped).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/DanReynolds_2017-10-03.jpg/1280px-DanReynolds_2017-10-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:DanReynolds 2017-10-03.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Imagine_Dragons_-DSC_0173-3.12.14.jpg/1280px-Imagine_Dragons_-DSC_0173-3.12.14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons -DSC 0173-3.12.14.jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Imagine_Dragons_at_LoveLoud_2018_%2842462959430%29.jpg/1280px-Imagine_Dragons_at_LoveLoud_2018_%2842462959430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons at LoveLoud 2018 (42462959430).jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Imagine_Dragons_at_LoveLoud_2018_%2842462959680%29.jpg/1280px-Imagine_Dragons_at_LoveLoud_2018_%2842462959680%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons at LoveLoud 2018 (42462959680).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Imagine_Dragons_at_LoveLoud_2018_%2842462959830%29.jpg/1280px-Imagine_Dragons_at_LoveLoud_2018_%2842462959830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons at LoveLoud 2018 (42462959830).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Imagine_Dragons_at_LoveLoud_2018_%2843364933195%29.jpg/1280px-Imagine_Dragons_at_LoveLoud_2018_%2843364933195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons at LoveLoud 2018 (43364933195).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Imagine_Dragons_at_LoveLoud_2018_%2843364933435%29.jpg/1280px-Imagine_Dragons_at_LoveLoud_2018_%2843364933435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons at LoveLoud 2018 (43364933435).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Imagine_Dragons_at_LoveLoud_2018_%2844222372592%29.jpg/1280px-Imagine_Dragons_at_LoveLoud_2018_%2844222372592%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons at LoveLoud 2018 (44222372592).jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Imagine_Dragons_FFM13_001.jpg/1280px-Imagine_Dragons_FFM13_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons FFM13 001.jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Imagine_Dragons_in_Prague_2018.jpg/1280px-Imagine_Dragons_in_Prague_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons in Prague 2018.jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Imagine_Dragons_July_6_2015_Verizon_Center.jpg/1280px-Imagine_Dragons_July_6_2015_Verizon_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons July 6 2015 Verizon Center.jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Imagine_Dragons_%D0%BD%D0%B0_Live_American_Music_Awards_2013.jpg/1280px-Imagine_Dragons_%D0%BD%D0%B0_Live_American_Music_Awards_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons \u043d\u0430 Live American Music Awards 2013.jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Imagine_Dragons_%D7%91%D7%9E%D7%94%D7%9C%D7%9A_%D7%A1%D7%99%D7%91%D7%95%D7%91_%D7%94%D7%94%D7%95%D7%A4%D7%A2%D7%95%D7%AA_%D7%A9%D7%9C_%D7%94%D7%90%D7%9C%D7%91%D7%95%D7%9D_Evolve_%D7%91%D7%A0%D7%95%D7%91%D7%9E%D7%91%D7%A8_2017..jpg/1280px-Imagine_Dragons_%D7%91%D7%9E%D7%94%D7%9C%D7%9A_%D7%A1%D7%99%D7%91%D7%95%D7%91_%D7%94%D7%94%D7%95%D7%A4%D7%A2%D7%95%D7%AA_%D7%A9%D7%9C_%D7%94%D7%90%D7%9C%D7%91%D7%95%D7%9D_Evolve_%D7%91%D7%A0%D7%95%D7%91%D7%9E%D7%91%D7%A8_2017..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons \u05d1\u05de\u05d4\u05dc\u05da \u05e1\u05d9\u05d1\u05d5\u05d1 \u05d4\u05d4\u05d5\u05e4\u05e2\u05d5\u05ea \u05e9\u05dc \u05d4\u05d0\u05dc\u05d1\u05d5\u05dd Evolve \u05d1\u05e0\u05d5\u05d1\u05de\u05d1\u05e8 2017..jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Imagine_Dragons_%D7%9E%D7%95%D7%A4%D7%99%D7%A2%D7%99%D7%9D_%D7%91-Mohegan_Sun_%D7%91%D7%9E%D7%94%D7%9C%D7%9A_%D7%A1%D7%99%D7%91%D7%95%D7%91_%D7%94%D7%94%D7%95%D7%A4%D7%A2%D7%95%D7%AA_%D7%A9%D7%9C_%D7%94%D7%90%D7%9C%D7%91%D7%95%D7%9D_Evolve_%D7%91%D7%A0%D7%95%D7%91%D7%9E%D7%91%D7%A8_2017..jpg/1280px-Imagine_Dragons_%D7%9E%D7%95%D7%A4%D7%99%D7%A2%D7%99%D7%9D_%D7%91-Mohegan_Sun_%D7%91%D7%9E%D7%94%D7%9C%D7%9A_%D7%A1%D7%99%D7%91%D7%95%D7%91_%D7%94%D7%94%D7%95%D7%A4%D7%A2%D7%95%D7%AA_%D7%A9%D7%9C_%D7%94%D7%90%D7%9C%D7%91%D7%95%D7%9D_Evolve_%D7%91%D7%A0%D7%95%D7%91%D7%9E%D7%91%D7%A8_2017..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons \u05de\u05d5\u05e4\u05d9\u05e2\u05d9\u05dd \u05d1-Mohegan Sun \u05d1\u05de\u05d4\u05dc\u05da \u05e1\u05d9\u05d1\u05d5\u05d1 \u05d4\u05d4\u05d5\u05e4\u05e2\u05d5\u05ea \u05e9\u05dc \u05d4\u05d0\u05dc\u05d1\u05d5\u05dd Evolve \u05d1\u05e0\u05d5\u05d1\u05de\u05d1\u05e8 2017..jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Imagine_Dragons%2C_MainSquare_Festival_2014%2C_Arras%2C_France_%2814414314718%29.jpg/1280px-Imagine_Dragons%2C_MainSquare_Festival_2014%2C_Arras%2C_France_%2814414314718%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, MainSquare Festival 2014, Arras, France (14414314718).jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851686424112%29.jpg/1280px-Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851686424112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, Pryzm, Kingston (51686424112).jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851686429987%29.jpg/1280px-Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851686429987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, Pryzm, Kingston (51686429987).jpg",
+  "source": "commons"
+ },
+ "45-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687205366%29.jpg/1280px-Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687205366%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, Pryzm, Kingston (51687205366).jpg",
+  "source": "commons"
+ },
+ "46-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687207516%29.jpg/1280px-Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687207516%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, Pryzm, Kingston (51687207516).jpg",
+  "source": "commons"
+ },
+ "47-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687479288%29.jpg/1280px-Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687479288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, Pryzm, Kingston (51687479288).jpg",
+  "source": "commons"
+ },
+ "48-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687489773%29.jpg/1280px-Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687489773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, Pryzm, Kingston (51687489773).jpg",
+  "source": "commons"
+ },
+ "49-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687894559%29.jpg/1280px-Imagine_Dragons%2C_Pryzm%2C_Kingston_%2851687894559%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Imagine Dragons, Pryzm, Kingston (51687894559).jpg",
+  "source": "commons"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg/1280px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Imagine_Dragons_-_Ilosaarirock_2013_2.jpg/1280px-Imagine_Dragons_-_Ilosaarirock_2013_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Imagine_Dragons_-_Ilosaarirock_2013_2.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Imagine_Dragons_July_6_2015_Verizon_Center.jpg/1280px-Imagine_Dragons_July_6_2015_Verizon_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Imagine_Dragons_July_6_2015_Verizon_Center.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg/1280px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2017_LoveLoud_Fest.jpg/1280px-2017_LoveLoud_Fest.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2017_LoveLoud_Fest.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Imagine_Dragons%2C_Roundhouse%2C_London_%2835390234536%29.jpg/1280px-Imagine_Dragons%2C_Roundhouse%2C_London_%2835390234536%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Imagine_Dragons,_Roundhouse,_London_(35390234536).jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ImagineDragons2013.jpg/500px-ImagineDragons2013.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ImagineDragons2013.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Imagine_Dragons_July_6_2015_Verizon_Center.jpg/1280px-Imagine_Dragons_July_6_2015_Verizon_Center.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Imagine_Dragons_July_6_2015_Verizon_Center.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_3.jpg/1280px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_3.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_3.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Imagine_Dragons%2C_Roundhouse%2C_London_%2835390234536%29_%28cropped%29.jpg/1280px-Imagine_Dragons%2C_Roundhouse%2C_London_%2835390234536%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Imagine_Dragons,_Roundhouse,_London_(35390234536)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Imagine_Dragons_-_Ilosaarirock_2013_2.jpg/1280px-Imagine_Dragons_-_Ilosaarirock_2013_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Imagine_Dragons_-_Ilosaarirock_2013_2.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Imagine_Dragons_July_6_2015_Verizon_Center.jpg/1280px-Imagine_Dragons_July_6_2015_Verizon_Center.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Imagine_Dragons_July_6_2015_Verizon_Center.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Imagine_Dragons%2C_Roundhouse%2C_London_%2835042767830%29.jpg/1280px-Imagine_Dragons%2C_Roundhouse%2C_London_%2835042767830%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Imagine_Dragons,_Roundhouse,_London_(35042767830).jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Imagine_Dragons%2C_2012.jpg/330px-Imagine_Dragons%2C_2012.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Imagine_Dragons,_2012.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Imagine_Dragons_2013.jpg/500px-Imagine_Dragons_2013.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Imagine_Dragons_2013.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4302.jpg/1280px-Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4302.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Imagine_Dragons_-_Superbloom_Festival_2023_-_DSC4302.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Imagine_Dragons%40_Sziget_2014.jpg/1280px-Imagine_Dragons%40_Sziget_2014.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Imagine_Dragons@_Sziget_2014.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Imagine_Dragons_-_Untold_2023_-_53114967442.jpg/1280px-Imagine_Dragons_-_Untold_2023_-_53114967442.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Imagine_Dragons_-_Untold_2023_-_53114967442.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Imagine_Dragons_-DSC_0173-3.12.14.jpg/1280px-Imagine_Dragons_-DSC_0173-3.12.14.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Imagine_Dragons_-DSC_0173-3.12.14.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg/1280px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_1.jpg",
+  "source": "wiki"
+ }
+}

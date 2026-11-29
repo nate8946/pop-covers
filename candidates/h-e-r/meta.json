@@ -1,0 +1,57 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174417db49cde3ed1c5a65e3514",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/43ceb1d48e2184a4b2ccbcf2f6a03152/1000x1000-000000-80-0-0.jpg",
+  "note": "H.E.R.",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H.E.R._at_Billboard_Women_In_Music%2C_March_2022.jpg?width=1200",
+  "note": "H.E.R. at Billboard Women In Music, March 2022.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Coachella18W1-23_%2828185298328%29.jpg/1280px-Coachella18W1-23_%2828185298328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coachella18W1-23 (28185298328).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Coachella18W1-24_%2827188366877%29.jpg/1280px-Coachella18W1-24_%2827188366877%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coachella18W1-24 (27188366877).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Coachella18W1-25_%2828185294908%29.jpg/1280px-Coachella18W1-25_%2828185294908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coachella18W1-25 (28185294908).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/H.E.R_and_Daniel_Caesar_performing_at_Coachella18W1-24_%2827188366877%29_%28cropped%29.jpg/1280px-H.E.R_and_Daniel_Caesar_performing_at_Coachella18W1-24_%2827188366877%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:H.E.R and Daniel Caesar performing at Coachella18W1-24 (27188366877) (cropped).jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/H.E.R._Coachella18W1-25_%28cropped%29.jpg/500px-H.E.R._Coachella18W1-25_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:H.E.R._Coachella18W1-25_(cropped).jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/H.E.R._Interview.jpg/500px-H.E.R._Interview.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:H.E.R._Interview.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/H.E.R._Interview.jpg/500px-H.E.R._Interview.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:H.E.R._Interview.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/H.E.R._Interview.jpg/500px-H.E.R._Interview.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:H.E.R._Interview.jpg",
+  "source": "wiki"
+ }
+}

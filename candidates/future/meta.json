@@ -1,0 +1,77 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742c472c891062acb4f3068583",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/1a695ee9c2cb49fab81d408836100ff3/1000x1000-000000-80-0-0.jpg",
+  "note": "Future",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Future_-_Openair_Frauenfeld_2019_05.jpg?width=1200",
+  "note": "Future - Openair Frauenfeld 2019 05.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/BSS_5072_%288754276801%29.jpg/1280px-BSS_5072_%288754276801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BSS 5072 (8754276801).jpg",
+  "source": "commons"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Future_-_Openair_Frauenfeld_2019_01_%28cropped2%29.jpg/1280px-Future_-_Openair_Frauenfeld_2019_01_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Future_-_Openair_Frauenfeld_2019_01_(cropped2).jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Future_%28rapper%29_2_2014.JPG/1280px-Future_%28rapper%29_2_2014.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Future_(rapper)_2_2014.JPG",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Future_Summer_Sixteen_Tour.jpg/500px-Future_Summer_Sixteen_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Future_Summer_Sixteen_Tour.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Future_-_Openair_Frauenfeld_2019_03.jpg/1280px-Future_-_Openair_Frauenfeld_2019_03.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Future_-_Openair_Frauenfeld_2019_03.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/JD_Sports_-_Global_Access_is_Here_ft._-MetroBoomin_JD_Sports_US_%28sfn-ALKUQmU_-_0m08s%29_%28cropped%29.jpg/500px-JD_Sports_-_Global_Access_is_Here_ft._-MetroBoomin_JD_Sports_US_%28sfn-ALKUQmU_-_0m08s%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:JD_Sports_-_Global_Access_is_Here_ft._-MetroBoomin_JD_Sports_US_(sfn-ALKUQmU_-_0m08s)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Future_-_Openair_Frauenfeld_2019_01_%28cropped%29.jpg/1280px-Future_-_Openair_Frauenfeld_2019_01_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Future_-_Openair_Frauenfeld_2019_01_(cropped).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Future_%28rapper%29_2_2014.JPG/1280px-Future_%28rapper%29_2_2014.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Future_(rapper)_2_2014.JPG",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Future_%28rapper%29_2014.JPG/1280px-Future_%28rapper%29_2014.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Future_(rapper)_2014.JPG",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Future_%28rapper%29_2014.JPG/1280px-Future_%28rapper%29_2014.JPG?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Future_(rapper)_2014.JPG",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Future_-_Openair_Frauenfeld_2019_05.jpg/1280px-Future_-_Openair_Frauenfeld_2019_05.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Future_-_Openair_Frauenfeld_2019_05.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Future_-_Openair_Frauenfeld_2019_01_%28cropped%29.jpg/1280px-Future_-_Openair_Frauenfeld_2019_01_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Future_-_Openair_Frauenfeld_2019_01_(cropped).jpg",
+  "source": "wiki"
+ }
+}

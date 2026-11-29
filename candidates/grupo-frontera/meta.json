@@ -1,0 +1,12 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a6bf603f1cd9f828da6c769b",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/229ce047a0a51ed9e73867ae5fb3468d/1000x1000-000000-80-0-0.jpg",
+  "note": "Grupo Frontera",
+  "source": "deezer"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051740405b03342c2e56751b9923d",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/325eaa46bc25052d0e3d549d60cc8225/1000x1000-000000-80-0-0.jpg",
+  "note": "J Balvin",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/J_Balvin_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:J Balvin 2013.jpg",
+  "source": "commons"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/J_Balvin_2015_%282%29.jpg/1280px-J_Balvin_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:J Balvin 2015 (2).jpg",
+  "source": "commons"
+ }
+}

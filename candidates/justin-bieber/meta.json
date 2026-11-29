@@ -1,0 +1,552 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174af20f7db5288bce9beede034",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/fe097f693cebf1f882e3da79e99e3bf9/1000x1000-000000-80-0-0.jpg",
+  "note": "Justin Bieber",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justin_Bieber_in_2015.jpg?width=1200",
+  "note": "Justin Bieber in 2015.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Justin_Bieber_-DSC_8256-10.20.12_%288107416325%29.jpg/1280px-Justin_Bieber_-DSC_8256-10.20.12_%288107416325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 8256-10.20.12 (8107416325).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Justin_Bieber_-DSC_0481-10.20.12_%288107450902%29.jpg/1280px-Justin_Bieber_-DSC_0481-10.20.12_%288107450902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0481-10.20.12 (8107450902).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Justin_Bieber_-DSC_0619-10.20.12_%288107448771%29.jpg/1280px-Justin_Bieber_-DSC_0619-10.20.12_%288107448771%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0619-10.20.12 (8107448771).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Justin_Bieber_-DSC_0639-10.20.12_%288107458378%29.jpg/1280px-Justin_Bieber_-DSC_0639-10.20.12_%288107458378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0639-10.20.12 (8107458378).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Justin_Bieber_-DSC_0442-10.20.12_%288107440501%29.jpg/1280px-Justin_Bieber_-DSC_0442-10.20.12_%288107440501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0442-10.20.12 (8107440501).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Justin_Bieber_-DSC_0361-10.20.12_%288107444134%29.jpg/1280px-Justin_Bieber_-DSC_0361-10.20.12_%288107444134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0361-10.20.12 (8107444134).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Justin_Bieber_-DSC_0475-10.20.12_%288107442269%29.jpg/1280px-Justin_Bieber_-DSC_0475-10.20.12_%288107442269%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0475-10.20.12 (8107442269).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Justin_Bieber_-DSC_0596-10.20.12_%288107455734%29.jpg/1280px-Justin_Bieber_-DSC_0596-10.20.12_%288107455734%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0596-10.20.12 (8107455734).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Justin_Bieber_-DSC_0402-10.20.12_%288107438347%29.jpg/1280px-Justin_Bieber_-DSC_0402-10.20.12_%288107438347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0402-10.20.12 (8107438347).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Justin_Bieber_-DSC_0400-10.20.12_%288107438135%29.jpg/1280px-Justin_Bieber_-DSC_0400-10.20.12_%288107438135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0400-10.20.12 (8107438135).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Justin_Bieber_-DSC_0401-10.20.12_%288107438277%29.jpg/1280px-Justin_Bieber_-DSC_0401-10.20.12_%288107438277%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0401-10.20.12 (8107438277).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Justin_Bieber_-DSC_0372-10.20.12_%288107445210%29.jpg/1280px-Justin_Bieber_-DSC_0372-10.20.12_%288107445210%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0372-10.20.12 (8107445210).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Justin_Bieber_March_2011.jpg/1280px-Justin_Bieber_March_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber March 2011.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Justin_Bieber_-DSC_0549-10.20.12_%288107454428%29.jpg/1280px-Justin_Bieber_-DSC_0549-10.20.12_%288107454428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0549-10.20.12 (8107454428).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Justin_Bieber_-DSC_0354-10.20.12_%288107435375%29.jpg/1280px-Justin_Bieber_-DSC_0354-10.20.12_%288107435375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0354-10.20.12 (8107435375).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Justin_Bieber_in_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Justin Bieber in 2015.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/100405_EasterEggRoll_173_%284512173220%29.jpg/1280px-100405_EasterEggRoll_173_%284512173220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:100405 EasterEggRoll 173 (4512173220).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Justin_Bieber_-DSC_0356-10.20.12_%288107435537%29.jpg/1280px-Justin_Bieber_-DSC_0356-10.20.12_%288107435537%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0356-10.20.12 (8107435537).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Justin_Bieber_-DSC_0644-10.20.12_%288107450301%29.jpg/1280px-Justin_Bieber_-DSC_0644-10.20.12_%288107450301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0644-10.20.12 (8107450301).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Justin_Bieber_-DSC_0634-10.20.12_%288107449657%29.jpg/1280px-Justin_Bieber_-DSC_0634-10.20.12_%288107449657%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0634-10.20.12 (8107449657).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Justin_Bieber_-DSC_8293-10.20.12_%288107449658%29.jpg/1280px-Justin_Bieber_-DSC_8293-10.20.12_%288107449658%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 8293-10.20.12 (8107449658).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Justin_Bieber_-DSC_0609-10.20.12_%288107447991%29.jpg/1280px-Justin_Bieber_-DSC_0609-10.20.12_%288107447991%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0609-10.20.12 (8107447991).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Justin_Bieber_-DSC_0336-10.20.12_%288107429328%29.jpg/1280px-Justin_Bieber_-DSC_0336-10.20.12_%288107429328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0336-10.20.12 (8107429328).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Justin_Bieber_Q_%26_A_%2826577668795%29.jpg/1280px-Justin_Bieber_Q_%26_A_%2826577668795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber Q & A (26577668795).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Justin_Bieber_-DSC_0350-10.20.12_%288107435143%29.jpg/1280px-Justin_Bieber_-DSC_0350-10.20.12_%288107435143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0350-10.20.12 (8107435143).jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Justin_Bieber_-DSC_0631-10.20.12_%288107449519%29.jpg/1280px-Justin_Bieber_-DSC_0631-10.20.12_%288107449519%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0631-10.20.12 (8107449519).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Believe_Tour_9%2C_2012.jpg/1280px-Believe_Tour_9%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Believe Tour 9, 2012.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Justin_Bieber_-DSC_0448-10.20.12_%288107440949%29.jpg/1280px-Justin_Bieber_-DSC_0448-10.20.12_%288107440949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0448-10.20.12 (8107440949).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Justin_Bieber_-DSC_0374-10.20.12_%288107436957%29.jpg/1280px-Justin_Bieber_-DSC_0374-10.20.12_%288107436957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0374-10.20.12 (8107436957).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Justin_Bieber_-DSC_0339-10.20.12_%288107421299%29.jpg/1280px-Justin_Bieber_-DSC_0339-10.20.12_%288107421299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0339-10.20.12 (8107421299).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Justin_Bieber_lapel.jpg/1280px-Justin_Bieber_lapel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber lapel.jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Justin_Bieber_-DSC_0338-10.20.12_%288107429666%29.jpg/1280px-Justin_Bieber_-DSC_0338-10.20.12_%288107429666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0338-10.20.12 (8107429666).jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Justin_Bieber_-DSC_0327-10.20.12_%288107420207%29.jpg/1280px-Justin_Bieber_-DSC_0327-10.20.12_%288107420207%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0327-10.20.12 (8107420207).jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Justin_Bieber_%286781803679%29.jpg/1280px-Justin_Bieber_%286781803679%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber (6781803679).jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Justin_Bieber_20130325_012-2.jpg/1280px-Justin_Bieber_20130325_012-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber 20130325 012-2.jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Justin_Bieber_20161111_009-2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Justin Bieber 20161111 009-2 (cropped).jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Justin_Bieber_-DSC_8266-10.20.12_%288107444530%29.jpg/1280px-Justin_Bieber_-DSC_8266-10.20.12_%288107444530%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 8266-10.20.12 (8107444530).jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Justin_Bieber_-DSC_0371-10.20.12_%288107445118%29.jpg/1280px-Justin_Bieber_-DSC_0371-10.20.12_%288107445118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0371-10.20.12 (8107445118).jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Justin_Bieber_-DSC_0410-10.20.12_%288107447074%29.jpg/1280px-Justin_Bieber_-DSC_0410-10.20.12_%288107447074%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0410-10.20.12 (8107447074).jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Justin_Bieber_-DSC_0344-10.20.12_%288107443240%29.jpg/1280px-Justin_Bieber_-DSC_0344-10.20.12_%288107443240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0344-10.20.12 (8107443240).jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Justin_Bieber_-DSC_0347-10.20.12_%288107443482%29.jpg/1280px-Justin_Bieber_-DSC_0347-10.20.12_%288107443482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0347-10.20.12 (8107443482).jpg",
+  "source": "commons"
+ },
+ "45-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Justin_Bieber_-DSC_0483-10.20.12_%288107451050%29.jpg/1280px-Justin_Bieber_-DSC_0483-10.20.12_%288107451050%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0483-10.20.12 (8107451050).jpg",
+  "source": "commons"
+ },
+ "46-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Justin_Bieber_-DSC_0586-10.20.12_%288107455370%29.jpg/1280px-Justin_Bieber_-DSC_0586-10.20.12_%288107455370%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0586-10.20.12 (8107455370).jpg",
+  "source": "commons"
+ },
+ "47-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Justin_Bieber_-DSC_0495-10.20.12_%288107443043%29.jpg/1280px-Justin_Bieber_-DSC_0495-10.20.12_%288107443043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0495-10.20.12 (8107443043).jpg",
+  "source": "commons"
+ },
+ "48-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Justin_Bieber_-DSC_0556-10.20.12_%288107446365%29.jpg/1280px-Justin_Bieber_-DSC_0556-10.20.12_%288107446365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber -DSC 0556-10.20.12 (8107446365).jpg",
+  "source": "commons"
+ },
+ "49-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Believe_Tour_6%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Believe Tour 6, 2012.jpg",
+  "source": "commons"
+ },
+ "50-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Justin_Bieber_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Justin Bieber 2011.jpg",
+  "source": "commons"
+ },
+ "51-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/6Justin_Bieber.jpg/1280px-6Justin_Bieber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:6Justin Bieber.jpg",
+  "source": "commons"
+ },
+ "52-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Beliebers_wants_to_see_Justin_Bieber_%287317015488%29.jpg/1280px-Beliebers_wants_to_see_Justin_Bieber_%287317015488%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Beliebers wants to see Justin Bieber (7317015488).jpg",
+  "source": "commons"
+ },
+ "53-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/I_love_Justin_Bieber.jpg/1280px-I_love_Justin_Bieber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:I love Justin Bieber.jpg",
+  "source": "commons"
+ },
+ "54-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Justin_Bieber_and_Jack.jpg/1280px-Justin_Bieber_and_Jack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber and Jack.jpg",
+  "source": "commons"
+ },
+ "55-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Justin_Bieber_Madame_Tussauds_London.jpg/1280px-Justin_Bieber_Madame_Tussauds_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber Madame Tussauds London.jpg",
+  "source": "commons"
+ },
+ "56-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Justin_Bieber_Mus%C3%A9e_Gr%C3%A9vin_Montr%C3%A9al.JPG/1280px-Justin_Bieber_Mus%C3%A9e_Gr%C3%A9vin_Montr%C3%A9al.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber Mus\u00e9e Gr\u00e9vin Montr\u00e9al.JPG",
+  "source": "commons"
+ },
+ "57-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Justin_Bieber_Someday_%287022992925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Justin Bieber Someday (7022992925).jpg",
+  "source": "commons"
+ },
+ "58-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Justin_Bieber%2C_Stratford_Bronze_Star_Awards%2C_Stratford%2C_Ontario%2C_2025-08-04.jpg/1280px-Justin_Bieber%2C_Stratford_Bronze_Star_Awards%2C_Stratford%2C_Ontario%2C_2025-08-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Justin Bieber, Stratford Bronze Star Awards, Stratford, Ontario, 2025-08-04.jpg",
+  "source": "commons"
+ },
+ "59-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Make_a_Wish_Foundation_%286876892848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Make a Wish Foundation (6876892848).jpg",
+  "source": "commons"
+ },
+ "60-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Pandora_Marie_-_Justin_Bieber_Arthur%27s_Christmas.jpg/1280px-Pandora_Marie_-_Justin_Bieber_Arthur%27s_Christmas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Pandora Marie - Justin Bieber Arthur's Christmas.jpg",
+  "source": "commons"
+ },
+ "61-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Portrait_of_Justin_Bieber_-_Art_by_Sachin_Jha_20190512_122845.jpg/1280px-Portrait_of_Justin_Bieber_-_Art_by_Sachin_Jha_20190512_122845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Portrait of Justin Bieber - Art by Sachin Jha 20190512 122845.jpg",
+  "source": "commons"
+ },
+ "62-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Shaw_Ocean_DD_Justin_Bieber%27s_Wife_%284822833618%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Shaw Ocean DD Justin Bieber's Wife (4822833618).jpg",
+  "source": "commons"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg/500px-P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Justin_Bieber_2010_2.jpg/1280px-Justin_Bieber_2010_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Bieber_2010_2.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Justin_Bieber_April_2011_3.jpg/500px-Justin_Bieber_April_2011_3.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Bieber_April_2011_3.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Justin_Bieber_NRJ_Music_Awards_2012.jpg/330px-Justin_Bieber_NRJ_Music_Awards_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Bieber_NRJ_Music_Awards_2012.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Believe_Tour_12%2C_2012.jpg/1280px-Believe_Tour_12%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Believe_Tour_12,_2012.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Justin_Bieber_Q_%26_A_%2826511724391%29_%28cropped%29.jpg/500px-Justin_Bieber_Q_%26_A_%2826511724391%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Bieber_Q_&_A_(26511724391)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Justin_Bieber_20161111_009-2_%28cropped%29.jpg/500px-Justin_Bieber_20161111_009-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Bieber_20161111_009-2_(cropped).jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Justin_Bieber_-_Jeddah_Saudi_Arabia_-_2021.jpg/500px-Justin_Bieber_-_Jeddah_Saudi_Arabia_-_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Bieber_-_Jeddah_Saudi_Arabia_-_2021.jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Justin_Timberlake_by_Gage_Skidmore_2.jpg/1280px-Justin_Timberlake_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Timberlake_by_Gage_Skidmore_2.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/BLAKPROPHETZ-CHRIS_BROWN_-_BET_AWARDS_%28cropped%29.jpg/250px-BLAKPROPHETZ-CHRIS_BROWN_-_BET_AWARDS_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:BLAKPROPHETZ-CHRIS_BROWN_-_BET_AWARDS_(cropped).jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Justin_Bieber_Madame_Tussauds_London.jpg/1280px-Justin_Bieber_Madame_Tussauds_London.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Justin_Bieber_Madame_Tussauds_London.jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Beliebers_wants_to_see_Justin_Bieber_%287317015488%29.jpg/1280px-Beliebers_wants_to_see_Justin_Bieber_%287317015488%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Beliebers_wants_to_see_Justin_Bieber_(7317015488).jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Biebermugshot.jpg/500px-Biebermugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Biebermugshot.jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chairman_of_the_Joint_Chiefs_of_Staff_Adm._Mike_Mullen_Justin_Bieber_The_Daily_Show.jpg/1280px-Chairman_of_the_Joint_Chiefs_of_Staff_Adm._Mike_Mullen_Justin_Bieber_The_Daily_Show.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chairman_of_the_Joint_Chiefs_of_Staff_Adm._Mike_Mullen_Justin_Bieber_The_Daily_Show.jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg/500px-P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg",
+  "source": "wiki"
+ },
+ "78-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Justin_Bieber.jpg/500px-Justin_Bieber.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Justin_Bieber.jpg",
+  "source": "wiki"
+ },
+ "79-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Justin_Bieber_at_Easter_Egg_roll.jpg/1280px-Justin_Bieber_at_Easter_Egg_roll.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Justin_Bieber_at_Easter_Egg_roll.jpg",
+  "source": "wiki"
+ },
+ "80-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Justin_Bieber_-DSC_0639-10.20.12_%288107458378%29.jpg/1280px-Justin_Bieber_-DSC_0639-10.20.12_%288107458378%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Justin_Bieber_-DSC_0639-10.20.12_(8107458378).jpg",
+  "source": "wiki"
+ },
+ "81-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Justinbieber2015.jpg/1280px-Justinbieber2015.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Justinbieber2015.jpg",
+  "source": "wiki"
+ },
+ "82-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Justin_Bieber_20161111_009-2_%28cropped%29.jpg/500px-Justin_Bieber_20161111_009-2_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber_20161111_009-2_(cropped).jpg",
+  "source": "wiki"
+ },
+ "83-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Justin_Bieber.jpg/500px-Justin_Bieber.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber.jpg",
+  "source": "wiki"
+ },
+ "84-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Justin_Bieber_-_MTV_Video_Music_Awards_2010_cropped.jpg/330px-Justin_Bieber_-_MTV_Video_Music_Awards_2010_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber_-_MTV_Video_Music_Awards_2010_cropped.jpg",
+  "source": "wiki"
+ },
+ "85-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Justin_Bieber_April_2011_2.jpg/500px-Justin_Bieber_April_2011_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber_April_2011_2.jpg",
+  "source": "wiki"
+ },
+ "86-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/HoedownThrowdownPerformance.jpg/1280px-HoedownThrowdownPerformance.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:HoedownThrowdownPerformance.jpg",
+  "source": "wiki"
+ },
+ "87-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Snoop_Dogg_Hawaii.jpg/1280px-Snoop_Dogg_Hawaii.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Snoop_Dogg_Hawaii.jpg",
+  "source": "wiki"
+ },
+ "88-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Justin_Bieber_in_Rosemont%2C_Illinois_%282015%29.jpg/1280px-Justin_Bieber_in_Rosemont%2C_Illinois_%282015%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber_in_Rosemont,_Illinois_(2015).jpg",
+  "source": "wiki"
+ },
+ "89-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Justin_Bieber_Hallenstadion_Zurich_Switzerland.jpg/1280px-Justin_Bieber_Hallenstadion_Zurich_Switzerland.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber_Hallenstadion_Zurich_Switzerland.jpg",
+  "source": "wiki"
+ },
+ "90-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Justin_Bieber_2010_2.jpg/1280px-Justin_Bieber_2010_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber_2010_2.jpg",
+  "source": "wiki"
+ },
+ "91-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Biebermugshot.jpg/500px-Biebermugshot.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Biebermugshot.jpg",
+  "source": "wiki"
+ },
+ "92-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Justin_Bieber_Someday_%286876894990%29.jpg/500px-Justin_Bieber_Someday_%286876894990%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Justin_Bieber_Someday_(6876894990).jpg",
+  "source": "wiki"
+ },
+ "93-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Believe_Tour_16%2C_2012.jpg/1280px-Believe_Tour_16%2C_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Believe_Tour_16,_2012.jpg",
+  "source": "wiki"
+ },
+ "94-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/pt/thumb/c/cc/Justin_Bieber_-_Primeiro_Passo_Para_a_Eternidade.jpg/330px-Justin_Bieber_-_Primeiro_Passo_Para_a_Eternidade.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:7394021GG.jpg",
+  "source": "wiki"
+ },
+ "95-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Justin_Bieber_in_2015.jpg/500px-Justin_Bieber_in_2015.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Justin_Bieber_in_2015.jpg",
+  "source": "wiki"
+ },
+ "96-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Justin_Bieber_in_concert_crop.jpg/500px-Justin_Bieber_in_concert_crop.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Justin_Bieber_in_concert_crop.jpg",
+  "source": "wiki"
+ },
+ "97-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Justin_Bieber_2011_2.jpg/500px-Justin_Bieber_2011_2.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Justin_Bieber_2011_2.jpg",
+  "source": "wiki"
+ },
+ "98-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Justin_Bieber_in_Rosemont%2C_Illinois_%282015%29_%28cropped%29.jpg/500px-Justin_Bieber_in_Rosemont%2C_Illinois_%282015%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Justin_Bieber_in_Rosemont,_Illinois_(2015)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "99-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2009_Justin_Bieber_NYC_1.JPG/500px-2009_Justin_Bieber_NYC_1.JPG?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:2009_Justin_Bieber_NYC_1.JPG",
+  "source": "wiki"
+ },
+ "100-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Justin_Bieber%2C_April_2011.jpg/500px-Justin_Bieber%2C_April_2011.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Justin_Bieber,_April_2011.jpg",
+  "source": "wiki"
+ },
+ "101-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Believe_Tour_12%2C_2012.jpg/1280px-Believe_Tour_12%2C_2012.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Believe_Tour_12,_2012.jpg",
+  "source": "wiki"
+ },
+ "102-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Justin_Bieber_in_2015.jpg/500px-Justin_Bieber_in_2015.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Justin_Bieber_in_2015.jpg",
+  "source": "wiki"
+ },
+ "103-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg/500px-P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg",
+  "source": "wiki"
+ },
+ "104-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Justin_Bieber.jpg/500px-Justin_Bieber.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Justin_Bieber.jpg",
+  "source": "wiki"
+ },
+ "105-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Justin_Bieber_at_Easter_Egg_roll_-_crop.jpg/1280px-Justin_Bieber_at_Easter_Egg_roll_-_crop.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Justin_Bieber_at_Easter_Egg_roll_-_crop.jpg",
+  "source": "wiki"
+ },
+ "106-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Justin_Bieber_April_2011.jpg/500px-Justin_Bieber_April_2011.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Justin_Bieber_April_2011.jpg",
+  "source": "wiki"
+ },
+ "107-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Justin_Bieber_NRJ_Music_Awards_2012.jpg/330px-Justin_Bieber_NRJ_Music_Awards_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Justin_Bieber_NRJ_Music_Awards_2012.jpg",
+  "source": "wiki"
+ },
+ "108-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Justin_Bieber_in_2015.jpg/500px-Justin_Bieber_in_2015.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Justin_Bieber_in_2015.jpg",
+  "source": "wiki"
+ },
+ "109-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Biebermugshot.jpg/500px-Biebermugshot.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Biebermugshot.jpg",
+  "source": "wiki"
+ },
+ "110-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Justin_Bieber_Miami_Beach_Police_Department_March_04%2C_2014.jpg/500px-Justin_Bieber_Miami_Beach_Police_Department_March_04%2C_2014.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Justin_Bieber_Miami_Beach_Police_Department_March_04,_2014.jpg",
+  "source": "wiki"
+ }
+}

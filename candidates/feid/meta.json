@@ -1,0 +1,82 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174408c139196e09d0602518769",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/e629c93e03b3c225d8d52a42bae71537/1000x1000-000000-80-0-0.jpg",
+  "note": "Feid",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feid%2C_Castigo_music_video%3B_Mar_2022.jpg?width=1200",
+  "note": "Feid, Castigo music video; Mar 2022.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Feid%2C_Castigo_music_video%3B_Mar_2022.jpg/1280px-Feid%2C_Castigo_music_video%3B_Mar_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Feid, Castigo music video; Mar 2022.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/321_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg/1280px-321_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:321 Fent cua per al concert de Feid davant l'Estadi Ol\u00edmpic de Montju\u00efc (Barcelona).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/322_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg/1280px-322_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:322 Fent cua per al concert de Feid davant l'Estadi Ol\u00edmpic de Montju\u00efc (Barcelona).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/323_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg/1280px-323_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:323 Fent cua per al concert de Feid davant l'Estadi Ol\u00edmpic de Montju\u00efc (Barcelona).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/324_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg/1280px-324_Fent_cua_per_al_concert_de_Feid_davant_l%27Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_%28Barcelona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:324 Fent cua per al concert de Feid davant l'Estadi Ol\u00edmpic de Montju\u00efc (Barcelona).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Feid_2022.jpg/1280px-Feid_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Feid 2022.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Feid_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Feid_2022_(cropped).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Feid%2C_Castigo_music_video%3B_Mar_2022.jpg/1280px-Feid%2C_Castigo_music_video%3B_Mar_2022.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Feid,_Castigo_music_video;_Mar_2022.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Feid_image_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Archivo:Feid_image_2.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Feid_in_2019.jpg/500px-Feid_in_2019.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Feid_in_2019.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Feid_2022_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Ficheiro:Feid_2022_(cropped).jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Feid_2022_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Datei:Feid_2022_(cropped).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Feid%2C_Castigo_music_video%3B_Mar_2022.jpg/1280px-Feid%2C_Castigo_music_video%3B_Mar_2022.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Feid,_Castigo_music_video;_Mar_2022.jpg",
+  "source": "wiki"
+ }
+}

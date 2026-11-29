@@ -1,0 +1,67 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ce436c411ab2436c7ab2c04d",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/171bf1e106d8a72d999146f6ace4ecc3/1000x1000-000000-80-0-0.jpg",
+  "note": "Fuerza Regida",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C..jpeg?width=1200",
+  "note": "Fuerza Regida - Capital One Arena - Washington D.C..jpeg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%281%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%281%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fuerza Regida - Capital One Arena (2024-10-19) (1).jpeg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%282%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%282%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fuerza Regida - Capital One Arena (2024-10-19) (2).jpeg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%283%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%283%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fuerza Regida - Capital One Arena (2024-10-19) (3).jpeg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%284%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%284%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fuerza Regida - Capital One Arena (2024-10-19) (4).jpeg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._%28cropped%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fuerza Regida - Capital One Arena - Washington D.C. (cropped).jpeg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C..jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C..jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fuerza Regida - Capital One Arena - Washington D.C..jpeg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._%28cropped%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._(cropped).jpeg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%282%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%282%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fuerza_Regida_-_Capital_One_Arena_(2024-10-19)_(2).jpeg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._%28cropped%29.jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._%28cropped%29.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C._(cropped).jpeg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C..jpeg/1280px-Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C..jpeg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Fuerza_Regida_-_Capital_One_Arena_-_Washington_D.C..jpeg",
+  "source": "wiki"
+ }
+}

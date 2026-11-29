@@ -1,0 +1,307 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c8752dd511cda8c31e9daee8",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/ef23278cf3a67a3ca8404ddaa38699d4/1000x1000-000000-80-0-0.jpg",
+  "note": "Fleetwood Mac",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fleetwood_Mac_Billboard_1977.jpg?width=1200",
+  "note": "Fleetwood Mac Billboard 1977.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fleetwood_Mac_2009.jpg?width=1200",
+  "note": "Fleetwood Mac 2009.jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/FleetMacTulsa031018-69_%2845183780202%29.jpg/1280px-FleetMacTulsa031018-69_%2845183780202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:FleetMacTulsa031018-69 (45183780202).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/FlMacWerchter080619_61_%2849920802646%29.jpg/1280px-FlMacWerchter080619_61_%2849920802646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:FlMacWerchter080619 61 (49920802646).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Stevie_Nicks_Stage_Worn_Dress_in_%27Hard_Rock_Cafe_Lisbon%27.jpg/1280px-Stevie_Nicks_Stage_Worn_Dress_in_%27Hard_Rock_Cafe_Lisbon%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Stevie Nicks Stage Worn Dress in 'Hard Rock Cafe Lisbon'.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/DDR-Musikkassetten_%2814120055451%29.jpg/1280px-DDR-Musikkassetten_%2814120055451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:DDR-Musikkassetten (14120055451).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/DVD-Audio_front_view_%28from_Museum_of_Obsolete_Media%29.jpg/1280px-DVD-Audio_front_view_%28from_Museum_of_Obsolete_Media%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:DVD-Audio front view (from Museum of Obsolete Media).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Fleetwood_Mac_%2890983919%29.jpeg/1280px-Fleetwood_Mac_%2890983919%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fleetwood Mac (90983919).jpeg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fleetwood_Mac_%2890983921%29.jpeg/1280px-Fleetwood_Mac_%2890983921%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fleetwood Mac (90983921).jpeg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Fleetwood_Mac_live_in_Atlanta_2013.jpg/1280px-Fleetwood_Mac_live_in_Atlanta_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fleetwood Mac live in Atlanta 2013.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Fleetwood_Mac_November_2014.jpg/1280px-Fleetwood_Mac_November_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fleetwood Mac November 2014.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Fleetwood_Mac-4.28.2013.jpg/1280px-Fleetwood_Mac-4.28.2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Fleetwood Mac-4.28.2013.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kesler_screens_Bryzgalov_3394760247_95b465c0cd_o.jpg/1280px-Kesler_screens_Bryzgalov_3394760247_95b465c0cd_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kesler screens Bryzgalov 3394760247 95b465c0cd o.jpg",
+  "source": "commons"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fleetwood_mac_peter_green_2.jpg/500px-Fleetwood_mac_peter_green_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fleetwood_mac_peter_green_2.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fleetwood_mac_mick_fleetwood_4.jpg/500px-Fleetwood_mac_mick_fleetwood_4.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fleetwood_mac_mick_fleetwood_4.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fleetwood_mac_jeremy_spencer_8.jpg/500px-Fleetwood_mac_jeremy_spencer_8.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fleetwood_mac_jeremy_spencer_8.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fleetwood_mac_johnMcVie_3.jpg/500px-Fleetwood_mac_johnMcVie_3.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fleetwood_mac_johnMcVie_3.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Fleetwood_Mac_Danny_Kirwan_11.jpg/500px-Fleetwood_Mac_Danny_Kirwan_11.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fleetwood_Mac_Danny_Kirwan_11.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c9/Mysteryband2.jpg/330px-Mysteryband2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mysteryband2.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Stevie_Nicks_and_Lindsey_Buckingham.jpg/500px-Stevie_Nicks_and_Lindsey_Buckingham.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Stevie_Nicks_and_Lindsey_Buckingham.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fleetwood_Mac_2009.jpg/500px-Fleetwood_Mac_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fleetwood_Mac_2009.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Fleetwood_Mac_November_2014.jpg/1280px-Fleetwood_Mac_November_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Fleetwood_Mac_November_2014.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/FleetMacTulsa031018-71_%2845183773542%29.jpg/1280px-FleetMacTulsa031018-71_%2845183773542%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:FleetMacTulsa031018-71_(45183773542).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/FleetMacTulsa031018-81_%2830294522547%29.jpg/1280px-FleetMacTulsa031018-81_%2830294522547%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:FleetMacTulsa031018-81_(30294522547).jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Fleetwood_Mac_peter_green.jpg/500px-Fleetwood_Mac_peter_green.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_Mac_peter_green.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fleetwood_mac_mick_fleetwood_4.jpg/1280px-Fleetwood_mac_mick_fleetwood_4.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_mac_mick_fleetwood_4.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Fleetwood_Mac_Danny_Kirwan_11.jpg/1280px-Fleetwood_Mac_Danny_Kirwan_11.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_Mac_Danny_Kirwan_11.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fleetwood_mac_jeremy_spencer_8.jpg/1280px-Fleetwood_mac_jeremy_spencer_8.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_mac_jeremy_spencer_8.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fleetwood_mac_john_mcvie.jpg/1280px-Fleetwood_mac_john_mcvie.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_mac_john_mcvie.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Christine_McVie_-_Fleetwood_Mac_%281977%29.jpg/500px-Christine_McVie_-_Fleetwood_Mac_%281977%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Christine_McVie_-_Fleetwood_Mac_(1977).jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fleetwood_Mac_-_Rumours_era_%281977%29.jpg/500px-Fleetwood_Mac_-_Rumours_era_%281977%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_Mac_-_Rumours_era_(1977).jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Fleetwood_Mac_%281977%29.jpg/500px-Fleetwood_Mac_%281977%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_Mac_(1977).jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/STEVIE_PERFORMANCE.jpg/500px-STEVIE_PERFORMANCE.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:STEVIE_PERFORMANCE.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Fleetwood_Mac_live_in_Atlanta_2013.jpg/1280px-Fleetwood_Mac_live_in_Atlanta_2013.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Fleetwood_Mac_live_in_Atlanta_2013.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/FleetMacTulsa031018-37_%2831359879158%29_%28Cropped%29.jpg/500px-FleetMacTulsa031018-37_%2831359879158%29_%28Cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:FleetMacTulsa031018-37_(31359879158)_(Cropped).jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/FleetMacTulsa031018-45_%2844511289974%29_%28Cropped%29.jpg/500px-FleetMacTulsa031018-45_%2844511289974%29_%28Cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:FleetMacTulsa031018-45_(44511289974)_(Cropped).jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Peter_Green_Musician.jpg/500px-Peter_Green_Musician.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Peter_Green_Musician.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Buckingham_McVie_-_Hard_Rock_Rocksino_Love_Northfield_Park_Cleveland_-_Friday_3rd_November_2017_BuckMcVieOhio031117-42_%2824494147998%29_%28cropped%29.jpg/1280px-Buckingham_McVie_-_Hard_Rock_Rocksino_Love_Northfield_Park_Cleveland_-_Friday_3rd_November_2017_BuckMcVieOhio031117-42_%2824494147998%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Buckingham_McVie_-_Hard_Rock_Rocksino_Love_Northfield_Park_Cleveland_-_Friday_3rd_November_2017_BuckMcVieOhio031117-42_(24494147998)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/DDR-Musikkassetten_%2814120055451%29.jpg/1280px-DDR-Musikkassetten_%2814120055451%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:DDR-Musikkassetten_(14120055451).jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Stevie_Nicks_%284072948091%29.jpg/250px-Stevie_Nicks_%284072948091%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Stevie_Nicks_(4072948091).jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JohnMcVie.JPG/250px-JohnMcVie.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:JohnMcVie.JPG",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/FleetwoodDrumming1.jpg/250px-FleetwoodDrumming1.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:FleetwoodDrumming1.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Neil_Finn_445.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Archivo:Neil_Finn_445.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mike_Campbell_%287314689736%29.jpg/250px-Mike_Campbell_%287314689736%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Mike_Campbell_(7314689736).jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fleetwood_Mac_2009.jpg/500px-Fleetwood_Mac_2009.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Fleetwood_Mac_2009.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fleetwood_Mac_Danny_Kirwan_12.jpg/250px-Fleetwood_Mac_Danny_Kirwan_12.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Fleetwood_Mac_Danny_Kirwan_12.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fleetwood_mac_jeremy_spencer_8.jpg/250px-Fleetwood_mac_jeremy_spencer_8.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Fleetwood_mac_jeremy_spencer_8.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fleetwood_mac_john_mcvie.jpg/250px-Fleetwood_mac_john_mcvie.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Fleetwood_mac_john_mcvie.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Fleetwood_mac_mick_fleetwood_2.jpg/250px-Fleetwood_mac_mick_fleetwood_2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Fleetwood_mac_mick_fleetwood_2.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fleetwood_mac_peter_green_2.jpg/250px-Fleetwood_mac_peter_green_2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Fleetwood_mac_peter_green_2.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fleetwood_Mac_2009.jpg/500px-Fleetwood_Mac_2009.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Fleetwood_Mac_2009.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fleetwood_mac_peter_green_4.jpg/1280px-Fleetwood_mac_peter_green_4.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Fleetwood_mac_peter_green_4.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Fleetwood_mac_mick_fleetwood_2.jpg/1280px-Fleetwood_mac_mick_fleetwood_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Fleetwood_mac_mick_fleetwood_2.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Fleetwood_mac_johnMcVie_3-2.jpg/330px-Fleetwood_mac_johnMcVie_3-2.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Fleetwood_mac_johnMcVie_3-2.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fleetwood_mac_jeremy_spencer_8.jpg/1280px-Fleetwood_mac_jeremy_spencer_8.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Fleetwood_mac_jeremy_spencer_8.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fleetwood_Mac_Danny_Kirwan_12.jpg/1280px-Fleetwood_Mac_Danny_Kirwan_12.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Fleetwood_Mac_Danny_Kirwan_12.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Stevie_Nicks_%281977%29.JPG/330px-Stevie_Nicks_%281977%29.JPG?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Stevie_Nicks_(1977).JPG",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Stevie_Nicks_and_Lindsey_Buckingham.jpg/500px-Stevie_Nicks_and_Lindsey_Buckingham.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Stevie_Nicks_and_Lindsey_Buckingham.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Fleetwood_Mac_live_in_Atlanta_2013.jpg/1280px-Fleetwood_Mac_live_in_Atlanta_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Fleetwood_Mac_live_in_Atlanta_2013.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051740499b198c90e271c90fc20ca",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/0866173dfef3da61a7c38f83c4cad528/1000x1000-000000-80-0-0.jpg",
+  "note": "Jls",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?width=1200",
+  "note": "JLS KISS-FM Chicago 2010-04-20 Photo-by-Adam-Bielawski.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/JB_Gill_%26_Chloe_Tangney_at_BAFTAs_2026_02.jpg/1280px-JB_Gill_%26_Chloe_Tangney_at_BAFTAs_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:JB Gill & Chloe Tangney at BAFTAs 2026 02.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/JB_Gill_at_BAFTAs_2026_01.jpg/1280px-JB_Gill_at_BAFTAs_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:JB Gill at BAFTAs 2026 01.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/JLS_at_Tup_Tup_Palace.jpg/1280px-JLS_at_Tup_Tup_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:JLS at Tup Tup Palace.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:JLS KISS-FM Chicago 2010-04-20 Photo-by-Adam-Bielawski.jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg/500px-JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/JB_Gill_of_JLS_in_2009.jpg/500px-JB_Gill_of_JLS_in_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:JB_Gill_of_JLS_in_2009.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg/500px-JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg/500px-JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg/500px-JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg/500px-JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg/500px-JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:JLS_KISS-FM_Chicago_2010-04-20_Photo-by-Adam-Bielawski.jpg",
+  "source": "wiki"
+ }
+}

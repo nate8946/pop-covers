@@ -1,0 +1,277 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174159c89e0521cf7dda57bae9e",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/9f00d29a3d44e72f5096c4d7fe00f7a1/1000x1000-000000-80-0-0.jpg",
+  "note": "Gloria Estefan",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gloria_Estefan_by_John_Mathew_Smith.jpg?width=1200",
+  "note": "Gloria Estefan by John Mathew Smith.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GloriaEstefanGrammyAwards.jpg?width=1200",
+  "note": "GloriaEstefanGrammyAwards.jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gloriainrotterdam.jpg/1280px-Gloriainrotterdam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloriainrotterdam.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gloria_Estefan_%26_fans_%282088103780%29.jpg/1280px-Gloria_Estefan_%26_fans_%282088103780%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan & fans (2088103780).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gloria_Estefan_Delivers_Remarks_After_Receiving_Her_Kennedy_Center_Honor_Medal_%2838833271781%29.jpg/1280px-Gloria_Estefan_Delivers_Remarks_After_Receiving_Her_Kennedy_Center_Honor_Medal_%2838833271781%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan Delivers Remarks After Receiving Her Kennedy Center Honor Medal (38833271781).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Gloria_Estefan_in_Narciso_Rodriguez_01.jpg/1280px-Gloria_Estefan_in_Narciso_Rodriguez_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan in Narciso Rodriguez 01.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Gloria_Estefan_by_John_Mathew_Smith.jpg/1280px-Gloria_Estefan_by_John_Mathew_Smith.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan by John Mathew Smith.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Jeff_with_Gloria_Estefan_%282088105462%29.jpg/1280px-Jeff_with_Gloria_Estefan_%282088105462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Jeff with Gloria Estefan (2088105462).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Gloria_Estefan_%281990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Gloria Estefan (1990).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gloria_Estefan_180510-D-SW162-2278_%2828167706288%29.jpg/1280px-Gloria_Estefan_180510-D-SW162-2278_%2828167706288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan 180510-D-SW162-2278 (28167706288).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF.jpg/1280px-Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan and Emilio Estefan at 2014 MIFF.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Gloria_Estefan_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Gloria Estefan in 2017.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2017_Kennedy_Center_Honorees.jpg/1280px-2017_Kennedy_Center_Honorees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2017 Kennedy Center Honorees.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2022_Gershwin_Prize_for_Popular_Song_%2851930554254%29.jpg/1280px-2022_Gershwin_Prize_for_Popular_Song_%2851930554254%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2022 Gershwin Prize for Popular Song (51930554254).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2022_Gershwin_Prize_for_Popular_Song_%2851930846250%29.jpg/1280px-2022_Gershwin_Prize_for_Popular_Song_%2851930846250%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2022 Gershwin Prize for Popular Song (51930846250).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Christie_Brinkley_and_Gloria_Estefan_backstage_2012.jpg/1280px-Christie_Brinkley_and_Gloria_Estefan_backstage_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Christie Brinkley and Gloria Estefan backstage 2012.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Gloria_Estefan_-_KnightFoundationAwards201566.jpg/1280px-Gloria_Estefan_-_KnightFoundationAwards201566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan - KnightFoundationAwards201566.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gloria_Estefan_-_KnightFoundationAwards201567.jpg/1280px-Gloria_Estefan_-_KnightFoundationAwards201567.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan - KnightFoundationAwards201567.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Gloria_Estefan_180510-D-SW162-2278_%2828167706288%29_%28cropped%29.jpg/1280px-Gloria_Estefan_180510-D-SW162-2278_%2828167706288%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan 180510-D-SW162-2278 (28167706288) (cropped).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Gloria_Estefan_2014_-_Marine_Stadium_%281%29.jpg/1280px-Gloria_Estefan_2014_-_Marine_Stadium_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan 2014 - Marine Stadium (1).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gloria_Estefan_2014_-_Marine_Stadium_%282%29.jpg/1280px-Gloria_Estefan_2014_-_Marine_Stadium_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan 2014 - Marine Stadium (2).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gloria_Estefan_2014_-_Marine_Stadium_%283%29.jpg/1280px-Gloria_Estefan_2014_-_Marine_Stadium_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan 2014 - Marine Stadium (3).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gloria_Estefan_2014_-_Marine_Stadium_%284%29.jpg/1280px-Gloria_Estefan_2014_-_Marine_Stadium_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan 2014 - Marine Stadium (4).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gloria_Estefan_2018_%28180510-D-SW162-2263%29.jpg/1280px-Gloria_Estefan_2018_%28180510-D-SW162-2263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan 2018 (180510-D-SW162-2263).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Gloria_Estefan_Diane_Warren_Tribute_for_PBS.jpg/1280px-Gloria_Estefan_Diane_Warren_Tribute_for_PBS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan Diane Warren Tribute for PBS.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Gloria_Estefan_Weezy_Trish_%2827193732928%29.jpg/1280px-Gloria_Estefan_Weezy_Trish_%2827193732928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gloria Estefan Weezy Trish (27193732928).jpg",
+  "source": "commons"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/500px-Gloria_Estefan_in_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Gloria_Estefan_in_2017.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/GloriaEstefanGrammyAwards.jpg/330px-GloriaEstefanGrammyAwards.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:GloriaEstefanGrammyAwards.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Gloria_and_Emilia_Estefan_celebrate_with_Miami-Dade_Mayor_Alex_Penelas_at_the_May_5%2C_1999_announcement_of_her_Millennium_concert_at_the_American_Airlines_Arena.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Gloria_and_Emilia_Estefan_celebrate_with_Miami-Dade_Mayor_Alex_Penelas_at_the_May_5,_1999_announcement_of_her_Millennium_concert_at_the_American_Airlines_Arena.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gloria_Estafan_gives_an_interview_%2848592037167%29.jpg/500px-Gloria_Estafan_gives_an_interview_%2848592037167%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Gloria_Estafan_gives_an_interview_(48592037167).jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Gloria_Estefan_2009_White_House_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Gloria_Estefan_2009_White_House_(cropped).jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Gloria_Estefan_180510-D-SW162-2278_%2828167706288%29_%28cropped%29.jpg/1280px-Gloria_Estefan_180510-D-SW162-2278_%2828167706288%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Gloria_Estefan_180510-D-SW162-2278_(28167706288)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cardozo-hotel-miami-beach.JPG/1280px-Cardozo-hotel-miami-beach.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Cardozo-hotel-miami-beach.JPG",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF_%28cropped%29.jpg/500px-Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF_(cropped).jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/500px-Gloria_Estefan_in_2017.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Gloria_Estefan_in_2017.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/GloriaEstefanGrammyAwards.jpg/330px-GloriaEstefanGrammyAwards.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:GloriaEstefanGrammyAwards.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Gloria_Estefan_by_John_Mathew_Smith.jpg/1280px-Gloria_Estefan_by_John_Mathew_Smith.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Gloria_Estefan_by_John_Mathew_Smith.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gloriaestefan_ahoy.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Archivo:Gloriaestefan_ahoy.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF.jpg/1280px-Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/500px-Gloria_Estefan_in_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Gloria_Estefan_in_2017.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/GloriaEstefanGrammyAwards.jpg/330px-GloriaEstefanGrammyAwards.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:GloriaEstefanGrammyAwards.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Gloria_Estefan_by_John_Mathew_Smith.jpg/1280px-Gloria_Estefan_by_John_Mathew_Smith.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Gloria_Estefan_by_John_Mathew_Smith.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Gloria_Estefan_2009_White_House.jpg/330px-Gloria_Estefan_2009_White_House.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Gloria_Estefan_2009_White_House.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gloria_Estefan_2014_-_Marine_Stadium_%283%29_%28cropped%29.jpg/500px-Gloria_Estefan_2014_-_Marine_Stadium_%283%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Gloria_Estefan_2014_-_Marine_Stadium_(3)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF_%28cropped%29.jpg/500px-Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Gloria_Estefan_and_Emilio_Estefan_at_2014_MIFF_(cropped).jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/500px-Gloria_Estefan_in_2017.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Gloria_Estefan_in_2017.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gloria_Estefan_2009.jpg/330px-Gloria_Estefan_2009.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Gloria_Estefan_2009.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gloria_Estefan_at_the_1990_Grammy_Awards_cropped.jpg/330px-Gloria_Estefan_at_the_1990_Grammy_Awards_cropped.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Gloria_Estefan_at_the_1990_Grammy_Awards_cropped.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gloriaestefan_ahoy.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Datei:Gloriaestefan_ahoy.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cardozo-hotel-miami-beach.JPG/1280px-Cardozo-hotel-miami-beach.JPG?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Cardozo-hotel-miami-beach.JPG",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/500px-Gloria_Estefan_in_2017.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Gloria_Estefan_in_2017.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/GloriaEstefanGrammyAwards.jpg/330px-GloriaEstefanGrammyAwards.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:GloriaEstefanGrammyAwards.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gloria_Estefan_2009.jpg/330px-Gloria_Estefan_2009.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Gloria_Estefan_2009.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174595f4bc18c610ea08065bdc5",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/722d1bdb0ea3b0bb9581409b022a71e1/1000x1000-000000-80-0-0.jpg",
+  "note": "Hearts2Hearts",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg?width=1200",
+  "note": "20260221 HEARTS2HEARTS @ 2026 Fanmeeting HEARTS2HOUSE.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/20260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg/1280px-20260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260221 HEARTS2HEARTS @ 2026 Fanmeeting HEARTS2HOUSE.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Stella di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/H2H_HMA26.jpg/1280px-H2H_HMA26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:H2H HMA26.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ian di Musinsa Beauty Festa Pop-Up Store 2025.jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg/1280px-260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:260221_HEARTS2HEARTS_@_2026_Fanmeeting_HEARTS2HOUSE.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg/1280px-250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:250305_\ud558\uce20\ud22c\ud558\uce20_Hearts2Hearts_SBS_Radio_Commute.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hearts2Hearts_250515.jpg/500px-Hearts2Hearts_250515.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Hearts2Hearts_250515.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg/1280px-250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:250305_\ud558\uce20\ud22c\ud558\uce20_Hearts2Hearts_SBS_Radio_Commute.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg/1280px-250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:250305_\ud558\uce20\ud22c\ud558\uce20_Hearts2Hearts_SBS_Radio_Commute.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/H2H_HMA26.jpg/1280px-H2H_HMA26.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:H2H_HMA26.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hearts2Hearts_250515.jpg/500px-Hearts2Hearts_250515.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Hearts2Hearts_250515.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hearts2Hearts_250515.jpg/500px-Hearts2Hearts_250515.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Hearts2Hearts_250515.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg/1280px-250305_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_SBS_Radio_Commute.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:250305_\ud558\uce20\ud22c\ud558\uce20_Hearts2Hearts_SBS_Radio_Commute.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/250329_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_Airport_Departure.jpg/250px-250329_%ED%95%98%EC%B8%A0%ED%88%AC%ED%95%98%EC%B8%A0_Hearts2Hearts_Airport_Departure.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:250329_\ud558\uce20\ud22c\ud558\uce20_Hearts2Hearts_Airport_Departure.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg/250px-260221_HEARTS2HEARTS_%40_2026_Fanmeeting_HEARTS2HOUSE.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:260221_HEARTS2HEARTS_@_2026_Fanmeeting_HEARTS2HOUSE.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/H2H_HMA26.jpg/250px-H2H_HMA26.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:H2H_HMA26.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Carmen_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/500px-Carmen_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Carmen_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Jiwoo_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/500px-Jiwoo_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Jiwoo_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Yuha_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Yuha_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Yuha_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Stella_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Juun_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/330px-Juun_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Juun_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/A-na_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-A-na_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:A-na_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ian_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ye-on_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg/1280px-Ye-on_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ye-on_di_Musinsa_Beauty_Festa_Pop-Up_Store_2025.jpg",
+  "source": "wiki"
+ }
+}

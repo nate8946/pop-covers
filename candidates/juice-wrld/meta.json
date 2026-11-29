@@ -1,0 +1,102 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517423a60030944f7853c21565ef",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/2ecf2968fbbc8eb042b241b8e60e5d7e/1000x1000-000000-80-0-0.jpg",
+  "note": "Juice Wrld",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juice_Wrld_VMAs.png?width=1200",
+  "note": "Juice Wrld VMAs.png",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juice_Wrld_Interview.png?width=1200",
+  "note": "Juice Wrld Interview.png",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Juice_WRLD_-_Les_Ardentes_2019_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Juice WRLD - Les Ardentes 2019 (cropped 2).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Juice_WRLD_Mausoleum.jpg/1280px-Juice_WRLD_Mausoleum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Juice WRLD Mausoleum.jpg",
+  "source": "commons"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Juice_WRLD_-_Les_Ardentes_2019_%28cropped_2%29.jpg/500px-Juice_WRLD_-_Les_Ardentes_2019_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Juice_WRLD_-_Les_Ardentes_2019_(cropped_2).jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18%2C_2019.jpg/1280px-Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18%2C_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18,_2019.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Juice_WRLD_Mausoleum.jpg/1280px-Juice_WRLD_Mausoleum.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Juice_WRLD_Mausoleum.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Juice_Wrld_Memorial.webp/500px-Juice_Wrld_Memorial.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Juice_Wrld_Memorial.webp",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg/500px-Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Juice_WRLD_-_Les_Ardentes_2019_(cropped).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Juice_WRLD_Mausoleum.jpg/1280px-Juice_WRLD_Mausoleum.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Juice_WRLD_Mausoleum.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg/500px-Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Juice_WRLD_-_Les_Ardentes_2019_(cropped).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18%2C_2019.jpg/1280px-Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18%2C_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18,_2019.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Juice_WRLD_Mausoleum.jpg/1280px-Juice_WRLD_Mausoleum.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Juice_WRLD_Mausoleum.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg/500px-Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Juice_WRLD_-_Les_Ardentes_2019_(cropped).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18%2C_2019.jpg/1280px-Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18%2C_2019.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Juice_Wrld_performs_at_the_InField_Fest_at_the_2019_Preakness_on_May_18,_2019.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Juice_WRLD_Mausoleum.jpg/1280px-Juice_WRLD_Mausoleum.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Juice_WRLD_Mausoleum.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg/500px-Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Juice_WRLD_-_Les_Ardentes_2019_(cropped).jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg/500px-Juice_WRLD_-_Les_Ardentes_2019_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Juice_WRLD_-_Les_Ardentes_2019_(cropped).jpg",
+  "source": "wiki"
+ }
+}
