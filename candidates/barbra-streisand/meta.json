@@ -1,0 +1,307 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f78341630056283b6d617753",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/1ca987674020fb1465dd970745898697/1000x1000-000000-80-0-0.jpg",
+  "note": "Barbra Streisand",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg?width=1200",
+  "note": "Barbra Streisand with Francis Collins and Anthony Fauci (27806589237) (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barbra_Streisand_1962.jpg/1280px-Barbra_Streisand_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand 1962.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Barbara_Streisand_3.jpg/1280px-Barbara_Streisand_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbara Streisand 3.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Barbra_Streisand_-_1966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Barbra Streisand - 1966.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Barbra_Streisand_%282077798117%29.jpg/1280px-Barbra_Streisand_%282077798117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand (2077798117).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Barbra_Streisand%2C_Jon_Voight_%282077797955%29.jpg/1280px-Barbra_Streisand%2C_Jon_Voight_%282077797955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand, Jon Voight (2077797955).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Barbra_Streisand%2C_Glenn_Close_%282078588444%29.jpg/1280px-Barbra_Streisand%2C_Glenn_Close_%282078588444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand, Glenn Close (2078588444).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Barbra_Streisand_being_congratulated_for_winning_Oscar.jpg/1280px-Barbra_Streisand_being_congratulated_for_winning_Oscar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand being congratulated for winning Oscar.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bob_Edgar%2C_Alan_Cranston%2C_Barbra_Streisand%2C_Robin_Williams%2C_and_Barry_Gibb.jpg/1280px-Bob_Edgar%2C_Alan_Cranston%2C_Barbra_Streisand%2C_Robin_Williams%2C_and_Barry_Gibb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bob Edgar, Alan Cranston, Barbra Streisand, Robin Williams, and Barry Gibb.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Barbra_Streisand_and_James_Brolin_%28cropped%29.jpg/1280px-Barbra_Streisand_and_James_Brolin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand and James Brolin (cropped).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Barbra_Streisand_Allan_Warren.jpg/1280px-Barbra_Streisand_Allan_Warren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand Allan Warren.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Barbra_Streisand_%282077798585%29.jpg/1280px-Barbra_Streisand_%282077798585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand (2077798585).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Barbra_Streisand_and_James_Brolin.jpg/1280px-Barbra_Streisand_and_James_Brolin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand and James Brolin.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29.jpg/1280px-Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand with Francis Collins and Anthony Fauci (27806589237).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Barbra_Streisand_%28210281502%29.jpg/1280px-Barbra_Streisand_%28210281502%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand (210281502).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Barbra_Streisand_%28210284945%29.jpg/1280px-Barbra_Streisand_%28210284945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand (210284945).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Barbra_Streisand_Gives_Lecture_at_NIH_%2841776009505%29.jpg/1280px-Barbra_Streisand_Gives_Lecture_at_NIH_%2841776009505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Barbra Streisand Gives Lecture at NIH (41776009505).jpg",
+  "source": "commons"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg/500px-Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barbra_Streisand_1962.jpg/1280px-Barbra_Streisand_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Barbra_Streisand_1962.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Barbra_Streisand_-_1966.jpg/500px-Barbra_Streisand_-_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Barbra_Streisand_-_1966.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Barbra_Streisand_singing-_1969.jpg/500px-Barbra_Streisand_singing-_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Barbra_Streisand_singing-_1969.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Barbra_Streisand_Allan_Warren.jpg/1280px-Barbra_Streisand_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Barbra_Streisand_Allan_Warren.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Streisand_-_Dolly_signed.jpg/500px-Streisand_-_Dolly_signed.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Streisand_-_Dolly_signed.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Streisand_-_Clear_Day_1970.JPG/500px-Streisand_-_Clear_Day_1970.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Streisand_-_Clear_Day_1970.JPG",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Streisand_-_Gould_1967.jpg/500px-Streisand_-_Gould_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Streisand_-_Gould_1967.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Barbra_Streisand_and_James_Brolin.jpg/1280px-Barbra_Streisand_and_James_Brolin.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Barbra_Streisand_and_James_Brolin.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Famous_American_actress_and_singer_Barbra_Streisand_standing_at_the_new_building_for_Jewish_Studies_which_she_donated_%28FL45747858%29.jpg/1280px-Famous_American_actress_and_singer_Barbra_Streisand_standing_at_the_new_building_for_Jewish_Studies_which_she_donated_%28FL45747858%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Famous_American_actress_and_singer_Barbra_Streisand_standing_at_the_new_building_for_Jewish_Studies_which_she_donated_(FL45747858).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Streisand_Estate.jpg/1280px-Streisand_Estate.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Streisand_Estate.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Barbra_Streisand_at_Health_Matters_Conference.jpg/1280px-Barbra_Streisand_at_Health_Matters_Conference.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Barbra_Streisand_at_Health_Matters_Conference.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barbra_Streisand_1962.jpg/1280px-Barbra_Streisand_1962.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Barbra_Streisand_1962.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Barbra_Streisand_My_Name_is_Barbra_television_special_1965.JPG/1280px-Barbra_Streisand_My_Name_is_Barbra_television_special_1965.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Barbra_Streisand_My_Name_is_Barbra_television_special_1965.JPG",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Barbra_Streisand_1975_television_special_%28cropped%29.jpg/330px-Barbra_Streisand_1975_television_special_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Barbra_Streisand_1975_television_special_(cropped).jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Barbra_Streisand.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Archivo:Barbra_Streisand.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hello%2C_Dolly%213_crop.jpg/330px-Hello%2C_Dolly%213_crop.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Hello,_Dolly!3_crop.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Barbra_Streisand_and_James_Brolin.jpg/1280px-Barbra_Streisand_and_James_Brolin.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Barbra_Streisand_and_James_Brolin.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg/500px-Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barbra_Streisand_1962.jpg/1280px-Barbra_Streisand_1962.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_1962.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Barbra_Streisand_My_Name_is_Barbra_television_special_1965.JPG/1280px-Barbra_Streisand_My_Name_is_Barbra_television_special_1965.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_My_Name_is_Barbra_television_special_1965.JPG",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Barbra_Streisand_-_1966.jpg/500px-Barbra_Streisand_-_1966.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_-_1966.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Barbra_Streisand_Ed_Sullivan_Show_1969_%28cropped_2%29.jpg/330px-Barbra_Streisand_Ed_Sullivan_Show_1969_%28cropped_2%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_Ed_Sullivan_Show_1969_(cropped_2).jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Barbra_Streisand_in_%22Hello%2C_Dolly%21%22.jpg/500px-Barbra_Streisand_in_%22Hello%2C_Dolly%21%22.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_in_\"Hello,_Dolly!\".jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Barbra-streisand07.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Ficheiro:Barbra-streisand07.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Streisand_-_Dolly_signed.jpg/500px-Streisand_-_Dolly_signed.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Streisand_-_Dolly_signed.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Streisand_-_Clear_Day_1970.JPG/500px-Streisand_-_Clear_Day_1970.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Streisand_-_Clear_Day_1970.JPG",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Streisand_-_Gould_1967.jpg/500px-Streisand_-_Gould_1967.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Streisand_-_Gould_1967.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Barbra_Streisand_and_James_Brolin.jpg/1280px-Barbra_Streisand_and_James_Brolin.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_and_James_Brolin.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Dan_Hadani_collection_%28990040219940205171%29_%28cropped%29.jpg/1280px-Dan_Hadani_collection_%28990040219940205171%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Dan_Hadani_collection_(990040219940205171)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Barbra_Streisand_Gives_Lecture_at_NIH_%2841776009505%29.jpg/1280px-Barbra_Streisand_Gives_Lecture_at_NIH_%2841776009505%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Barbra_Streisand_Gives_Lecture_at_NIH_(41776009505).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg/500px-Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg/500px-Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barbra_Streisand_1962.jpg/1280px-Barbra_Streisand_1962.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Barbra_Streisand_1962.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Barbra_Streisand_being_congratulated_for_winning_Oscar.jpg/1280px-Barbra_Streisand_being_congratulated_for_winning_Oscar.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Barbra_Streisand_being_congratulated_for_winning_Oscar.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Barbra_Streisand_Allan_Warren.jpg/1280px-Barbra_Streisand_Allan_Warren.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Barbra_Streisand_Allan_Warren.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Streisand_Estate.jpg/1280px-Streisand_Estate.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Streisand_Estate.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Barbra_Streisand_and_James_Brolin_%28cropped%29.jpg/1280px-Barbra_Streisand_and_James_Brolin_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Barbra_Streisand_and_James_Brolin_(cropped).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg/500px-Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barbra_Streisand_1962.jpg/1280px-Barbra_Streisand_1962.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Barbra_Streisand_1962.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Barbra_Streisand_Allan_Warren.jpg/1280px-Barbra_Streisand_Allan_Warren.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Barbra_Streisand_Allan_Warren.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Barbra_Streisand.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Fichier:Barbra_Streisand.jpg",
+  "source": "wiki"
+ }
+}

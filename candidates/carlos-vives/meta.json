@@ -1,0 +1,107 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e6143ae9e55a2375e0269d69",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/85aecbaa804f444d7c3e79f7eefcef82/1000x1000-000000-80-0-0.jpg",
+  "note": "Carlos Vives",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg?width=1200",
+  "note": "Carlos Vives - World Economic Forum on Latin America 2010.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jorge_Drexler_y_Carlos_Vives_2021.jpg/1280px-Jorge_Drexler_y_Carlos_Vives_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Jorge Drexler y Carlos Vives 2021.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg/1280px-Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carlos Vives - World Economic Forum on Latin America 2010.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Carlos_Vives_Premios_Lo_Nuestro_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Carlos Vives Premios Lo Nuestro 2016.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/CarlosVives.jpg/1280px-CarlosVives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:CarlosVives.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ferma_Ceremonio_de_la_Mondaj_Tagoj_de_2013_-_31.JPG/1280px-Ferma_Ceremonio_de_la_Mondaj_Tagoj_de_2013_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ferma Ceremonio de la Mondaj Tagoj de 2013 - 31.JPG",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Vives_en_vivo..JPG/1280px-Vives_en_vivo..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Vives en vivo..JPG",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg/1280px-Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Carlos_Vives_interviewed_by_Ana_Mar%C3%ADa_Canseco_at_Latinovator_Award_Luncheon._-hispz14_-estadiodetodos_%2813609946414%29.jpg/500px-Carlos_Vives_interviewed_by_Ana_Mar%C3%ADa_Canseco_at_Latinovator_Award_Luncheon._-hispz14_-estadiodetodos_%2813609946414%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carlos_Vives_interviewed_by_Ana_Mar\u00eda_Canseco_at_Latinovator_Award_Luncheon._-hispz14_-estadiodetodos_(13609946414).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Carlos_Vives_Premios_Lo_Nuestro_2016.jpg/500px-Carlos_Vives_Premios_Lo_Nuestro_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carlos_Vives_Premios_Lo_Nuestro_2016.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/CarlosVives.jpg/1280px-CarlosVives.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:CarlosVives.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Carlos_Vives_2012.jpg/330px-Carlos_Vives_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carlos_Vives_2012.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Vives_en_vivo..JPG/1280px-Vives_en_vivo..JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Vives_en_vivo..JPG",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Carlos_Vives_interviewed_by_Ana_Mar%C3%ADa_Canseco_at_Latinovator_Award_Luncheon._-hispz14_-estadiodetodos_%2813609946414%29.jpg/500px-Carlos_Vives_interviewed_by_Ana_Mar%C3%ADa_Canseco_at_Latinovator_Award_Luncheon._-hispz14_-estadiodetodos_%2813609946414%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carlos_Vives_interviewed_by_Ana_Mar\u00eda_Canseco_at_Latinovator_Award_Luncheon._-hispz14_-estadiodetodos_(13609946414).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg/1280px-Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/CarlosVives.jpg/1280px-CarlosVives.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:CarlosVives.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg/1280px-Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/CarlosVives.jpg/1280px-CarlosVives.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:CarlosVives.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg/1280px-Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Carlos_Vives_-_World_Economic_Forum_on_Latin_America_2010.jpg",
+  "source": "wiki"
+ }
+}

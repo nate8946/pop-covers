@@ -1,0 +1,32 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747ef745018ee8093fb00cd71f",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/3edb52cebe741e547363a093e26d4655/1000x1000-000000-80-0-0.jpg",
+  "note": "Don Omar",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Don_Omar_-_The_Kingdom_%28Official_Q_%26_A%29.png?width=1200",
+  "note": "Don Omar - The Kingdom (Official Q & A).png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Don_Omar_%26_Tego_Calder%C3%B3n.jpg/1280px-Don_Omar_%26_Tego_Calder%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Don Omar & Tego Calder\u00f3n.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Don_Omar%2C_Arcangel_y_Tego_Calder%C3%B3n.jpg/1280px-Don_Omar%2C_Arcangel_y_Tego_Calder%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Don Omar, Arcangel y Tego Calder\u00f3n.jpg",
+  "source": "commons"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Don_Omar_with_his_sunglasses_%28cropped%29.jpg/330px-Don_Omar_with_his_sunglasses_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Don_Omar_with_his_sunglasses_(cropped).jpg",
+  "source": "wiki"
+ }
+}

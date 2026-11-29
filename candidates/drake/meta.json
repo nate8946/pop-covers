@@ -1,0 +1,347 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051744293385d324db8558179afd9",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/eb0ed5b21d1ea5af021fc074ded0e91f/1000x1000-000000-80-0-0.jpg",
+  "note": "Drake",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drake_July_2016.jpg?width=1200",
+  "note": "Drake July 2016.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rihanna_e_Drake_AWT.jpg/1280px-Rihanna_e_Drake_AWT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Rihanna e Drake AWT.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Drake_2010.jpg/1280px-Drake_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake 2010.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Drake_Aug_25th_2018.jpg/1280px-Drake_Aug_25th_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake Aug 25th 2018.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Carter_Effect_17_%2836818935200%29.jpg/1280px-Carter_Effect_17_%2836818935200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carter Effect 17 (36818935200).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Drake July 2016.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Nets_vs_Raptors_Game_2_2014_playoffs.jpg/1280px-Nets_vs_Raptors_Game_2_2014_playoffs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Nets vs Raptors Game 2 2014 playoffs.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Carter_Effect_16_%2837074222631%29.jpg/1280px-Carter_Effect_16_%2837074222631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carter Effect 16 (37074222631).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Drake_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Drake in 2017.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Drake_Performing_2010.jpg/1280px-Drake_Performing_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake Performing 2010.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kendrick_Lamar_and_Drake_collage_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Kendrick Lamar and Drake collage 2026.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/OVOFest_2017%2Bnumerous_artists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:OVOFest 2017+numerous artists.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/DrakeNonstop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:DrakeNonstop.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Drake_at_Bun-B_Concert_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Drake at Bun-B Concert 2011.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Drake_and_Migos_at_MSG_Aug_25th_2018.jpg/1280px-Drake_and_Migos_at_MSG_Aug_25th_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake and Migos at MSG Aug 25th 2018.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Drake_and_Future_2016_Summer_Sixteen_Tour.jpg/1280px-Drake_and_Future_2016_Summer_Sixteen_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake and Future 2016 Summer Sixteen Tour.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Drake_Aug_25th_2018_at_MSG.jpg/1280px-Drake_Aug_25th_2018_at_MSG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake Aug 25th 2018 at MSG.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Drake_Summer_Sixteen_Tour.jpg/1280px-Drake_Summer_Sixteen_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake Summer Sixteen Tour.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Drake%2C_2017_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Drake, 2017 Toronto International Film Festival.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Drake_-_4972204415.jpg/1280px-Drake_-_4972204415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake - 4972204415.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Drake_%2845184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Drake (45184).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Drake%27s_instagram_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Drake's instagram page.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/DrakeftSexyyRedSZARichBabyDaddy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:DrakeftSexyyRedSZARichBabyDaddy.jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/DrakeWhat%27sNext.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:DrakeWhat'sNext.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Keke%2C_do_you_love_me.jpg/1280px-Keke%2C_do_you_love_me.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Keke, do you love me.jpg",
+  "source": "commons"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Forest_Hill_Collegiate_Institute.JPG/1280px-Forest_Hill_Collegiate_Institute.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Forest_Hill_Collegiate_Institute.JPG",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Vaughan_road_academy_mon.jpeg/500px-Vaughan_road_academy_mon.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Vaughan_road_academy_mon.jpeg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Lil_Wayne_in_Concert.jpg/500px-Lil_Wayne_in_Concert.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Lil_Wayne_in_Concert.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Drake_2010.jpg/1280px-Drake_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Drake_2010.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Drake_at_Bun-B_Concert_2011_%281%29_%28cropped%29.jpg/500px-Drake_at_Bun-B_Concert_2011_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Drake_at_Bun-B_Concert_2011_(1)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Drake_July_2016.jpg/500px-Drake_July_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Drake_July_2016.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/KendrickSZASPurs230725-21_-_54683275585_%28cropped%29.jpg/1280px-KendrickSZASPurs230725-21_-_54683275585_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KendrickSZASPurs230725-21_-_54683275585_(cropped).jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kanye_West_by_David_Shankbone_%283465084618%29.jpg/1280px-Kanye_West_by_David_Shankbone_%283465084618%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_by_David_Shankbone_(3465084618).jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Aaliyah-02.jpg/500px-Aaliyah-02.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aaliyah-02.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/MidEast_Jet_Boeing_767-29NER_-_N767KS_-_ZRH_%2824004583063%29.jpg/1280px-MidEast_Jet_Boeing_767-29NER_-_N767KS_-_ZRH_%2824004583063%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:MidEast_Jet_Boeing_767-29NER_-_N767KS_-_ZRH_(24004583063).jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Drake_July_2016.jpg/500px-Drake_July_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Drake_July_2016.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Forest_Hill_Collegiate_Institute.JPG/1280px-Forest_Hill_Collegiate_Institute.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Forest_Hill_Collegiate_Institute.JPG",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Vaughan_road_academy_mon.jpeg/500px-Vaughan_road_academy_mon.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Vaughan_road_academy_mon.jpeg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Lil_Wayne_in_Concert.jpg/500px-Lil_Wayne_in_Concert.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Lil_Wayne_in_Concert.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Drake_2010.jpg/1280px-Drake_2010.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Drake_2010.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg/500px-Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Drake_in_2011.jpg/500px-Drake_in_2011.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Drake_in_2011.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Drake_Summer_Sixteen_Tour.jpg/1280px-Drake_Summer_Sixteen_Tour.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Drake_Summer_Sixteen_Tour.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/K._West_%28cropped%29_%28blurred%29.jpg/250px-K._West_%28cropped%29_%28blurred%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:K._West_(cropped)_(blurred).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Aaliyah-02.jpg/500px-Aaliyah-02.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Aaliyah-02.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/MidEast_Jet_Boeing_767-29NER_-_N767KS_-_ZRH_%2824004583063%29.jpg/1280px-MidEast_Jet_Boeing_767-29NER_-_N767KS_-_ZRH_%2824004583063%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:MidEast_Jet_Boeing_767-29NER_-_N767KS_-_ZRH_(24004583063).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/500px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Drake_fox_theatre.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Ficheiro:Drake_fox_theatre.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Drake_at_Bun-B_Concert_2011.jpg/500px-Drake_at_Bun-B_Concert_2011.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Drake_at_Bun-B_Concert_2011.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Drake_July_2016.jpg/500px-Drake_July_2016.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Drake_July_2016.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Carter_Effect_17_%2836818935200%29.jpg/1280px-Carter_Effect_17_%2836818935200%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Carter_Effect_17_(36818935200).jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Drake_and_Kendrick_Lamar_collage.jpg/1280px-Drake_and_Kendrick_Lamar_collage.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Drake_and_Kendrick_Lamar_collage.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Drake_and_Future_2016_Summer_Sixteen_Tour.jpg/1280px-Drake_and_Future_2016_Summer_Sixteen_Tour.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Drake_and_Future_2016_Summer_Sixteen_Tour.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Forest_Hill_Collegiate_Institute.JPG/1280px-Forest_Hill_Collegiate_Institute.JPG?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Forest_Hill_Collegiate_Institute.JPG",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Vaughan_road_academy_mon.jpeg/500px-Vaughan_road_academy_mon.jpeg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Vaughan_road_academy_mon.jpeg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Lil_Wayne_in_Concert.jpg/500px-Lil_Wayne_in_Concert.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Lil_Wayne_in_Concert.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Drake_fox_theatre.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "\ud30c\uc77c:Drake_fox_theatre.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg/500px-Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Drake_Summer_Sixteen_Tour.jpg/1280px-Drake_Summer_Sixteen_Tour.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Drake_Summer_Sixteen_Tour.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Drake_July_2016.jpg/500px-Drake_July_2016.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Drake_July_2016.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Drake_Bluesfest.jpg/330px-Drake_Bluesfest.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Drake_Bluesfest.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Drake_and_Future_2016_Summer_Sixteen_Tour.jpg/1280px-Drake_and_Future_2016_Summer_Sixteen_Tour.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Drake_and_Future_2016_Summer_Sixteen_Tour.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Drake_Bluesfest.jpg/330px-Drake_Bluesfest.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Drake_Bluesfest.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg/500px-Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Drake_at_Bun-B_Concert_2011-_The_Come_Up_Show.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Drake_Summer_Sixteen_Tour.jpg/1280px-Drake_Summer_Sixteen_Tour.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Drake_Summer_Sixteen_Tour.jpg",
+  "source": "wiki"
+ }
+}

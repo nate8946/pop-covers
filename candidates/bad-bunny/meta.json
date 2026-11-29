@@ -1,0 +1,132 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517481f47f44084e0a09b5f0fa13",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/9867d5112c6714c935a86b98b4dd288c/1000x1000-000000-80-0-0.jpg",
+  "note": "Bad Bunny",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?width=1200",
+  "note": "Bad Bunny 2019 by Glenn Francis (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bad_Bunny_2019_by_Glenn_Francis.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bad Bunny 2019 by Glenn Francis.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Guests_at_the_2026_Met_Gala_385.jpg/1280px-Guests_at_the_2026_Met_Gala_385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Guests at the 2026 Met Gala 385.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Casita_Stage_at_the_No_Me_Quiero_Ir_De_Aqui_Residency.jpg/1280px-Casita_Stage_at_the_No_Me_Quiero_Ir_De_Aqui_Residency.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Casita Stage at the No Me Quiero Ir De Aqui Residency.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bad Bunny 2019 by Glenn Francis (cropped).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Guests_at_the_2026_Met_Gala_386.jpg/1280px-Guests_at_the_2026_Met_Gala_386.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Guests at the 2026 Met Gala 386.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bad_Bunny_Performs.jpg/1280px-Bad_Bunny_Performs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bad Bunny Performs.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Bad_Bunny_Coraz%C3%B3n.jpg/1280px-Bad_Bunny_Coraz%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bad Bunny Coraz\u00f3n.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bad_Bunny_Halftime_Show.jpg/1280px-Bad_Bunny_Halftime_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bad Bunny Halftime Show.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Baya_Baye.jpg/1280px-Baya_Baye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Baya Baye.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Sapo_Concho_de_Bad_Bunny_en_el_Arbol_Tejido_de_Yauco_%282025%29.jpg/1280px-Sapo_Concho_de_Bad_Bunny_en_el_Arbol_Tejido_de_Yauco_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sapo Concho de Bad Bunny en el Arbol Tejido de Yauco (2025).jpg",
+  "source": "commons"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Bad_Bunny_2019_by_Glenn_Francis_(cropped).jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bad_Bunny_Performs.jpg/1280px-Bad_Bunny_Performs.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Bad_Bunny_Performs.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/H%C3%A9ctor_Lavoe_%281969_Fania_Records_publicity_photo%29.jpg/500px-H%C3%A9ctor_Lavoe_%281969_Fania_Records_publicity_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:H\u00e9ctor_Lavoe_(1969_Fania_Records_publicity_photo).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Ricky_Martin_cropped1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Ricky_Martin_cropped1.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/ICE_Out.jpg/1280px-ICE_Out.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ICE_Out.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Be_Good_buttons.jpg/1280px-Be_Good_buttons.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Be_Good_buttons.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Puerto_Rican_crested_toad.jpg/1280px-Puerto_Rican_crested_toad.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Puerto_Rican_crested_toad.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Bad_Bunny_2019_by_Glenn_Francis_(cropped).jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bad_Bunny_concierto_Ecuador_2.jpg/330px-Bad_Bunny_concierto_Ecuador_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Bad_Bunny_concierto_Ecuador_2.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bad_Bunny_Performs_%28cropped%29.jpg/500px-Bad_Bunny_Performs_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Bad_Bunny_Performs_(cropped).jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Bad_Bunny_2019_by_Glenn_Francis_(cropped).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Bad_Bunny_2019_by_Glenn_Francis_(cropped).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bad_Bunny_performing_at_Est%C3%A1dio_Da_Luz%2C_Lisbon%2C_27_May_2026.jpg/500px-Bad_Bunny_performing_at_Est%C3%A1dio_Da_Luz%2C_Lisbon%2C_27_May_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Bad_Bunny_performing_at_Est\u00e1dio_Da_Luz,_Lisbon,_27_May_2026.jpg",
+  "source": "wiki"
+ }
+}

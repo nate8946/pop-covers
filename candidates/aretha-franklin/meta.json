@@ -1,0 +1,312 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f12270128127ba170f90097d",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/4453648f7e780028c2be766b21474223/1000x1000-000000-80-0-0.jpg",
+  "note": "Aretha Franklin",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aretha_Franklin_1968.jpg?width=1200",
+  "note": "Aretha Franklin 1968.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Arethafranklin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Arethafranklin.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Aretha_Franklin_on_January_20%2C_2009_%28cropped%29.jpg/1280px-Aretha_Franklin_on_January_20%2C_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin on January 20, 2009 (cropped).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aretha_Franklin_US_Open_2011.jpg/1280px-Aretha_Franklin_US_Open_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin US Open 2011.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015.jpg/1280px-Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin, The Gospel Tradition In Performance at the White House, 2015.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2012-Aretha_Franklin_is_joined_onstage_by_Academy_Awards_Council_member_General_Colin_Powell_during_her_performance_to_close_the_evening_of_the_50th_annual_Banquet_of_the_Golden_Plate_ceremonies_in_Washington%2C_D.C.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2012-Aretha Franklin is joined onstage by Academy Awards Council member General Colin Powell during her performance to close the evening of the 50th annual Banquet of the Golden Plate ceremonies in Washington, D.C.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aretha_Franklin_on_January_20%2C_2009.jpg/1280px-Aretha_Franklin_on_January_20%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin on January 20, 2009.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015_%28cut%29.jpg/1280px-Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015_%28cut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin, The Gospel Tradition In Performance at the White House, 2015 (cut).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Aretha_Franklin_heads_to_a_reception_at_the_annual_White_House_Correspondents%27_Association_dinner_at_the_Washington_Hilton_in_Washington%2C_April_30%2C_2016.jpg/1280px-Aretha_Franklin_heads_to_a_reception_at_the_annual_White_House_Correspondents%27_Association_dinner_at_the_Washington_Hilton_in_Washington%2C_April_30%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin heads to a reception at the annual White House Correspondents' Association dinner at the Washington Hilton in Washington, April 30, 2016.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Aretha_Franklin_on_January_20%2C_2009_%28cropped_2%29.jpg/1280px-Aretha_Franklin_on_January_20%2C_2009_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin on January 20, 2009 (cropped 2).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Aretha_franklin_1960s_cropped_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Aretha franklin 1960s cropped retouched.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Aretha_Franklin_1968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Aretha Franklin 1968.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/P041415PS-1070_%2820717892219%29.jpg/1280px-P041415PS-1070_%2820717892219%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:P041415PS-1070 (20717892219).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Aretha_Franklin.jpg/1280px-Aretha_Franklin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Aretha_Franklin_-_Peri.jpg/1280px-Aretha_Franklin_-_Peri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin - Peri.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Aretha_Franklin_Respekt_2014.jpg/1280px-Aretha_Franklin_Respekt_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin Respekt 2014.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_1998.jpg/1280px-Aretha_Franklin_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin 1998.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/P041415PS-0969_%2820904651945%29.jpg/1280px-P041415PS-0969_%2820904651945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:P041415PS-0969 (20904651945).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Aretha_Franklin_-_Marco_Zeno_-_Montreux_01.jpg/1280px-Aretha_Franklin_-_Marco_Zeno_-_Montreux_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin - Marco Zeno - Montreux 01.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aretha_Franklin_Avenue%3B_BMT_Franklin_Avenue_Close-Up.jpg/1280px-Aretha_Franklin_Avenue%3B_BMT_Franklin_Avenue_Close-Up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin Avenue; BMT Franklin Avenue Close-Up.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Aretha_Franklin_Avenue%3B_BMT_Franklin_Avenue_Shuttle.jpg/1280px-Aretha_Franklin_Avenue%3B_BMT_Franklin_Avenue_Shuttle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Aretha Franklin Avenue; BMT Franklin Avenue Shuttle.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Franklin_Avenue%3B_IND_Fulton%3B_Respect_for_Aretha.jpg/1280px-Franklin_Avenue%3B_IND_Fulton%3B_Respect_for_Aretha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Franklin Avenue; IND Fulton; Respect for Aretha.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Historical_Marker%2C_Shelby%2C_Mississippi.jpg/1280px-Historical_Marker%2C_Shelby%2C_Mississippi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Historical Marker, Shelby, Mississippi.jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Muurschildering_%27Bootsy_Collins_en_Aretha_Franklin%27%2C_Gulden_Wagengas%2C_Nijmegen.jpg/1280px-Muurschildering_%27Bootsy_Collins_en_Aretha_Franklin%27%2C_Gulden_Wagengas%2C_Nijmegen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Muurschildering 'Bootsy Collins en Aretha Franklin', Gulden Wagengas, Nijmegen.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/US_Navy_030904-N-9818S-001_Yeoman_2nd_Class_Katherine_Ward_gets_her_hair_and_makeup_touched_up_before_going_on_stage_to_introduce_Aretha_Franklin.jpg/1280px-US_Navy_030904-N-9818S-001_Yeoman_2nd_Class_Katherine_Ward_gets_her_hair_and_makeup_touched_up_before_going_on_stage_to_introduce_Aretha_Franklin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:US Navy 030904-N-9818S-001 Yeoman 2nd Class Katherine Ward gets her hair and makeup touched up before going on stage to introduce Aretha Franklin.jpg",
+  "source": "commons"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aretha_Franklin_1968.jpg/500px-Aretha_Franklin_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_Franklin_1968.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg/1280px-Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Aretha_franklin_1960s_cropped_retouched.jpg/500px-Aretha_franklin_1960s_cropped_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_franklin_1960s_cropped_retouched.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_1998.jpg/1280px-Aretha_Franklin_1998.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_Franklin_1998.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Aretha_Franklin_2015.jpg/330px-Aretha_Franklin_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_Franklin_2015.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015.jpg/1280px-Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_Franklin,_The_Gospel_Tradition_In_Performance_at_the_White_House,_2015.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Aretha-Franklin-MLKJR-Memorial.jpg/330px-Aretha-Franklin-MLKJR-Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha-Franklin-MLKJR-Memorial.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aretha_Franklin_US_Open_2011.jpg/1280px-Aretha_Franklin_US_Open_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_Franklin_US_Open_2011.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg/500px-Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aretha_Franklin_1968.jpg/500px-Aretha_Franklin_1968.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Aretha_Franklin_1968.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg/1280px-Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Aretha_franklin_1960s_cropped_retouched.jpg/500px-Aretha_franklin_1960s_cropped_retouched.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Aretha_franklin_1960s_cropped_retouched.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aretha_Franklin_on_January_20%2C_2009.jpg/1280px-Aretha_Franklin_on_January_20%2C_2009.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Aretha_Franklin_on_January_20,_2009.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg/500px-Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aretha_Franklin_1968.jpg/500px-Aretha_Franklin_1968.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha_Franklin_1968.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg/1280px-Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_06.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Aretha_franklin_1960s_cropped_retouched.jpg/500px-Aretha_franklin_1960s_cropped_retouched.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha_franklin_1960s_cropped_retouched.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_1998.jpg/1280px-Aretha_Franklin_1998.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha_Franklin_1998.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015_%28cut%29.jpg/1280px-Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015_%28cut%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha_Franklin,_The_Gospel_Tradition_In_Performance_at_the_White_House,_2015_(cut).jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/President_Bill_Clinton_applauds_singer_Aretha_Franklin_during_her_performance_at_the_annual_White_House_Correspondents_dinner.jpg/500px-President_Bill_Clinton_applauds_singer_Aretha_Franklin_during_her_performance_at_the_annual_White_House_Correspondents_dinner.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:President_Bill_Clinton_applauds_singer_Aretha_Franklin_during_her_performance_at_the_annual_White_House_Correspondents_dinner.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Charles_H._Wright_Museum_2011_5.JPG/1280px-Charles_H._Wright_Museum_2011_5.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Charles_H._Wright_Museum_2011_5.JPG",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg/500px-Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aretha_Franklin_on_January_20%2C_2009.jpg/1280px-Aretha_Franklin_on_January_20%2C_2009.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha_Franklin_on_January_20,_2009.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Aretha-Franklin-MLKJR-Memorial.jpg/330px-Aretha-Franklin-MLKJR-Memorial.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Aretha-Franklin-MLKJR-Memorial.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arethafranklin.jpg/500px-Arethafranklin.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Arethafranklin.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aretha_Franklin_1968.jpg/500px-Aretha_Franklin_1968.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Aretha_Franklin_1968.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_1998.jpg/1280px-Aretha_Franklin_1998.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Aretha_Franklin_1998.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_04.jpg/1280px-Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_04.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Aretha_Franklin_birthplace_406_Lucy_Ave_Memphis_TN_04.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aretha_Franklin_on_January_20%2C_2009.jpg/1280px-Aretha_Franklin_on_January_20%2C_2009.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Aretha_Franklin_on_January_20,_2009.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015_%28cut%29.jpg/1280px-Aretha_Franklin%2C_The_Gospel_Tradition_In_Performance_at_the_White_House%2C_2015_%28cut%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Aretha_Franklin,_The_Gospel_Tradition_In_Performance_at_the_White_House,_2015_(cut).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aretha_Franklin_1968.jpg/500px-Aretha_Franklin_1968.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Aretha_Franklin_1968.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Aretha_Franklin_Birthplace.jpg/1280px-Aretha_Franklin_Birthplace.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Aretha_Franklin_Birthplace.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aretha_Franklin_on_January_20%2C_2009.jpg/1280px-Aretha_Franklin_on_January_20%2C_2009.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Aretha_Franklin_on_January_20,_2009.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aretha_Franklin_US_Open_2011.jpg/1280px-Aretha_Franklin_US_Open_2011.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Aretha_Franklin_US_Open_2011.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg/500px-Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Aretha_Franklin_honored_with_the_Presidential_Medal_of_Freedom.jpg",
+  "source": "wiki"
+ }
+}

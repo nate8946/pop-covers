@@ -1,0 +1,342 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d045f0bbfc6ca6d1986161b8",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/5d7c70c8d9d47e2c928b93ac0ff8d4fe/1000x1000-000000-80-0-0.jpg",
+  "note": "Carrie Underwood",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrie_Underwood_in_2012.jpg?width=1200",
+  "note": "Carrie Underwood in 2012.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/191125_Carrie_Underwood_at_the_2019_American_Music_Awards.png?width=1200",
+  "note": "191125 Carrie Underwood at the 2019 American Music Awards.png",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Carrie_Underwood_3%2C_2012.jpg/1280px-Carrie_Underwood_3%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 3, 2012.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Carrie_Underwood_2012.jpg/1280px-Carrie_Underwood_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 2012.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Carrie_Underwood_8_%285695399950%29.jpg/1280px-Carrie_Underwood_8_%285695399950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 8 (5695399950).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Carrie_Underwood_in_April_2011_%283%29.jpg/1280px-Carrie_Underwood_in_April_2011_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood in April 2011 (3).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Carrie_Underwood_39_%285695406712%29.jpg/1280px-Carrie_Underwood_39_%285695406712%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 39 (5695406712).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Carrie_Underwood_%2848916193026%29.jpg/1280px-Carrie_Underwood_%2848916193026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood (48916193026).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Carrie_Underwood_and_Robin_Roberts_2012.jpg/1280px-Carrie_Underwood_and_Robin_Roberts_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood and Robin Roberts 2012.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Carrie_Underwood_April_2010_3.jpg/1280px-Carrie_Underwood_April_2010_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood April 2010 3.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carrie_Underwood_7_%285694826521%29.jpg/1280px-Carrie_Underwood_7_%285694826521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 7 (5694826521).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Carrie_Underwood_9_%285694826965%29.jpg/1280px-Carrie_Underwood_9_%285694826965%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 9 (5694826965).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Carrie_Underwood%2C_Grand_Ole_Opry_House%2C_Nashville%2C_TN%2C_June_2018.jpg/1280px-Carrie_Underwood%2C_Grand_Ole_Opry_House%2C_Nashville%2C_TN%2C_June_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood, Grand Ole Opry House, Nashville, TN, June 2018.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Carrie_Underwood_2%2C_2012.jpg/1280px-Carrie_Underwood_2%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 2, 2012.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Carrie_Underwood_%2848916399782%29.jpg/1280px-Carrie_Underwood_%2848916399782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood (48916399782).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Carrie_Underwood_in_April_2011_%282%29.jpg/1280px-Carrie_Underwood_in_April_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood in April 2011 (2).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Carrie_Underwood_April_2010_2.jpg/1280px-Carrie_Underwood_April_2010_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood April 2010 2.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Carrie_Underwood_2014.jpg/1280px-Carrie_Underwood_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood 2014.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Carrie_Underwood_AMA2009.jpg/1280px-Carrie_Underwood_AMA2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood AMA2009.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Carrie_Underwood_in_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Carrie Underwood in 2012.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Carrie_Underwood_April_2010.jpg/1280px-Carrie_Underwood_April_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood April 2010.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Carrie_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Carrie Underwood.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Carrie_Underwood_%287494372982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Carrie Underwood (7494372982).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Carrie_Underwood_%2848916399232%29.jpg/1280px-Carrie_Underwood_%2848916399232%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood (48916399232).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville%2C_Tn_237.jpg/1280px-Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville%2C_Tn_237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood - LP Field - CMA Fest 2013 - Nashville, Tn 237.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Carrie_Underwood_in_April_2011_%281%29.jpg/1280px-Carrie_Underwood_in_April_2011_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Carrie Underwood in April 2011 (1).jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CroppedCarrieUnderwoodAtTheWorldArena.jpg/1280px-CroppedCarrieUnderwoodAtTheWorldArena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:CroppedCarrieUnderwoodAtTheWorldArena.jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/BOK_Center_with_ad_for_upcoming_Carrie_Underwood_concert.jpg/1280px-BOK_Center_with_ad_for_upcoming_Carrie_Underwood_concert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BOK Center with ad for upcoming Carrie Underwood concert.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/National_Anthem_at_Super_Bowl_XLIV.JPG/1280px-National_Anthem_at_Super_Bowl_XLIV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:National Anthem at Super Bowl XLIV.JPG",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/SNHU_Arena.jpg/1280px-SNHU_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:SNHU Arena.jpg",
+  "source": "commons"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Carrie_Underwood_2006.jpg/500px-Carrie_Underwood_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood_2006.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Carrie_Underwood.jpg/500px-Carrie_Underwood.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/CarrieUnderwoodNov09.jpg/1280px-CarrieUnderwoodNov09.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:CarrieUnderwoodNov09.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Carrie_Underwood_5_%285694826253%29.jpg/500px-Carrie_Underwood_5_%285694826253%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood_5_(5694826253).jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville%2C_Tn_237.jpg/1280px-Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville%2C_Tn_237.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville,_Tn_237.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Carrie_Underwood_2014.jpg/1280px-Carrie_Underwood_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood_2014.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Carrie_Underwood_%2848916399782%29.jpg/1280px-Carrie_Underwood_%2848916399782%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood_(48916399782).jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Carrie_Underwood_performs_at_Donald_Trump%27s_second_inauguration.jpg/1280px-Carrie_Underwood_performs_at_Donald_Trump%27s_second_inauguration.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood_performs_at_Donald_Trump's_second_inauguration.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Carrie_Underwood%2C_Grand_Ole_Opry_House%2C_Nashville%2C_TN%2C_June_2018.jpg/1280px-Carrie_Underwood%2C_Grand_Ole_Opry_House%2C_Nashville%2C_TN%2C_June_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood,_Grand_Ole_Opry_House,_Nashville,_TN,_June_2018.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Super_Bowl_44_Carrie_Underwood_%284344823004%29.jpg/1280px-Super_Bowl_44_Carrie_Underwood_%284344823004%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Super_Bowl_44_Carrie_Underwood_(4344823004).jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Carrie_Underwood_Blown_Away_Tour.jpg/1280px-Carrie_Underwood_Blown_Away_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Carrie_Underwood_Blown_Away_Tour.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CroppedCarrieUnderwoodAtTheWorldArena.jpg/1280px-CroppedCarrieUnderwoodAtTheWorldArena.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:CroppedCarrieUnderwoodAtTheWorldArena.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Carrie_Underwood.jpg/500px-Carrie_Underwood.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carrie_Underwood.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/CarrieUnderwoodNov09.jpg/1280px-CarrieUnderwoodNov09.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:CarrieUnderwoodNov09.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Carrie_Underwood_on_her_%22Blown_Away_Tour%22.JPG/1280px-Carrie_Underwood_on_her_%22Blown_Away_Tour%22.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carrie_Underwood_on_her_\"Blown_Away_Tour\".JPG",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Carrie_Underwood_2014.jpg/1280px-Carrie_Underwood_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carrie_Underwood_2014.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Carrie_Underwood_%2848916399782%29.jpg/1280px-Carrie_Underwood_%2848916399782%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carrie_Underwood_(48916399782).jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CroppedCarrieUnderwoodAtTheWorldArena.jpg/1280px-CroppedCarrieUnderwoodAtTheWorldArena.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:CroppedCarrieUnderwoodAtTheWorldArena.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Carrie_Underwood.jpg/500px-Carrie_Underwood.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Carrie_Underwood.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/CarrieUnderwoodNov09.jpg/1280px-CarrieUnderwoodNov09.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:CarrieUnderwoodNov09.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville%2C_Tn_237.jpg/1280px-Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville%2C_Tn_237.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Carrie_Underwood_-_LP_Field_-_CMA_Fest_2013_-_Nashville,_Tn_237.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Carrie_Underwood_2014.jpg/1280px-Carrie_Underwood_2014.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Carrie_Underwood_2014.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CarrieUnderwoodACM10.jpg/500px-CarrieUnderwoodACM10.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:CarrieUnderwoodACM10.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Carrie_Underwood_5_%285694826253%29.jpg/500px-Carrie_Underwood_5_%285694826253%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Carrie_Underwood_5_(5694826253).jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Carrie_Underwood_2%2C_2012.jpg/1280px-Carrie_Underwood_2%2C_2012.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Carrie_Underwood_2,_2012.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Carrie_Underwood_2006.jpg/500px-Carrie_Underwood_2006.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Carrie_Underwood_2006.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Carrie_Underwood_2%2C_2012.jpg/1280px-Carrie_Underwood_2%2C_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Carrie_Underwood_2,_2012.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Carrie_Underwood.jpg/500px-Carrie_Underwood.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Carrie_Underwood.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/CarrieUnderwoodAtTheWorldArena.jpg/1280px-CarrieUnderwoodAtTheWorldArena.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:CarrieUnderwoodAtTheWorldArena.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Carrie_Underwood_2006.jpg/500px-Carrie_Underwood_2006.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Carrie_Underwood_2006.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Carrieunderwood14052007_by_cmgoonie9.jpg/500px-Carrieunderwood14052007_by_cmgoonie9.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Carrieunderwood14052007_by_cmgoonie9.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Carrie_Underwood_2008_at_Nokia_Theatre.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Fichier:Carrie_Underwood_2008_at_Nokia_Theatre.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/National_Anthem_at_Super_Bowl_XLIV.JPG/1280px-National_Anthem_at_Super_Bowl_XLIV.JPG?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:National_Anthem_at_Super_Bowl_XLIV.JPG",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/KatieCookCarrieUnderwoodApr10.jpg/1280px-KatieCookCarrieUnderwoodApr10.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:KatieCookCarrieUnderwoodApr10.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Carrie_Underwood_in_Iraq.jpg/500px-Carrie_Underwood_in_Iraq.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Carrie_Underwood_in_Iraq.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hires_9carrie2.jpg/1280px-Hires_9carrie2.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Hires_9carrie2.jpg",
+  "source": "wiki"
+ }
+}

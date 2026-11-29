@@ -1,0 +1,382 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d55c95ad400aed87da52daec",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/d6bb84390641d8ae9118228d9544e53d/1000x1000-000000-80-0-0.jpg",
+  "note": "Ed Sheeran",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed_Sheeran-6886_%28cropped%29.jpg?width=1200",
+  "note": "Ed Sheeran-6886 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788651359%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788651359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran, V Festival 2014, Chelmsford (14788651359).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ed_Sheeran_%287849694550%29.jpg/1280px-Ed_Sheeran_%287849694550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849694550).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Ed_Sheeran_%287849689286%29.jpg/1280px-Ed_Sheeran_%287849689286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849689286).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ed_Sheeran_and_Don_McLean_as_they_perform_backstage.jpg/1280px-Ed_Sheeran_and_Don_McLean_as_they_perform_backstage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran and Don McLean as they perform backstage.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Coldplay_and_Ed_Sheeran_%282021%29.jpg/1280px-Coldplay_and_Ed_Sheeran_%282021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay and Ed Sheeran (2021).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Ed_Sheeran_in_Philadelphia_05.jpg/1280px-Ed_Sheeran_in_Philadelphia_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran in Philadelphia 05.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ed_Sheeran_Concert%2C_Bangalore%2C_February_2025.jpg/1280px-Ed_Sheeran_Concert%2C_Bangalore%2C_February_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran Concert, Bangalore, February 2025.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ed_Sheeran_%288508831202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Ed Sheeran (8508831202).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ed_Sheeran-6826.jpg/1280px-Ed_Sheeran-6826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran-6826.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ed_Sheeran_performing_live.jpg/1280px-Ed_Sheeran_performing_live.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran performing live.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814972253951%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814972253951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran, V Festival 2014, Chelmsford (14972253951).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ed_Sheeran_%287849698520%29.jpg/1280px-Ed_Sheeran_%287849698520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849698520).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/PXL_20220604_211930151.NIGHT.jpg/1280px-PXL_20220604_211930151.NIGHT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:PXL 20220604 211930151.NIGHT.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788737988%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788737988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran, V Festival 2014, Chelmsford (14788737988).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ed_Sheeran-6995_%28cropped%29.jpg/1280px-Ed_Sheeran-6995_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran-6995 (cropped).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ed_Sheeran_%287849696450%29.jpg/1280px-Ed_Sheeran_%287849696450%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849696450).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ed_Sheeran_%287849693660%29.jpg/1280px-Ed_Sheeran_%287849693660%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849693660).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ed_Sheeran_%288507720597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Ed Sheeran (8507720597).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ed_Sheeran-6896.jpg/1280px-Ed_Sheeran-6896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran-6896.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ed_Sheeran-6956.jpg/1280px-Ed_Sheeran-6956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran-6956.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ed_Sheeran_3%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Ed Sheeran 3, 2013.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ed_Sheeran_%287849692052%29.jpg/1280px-Ed_Sheeran_%287849692052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849692052).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ed_Sheeran-6886_%28cropped_2%29.jpg/1280px-Ed_Sheeran-6886_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran-6886 (cropped 2).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ed_Sheeran_%2819014467376%29.jpg/1280px-Ed_Sheeran_%2819014467376%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (19014467376).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ed_Sheeran_%2818420048333%29.jpg/1280px-Ed_Sheeran_%2818420048333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (18420048333).jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788797777%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788797777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran, V Festival 2014, Chelmsford (14788797777).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Moments_before_Sheeran_at_Wembley_Stadium_2022.jpg/1280px-Moments_before_Sheeran_at_Wembley_Stadium_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Moments before Sheeran at Wembley Stadium 2022.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ed_Sheeran_and_Ben%26Ben_in_Manila_04.jpg/1280px-Ed_Sheeran_and_Ben%26Ben_in_Manila_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran and Ben&Ben in Manila 04.jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ed_Sheeran_2022.jpg/1280px-Ed_Sheeran_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran 2022.jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ed_Sheeran_%287849692964%29.jpg/1280px-Ed_Sheeran_%287849692964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849692964).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788662890%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788662890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran, V Festival 2014, Chelmsford (14788662890).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ed_Sheeran_%2818854561269%29.jpg/1280px-Ed_Sheeran_%2818854561269%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (18854561269).jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788789397%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788789397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran, V Festival 2014, Chelmsford (14788789397).jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ed_Sheeran_and_Ben%26Ben_in_Manila_03.jpg/1280px-Ed_Sheeran_and_Ben%26Ben_in_Manila_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran and Ben&Ben in Manila 03.jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ed_Sheeran_%287849685948%29.jpg/1280px-Ed_Sheeran_%287849685948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran (7849685948).jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ed_Sheeran-6826_%28cropped%29.jpg/1280px-Ed_Sheeran-6826_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran-6826 (cropped).jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ed_Sheeran-6926_%28cropped%29.jpg/1280px-Ed_Sheeran-6926_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ed Sheeran-6926 (cropped).jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/A_large_audience_enjoys_an_exciting_outdoor_concert_featuring_colorful_lights_and_visuals.jpg/1280px-A_large_audience_enjoys_an_exciting_outdoor_concert_featuring_colorful_lights_and_visuals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:A large audience enjoys an exciting outdoor concert featuring colorful lights and visuals.jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg/1280px-A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:A large crowd enjoys a music concert illuminated by colorful lights and a stunning stage display.jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Green-T-Stratocaster-Guitar-Ed-Sheeran-Teddy-M.jpg/1280px-Green-T-Stratocaster-Guitar-Ed-Sheeran-Teddy-M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Green-T-Stratocaster-Guitar-Ed-Sheeran-Teddy-M.jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_Stage_for_Ed_Sheeran%27s_Loop_Tour_at_Marvel_Stadium%2C_Melbourne_-_28_February_2026.jpg/1280px-The_Stage_for_Ed_Sheeran%27s_Loop_Tour_at_Marvel_Stadium%2C_Melbourne_-_28_February_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:The Stage for Ed Sheeran's Loop Tour at Marvel Stadium, Melbourne - 28 February 2026.jpg",
+  "source": "commons"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ed_Sheeran_2022_%283x4_crop%29.jpg/500px-Ed_Sheeran_2022_%283x4_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran_2022_(3x4_crop).jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Franglingham_Castle_01.jpg/1280px-Franglingham_Castle_01.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Franglingham_Castle_01.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/12_-_Ed_Sheeran.jpg/500px-12_-_Ed_Sheeran.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:12_-_Ed_Sheeran.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ed_Sheeran_at_2012_Frequency_Festival_in_Austria_%287852625324%29.jpg/1280px-Ed_Sheeran_at_2012_Frequency_Festival_in_Austria_%287852625324%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran_at_2012_Frequency_Festival_in_Austria_(7852625324).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ed_Sheeran_at_Wembley_3_%2819050650853%29.jpg/1280px-Ed_Sheeran_at_Wembley_3_%2819050650853%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran_at_Wembley_3_(19050650853).jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ed_Sheehan_-_Divide_Tour.jpg/1280px-Ed_Sheehan_-_Divide_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheehan_-_Divide_Tour.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ed_Sheeran_and_Don_McLean_as_they_perform_backstage.jpg/1280px-Ed_Sheeran_and_Don_McLean_as_they_perform_backstage.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran_and_Don_McLean_as_they_perform_backstage.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Coldplay_and_Ed_Sheeran_%282021%29.jpg/1280px-Coldplay_and_Ed_Sheeran_%282021%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_and_Ed_Sheeran_(2021).jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_%2852124436078%29_%28cropped%29.jpg/1280px-Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_%2852124436078%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_(52124436078)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Eric_Clapton_1.jpg/1280px-Eric_Clapton_1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Eric_Clapton_1.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788797777%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788797777%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran,_V_Festival_2014,_Chelmsford_(14788797777).jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ed_Sheeran_Helsinki_2022_06.jpg/1280px-Ed_Sheeran_Helsinki_2022_06.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran_Helsinki_2022_06.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ed_Sheeran_%288507714431%29.jpg/500px-Ed_Sheeran_%288507714431%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran_(8507714431).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ed_Sheeran-6886_%28cropped%29.jpg/1280px-Ed_Sheeran-6886_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Ed_Sheeran-6886_(cropped).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/12_-_Ed_Sheeran.jpg/500px-12_-_Ed_Sheeran.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:12_-_Ed_Sheeran.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ed_Sheeran_at_2012_Frequency_Festival_in_Austria_%287852625324%29.jpg/1280px-Ed_Sheeran_at_2012_Frequency_Festival_in_Austria_%287852625324%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Ed_Sheeran_at_2012_Frequency_Festival_in_Austria_(7852625324).jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ed_Sheeran_%288508826576%29.jpg/500px-Ed_Sheeran_%288508826576%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Ed_Sheeran_(8508826576).jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ed_Sheeran_%288508826072%29.jpg/500px-Ed_Sheeran_%288508826072%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Ed_Sheeran_(8508826072).jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ed_Sheeran-6886_%28cropped%29.jpg/1280px-Ed_Sheeran-6886_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ed_Sheeran-6886_(cropped).jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/12_-_Ed_Sheeran.jpg/500px-12_-_Ed_Sheeran.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:12_-_Ed_Sheeran.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788651359%29.jpg/1280px-Ed_Sheeran%2C_V_Festival_2014%2C_Chelmsford_%2814788651359%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ed_Sheeran,_V_Festival_2014,_Chelmsford_(14788651359).jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ed_Sheeran_2018_US_Bank_Stadium_Minneapolis.jpg/1280px-Ed_Sheeran_2018_US_Bank_Stadium_Minneapolis.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ed_Sheeran_2018_US_Bank_Stadium_Minneapolis.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Coldplay_and_Ed_Sheeran_%282021%29.jpg/1280px-Coldplay_and_Ed_Sheeran_%282021%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_and_Ed_Sheeran_(2021).jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ed_Sheeran_Helsinki_2022_04.jpg/1280px-Ed_Sheeran_Helsinki_2022_04.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ed_Sheeran_Helsinki_2022_04.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ed_Sheeran_%288507714431%29.jpg/500px-Ed_Sheeran_%288507714431%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ed_Sheeran_(8507714431).jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ed_Sheeran_%288507731877%29.jpg/500px-Ed_Sheeran_%288507731877%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Ed_Sheeran_(8507731877).jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ed_Sheeran-6886_%28cropped%29.jpg/1280px-Ed_Sheeran-6886_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Ed_Sheeran-6886_(cropped).jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/12_-_Ed_Sheeran.jpg/500px-12_-_Ed_Sheeran.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:12_-_Ed_Sheeran.jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_%2852124436078%29_%28cropped%29.jpg/1280px-Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_%2852124436078%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_(52124436078)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ed_Sheeran_%288508826576%29.jpg/500px-Ed_Sheeran_%288508826576%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ed_Sheeran_(8508826576).jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ed_Sheeran_%288508827676%29.jpg/500px-Ed_Sheeran_%288508827676%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ed_Sheeran_(8508827676).jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ed_Sheeran_%288508826072%29.jpg/500px-Ed_Sheeran_%288508826072%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ed_Sheeran_(8508826072).jpg",
+  "source": "wiki"
+ }
+}

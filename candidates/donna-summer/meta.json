@@ -1,0 +1,167 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749e708b5a9b76b98301d35123",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/b3271556a1d2663709d30a16265eb4da/1000x1000-000000-80-0-0.jpg",
+  "note": "Donna Summer",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Donna_Summer_C26796-19_%28cropped%29.jpg?width=1200",
+  "note": "Donna Summer C26796-19 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Donna_Summer_in_1982.jpg?width=1200",
+  "note": "Donna Summer in 1982.jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Donna_Summer_Performing_at_The_Inaugural_Gala_at_The_Convention_Center_in_Washington_DC_-_DPLA_-_186b8ddf072151b113617c2e6e84cee2.jpg/1280px-Donna_Summer_Performing_at_The_Inaugural_Gala_at_The_Convention_Center_in_Washington_DC_-_DPLA_-_186b8ddf072151b113617c2e6e84cee2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Donna Summer Performing at The Inaugural Gala at The Convention Center in Washington DC - DPLA - 186b8ddf072151b113617c2e6e84cee2.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Donna_Summer_C26796-19_%28cropped%29.jpg/1280px-Donna_Summer_C26796-19_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Donna Summer C26796-19 (cropped).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/I_Feel_Love_-_Cash_Box_ad_1977.jpg/1280px-I_Feel_Love_-_Cash_Box_ad_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:I Feel Love - Cash Box ad 1977.jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Donna_Summer_in_1982.jpg/500px-Donna_Summer_in_1982.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donna_Summer_in_1982.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mission_Hill_view.jpg/1280px-Mission_Hill_view.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mission_Hill_view.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Van_Oekel%27s_Discohoek_van_de_VPRO%2C_dec._1974_-_01.jpg/1280px-Van_Oekel%27s_Discohoek_van_de_VPRO%2C_dec._1974_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Van_Oekel's_Discohoek_van_de_VPRO,_dec._1974_-_01.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/I_Feel_Love_-_Cash_Box_ad_1977.jpg/1280px-I_Feel_Love_-_Cash_Box_ad_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:I_Feel_Love_-_Cash_Box_ad_1977.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Donna_Summer_1977.JPG/500px-Donna_Summer_1977.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donna_Summer_1977.JPG",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Donna_Summer_%281980_ABC_special_%22Bad_Girl%22_promo_photo%29.jpg/1280px-Donna_Summer_%281980_ABC_special_%22Bad_Girl%22_promo_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donna_Summer_(1980_ABC_special_\"Bad_Girl\"_promo_photo).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Donna_Summer_%281980-10_Geffen_promo_portrait%29.jpg/500px-Donna_Summer_%281980-10_Geffen_promo_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donna_Summer_(1980-10_Geffen_promo_portrait).jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Donna_Summer_Performing_at_The_Inaugural_Gala_at_The_Convention_Center_in_Washington_DC_-_DPLA_-_186b8ddf072151b113617c2e6e84cee2.jpg/1280px-Donna_Summer_Performing_at_The_Inaugural_Gala_at_The_Convention_Center_in_Washington_DC_-_DPLA_-_186b8ddf072151b113617c2e6e84cee2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donna_Summer_Performing_at_The_Inaugural_Gala_at_The_Convention_Center_in_Washington_DC_-_DPLA_-_186b8ddf072151b113617c2e6e84cee2.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Donna_Summer_letter_to_ACT_UP_p1.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Donna_Summer_letter_to_ACT_UP_p1.jpeg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/36/Donna_Summer_letter_to_ACT_UP_p2.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Donna_Summer_letter_to_ACT_UP_p2.jpeg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nobel_Peace_Price_Concert_2009_Donna_Summer3.jpg/500px-Nobel_Peace_Price_Concert_2009_Donna_Summer3.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Nobel_Peace_Price_Concert_2009_Donna_Summer3.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Donnasummer2011.jpg/330px-Donnasummer2011.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donnasummer2011.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Donna_Summer_Bruce_Sudano_Giorgio_Moroder_Beverly_Hills.jpg/1280px-Donna_Summer_Bruce_Sudano_Giorgio_Moroder_Beverly_Hills.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donna_Summer_Bruce_Sudano_Giorgio_Moroder_Beverly_Hills.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Donna_Summer_%2834580613%29.jpg/500px-Donna_Summer_%2834580613%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Donna_Summer_(34580613).jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Donna_Summer_in_1982.jpg/500px-Donna_Summer_in_1982.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Donna_Summer_in_1982.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Donna_Summer_1977.JPG/500px-Donna_Summer_1977.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Donna_Summer_1977.JPG",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Donna_Summer_%281980-10_Geffen_promo_portrait%29.jpg/500px-Donna_Summer_%281980-10_Geffen_promo_portrait%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Donna_Summer_(1980-10_Geffen_promo_portrait).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Donna_Summer_%2834580613%29.jpg/500px-Donna_Summer_%2834580613%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Donna_Summer_(34580613).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Donna_Summer_Bruce_Sudano_Giorgio_Moroder_Beverly_Hills.jpg/1280px-Donna_Summer_Bruce_Sudano_Giorgio_Moroder_Beverly_Hills.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Donna_Summer_Bruce_Sudano_Giorgio_Moroder_Beverly_Hills.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Donna_Summer_%281980_ABC_special_%22Bad_Girl%22_promo_photo%29.jpg/1280px-Donna_Summer_%281980_ABC_special_%22Bad_Girl%22_promo_photo%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Donna_Summer_(1980_ABC_special_\"Bad_Girl\"_promo_photo).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Nobel_Peace_Price_Concert_2009_Donna_Summer1_cropped.jpg/500px-Nobel_Peace_Price_Concert_2009_Donna_Summer1_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Nobel_Peace_Price_Concert_2009_Donna_Summer1_cropped.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Donna_Summer_%281977_Casablanca_publicity_headshot%29.jpg/1280px-Donna_Summer_%281977_Casablanca_publicity_headshot%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Donna_Summer_(1977_Casablanca_publicity_headshot).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Donna_Summer_%281977_Casablanca_publicity_headshot%29.jpg/1280px-Donna_Summer_%281977_Casablanca_publicity_headshot%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Donna_Summer_(1977_Casablanca_publicity_headshot).jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Nobel_Peace_Price_Concert_2009_Donna_Summer2.jpg/500px-Nobel_Peace_Price_Concert_2009_Donna_Summer2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Nobel_Peace_Price_Concert_2009_Donna_Summer2.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Donna_Summer_%2834580613%29.jpg/500px-Donna_Summer_%2834580613%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Donna_Summer_(34580613).jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nobel_Peace_Price_Concert_2009_Donna_Summer3.jpg/500px-Nobel_Peace_Price_Concert_2009_Donna_Summer3.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Nobel_Peace_Price_Concert_2009_Donna_Summer3.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051747b3634864a78ab6bd1d77c36",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/6560429ca706ad5114e1167b49bafe9a/1000x1000-000000-80-0-0.jpg",
+  "note": "Backstreet Boys",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Backstreet_Boys_2019_by_Glenn_Francis.jpg?width=1200",
+  "note": "Backstreet Boys 2019 by Glenn Francis.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/BSB_Old_Navy_Performance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:BSB Old Navy Performance.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Backstreet_Boys_2005.jpg/1280px-Backstreet_Boys_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys 2005.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Backstreet_Boys_in_Sydney.jpg/1280px-Backstreet_Boys_in_Sydney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys in Sydney.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Backstreet_Boys_2019_by_Glenn_Francis.jpg/1280px-Backstreet_Boys_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys 2019 by Glenn Francis.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2025_August_11_Las_Vegas_Laslovarga_%282%29.jpg/1280px-2025_August_11_Las_Vegas_Laslovarga_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 August 11 Las Vegas Laslovarga (2).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Backstreet_Boys_%2848914287378%29.jpg/1280px-Backstreet_Boys_%2848914287378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914287378).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Backstreet_Boys_%2848914287688%29.jpg/1280px-Backstreet_Boys_%2848914287688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914287688).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Backstreet_Boys_%2848914288108%29.jpg/1280px-Backstreet_Boys_%2848914288108%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914288108).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Backstreet_Boys_%2848914290528%29.jpg/1280px-Backstreet_Boys_%2848914290528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914290528).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Backstreet_Boys_%2848914291543%29.jpg/1280px-Backstreet_Boys_%2848914291543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914291543).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Backstreet_Boys_%2848914293488%29.jpg/1280px-Backstreet_Boys_%2848914293488%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914293488).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Backstreet_Boys_%2848914816151%29.jpg/1280px-Backstreet_Boys_%2848914816151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914816151).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Backstreet_Boys_%2848914816601%29.jpg/1280px-Backstreet_Boys_%2848914816601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914816601).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Backstreet_Boys_%2848914818826%29.jpg/1280px-Backstreet_Boys_%2848914818826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914818826).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Backstreet_Boys_%2848914819626%29.jpg/1280px-Backstreet_Boys_%2848914819626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914819626).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Backstreet_Boys_%2848914821031%29.jpg/1280px-Backstreet_Boys_%2848914821031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914821031).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Backstreet_Boys_%2848914823656%29.jpg/1280px-Backstreet_Boys_%2848914823656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48914823656).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Backstreet_Boys_%2848915021162%29.jpg/1280px-Backstreet_Boys_%2848915021162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48915021162).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Backstreet_Boys_%2848915024942%29.jpg/1280px-Backstreet_Boys_%2848915024942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48915024942).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Backstreet_Boys_%2848915026162%29.jpg/1280px-Backstreet_Boys_%2848915026162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48915026162).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Backstreet_Boys_%2848915026707%29.jpg/1280px-Backstreet_Boys_%2848915026707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys (48915026707).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Backstreet_Boys_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Backstreet_Boys_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys 2019 by Glenn Francis (cropped).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Backstreet_Boys_Concert_2.jpg/1280px-Backstreet_Boys_Concert_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys Concert 2.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Backstreet_Boys_Concert.jpg/1280px-Backstreet_Boys_Concert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys Concert.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Backstreet_Boys%2C_Pop-up-Store%2C_D%C3%BCsseldorf%2C_Oktober_2026.jpg/1280px-Backstreet_Boys%2C_Pop-up-Store%2C_D%C3%BCsseldorf%2C_Oktober_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Backstreet Boys, Pop-up-Store, D\u00fcsseldorf, Oktober 2026.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/BSB_live2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:BSB live2.jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BSB_Stockholm08.jpg/1280px-BSB_Stockholm08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BSB Stockholm08.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Budapest%2C_Hung%C3%A1ria_k%C3%B6r%C3%BAt%2C_szovjet_panelh%C3%A1zak%2C_28.jpg/1280px-Budapest%2C_Hung%C3%A1ria_k%C3%B6r%C3%BAt%2C_szovjet_panelh%C3%A1zak%2C_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Budapest, Hung\u00e1ria k\u00f6r\u00fat, szovjet panelh\u00e1zak, 28.jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Graffiti_Ljubljana_58.jpg/1280px-Graffiti_Ljubljana_58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Graffiti Ljubljana 58.jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/New_Kids_On_The_Block_and_Backstreet_Boys_2011.jpg/1280px-New_Kids_On_The_Block_and_Backstreet_Boys_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:New Kids On The Block and Backstreet Boys 2011.jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/P121513PS-0270_%2811664980755%29.jpg/1280px-P121513PS-0270_%2811664980755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:P121513PS-0270 (11664980755).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/TheBackstreetBoys.jpg/1280px-TheBackstreetBoys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:TheBackstreetBoys.jpg",
+  "source": "commons"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Backstreet_Boys_2019_by_Glenn_Francis.jpg/1280px-Backstreet_Boys_2019_by_Glenn_Francis.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Backstreet_Boys_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BSB_live2.jpg/500px-BSB_live2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:BSB_live2.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BSB_Stockholm08.jpg/1280px-BSB_Stockholm08.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:BSB_Stockholm08.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Backstreet_Boys_in_Sydney.jpg/1280px-Backstreet_Boys_in_Sydney.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Backstreet_Boys_in_Sydney.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Backstreet_Boys_2019_by_Glenn_Francis.jpg/1280px-Backstreet_Boys_2019_by_Glenn_Francis.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Backstreet_Boys_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Backstreet_Boys_2005.jpg/1280px-Backstreet_Boys_2005.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Backstreet_Boys_2005.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BSB_Stockholm08.jpg/1280px-BSB_Stockholm08.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:BSB_Stockholm08.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Backstreet_Boys_2019_by_Glenn_Francis.jpg/1280px-Backstreet_Boys_2019_by_Glenn_Francis.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Backstreet_Boys_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Skyline_of_Orlando%2C_9_Feb_2017.jpg/1280px-Skyline_of_Orlando%2C_9_Feb_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Skyline_of_Orlando,_9_Feb_2017.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Into_the_Millennium_Tour.jpg/500px-Into_the_Millennium_Tour.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Into_the_Millennium_Tour.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BSB_live2.jpg/500px-BSB_live2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:BSB_live2.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BSB_Stockholm08.jpg/1280px-BSB_Stockholm08.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:BSB_Stockholm08.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/BSB_Old_Navy_Performance.jpg/500px-BSB_Old_Navy_Performance.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:BSB_Old_Navy_Performance.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BSB_live2.jpg/500px-BSB_live2.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:BSB_live2.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Backstreet_Boys_2019_by_Glenn_Francis.jpg/1280px-Backstreet_Boys_2019_by_Glenn_Francis.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Backstreet_Boys_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BSB_live2.jpg/500px-BSB_live2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:BSB_live2.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BSB_Stockholm08.jpg/1280px-BSB_Stockholm08.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:BSB_Stockholm08.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Backstreet_Boys%2C_Pop-up-Store%2C_D%C3%BCsseldorf%2C_Oktober_2026.jpg/1280px-Backstreet_Boys%2C_Pop-up-Store%2C_D%C3%BCsseldorf%2C_Oktober_2026.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Backstreet_Boys,_Pop-up-Store,_D\u00fcsseldorf,_Oktober_2026.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Backstreet_Boys_%28Hollywood_Walk_of_Fame_stars%29_July_2023.JPG/1280px-Backstreet_Boys_%28Hollywood_Walk_of_Fame_stars%29_July_2023.JPG?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Backstreet_Boys_(Hollywood_Walk_of_Fame_stars)_July_2023.JPG",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Backstreet_Boys_2019_by_Glenn_Francis.jpg/1280px-Backstreet_Boys_2019_by_Glenn_Francis.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Backstreet_Boys_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ }
+}

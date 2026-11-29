@@ -1,0 +1,187 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c64dab450576efdc4f710751",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/c967ee593d7ccfcf360d6fae85b20ec1/1000x1000-000000-80-0-0.jpg",
+  "note": "Blue",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_4.jpg?width=1200",
+  "note": "Blue 4.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_%286100521867%29.jpg?width=1200",
+  "note": "Blue (6100521867).jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ado_en_plein_travaux_quotidiens_02.jpg/1280px-Ado_en_plein_travaux_quotidiens_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ado en plein travaux quotidiens 02.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/20260823_204022_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204022_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204022 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/20260823_204201_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204201_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204201 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/20260823_204316_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204316_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204316 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20260823_204350_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204350_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204350 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/20260823_204353_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204353_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204353 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/20260823_204354_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204354_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204354 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/20260823_204505_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204505_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204505 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/20260823_204624_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204624_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204624 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/20260823_204818_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204818_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204818 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/20260823_204833%280%29_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_204833%280%29_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 204833(0) Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/20260823_205536_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_205536_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 205536 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20260823_205631%280%29_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_205631%280%29_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 205631(0) Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/20260823_205633_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_205633_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 205633 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/20260823_210855_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_210855_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 210855 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/20260823_210911_Blue_in_Hereford%2C_AMP_theatre.jpg/1280px-20260823_210911_Blue_in_Hereford%2C_AMP_theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20260823 210911 Blue in Hereford, AMP theatre.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Blue_-_Live_in_Malaysia.jpg/1280px-Blue_-_Live_in_Malaysia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Blue - Live in Malaysia.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Blue_2013.jpg/1280px-Blue_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Blue 2013.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Daniel_Glatman_portrait.JPG/1280px-Daniel_Glatman_portrait.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Daniel Glatman portrait.JPG",
+  "source": "commons"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Blue_-_Live_in_Malaysia.jpg/1280px-Blue_-_Live_in_Malaysia.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Blue_-_Live_in_Malaysia.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Blue_4.jpg/1280px-Blue_4.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Blue_4.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/United_Kingdom_at_ESC_2011.jpg/1280px-United_Kingdom_at_ESC_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:United_Kingdom_at_ESC_2011.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Blue_2013.jpg/1280px-Blue_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Blue_2013.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Blue_4.jpg/1280px-Blue_4.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Blue_4.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Blue_%286100521867%29.jpg/1280px-Blue_%286100521867%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Blue_(6100521867).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Blue_4.jpg/1280px-Blue_4.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Blue_4.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/United_Kingdom_at_ESC_2011.jpg/1280px-United_Kingdom_at_ESC_2011.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:United_Kingdom_at_ESC_2011.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Blue_2013.jpg/1280px-Blue_2013.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Blue_2013.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Blue_-_Live_in_Malaysia.jpg/1280px-Blue_-_Live_in_Malaysia.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Blue_-_Live_in_Malaysia.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Blue_%286100521867%29.jpg/1280px-Blue_%286100521867%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Blue_(6100521867).jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Blue_4.jpg/1280px-Blue_4.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Blue_4.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/United_Kingdom_at_ESC_2011.jpg/1280px-United_Kingdom_at_ESC_2011.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:United_Kingdom_at_ESC_2011.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Blue_2013.jpg/1280px-Blue_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Blue_2013.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174913ab85302df0ddfb77131e9",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/0ace078361ed30f1179e3fdba22932af/1000x1000-000000-80-0-0.jpg",
+  "note": "Chris Brown",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Brown_in_Tampa%2C_2015.jpg?width=1200",
+  "note": "Chris Brown in Tampa, 2015.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/IMAGINE_ZMBM2.JPG/1280px-IMAGINE_ZMBM2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:IMAGINE ZMBM2.JPG",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chris_Brown_%286936274970%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown (6936274970).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chris_Brown_got_INFLUENCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown got INFLUENCE.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Chris_Brown_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 3.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Chris_Brown_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 2012.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Chris_Brown_in_Tampa%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown in Tampa, 2015.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/2023_Chris_Brown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:2023 Chris Brown.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Chris_Brown_8%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 8, 2012.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Chris_Brown_7%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 7, 2012.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Chris_Brown_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 2.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chris_Brown_in_London_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown in London (2023).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Chris_Brown_9%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 9, 2012.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Chris_Brown_%287079873119%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown (7079873119).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Chris_Brown_2%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 2, 2012.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chris_Brown_%287079872727%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown (7079872727).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Chris_Brown_%287079877661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown (7079877661).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Chris_Brown_10%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown 10, 2012.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Chris_Brown_%286933798786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown (6933798786).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Chris_Brown%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Chris Brown, 2012.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/ChrisBrown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:ChrisBrown.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Chris_Brown_in_Tampa_2015_full_version.jpg/1280px-Chris_Brown_in_Tampa_2015_full_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Chris Brown in Tampa 2015 full version.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dead_Sea_%28997009858483705171.jpg/1280px-Dead_Sea_%28997009858483705171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Dead Sea (997009858483705171.jpg",
+  "source": "commons"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/A1_Chris_Brown_2025.jpg/500px-A1_Chris_Brown_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:A1_Chris_Brown_2025.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg/330px-Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Elephant_Man_%5E_Usher_-_panoramio.jpg/1280px-Elephant_Man_%5E_Usher_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elephant_Man_^_Usher_-_panoramio.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Chris_Brown_5%2C_2012.jpg/500px-Chris_Brown_5%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chris_Brown_5,_2012.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Chris_Brown_and_Patrizio_Pigliapoco_in_2016.jpg/330px-Chris_Brown_and_Patrizio_Pigliapoco_in_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chris_Brown_and_Patrizio_Pigliapoco_in_2016.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Indigoat.jpg/500px-Indigoat.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Indigoat.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Chris_Brown_singing.jpg/500px-Chris_Brown_singing.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chris_Brown_singing.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Michael_Jackson1_1988.jpg/500px-Michael_Jackson1_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Michael_Jackson1_1988.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Breezyparty4.jpg/330px-Breezyparty4.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Breezyparty4.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chris_Brown_in_Tampa%2C_2015.jpg/500px-Chris_Brown_in_Tampa%2C_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chris_Brown_in_Tampa,_2015.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rihanna_AMA_2009_Red_carpet.jpg/1280px-Rihanna_AMA_2009_Red_carpet.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Rihanna_AMA_2009_Red_carpet.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chris_Brown_in_Tampa%2C_2015.jpg/500px-Chris_Brown_in_Tampa%2C_2015.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Chris_Brown_in_Tampa,_2015.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ChrisBrown.jpg/500px-ChrisBrown.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ChrisBrown.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg/330px-Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Elephant_Man_%5E_Usher_-_panoramio.jpg/1280px-Elephant_Man_%5E_Usher_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Elephant_Man_^_Usher_-_panoramio.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chris_Brown_4%2C_2012.jpg/500px-Chris_Brown_4%2C_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Chris_Brown_4,_2012.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Backtosleepiguanas.jpg/500px-Backtosleepiguanas.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Backtosleepiguanas.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Chris_Brown_and_Patrizio_Pigliapoco_in_2016.jpg/330px-Chris_Brown_and_Patrizio_Pigliapoco_in_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Chris_Brown_and_Patrizio_Pigliapoco_in_2016.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Indigoat.jpg/500px-Indigoat.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Indigoat.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Michael_Jackson1_1988.jpg/500px-Michael_Jackson1_1988.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Michael_Jackson1_1988.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rihanna_AMA_2009_Red_carpet.jpg/1280px-Rihanna_AMA_2009_Red_carpet.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Rihanna_AMA_2009_Red_carpet.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Chris_Brown_singing.jpg/500px-Chris_Brown_singing.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Chris_Brown_singing.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chris_Brown.jpg/500px-Chris_Brown.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Chris_Brown.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg/330px-Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped_2.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chris_Brown_%286933798786%29.jpg/500px-Chris_Brown_%286933798786%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Chris_Brown_(6933798786).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Backtosleepiguanas.jpg/500px-Backtosleepiguanas.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Backtosleepiguanas.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Chris_Drais.jpg/500px-Chris_Drais.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Chris_Drais.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/CB1111Tour.jpg/500px-CB1111Tour.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:CB1111Tour.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/A1_Chris_Brown_2025.jpg/500px-A1_Chris_Brown_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:A1_Chris_Brown_2025.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Michael_Jackson_1984.jpg/500px-Michael_Jackson_1984.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Michael_Jackson_1984.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/pt/thumb/3/39/Tupac_Shakur3.jpg/330px-Tupac_Shakur3.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tupac_Shakur3.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Breezyparty4.jpg/330px-Breezyparty4.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Breezyparty4.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Brown_%26_Jeg.jpg/330px-Chris_Brown_%26_Jeg.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Chris_Brown_&_Jeg.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Chris_Brown_5%2C_2012.jpg/500px-Chris_Brown_5%2C_2012.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Chris_Brown_5,_2012.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chris_Brown.jpg/500px-Chris_Brown.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Chris_Brown.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Brown_%26_Jeg.jpg/330px-Chris_Brown_%26_Jeg.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Chris_Brown_&_Jeg.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chris_Brown_%287079875365%29.jpg/500px-Chris_Brown_%287079875365%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Chris_Brown_(7079875365).jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Chris_Brown_in_Tampa%2C_2015.jpg/500px-Chris_Brown_in_Tampa%2C_2015.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_Brown_in_Tampa,_2015.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chris_Brown.jpg/500px-Chris_Brown.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_Brown.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped.jpg/500px-Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_Brown_singing_at_Brisbane_Entertainment_Centre_cropped.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Elephant_Man_%5E_Usher_-_panoramio_%28cropped%29.jpg/330px-Elephant_Man_%5E_Usher_-_panoramio_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Elephant_Man_^_Usher_-_panoramio_(cropped).jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chris_Brown_4%2C_2012.jpg/500px-Chris_Brown_4%2C_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_Brown_4,_2012.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Chris_Brown%2C_2012.jpg/500px-Chris_Brown%2C_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_Brown,_2012.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Breezyparty1.jpg/500px-Breezyparty1.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Breezyparty1.jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Indigoat.jpg/500px-Indigoat.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Indigoat.jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Rihanna_in_Paris%2C_2011.jpg/330px-Rihanna_in_Paris%2C_2011.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Rihanna_in_Paris,_2011.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Chris_Brown_mugshot.jpg/500px-Chris_Brown_mugshot.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_Brown_mugshot.jpg",
+  "source": "wiki"
+ }
+}

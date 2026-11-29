@@ -1,0 +1,332 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f150017ca69c8793503c2d4f",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/2d527fa03e106ed82a28f161694278d3/1000x1000-000000-80-0-0.jpg",
+  "note": "David Guetta",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?width=1200",
+  "note": "2023-11-16 Gala de los Latin Grammy, 22 (David Guetta).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/David_Guetta_2013-04-12_001.jpg/1280px-David_Guetta_2013-04-12_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta 2013-04-12 001.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/David_Guetta_%286781730297%29.jpg/1280px-David_Guetta_%286781730297%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta (6781730297).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/DavidGuetta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:DavidGuetta.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 22 (David Guetta).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2023-11-16_Gala_de_los_Latin_Grammy%2C_22.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 22.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Black_Eyed_Peas_at_Wireless_Festival_2011.jpg/1280px-Black_Eyed_Peas_at_Wireless_Festival_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Black Eyed Peas at Wireless Festival 2011.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/DAVID_GUETTA_-_TomorrowWorld_2013_photo_mixtribe_184_%2810290831455%29.jpg/1280px-DAVID_GUETTA_-_TomorrowWorld_2013_photo_mixtribe_184_%2810290831455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:DAVID GUETTA - TomorrowWorld 2013 photo mixtribe 184 (10290831455).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009-2.jpg/1280px-David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta and Kelly Rowland Live - Orange Rockcorps London 2009-2.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/David_Guetta_en_Utop%C3%ADa_Festival_2016_2.jpg/1280px-David_Guetta_en_Utop%C3%ADa_Festival_2016_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta en Utop\u00eda Festival 2016 2.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/David_Guetta_en_Utop%C3%ADa_Festival_2016_4.jpg/1280px-David_Guetta_en_Utop%C3%ADa_Festival_2016_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta en Utop\u00eda Festival 2016 4.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/David_Guetta_en_Utop%C3%ADa_Festival_2016_5.jpg/1280px-David_Guetta_en_Utop%C3%ADa_Festival_2016_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta en Utop\u00eda Festival 2016 5.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/David_Guetta_en_Utop%C3%ADa_Festival_2016_6.jpg/1280px-David_Guetta_en_Utop%C3%ADa_Festival_2016_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta en Utop\u00eda Festival 2016 6.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/David_Guetta_Live_at_Vi%C3%B1a_2012_01.JPG/1280px-David_Guetta_Live_at_Vi%C3%B1a_2012_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta Live at Vi\u00f1a 2012 01.JPG",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/David_Guetta_Live_at_Vi%C3%B1a_2012_02.JPG/1280px-David_Guetta_Live_at_Vi%C3%B1a_2012_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta Live at Vi\u00f1a 2012 02.JPG",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/David_Guetta_Stavernfestivalen_2018_%28231057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:David Guetta Stavernfestivalen 2018 (231057).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/David_Guetta_Stavernfestivalen_2018_%28231702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:David Guetta Stavernfestivalen 2018 (231702).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David_Guetta_United_At_Home_Miami_%28cropped%29.jpg/1280px-David_Guetta_United_At_Home_Miami_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta United At Home Miami (cropped).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David_Guetta_United_At_Home_Miami.jpg/1280px-David_Guetta_United_At_Home_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:David Guetta United At Home Miami.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/DavidGuettaLive.jpg/1280px-DavidGuettaLive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:DavidGuettaLive.jpg",
+  "source": "commons"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/David_Guetta_at_3001_in_D%C3%BCsseldorf.JPG/1280px-David_Guetta_at_3001_in_D%C3%BCsseldorf.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_at_3001_in_D\u00fcsseldorf.JPG",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/David_Guetta_DJ.jpg/500px-David_Guetta_DJ.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_DJ.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009_reworked.jpg/500px-David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009_reworked.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009_reworked.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/David_Guetta_2012.jpg/500px-David_Guetta_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_2012.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Uefa_Euro_2016_Opening_Ceremony.jpg/1280px-Uefa_Euro_2016_Opening_Ceremony.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Uefa_Euro_2016_Opening_Ceremony.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/David_Guetta_en_Utop%C3%ADa_Festival_2016_5.jpg/1280px-David_Guetta_en_Utop%C3%ADa_Festival_2016_5.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_en_Utop\u00eda_Festival_2016_5.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/David_Guetta_Stavernfestivalen_2018_%28231057%29.jpg/500px-David_Guetta_Stavernfestivalen_2018_%28231057%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_Stavernfestivalen_2018_(231057).jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David_Guetta_United_At_Home_Miami.jpg/1280px-David_Guetta_United_At_Home_Miami.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_United_At_Home_Miami.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/David_Guetta_DJ_Mag_number_1_2020.jpg/1280px-David_Guetta_DJ_Mag_number_1_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_Guetta_DJ_Mag_number_1_2020.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg/500px-David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/David_Guetta_DJ.jpg/500px-David_Guetta_DJ.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:David_Guetta_DJ.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Guetta.jpg/330px-Guetta.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Guetta.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Guetta_at_gay_pride.jpg/330px-Guetta_at_gay_pride.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Guetta_at_gay_pride.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/David_Guetta_2012.jpg/500px-David_Guetta_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:David_Guetta_2012.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/David_Guetta_DJ_Mag_number_1_2020.jpg/1280px-David_Guetta_DJ_Mag_number_1_2020.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:David_Guetta_DJ_Mag_number_1_2020.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David_Guetta_United_At_Home_Miami.jpg/1280px-David_Guetta_United_At_Home_Miami.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:David_Guetta_United_At_Home_Miami.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Guetta.jpg/330px-Guetta.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Guetta.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg/500px-David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/David_Guetta_at_3001_in_D%C3%BCsseldorf.JPG/1280px-David_Guetta_at_3001_in_D%C3%BCsseldorf.JPG?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_at_3001_in_D\u00fcsseldorf.JPG",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009-2.jpg/1280px-David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009-2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009-2.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/David_Guetta_at_2011_MMVA.jpg/330px-David_Guetta_at_2011_MMVA.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_at_2011_MMVA.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/David_Guetta%2C_2012.jpg/500px-David_Guetta%2C_2012.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta,_2012.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/David_Guetta_2013-04-12_001.jpg/1280px-David_Guetta_2013-04-12_001.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_2013-04-12_001.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/TomorrowLand_%2813891390251%29.jpg/500px-TomorrowLand_%2813891390251%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:TomorrowLand_(13891390251).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/David_Guetta_en_Utop%C3%ADa_Festival_2016_8.jpg/1280px-David_Guetta_en_Utop%C3%ADa_Festival_2016_8.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_en_Utop\u00eda_Festival_2016_8.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/David_Guetta_Stavernfestivalen_2018_%28231057%29.jpg/500px-David_Guetta_Stavernfestivalen_2018_%28231057%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_Stavernfestivalen_2018_(231057).jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David_Guetta_United_At_Home_Miami.jpg/1280px-David_Guetta_United_At_Home_Miami.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_United_At_Home_Miami.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/David_Guetta_DJ_Mag_number_1_2020.jpg/1280px-David_Guetta_DJ_Mag_number_1_2020.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_Guetta_DJ_Mag_number_1_2020.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Square-prod--guetta-garraud-skalp-lesca.jpg/500px-Square-prod--guetta-garraud-skalp-lesca.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Square-prod--guetta-garraud-skalp-lesca.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Daddys-groove-and-david-guetta.jpg/500px-Daddys-groove-and-david-guetta.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Daddys-groove-and-david-guetta.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg/500px-David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_22_%28David_Guetta%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:2023-11-16_Gala_de_los_Latin_Grammy,_22_(David_Guetta).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009_reworked.jpg/500px-David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009_reworked.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:David_Guetta_and_Kelly_Rowland_Live_-_Orange_Rockcorps_London_2009_reworked.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Guetta_Hands_in_the_Air.jpg/500px-Guetta_Hands_in_the_Air.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Guetta_Hands_in_the_Air.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/David_Guetta_at_2011_MMVA.jpg/330px-David_Guetta_at_2011_MMVA.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:David_Guetta_at_2011_MMVA.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/David_Guetta_2012.jpg/500px-David_Guetta_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:David_Guetta_2012.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/TomorrowLand_%2813891390251%29.jpg/500px-TomorrowLand_%2813891390251%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:TomorrowLand_(13891390251).jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David_Guetta_United_At_Home_Miami.jpg/1280px-David_Guetta_United_At_Home_Miami.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:David_Guetta_United_At_Home_Miami.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg/500px-David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:David_et_Cathy_Guetta_NRJ_Music_Awards_2012.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Uefa_Euro_2016_Opening_Ceremony.jpg/1280px-Uefa_Euro_2016_Opening_Ceremony.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Uefa_Euro_2016_Opening_Ceremony.jpg",
+  "source": "wiki"
+ }
+}

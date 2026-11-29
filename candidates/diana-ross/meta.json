@@ -1,0 +1,387 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174db59e1c017a93648b119f0cc",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/ebe2c56e022f8ab92bbe03a6f936785d/1000x1000-000000-80-0-0.jpg",
+  "note": "Diana Ross",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana_Ross_%281982%29.jpg?width=1200",
+  "note": "Diana Ross (1982).jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?width=1200",
+  "note": "DRossLongleat010722 (9 of 43) (52189231585) (cropped).jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Diana_Hollywood_Star.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Diana Hollywood Star.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:DRossLongleat010722 (9 of 43) (52189231585) (cropped).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Diana_Ross_%282022%29.jpg/1280px-Diana_Ross_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross (2022).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Zanggroep_The_Supremes_in_Hilton-hotel_aan_pers_voorgesteld%2C_v.l.n.r._Florence_B%2C_Bestanddeelnr_918-2472.jpg/1280px-Zanggroep_The_Supremes_in_Hilton-hotel_aan_pers_voorgesteld%2C_v.l.n.r._Florence_B%2C_Bestanddeelnr_918-2472.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Zanggroep The Supremes in Hilton-hotel aan pers voorgesteld, v.l.n.r. Florence B, Bestanddeelnr 918-2472.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Diana_Ross_%281982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Diana Ross (1982).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Diana_Ross.jpg/1280px-Diana_Ross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_03.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 03.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Diana_Ross_2025.jpg/1280px-Diana_Ross_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross 2025.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_11.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 11.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_09.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 09.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_13.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 13.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_01.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 01.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_08.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 08.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_02.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 02.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_10.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 10.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Diana_Ross_2003.jpg/1280px-Diana_Ross_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross 2003.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_04.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 04.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_06.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 06.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_12.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 12.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Diana_Ross_%2810695844926%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Diana Ross (10695844926).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_14.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 14.jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/AnthonyPerkinsDianaRossMahoganyTrailer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:AnthonyPerkinsDianaRossMahoganyTrailer.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_15.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 15.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_05.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 05.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mayor_John_F._Collins_and_the_Supremes_%28Florence_Ballard%2C_Diana_Ross%2C_and_Mary_Wilson%29_%2810695844926%29.jpg/1280px-Mayor_John_F._Collins_and_the_Supremes_%28Florence_Ballard%2C_Diana_Ross%2C_and_Mary_Wilson%29_%2810695844926%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mayor John F. Collins and the Supremes (Florence Ballard, Diana Ross, and Mary Wilson) (10695844926).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_07.jpg/1280px-Diana_Ross_performing_at_Caesars_Windsor%2C_2023-09-08_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross performing at Caesars Windsor, 2023-09-08 07.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Diana_Ross_1976.jpg/1280px-Diana_Ross_1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Diana Ross 1976.jpg",
+  "source": "commons"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/500px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frederick_Douglass_HomestowerDetroit.jpg/500px-Frederick_Douglass_HomestowerDetroit.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Frederick_Douglass_HomestowerDetroit.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/1966_The_Supremes.JPG/500px-1966_The_Supremes.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:1966_The_Supremes.JPG",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Supremes_1967.JPG/1280px-The_Supremes_1967.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:The_Supremes_1967.JPG",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Diana_Ross_Roosevelt_Grier_Danny_Thomas_Make_Room_for_Granddaddy_1971.JPG/500px-Diana_Ross_Roosevelt_Grier_Danny_Thomas_Make_Room_for_Granddaddy_1971.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Diana_Ross_Roosevelt_Grier_Danny_Thomas_Make_Room_for_Granddaddy_1971.JPG",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Diana_Ross_%281981%29.jpg/500px-Diana_Ross_%281981%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Diana_Ross_(1981).jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/DianaRossPlayground_NYC.jpg/1280px-DianaRossPlayground_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:DianaRossPlayground_NYC.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/DianaRoss_027.jpg/330px-DianaRoss_027.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:DianaRoss_027.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DRossLongleat010722_%2816_of_43%29_%2852189231200%29.jpg/1280px-DRossLongleat010722_%2816_of_43%29_%2852189231200%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:DRossLongleat010722_(16_of_43)_(52189231200).jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Diana_Hollywood_Star.jpg/500px-Diana_Hollywood_Star.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Diana_Hollywood_Star.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/President_George_W._Bush_and_Mrs._Laura_Bush_stand_in_the_Blue_Room_of_the_White_House.jpg/500px-President_George_W._Bush_and_Mrs._Laura_Bush_stand_in_the_Blue_Room_of_the_White_House.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:President_George_W._Bush_and_Mrs._Laura_Bush_stand_in_the_Blue_Room_of_the_White_House.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Diana_Ross_%282105872881%29.jpg/500px-Diana_Ross_%282105872881%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Diana_Ross_(2105872881).jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/500px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Supremes_1967.JPG/1280px-The_Supremes_1967.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:The_Supremes_1967.JPG",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Diana_Ross_1976.jpg/1280px-Diana_Ross_1976.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Diana_Ross_1976.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Diana_Hollywood_Star.jpg/500px-Diana_Hollywood_Star.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Diana_Hollywood_Star.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/500px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/The_Supremes_%281965%29.jpg/1280px-The_Supremes_%281965%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:The_Supremes_(1965).jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/The_Supremes_1970.jpg/1280px-The_Supremes_1970.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:The_Supremes_1970.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Diana_Ross_%281981%29.jpg/500px-Diana_Ross_%281981%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Diana_Ross_(1981).jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Diana_Hollywood_Star.jpg/500px-Diana_Hollywood_Star.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Diana_Hollywood_Star.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Diana_Ross_2003.jpg/1280px-Diana_Ross_2003.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Diana_Ross_2003.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg/500px-Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Diana_Ross_at_Caesars_Palace_by_dvsross.jpg/1280px-Diana_Ross_at_Caesars_Palace_by_dvsross.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Diana_Ross_at_Caesars_Palace_by_dvsross.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/500px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/500px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Diana_Ross_%281981%29.jpg/500px-Diana_Ross_%281981%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Diana_Ross_(1981).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Zanggroep_The_Supremes_in_Hilton-hotel_aan_pers_voorgesteld%2C_v.l.n.r._Florence_B%2C_Bestanddeelnr_918-2472.jpg/1280px-Zanggroep_The_Supremes_in_Hilton-hotel_aan_pers_voorgesteld%2C_v.l.n.r._Florence_B%2C_Bestanddeelnr_918-2472.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Zanggroep_The_Supremes_in_Hilton-hotel_aan_pers_voorgesteld,_v.l.n.r._Florence_B,_Bestanddeelnr_918-2472.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Diana_Ross.jpg/1280px-Diana_Ross.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Diana_Ross.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg/500px-Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Diana_Ross_%2810695844926%29.jpg/500px-Diana_Ross_%2810695844926%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Diana_Ross_(10695844926).jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Diana_Hollywood_Star.jpg/500px-Diana_Hollywood_Star.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Diana_Hollywood_Star.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/500px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/1966_The_Supremes.JPG/500px-1966_The_Supremes.JPG?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:1966_The_Supremes.JPG",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/The_Supremes_%281965%29.jpg/1280px-The_Supremes_%281965%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:The_Supremes_(1965).jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Diana_%26_Marvin_%281973%29.jpg/1280px-Diana_%26_Marvin_%281973%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Diana_&_Marvin_(1973).jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/AnthonyPerkinsDianaRossMahoganyTrailer.jpg/500px-AnthonyPerkinsDianaRossMahoganyTrailer.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:AnthonyPerkinsDianaRossMahoganyTrailer.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Diana_Ross.jpg/1280px-Diana_Ross.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Diana_Ross.jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Diana_Ross_1976.jpg/1280px-Diana_Ross_1976.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Diana_Ross_1976.jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Michael_Jackson%2C_Diana_Ross%2C_Quincy_Jones%2C_%22Diana%22_%281981_CBS_press_photo%29.jpg/500px-Michael_Jackson%2C_Diana_Ross%2C_Quincy_Jones%2C_%22Diana%22_%281981_CBS_press_photo%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Michael_Jackson,_Diana_Ross,_Quincy_Jones,_\"Diana\"_(1981_CBS_press_photo).jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Diana_Ross_%281981%29.jpg/500px-Diana_Ross_%281981%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Diana_Ross_(1981).jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/USA_For_Africa_1985_%28US_Press_Kit_001%29.jpg/1280px-USA_For_Africa_1985_%28US_Press_Kit_001%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:USA_For_Africa_1985_(US_Press_Kit_001).jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Diana_Ross_1990_1.jpg/500px-Diana_Ross_1990_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Diana_Ross_1990_1.jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg/500px-Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Diana_Ross_is_applauded_by_her_fellow_Kennedy_Center_honorees.jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/DianaRoss_027.jpg/330px-DianaRoss_027.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:DianaRoss_027.jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Diana_Hollywood_Star.jpg/500px-Diana_Hollywood_Star.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Diana_Hollywood_Star.jpg",
+  "source": "wiki"
+ }
+}

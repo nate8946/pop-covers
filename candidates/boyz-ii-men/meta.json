@@ -1,0 +1,247 @@
+{
+ "01-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/ef80969d0d37a7ed4d2dd2d45d59941b/1000x1000-000000-80-0-0.jpg",
+  "note": "Boyz II Men",
+  "source": "deezer"
+ },
+ "02-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boyz_II_Men_-_Walmart_%281%29.jpg?width=1200",
+  "note": "Boyz II Men - Walmart (1).jpg",
+  "source": "wikidata"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Wanya_Morris_cropped.jpg/1280px-Wanya_Morris_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Wanya Morris cropped.jpg",
+  "source": "commons"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Boyz_II_Men_-_Live_at_Vega_cropped.jpg/1280px-Boyz_II_Men_-_Live_at_Vega_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men - Live at Vega cropped.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2022_Gershwin_Prize_for_Popular_Song_%2851930221306%29.jpg/1280px-2022_Gershwin_Prize_for_Popular_Song_%2851930221306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2022 Gershwin Prize for Popular Song (51930221306).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2022_Gershwin_Prize_for_Popular_Song_%2851930552139%29.jpg/1280px-2022_Gershwin_Prize_for_Popular_Song_%2851930552139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2022 Gershwin Prize for Popular Song (51930552139).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Boston_Strong_Concert-May_30%2C_2013_%288898699589%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Boston Strong Concert-May 30, 2013 (8898699589).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Boys_II_Men.jpg/1280px-Boys_II_Men.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boys II Men.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Boyz_II_Men_%288230487589%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Boyz II Men (8230487589).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Boyz_II_Men_%288231485342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Boyz II Men (8231485342).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Boyz_II_Men_%288231549406%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Boyz II Men (8231549406).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Boyz_II_Men_%28Philadelphia_Music_Alliance%29.jpg/1280px-Boyz_II_Men_%28Philadelphia_Music_Alliance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men (Philadelphia Music Alliance).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Boyz_II_Men_-_Live_at_Vega_%28cropped%29.jpg/1280px-Boyz_II_Men_-_Live_at_Vega_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men - Live at Vega (cropped).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Boyz_II_Men_-_Live_at_Vega.jpg/1280px-Boyz_II_Men_-_Live_at_Vega.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men - Live at Vega.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Boyz_II_Men_10_20_2014_-1_%2814998430413%29.jpg/1280px-Boyz_II_Men_10_20_2014_-1_%2814998430413%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -1 (14998430413).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Boyz_II_Men_10_20_2014_-10_%2815432456198%29.jpg/1280px-Boyz_II_Men_10_20_2014_-10_%2815432456198%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -10 (15432456198).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Boyz_II_Men_10_20_2014_-11_%2814998415303%29.jpg/1280px-Boyz_II_Men_10_20_2014_-11_%2814998415303%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -11 (14998415303).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Boyz_II_Men_10_20_2014_-12_%2815619407322%29.jpg/1280px-Boyz_II_Men_10_20_2014_-12_%2815619407322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -12 (15619407322).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Boyz_II_Men_10_20_2014_-13_%2815619405732%29.jpg/1280px-Boyz_II_Men_10_20_2014_-13_%2815619405732%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -13 (15619405732).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Boyz_II_Men_10_20_2014_-14_%2815615898731%29.jpg/1280px-Boyz_II_Men_10_20_2014_-14_%2815615898731%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -14 (15615898731).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Boyz_II_Men_10_20_2014_-15_%2815615897651%29.jpg/1280px-Boyz_II_Men_10_20_2014_-15_%2815615897651%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -15 (15615897651).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Boyz_II_Men_10_20_2014_-16_%2814998408863%29.jpg/1280px-Boyz_II_Men_10_20_2014_-16_%2814998408863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -16 (14998408863).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Boyz_II_Men_10_20_2014_-17_%2815594886156%29.jpg/1280px-Boyz_II_Men_10_20_2014_-17_%2815594886156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -17 (15594886156).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Boyz_II_Men_10_20_2014_-18_%2815431924039%29.jpg/1280px-Boyz_II_Men_10_20_2014_-18_%2815431924039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -18 (15431924039).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Boyz_II_Men_10_20_2014_-19_%2815432975300%29.jpg/1280px-Boyz_II_Men_10_20_2014_-19_%2815432975300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -19 (15432975300).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Boyz_II_Men_10_20_2014_-2_%2815432999910%29.jpg/1280px-Boyz_II_Men_10_20_2014_-2_%2815432999910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -2 (15432999910).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Boyz_II_Men_10_20_2014_-20_%2814998402333%29.jpg/1280px-Boyz_II_Men_10_20_2014_-20_%2814998402333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -20 (14998402333).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Boyz_II_Men_10_20_2014_-21_%2815615887641%29.jpg/1280px-Boyz_II_Men_10_20_2014_-21_%2815615887641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -21 (15615887641).jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Boyz_II_Men_10_20_2014_-3_%2815431945379%29.jpg/1280px-Boyz_II_Men_10_20_2014_-3_%2815431945379%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -3 (15431945379).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Boyz_II_Men_10_20_2014_-4_%2815618593045%29.jpg/1280px-Boyz_II_Men_10_20_2014_-4_%2815618593045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -4 (15618593045).jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Boyz_II_Men_10_20_2014_-5_%2815594905036%29.jpg/1280px-Boyz_II_Men_10_20_2014_-5_%2815594905036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -5 (15594905036).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Boyz_II_Men_10_20_2014_-6_%2815432461478%29.jpg/1280px-Boyz_II_Men_10_20_2014_-6_%2815432461478%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -6 (15432461478).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Boyz_II_Men_10_20_2014_-7_%2815618588715%29.jpg/1280px-Boyz_II_Men_10_20_2014_-7_%2815618588715%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -7 (15618588715).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Boyz_II_Men_10_20_2014_-8_%2814998419473%29.jpg/1280px-Boyz_II_Men_10_20_2014_-8_%2814998419473%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -8 (14998419473).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Boyz_II_Men_10_20_2014_-9_%2815432577777%29.jpg/1280px-Boyz_II_Men_10_20_2014_-9_%2815432577777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men 10 20 2014 -9 (15432577777).jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Boyz_II_Men_Blvd_Broad_Street_Philadelphia.jpg/1280px-Boyz_II_Men_Blvd_Broad_Street_Philadelphia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boyz II Men Blvd Broad Street Philadelphia.jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Boyz_II_Men.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Boyz II Men.jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/BoyzIIMen_SMclip_01_MessageToFans_%286290132380%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:BoyzIIMen SMclip 01 MessageToFans (6290132380).jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/BoyzIIMenHWoFJan2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:BoyzIIMenHWoFJan2012.jpg",
+  "source": "commons"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Boyz_II_Men_-_Walmart_%281%29.jpg/500px-Boyz_II_Men_-_Walmart_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Boyz_II_Men_-_Walmart_(1).jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Boys_II_Men.jpg/1280px-Boys_II_Men.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Boys_II_Men.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Boyz_II_Men.jpg/500px-Boyz_II_Men.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Boyz_II_Men.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Boyz_II_Men_-_Live_at_Vega.jpg/1280px-Boyz_II_Men_-_Live_at_Vega.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Boyz_II_Men_-_Live_at_Vega.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Boyz_II_Men_Blvd_Broad_Street_Philadelphia.jpg/1280px-Boyz_II_Men_Blvd_Broad_Street_Philadelphia.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Boyz_II_Men_Blvd_Broad_Street_Philadelphia.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Boyz_II_Men_-_Walmart_%281%29.jpg/500px-Boyz_II_Men_-_Walmart_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Boyz_II_Men_-_Walmart_(1).jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Boyz_II_Men_-_Live_at_Vega_cropped.jpg/1280px-Boyz_II_Men_-_Live_at_Vega_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Boyz_II_Men_-_Live_at_Vega_cropped.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Boyz_II_Men.jpg/500px-Boyz_II_Men.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Boyz_II_Men.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Boyz_II_Men_-_Live_at_Vega_cropped.jpg/1280px-Boyz_II_Men_-_Live_at_Vega_cropped.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Boyz_II_Men_-_Live_at_Vega_cropped.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Boyz_II_Men.jpg/500px-Boyz_II_Men.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Boyz_II_Men.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c2074e9ac0e35662936cde67",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/dbbf92fde4a28452a455f885b065008e/1000x1000-000000-80-0-0.jpg",
+  "note": "Ayra Starr",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg?width=1200",
+  "note": "Ayra Starr performing in 2023 at Shoke Shoke Festival.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ayra_performing_at_Miss_Uniben.jpg/1280px-Ayra_performing_at_Miss_Uniben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ayra performing at Miss Uniben.jpg",
+  "source": "commons"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg/500px-Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nigerian_singer-songwriter_Ayra_Starr_during_a_radio_interview_at_Ultima_Studios_in_Lekki%2C_Lagos_where_she_spoke_about_her_song_%22Commas%22._She_is_wearing_a_Honda%E2%80%93Supreme_top.jpg/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Nigerian_singer-songwriter_Ayra_Starr_during_a_radio_interview_at_Ultima_Studios_in_Lekki,_Lagos_where_she_spoke_about_her_song_\"Commas\"._She_is_wearing_a_Honda\u2013Supreme_top.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Rihanna_-_The_Loud_Tour_-_30_%286790388762%29.jpg/500px-Rihanna_-_The_Loud_Tour_-_30_%286790388762%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Rihanna_-_The_Loud_Tour_-_30_(6790388762).jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%286_of_118%29_%2852945304172%29_%28high_cropped%29.jpg/500px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%286_of_118%29_%2852945304172%29_%28high_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Beyonc\u00e9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(6_of_118)_(52945304172)_(high_cropped).jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ayra_Starr_performing_at_Shoke_Shoke_Festival_2023.jpg/500px-Ayra_Starr_performing_at_Shoke_Shoke_Festival_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ayra_Starr_performing_at_Shoke_Shoke_Festival_2023.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Shakira_Rio_02_cropped.jpg/1280px-Shakira_Rio_02_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Shakira_Rio_02_cropped.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Tiwa_Savage_at_the_Mavin_Industry_Nite_Concert.jpg/330px-Tiwa_Savage_at_the_Mavin_Industry_Nite_Concert.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tiwa_Savage_at_the_Mavin_Industry_Nite_Concert.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ayra_Starr_performing_at_Shoke_Shoke_Festival_2023.jpg/500px-Ayra_Starr_performing_at_Shoke_Shoke_Festival_2023.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Ayra_Starr_performing_at_Shoke_Shoke_Festival_2023.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg/500px-Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ayra_Starr_during_a_radio_interview_at_Ultima_Studios_in_Lekki%2C_Lagos_where_she_spoke_about_her_song_%22Commas%22._She_is_wearing_a_Honda%E2%80%93Supreme_top_%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ayra_Starr_during_a_radio_interview_at_Ultima_Studios_in_Lekki,_Lagos_where_she_spoke_about_her_song_\"Commas\"._She_is_wearing_a_Honda\u2013Supreme_top_(cropped).jpg",
+  "source": "wiki"
+ }
+}

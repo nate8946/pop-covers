@@ -1,0 +1,82 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745c5cfa7bf8ca0e07f31e0951",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/59a4942bf8534ac3a2d0b39a78037d12/1000x1000-000000-80-0-0.jpg",
+  "note": "Christian Nodal",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nodal.jpg?width=1200",
+  "note": "Nodal.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nodal.jpg/1280px-Nodal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Nodal.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Christian_Nodal_Regional_Mexicano.jpg/1280px-Christian_Nodal_Regional_Mexicano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Christian Nodal Regional Mexicano.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Christian_Nodal_cantando.jpg/1280px-Christian_Nodal_cantando.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Christian Nodal cantando.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Christian_Nodal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Christian Nodal.jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Christian_Nodal_cantando.jpg/1280px-Christian_Nodal_cantando.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Christian_Nodal_cantando.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Joan_Sebastian_Pepsi_Center_%28cropped%29.jpg/500px-Joan_Sebastian_Pepsi_Center_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Joan_Sebastian_Pepsi_Center_(cropped).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/MarcoAntonioSolisCollage-1-1000_adjusted.jpg/250px-MarcoAntonioSolisCollage-1-1000_adjusted.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:MarcoAntonioSolisCollage-1-1000_adjusted.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Christian_Nodal_Regional_Mexicano.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Archivo:Christian_Nodal_Regional_Mexicano.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/MarcoAntonioSolisCollage-1-1000_adjusted.jpg/250px-MarcoAntonioSolisCollage-1-1000_adjusted.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:MarcoAntonioSolisCollage-1-1000_adjusted.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Joan_Sebastian_Pepsi_Center_%28cropped%29.jpg/500px-Joan_Sebastian_Pepsi_Center_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Joan_Sebastian_Pepsi_Center_(cropped).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nodal.jpg/1280px-Nodal.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Nodal.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Christian_Nodal.jpg/500px-Christian_Nodal.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Christian_Nodal.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nodal.jpg/1280px-Nodal.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Nodal.jpg",
+  "source": "wiki"
+ }
+}

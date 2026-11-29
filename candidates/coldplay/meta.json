@@ -1,0 +1,482 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741ba8fc5f5c73e7e9313cc6eb",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/3087954bca22f306324912e5ac8375c3/1000x1000-000000-80-0-0.jpg",
+  "note": "Coldplay",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ColdplayWembley120925_%28cropped%29.jpg?width=1200",
+  "note": "ColdplayWembley120925 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Coldplay_and_Becca_Hatch.jpg/1280px-Coldplay_and_Becca_Hatch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay and Becca Hatch.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Coldplay_and_Ed_Sheeran_%282021%29.jpg/1280px-Coldplay_and_Ed_Sheeran_%282021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay and Ed Sheeran (2021).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/ColdplayParis160717-22_%2835267579284%29.jpg/1280px-ColdplayParis160717-22_%2835267579284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:ColdplayParis160717-22 (35267579284).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Coldplay_live_in_Kai_Tak_Stadium_9_April_2025.jpg/1280px-Coldplay_live_in_Kai_Tak_Stadium_9_April_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay live in Kai Tak Stadium 9 April 2025.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/MVCHK_Taj-jemnosti_10.jpg/1280px-MVCHK_Taj-jemnosti_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:MVCHK Taj-jemnosti 10.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Coldplay_at_the_BRIT_Awards_2016_%2831918766166%29.jpg/1280px-Coldplay_at_the_BRIT_Awards_2016_%2831918766166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay at the BRIT Awards 2016 (31918766166).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/ColdplayParis160717-23_%2835716767140%29.jpg/1280px-ColdplayParis160717-23_%2835716767140%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:ColdplayParis160717-23 (35716767140).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas%2C_Texas.jpg/1280px-Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay Live on their Viva La Vida Tour in Dallas, Texas.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Coldplay_-_The_Rose_Bowl_-_Friday_6th_October_2017_ColdplayRoseBowl061017-33_%2837648563246%29.jpg/1280px-Coldplay_-_The_Rose_Bowl_-_Friday_6th_October_2017_ColdplayRoseBowl061017-33_%2837648563246%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay - The Rose Bowl - Friday 6th October 2017 ColdplayRoseBowl061017-33 (37648563246).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg/1280px-Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coldplay - Global-Citizen-Festival Hamburg 14.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Chris_Martin_Concierto_de_Coldplay_en_Bogot%C3%A1_2010_-_4535818077.jpg/1280px-Chris_Martin_Concierto_de_Coldplay_en_Bogot%C3%A1_2010_-_4535818077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Chris Martin Concierto de Coldplay en Bogot\u00e1 2010 - 4535818077.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Discograf%C3%ADa_Coldplay.jpg/1280px-Discograf%C3%ADa_Coldplay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Discograf\u00eda Coldplay.jpg",
+  "source": "commons"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ColdplayWembley120925_%28cropped%29.jpg/1280px-ColdplayWembley120925_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ColdplayWembley120925_(cropped).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/YellowLive.JPG/1280px-YellowLive.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:YellowLive.JPG",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chris_Martin_%2855208418%29.jpeg/1280px-Chris_Martin_%2855208418%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chris_Martin_(55208418).jpeg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Coldplay_in_Barcelona_2.jpg/500px-Coldplay_in_Barcelona_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_in_Barcelona_2.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas%2C_Texas.jpg/1280px-Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas%2C_Texas.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas,_Texas.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coldplay_performs_for_Nissan_Live_Sets_2.jpg/1280px-Coldplay_performs_for_Nissan_Live_Sets_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_performs_for_Nissan_Live_Sets_2.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Coldplay_Toronto_2011_Muchmusic.jpg/1280px-Coldplay_Toronto_2011_Muchmusic.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_Toronto_2011_Muchmusic.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Coldplay_Mylo_Xyloto_Tour_%40_Wells_Fargo_Center.jpg/1280px-Coldplay_Mylo_Xyloto_Tour_%40_Wells_Fargo_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_Mylo_Xyloto_Tour_@_Wells_Fargo_Center.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Coldplay_at_Glastonbury_2016_%283%29.jpg/500px-Coldplay_at_Glastonbury_2016_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_at_Glastonbury_2016_(3).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/ColdplayParis160717-7_%2835938478112%29_%28cropped%29.jpg/1280px-ColdplayParis160717-7_%2835938478112%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ColdplayParis160717-7_(35938478112)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ALTer_EGO_1_18_2020_%2850740812871%29.jpg/1280px-ALTer_EGO_1_18_2020_%2850740812871%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ALTer_EGO_1_18_2020_(50740812871).jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/ColdplayShepBush121021_%2857_of_76%29_%2851582857133%29.jpg/1280px-ColdplayShepBush121021_%2857_of_76%29_%2851582857133%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ColdplayShepBush121021_(57_of_76)_(51582857133).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ColdplayWembley160822_%2819_of_81%29_%2852291279744%29.jpg/1280px-ColdplayWembley160822_%2819_of_81%29_%2852291279744%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ColdplayWembley160822_(19_of_81)_(52291279744).jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Coldplay_Glasto24_290624_%2826%29_%2853836754632%29_%28cropped%29.jpg/1280px-Coldplay_Glasto24_290624_%2826%29_%2853836754632%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_Glasto24_290624_(26)_(53836754632)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Will_Champion_-_Viva_la_Vida_tour.jpg/1280px-Will_Champion_-_Viva_la_Vida_tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Will_Champion_-_Viva_la_Vida_tour.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_Head_Full_of_Dreams_Tour%2C_Wembley_Stadium_%28cropped%29.jpg/1280px-A_Head_Full_of_Dreams_Tour%2C_Wembley_Stadium_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:A_Head_Full_of_Dreams_Tour,_Wembley_Stadium_(cropped).jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Coldplay_-_Global-Citizen-Festival_Hamburg_14_%28cropped%29.jpg/1280px-Coldplay_-_Global-Citizen-Festival_Hamburg_14_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Coldplay_-_Global-Citizen-Festival_Hamburg_14_(cropped).jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/ColdplayCWB210323_%286_of_6%29.jpg/1280px-ColdplayCWB210323_%286_of_6%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ColdplayCWB210323_(6_of_6).jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/45/The_Ocean_Cleanup_Klang_River_interceptor.jpg/330px-The_Ocean_Cleanup_Klang_River_interceptor.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:The_Ocean_Cleanup_Klang_River_interceptor.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ColdplayWembley120925-177_%28cropped%29.jpg/1280px-ColdplayWembley120925-177_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ColdplayWembley120925-177_(cropped).jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ColdplayWembley120925_%28cropped%29.jpg/1280px-ColdplayWembley120925_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayWembley120925_(cropped).jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Wilkins_Building_2%2C_UCL%2C_London_-_Diliff_%28cropped%29.jpg/1280px-Wilkins_Building_2%2C_UCL%2C_London_-_Diliff_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Wilkins_Building_2,_UCL,_London_-_Diliff_(cropped).jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/YellowLive.JPG/1280px-YellowLive.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:YellowLive.JPG",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chris_Martin_%2855208418%29.jpeg/1280px-Chris_Martin_%2855208418%29.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Chris_Martin_(55208418).jpeg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Coldplay_in_Barcelona_2.jpg/500px-Coldplay_in_Barcelona_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_in_Barcelona_2.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas%2C_Texas.jpg/1280px-Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas%2C_Texas.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_Live_on_their_Viva_La_Vida_Tour_in_Dallas,_Texas.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coldplay_performs_for_Nissan_Live_Sets_2.jpg/1280px-Coldplay_performs_for_Nissan_Live_Sets_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_performs_for_Nissan_Live_Sets_2.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Coldplay_Toronto_2011_Muchmusic.jpg/1280px-Coldplay_Toronto_2011_Muchmusic.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_Toronto_2011_Muchmusic.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mylo_Xyloto_Tour_at_the_Vicente_Calder%C3%B3n_Stadium_%283%29.jpg/500px-Mylo_Xyloto_Tour_at_the_Vicente_Calder%C3%B3n_Stadium_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Mylo_Xyloto_Tour_at_the_Vicente_Calder\u00f3n_Stadium_(3).jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Coldplay_Mylo_Xyloto_Tour_%40_Wells_Fargo_Center.jpg/1280px-Coldplay_Mylo_Xyloto_Tour_%40_Wells_Fargo_Center.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_Mylo_Xyloto_Tour_@_Wells_Fargo_Center.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Coldplay_at_Glastonbury_2016_%283%29.jpg/500px-Coldplay_at_Glastonbury_2016_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_at_Glastonbury_2016_(3).jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Coldplay_Super_Bowl_50_halftime_show_%2824648480079%29.jpg/1280px-Coldplay_Super_Bowl_50_halftime_show_%2824648480079%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_Super_Bowl_50_halftime_show_(24648480079).jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/ColdplayParis160717-7_%2835938478112%29_%28cropped%29.jpg/1280px-ColdplayParis160717-7_%2835938478112%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayParis160717-7_(35938478112)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ALTer_EGO_1_18_2020_%2850740812871%29.jpg/1280px-ALTer_EGO_1_18_2020_%2850740812871%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ALTer_EGO_1_18_2020_(50740812871).jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/ColdplayShepBush121021_%2874_of_76%29_%2851583302424%29.jpg/1280px-ColdplayShepBush121021_%2874_of_76%29_%2851583302424%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayShepBush121021_(74_of_76)_(51583302424).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ColdplayManch030623_%2871_of_118%29_%2852950721613%29.jpg/1280px-ColdplayManch030623_%2871_of_118%29_%2852950721613%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayManch030623_(71_of_118)_(52950721613).jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/ColdplayManch030623_%2870_of_118%29_%2852950416629%29.jpg/1280px-ColdplayManch030623_%2870_of_118%29_%2852950416629%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayManch030623_(70_of_118)_(52950416629).jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/ColdplayManch030623_%2866_of_118%29_%2852950721723%29.jpg/1280px-ColdplayManch030623_%2866_of_118%29_%2852950721723%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayManch030623_(66_of_118)_(52950721723).jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ColdplayWembley160822_%2819_of_81%29_%2852291279744%29.jpg/1280px-ColdplayWembley160822_%2819_of_81%29_%2852291279744%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayWembley160822_(19_of_81)_(52291279744).jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Coldplay_Glasto24_290624_%2826%29_%2853836754632%29_%28cropped%29.jpg/1280px-Coldplay_Glasto24_290624_%2826%29_%2853836754632%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_Glasto24_290624_(26)_(53836754632)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg/1280px-Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Will_Champion_-_Viva_la_Vida_tour.jpg/1280px-Will_Champion_-_Viva_la_Vida_tour.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Will_Champion_-_Viva_la_Vida_tour.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_Head_Full_of_Dreams_Tour%2C_Wembley_Stadium_%28cropped%29.jpg/1280px-A_Head_Full_of_Dreams_Tour%2C_Wembley_Stadium_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:A_Head_Full_of_Dreams_Tour,_Wembley_Stadium_(cropped).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Coldplay_at_Mexico_City_2022_04.jpg/1280px-Coldplay_at_Mexico_City_2022_04.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_at_Mexico_City_2022_04.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jonnybello.jpg/330px-Jonnybello.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Jonnybello.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chris_Martin_Concierto_de_Coldplay_en_Bogot%C3%A1_2010_-_%28CROPPED%29.jpg/500px-Chris_Martin_Concierto_de_Coldplay_en_Bogot%C3%A1_2010_-_%28CROPPED%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Chris_Martin_Concierto_de_Coldplay_en_Bogot\u00e1_2010_-_(CROPPED).jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Coldplay_-_Guy_Berryman_%28cropped%29.jpg/1280px-Coldplay_-_Guy_Berryman_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_-_Guy_Berryman_(cropped).jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Will_Champion_2024.jpg/500px-Will_Champion_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Will_Champion_2024.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium.jpg/500px-Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/ColdplayManch030623_%2865_of_118%29_%2852950650110%29.jpg/1280px-ColdplayManch030623_%2865_of_118%29_%2852950650110%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayManch030623_(65_of_118)_(52950650110).jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/ColdplayWembley120925-181_-_54787586313.jpg/1280px-ColdplayWembley120925-181_-_54787586313.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ColdplayWembley120925-181_-_54787586313.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Coldplay_at_Mexico_City_2022_08.jpg/1280px-Coldplay_at_Mexico_City_2022_08.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_at_Mexico_City_2022_08.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Coldplay_at_Mexico_City_2022_07.jpg/1280px-Coldplay_at_Mexico_City_2022_07.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Coldplay_at_Mexico_City_2022_07.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ColdplayWembley120925_%28cropped%29.jpg/1280px-ColdplayWembley120925_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:ColdplayWembley120925_(cropped).jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Coldplay_em_Lisboa_no_Pavilh%C3%A3o_Atl%C3%A2ntico_%282%29_2005.jpg/500px-Coldplay_em_Lisboa_no_Pavilh%C3%A3o_Atl%C3%A2ntico_%282%29_2005.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_em_Lisboa_no_Pavilh\u00e3o_Atl\u00e2ntico_(2)_2005.jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Coldplay_in_Barcelona_2.jpg/500px-Coldplay_in_Barcelona_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_in_Barcelona_2.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Coldplay-3.jpg/1280px-Coldplay-3.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay-3.jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coldplay_performs_for_Nissan_Live_Sets_2.jpg/1280px-Coldplay_performs_for_Nissan_Live_Sets_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_performs_for_Nissan_Live_Sets_2.jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Coldplay_Music_Midtown.jpg/500px-Coldplay_Music_Midtown.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_Music_Midtown.jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Coldplay_at_Glastonbury_2016_%283%29.jpg/500px-Coldplay_at_Glastonbury_2016_%283%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_at_Glastonbury_2016_(3).jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Coldplay_Glasto24_290624_%28268%29_%2853837932593%29.jpg/1280px-Coldplay_Glasto24_290624_%28268%29_%2853837932593%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_Glasto24_290624_(268)_(53837932593).jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/ColdplayWembley120925-196_-_54787586963.jpg/1280px-ColdplayWembley120925-196_-_54787586963.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:ColdplayWembley120925-196_-_54787586963.jpg",
+  "source": "wiki"
+ },
+ "78-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium.jpg/500px-Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium.jpg",
+  "source": "wiki"
+ },
+ "79-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Coldplay_-_December_2008.jpg/500px-Coldplay_-_December_2008.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Coldplay_-_December_2008.jpg",
+  "source": "wiki"
+ },
+ "80-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Coldplay_lineup-cropped.jpg/500px-Coldplay_lineup-cropped.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Coldplay_lineup-cropped.jpg",
+  "source": "wiki"
+ },
+ "81-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Coldplay_in_Sao_Paulo.jpg/1280px-Coldplay_in_Sao_Paulo.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Coldplay_in_Sao_Paulo.jpg",
+  "source": "wiki"
+ },
+ "82-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ColdplayWembley120925_%28cropped%29.jpg/1280px-ColdplayWembley120925_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:ColdplayWembley120925_(cropped).jpg",
+  "source": "wiki"
+ },
+ "83-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Coldplay.jpg/500px-Coldplay.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Coldplay.jpg",
+  "source": "wiki"
+ },
+ "84-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Coldplay-3.jpg/1280px-Coldplay-3.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Coldplay-3.jpg",
+  "source": "wiki"
+ },
+ "85-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/1280px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:La_Libert\u00e9_guidant_le_peuple_-_Eug\u00e8ne_Delacroix_-_Mus\u00e9e_du_Louvre_Peintures_RF_129_-_apr\u00e8s_restauration_2024.jpg",
+  "source": "wiki"
+ },
+ "86-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg/1280px-Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg",
+  "source": "wiki"
+ },
+ "87-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ColdplayWembley120925_%28cropped%29.jpg/1280px-ColdplayWembley120925_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:ColdplayWembley120925_(cropped).jpg",
+  "source": "wiki"
+ },
+ "88-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Chris_Martin_cropped.jpg/330px-Chris_Martin_cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_Martin_cropped.jpg",
+  "source": "wiki"
+ },
+ "89-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Coldplay_lineup.jpg/500px-Coldplay_lineup.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Coldplay_lineup.jpg",
+  "source": "wiki"
+ },
+ "90-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coldplay_performs_for_Nissan_Live_Sets_2.jpg/1280px-Coldplay_performs_for_Nissan_Live_Sets_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Coldplay_performs_for_Nissan_Live_Sets_2.jpg",
+  "source": "wiki"
+ },
+ "91-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Coldplay_Live_in_Bogota.jpg/330px-Coldplay_Live_in_Bogota.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Coldplay_Live_in_Bogota.jpg",
+  "source": "wiki"
+ },
+ "92-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Coldplay_at_Glastonbury_2016_%283%29.jpg/500px-Coldplay_at_Glastonbury_2016_%283%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Coldplay_at_Glastonbury_2016_(3).jpg",
+  "source": "wiki"
+ },
+ "93-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ALTer_EGO_1_18_2020_%2850740812871%29.jpg/1280px-ALTer_EGO_1_18_2020_%2850740812871%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:ALTer_EGO_1_18_2020_(50740812871).jpg",
+  "source": "wiki"
+ },
+ "94-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/ColdplayWembley16082219_%28cropped%29.jpg/1280px-ColdplayWembley16082219_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:ColdplayWembley16082219_(cropped).jpg",
+  "source": "wiki"
+ },
+ "95-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Coldplay_Glasto24_290624_%28148%29_%2853836752422%29.jpg/1280px-Coldplay_Glasto24_290624_%28148%29_%2853836752422%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Coldplay_Glasto24_290624_(148)_(53836752422).jpg",
+  "source": "wiki"
+ },
+ "96-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium-cropped.jpg/500px-Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium-cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Coldplay_Twisted_Logic_Live_2006_in_Singapore_Indoor_Stadium-cropped.jpg",
+  "source": "wiki"
+ }
+}

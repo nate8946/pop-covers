@@ -1,0 +1,167 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051748ebba5e60113b48de8c11f6b",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/a53031d02dc2f8a8eb15d117c015d5eb/1000x1000-000000-80-0-0.jpg",
+  "note": "Calvin Harris",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calvin_Harris_-_Press_Image_1.tif?width=1200",
+  "note": "Calvin Harris - Press Image 1.tif",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03.jpg/1280px-Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris - Rock in Rio Madrid 2012 - 03.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Calvin_Harris_2011_%287395508430%29.jpg/1280px-Calvin_Harris_2011_%287395508430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris 2011 (7395508430).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Calvin_Harris_Concert.jpg/1280px-Calvin_Harris_Concert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris Concert.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Calvin_Harris_2011_%287395505238%29.jpg/1280px-Calvin_Harris_2011_%287395505238%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris 2011 (7395505238).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Calvin_Harris_2011_%287395514390%29.jpg/1280px-Calvin_Harris_2011_%287395514390%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris 2011 (7395514390).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Calvin_Harris_2011_%287395506934%29.jpg/1280px-Calvin_Harris_2011_%287395506934%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris 2011 (7395506934).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Calvin_Harris_2011_%287395518428%29.jpg/1280px-Calvin_Harris_2011_%287395518428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris 2011 (7395518428).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Calvin_Harris_2011_%287395509804%29.jpg/1280px-Calvin_Harris_2011_%287395509804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris 2011 (7395509804).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Calvin_Harris_-_Heil_Harris_-_Coachella_2014_%282014-04-13_by_Ian_T._McFarland%29.jpg/1280px-Calvin_Harris_-_Heil_Harris_-_Coachella_2014_%282014-04-13_by_Ian_T._McFarland%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris - Heil Harris - Coachella 2014 (2014-04-13 by Ian T. McFarland).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Calvin_Harris_-_Splendour%2C_Nottingham_-_July_2010_%28geograph_3737573%29.jpg/1280px-Calvin_Harris_-_Splendour%2C_Nottingham_-_July_2010_%28geograph_3737573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Calvin Harris - Splendour, Nottingham - July 2010 (geograph 3737573).jpg",
+  "source": "commons"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Calvin_Harris_-_Press_Image_1.tif/lossy-page1-500px-Calvin_Harris_-_Press_Image_1.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Calvin_Harris_-_Press_Image_1.tif",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Calvin_Harris_001.jpg/500px-Calvin_Harris_001.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Calvin_Harris_001.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/CalvinVenice.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:CalvinVenice.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Calvin_Harris_2011_%287395509804%29_%28cropped%29.jpg/500px-Calvin_Harris_2011_%287395509804%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Calvin_Harris_2011_(7395509804)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03.jpg/1280px-Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Calvin_Harris_-_Hard_Rock_Hotel_%26_Casino_Punta_Cana.jpg/500px-Calvin_Harris_-_Hard_Rock_Hotel_%26_Casino_Punta_Cana.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Calvin_Harris_-_Hard_Rock_Hotel_&_Casino_Punta_Cana.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Calvin_Harris%2C_Rag%27n%27Bone_Man%2C_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019.jpg/1280px-Calvin_Harris%2C_Rag%27n%27Bone_Man%2C_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Calvin_Harris,_Rag'n'Bone_Man,_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/ClavinHarris2.jpg/500px-ClavinHarris2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ClavinHarris2.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_12_%28cropped%29.jpg/500px-Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_12_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_12_(cropped).jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Calvin_Harris_003.jpg/500px-Calvin_Harris_003.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Calvin_Harris_003.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Orange_Warsaw_Festival_2009_%28Day_2_037%29.jpg/1280px-Orange_Warsaw_Festival_2009_%28Day_2_037%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Orange_Warsaw_Festival_2009_(Day_2_037).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/CalvinharrisDJ.jpg/1280px-CalvinharrisDJ.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:CalvinharrisDJ.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg/500px-Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_09.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "\ud30c\uc77c:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_09.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Calvin_Harris_-_Press_Image_1.tif/lossy-page1-500px-Calvin_Harris_-_Press_Image_1.tif.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Calvin_Harris_-_Press_Image_1.tif",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Calvin_Harris_001.jpg/500px-Calvin_Harris_001.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Calvin_Harris_001.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_09.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Fichier:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_09.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Calvin_Harris_003.jpg/500px-Calvin_Harris_003.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Calvin_Harris_003.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/CalvinharrisDJ.jpg/1280px-CalvinharrisDJ.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:CalvinharrisDJ.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_05.jpg/1280px-Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_05.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_05.jpg",
+  "source": "wiki"
+ }
+}

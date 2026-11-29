@@ -1,0 +1,162 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174985f57a67a3aa6a11112677c",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/199f93a5f19a3339c2658ff189a51fb2/1000x1000-000000-80-0-0.jpg",
+  "note": "Big Time Rush",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_Time_Rush_Band.jpg?width=1200",
+  "note": "Big Time Rush Band.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Michelle_Obama_and_guests_watch_Big_Time_Rush_perform%2C_2012.jpg/1280px-Michelle_Obama_and_guests_watch_Big_Time_Rush_perform%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Michelle Obama and guests watch Big Time Rush perform, 2012.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Big_Time_Rush_2010_Macy%27s_Thanksgiving_Day_Parade.jpg/1280px-Big_Time_Rush_2010_Macy%27s_Thanksgiving_Day_Parade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Big Time Rush 2010 Macy's Thanksgiving Day Parade.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Big_Time_Rush_2012.jpg/1280px-Big_Time_Rush_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Big Time Rush 2012.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/BTR_082_%28A._Zhao%29_-_Flickr.jpg/1280px-BTR_082_%28A._Zhao%29_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BTR 082 (A. Zhao) - Flickr.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/BTR_128_%28A._Zhao%29_-_Flickr.jpg/1280px-BTR_128_%28A._Zhao%29_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BTR 128 (A. Zhao) - Flickr.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BTR_129_%28A._Zhao%29_-_Flickr.jpg/1280px-BTR_129_%28A._Zhao%29_-_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BTR 129 (A. Zhao) - Flickr.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Big_Time_Rush_Band.jpg/500px-Big_Time_Rush_Band.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Big_Time_Rush_Band.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Big_Time_Rush_at_Walmart_Soundcheck_%285144108452%29_%28cropped%29.jpg/500px-Big_Time_Rush_at_Walmart_Soundcheck_%285144108452%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Big_Time_Rush_at_Walmart_Soundcheck_(5144108452)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Big_Time_Rush_2012.jpg/1280px-Big_Time_Rush_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Big_Time_Rush_2012.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/First_Lady_Michelle_Obama_Hosts_the_2012_Kids%27_State_Dinner_at_the_White_House_-_DPLA_-_dd44235ea3a645860e688219fd3d6606_%28cropped%29.jpg/330px-First_Lady_Michelle_Obama_Hosts_the_2012_Kids%27_State_Dinner_at_the_White_House_-_DPLA_-_dd44235ea3a645860e688219fd3d6606_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:First_Lady_Michelle_Obama_Hosts_the_2012_Kids'_State_Dinner_at_the_White_House_-_DPLA_-_dd44235ea3a645860e688219fd3d6606_(cropped).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/ELEVATE_PLATINUM_RECORD.jpg/500px-ELEVATE_PLATINUM_RECORD.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ELEVATE_PLATINUM_RECORD.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Big_Time_Rush_Band.jpg/500px-Big_Time_Rush_Band.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Big_Time_Rush_Band.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Big_Time_Rush_at_Walmart_Soundcheck_%285144108352%29.jpg/500px-Big_Time_Rush_at_Walmart_Soundcheck_%285144108352%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Big_Time_Rush_at_Walmart_Soundcheck_(5144108352).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/James_Maslow_BTR_Paparazzo.jpg/1280px-James_Maslow_BTR_Paparazzo.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:James_Maslow_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Carlos_Pena_Jr_BTR_Paparazzo.jpg/1280px-Carlos_Pena_Jr_BTR_Paparazzo.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Carlos_Pena_Jr_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kendall_Schmidt_BTR_Paparazzo.jpg/1280px-Kendall_Schmidt_BTR_Paparazzo.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kendall_Schmidt_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Logan_Henderson_BTR_Paparazzo.jpg/1280px-Logan_Henderson_BTR_Paparazzo.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Logan_Henderson_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Big_Time_Rush_2012.jpg/1280px-Big_Time_Rush_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Big_Time_Rush_2012.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Big_Time_Rush_Band.jpg/500px-Big_Time_Rush_Band.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Big_Time_Rush_Band.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/BSB_Old_Navy_Performance.jpg/500px-BSB_Old_Navy_Performance.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:BSB_Old_Navy_Performance.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Michael_Jackson%2C_1988_%2846845017052%29.jpg/500px-Michael_Jackson%2C_1988_%2846845017052%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Michael_Jackson,_1988_(46845017052).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_Kids_on_the_Block.JPG/1280px-New_Kids_on_the_Block.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:New_Kids_on_the_Block.JPG",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Big_Time_Rush_Band.jpg/500px-Big_Time_Rush_Band.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Big_Time_Rush_Band.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Big_Time_Rush_Band.jpg/500px-Big_Time_Rush_Band.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Big_Time_Rush_Band.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kendall_Schmidt_BTR_Paparazzo.jpg/250px-Kendall_Schmidt_BTR_Paparazzo.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kendall_Schmidt_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/James_Maslow_BTR_Paparazzo.jpg/250px-James_Maslow_BTR_Paparazzo.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:James_Maslow_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Logan_Henderson_BTR_Paparazzo.jpg/250px-Logan_Henderson_BTR_Paparazzo.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Logan_Henderson_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Carlos_Pena_Jr_BTR_Paparazzo.jpg/250px-Carlos_Pena_Jr_BTR_Paparazzo.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Carlos_Pena_Jr_BTR_Paparazzo.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Big_Time_Rush_Band.jpg/500px-Big_Time_Rush_Band.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Big_Time_Rush_Band.jpg",
+  "source": "wiki"
+ }
+}
