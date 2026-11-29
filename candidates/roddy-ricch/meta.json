@@ -1,0 +1,22 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517488d7900663b237167c4be332",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/c57bd89d86ac6242777632c1f41d9461/1000x1000-000000-80-0-0.jpg",
+  "note": "Roddy Ricch",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roddy_Ricch_2019.png?width=1200",
+  "note": "Roddy Ricch 2019.png",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roddy_Ricch_2022.png?width=1200",
+  "note": "Roddy Ricch 2022.png",
+  "source": "wikidata"
+ }
+}

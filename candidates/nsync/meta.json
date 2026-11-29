@@ -1,0 +1,92 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749414ef07d0ca697726912df1",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/4ad352243d4fb2b06f24e8f292c6b1e5/1000x1000-000000-80-0-0.jpg",
+  "note": "*NSYNC",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NSYNC.jpg?width=1200",
+  "note": "NSYNC.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Justin_Timberlake_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Justin Timberlake by Gage Skidmore.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bobbleheads_of_NSYNC.jpg/1280px-Bobbleheads_of_NSYNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bobbleheads of NSYNC.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NSYNC.jpg/1280px-NSYNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:NSYNC.jpg",
+  "source": "commons"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dd/NSYNC_2000.jpg/330px-NSYNC_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:NSYNC_2000.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bobbleheads_of_NSYNC.jpg/1280px-Bobbleheads_of_NSYNC.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Bobbleheads_of_NSYNC.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NSYNC.jpg/1280px-NSYNC.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:NSYNC.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NSYNC.jpg/1280px-NSYNC.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:NSYNC.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Justin_Timberlake_2007-2.jpg/330px-Justin_Timberlake_2007-2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Justin_Timberlake_2007-2.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/JC_Chasez.jpg/500px-JC_Chasez.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:JC_Chasez.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/JoeyFatoneAAFeb09.jpg/250px-JoeyFatoneAAFeb09.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:JoeyFatoneAAFeb09.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chris_at_manband.jpg/250px-Chris_at_manband.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Chris_at_manband.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Justin_Timberlake_by_Gage_Skidmore_3.jpg/250px-Justin_Timberlake_by_Gage_Skidmore_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Justin_Timberlake_by_Gage_Skidmore_3.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chris_at_manband.jpg/250px-Chris_at_manband.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Chris_at_manband.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/JoeyFatoneAAFeb09.jpg/250px-JoeyFatoneAAFeb09.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:JoeyFatoneAAFeb09.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Lance_Bass_September_2013.jpg/250px-Lance_Bass_September_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Lance_Bass_September_2013.jpg",
+  "source": "wiki"
+ }
+}

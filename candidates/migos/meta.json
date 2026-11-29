@@ -1,0 +1,87 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f4593f7b778219838d858c34",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/dc75c88ae1982a4187a3b806899e17ab/1000x1000-000000-80-0-0.jpg",
+  "note": "Migos",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Migos_Veld_festival_2017.jpg?width=1200",
+  "note": "Migos Veld festival 2017.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Migos_Veld_festival_2017.jpg/1280px-Migos_Veld_festival_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Migos Veld festival 2017.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Migos_Palmesus_2018-1.jpg/1280px-Migos_Palmesus_2018-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Migos Palmesus 2018-1.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Migos_Palmesus_2018-2.jpg/1280px-Migos_Palmesus_2018-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Migos Palmesus 2018-2.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Migos_Palmesus_2018-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Migos Palmesus 2018-1 (cropped).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Migos_Palmesus_2018-3.jpg/1280px-Migos_Palmesus_2018-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Migos Palmesus 2018-3.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Drake_and_Migos_at_MSG_Aug_25th_2018.jpg/1280px-Drake_and_Migos_at_MSG_Aug_25th_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Drake and Migos at MSG Aug 25th 2018.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Migos_latest_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Migos latest picture.jpg",
+  "source": "commons"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Migos_Veld_festival_2017.jpg/1280px-Migos_Veld_festival_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Migos_Veld_festival_2017.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Migos_Veld_festival_2017.jpg/1280px-Migos_Veld_festival_2017.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Migos_Veld_festival_2017.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Migos_%2836639921335%29.jpg/1280px-Migos_%2836639921335%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Migos_(36639921335).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Migos_Veld_festival_2017.jpg/1280px-Migos_Veld_festival_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Migos_Veld_festival_2017.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Migos_Veld_festival_2017.jpg/1280px-Migos_Veld_festival_2017.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Migos_Veld_festival_2017.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Migos_Veld_festival_2017.jpg/1280px-Migos_Veld_festival_2017.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Migos_Veld_festival_2017.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Migos_Veld_festival_2017.jpg/1280px-Migos_Veld_festival_2017.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Migos_Veld_festival_2017.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051746e2d4ab2b84463aa4c349311",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/aaf9a93b5b4dc7a2368d375201cc58e1/1000x1000-000000-80-0-0.jpg",
+  "note": "Phoebe Bridgers",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg?width=1200",
+  "note": "BoygeniusKingstonEarly240823 (29 of 45) (53138924957) Cropped.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BoygeniusKingstonEarly240823_%284_of_45%29_%2853139727049%29.jpg/1280px-BoygeniusKingstonEarly240823_%284_of_45%29_%2853139727049%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823 (4 of 45) (53139727049).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/BoygeniusKingstonEarly240823_%2823_of_45%29_%2853139936665%29.jpg/1280px-BoygeniusKingstonEarly240823_%2823_of_45%29_%2853139936665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823 (23 of 45) (53139936665).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2021_Shaky_Knees_-_Phoebe_Bridgers_%2840%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (40).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Phoebe_Bridgers_%2842690561454%29.jpg/1280px-Phoebe_Bridgers_%2842690561454%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (42690561454).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Phoebe_Bridgers_%2840657823760%29.jpg/1280px-Phoebe_Bridgers_%2840657823760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (40657823760).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Phoebe_Bridgers_-_Turf_Club_St._Paul_%2840898385814%29.jpg/1280px-Phoebe_Bridgers_-_Turf_Club_St._Paul_%2840898385814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Turf Club St. Paul (40898385814).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2021_Shaky_Knees_-_Phoebe_Bridgers_%2827%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (27).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2021_Shaky_Knees_-_Phoebe_Bridgers_%2820%29_Emily_Kohavi.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2820%29_Emily_Kohavi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (20) Emily Kohavi.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2021_Shaky_Knees_-_Phoebe_Bridgers_%2825%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (25).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Phoebe_Bridgers_%2841743534374%29.jpg/1280px-Phoebe_Bridgers_%2841743534374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (41743534374).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2021_Shaky_Knees_-_Phoebe_Bridgers_%283%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (3).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/BoygeniusKingstonEarly240823_%2826_of_45%29_%2853139994208%29.jpg/1280px-BoygeniusKingstonEarly240823_%2826_of_45%29_%2853139994208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823 (26 of 45) (53139994208).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Phoebe_Bridgers_%2842690586114%29.jpg/1280px-Phoebe_Bridgers_%2842690586114%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (42690586114).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Phoebe_Bridgers_%2852510938698%29.jpg/1280px-Phoebe_Bridgers_%2852510938698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (52510938698).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Phoebe_Bridgers_%2828594121228%29.jpg/1280px-Phoebe_Bridgers_%2828594121228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (28594121228).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2021_Shaky_Knees_-_Phoebe_Bridgers_%2812%29_Harrison_Whitford.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2812%29_Harrison_Whitford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (12) Harrison Whitford.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Phoebe_Bridgers_-_Theater_Roode_Bioscope%2C_Amsterdam_-_2017_%28cropped%29.jpg/1280px-Phoebe_Bridgers_-_Theater_Roode_Bioscope%2C_Amsterdam_-_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Theater Roode Bioscope, Amsterdam - 2017 (cropped).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-3.jpg/1280px-Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Haldern Pop Festival 2018-3.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Phoebe_Bridgers_-_Turf_Club_St._Paul_%2827740210448%29.jpg/1280px-Phoebe_Bridgers_-_Turf_Club_St._Paul_%2827740210448%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Turf Club St. Paul (27740210448).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Phoebe_Bridgers_%2841743537664%29.jpg/1280px-Phoebe_Bridgers_%2841743537664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (41743537664).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2021_Shaky_Knees_-_Phoebe_Bridgers_%2833%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (33).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Phoebe_Bridgers_%2852312572848%29.jpg/1280px-Phoebe_Bridgers_%2852312572848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (52312572848).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2021_Shaky_Knees_-_Phoebe_Bridgers_%2837%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (37).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2021_Shaky_Knees_-_Phoebe_Bridgers_%2828%29_JJ_Kirkpatrick.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2828%29_JJ_Kirkpatrick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (28) JJ Kirkpatrick.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2021_Shaky_Knees_-_Phoebe_Bridgers_%2810%29_Emily_Kohavi.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2810%29_Emily_Kohavi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (10) Emily Kohavi.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2021_Shaky_Knees_-_Phoebe_Bridgers_%2829%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (29).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Phoebe_Bridgers_at_Surly_Brewing_Festival_Field_in_Minneapolis%2C_MN.jpg/1280px-Phoebe_Bridgers_at_Surly_Brewing_Festival_Field_in_Minneapolis%2C_MN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers at Surly Brewing Festival Field in Minneapolis, MN.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Phoebe_Bridgers_-_Turf_Club_St._Paul_%2839801308270%29.jpg/1280px-Phoebe_Bridgers_-_Turf_Club_St._Paul_%2839801308270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Turf Club St. Paul (39801308270).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Phoebe_Bridgers_%2841599207040%29.jpg/1280px-Phoebe_Bridgers_%2841599207040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (41599207040).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-17.jpg/1280px-Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Haldern Pop Festival 2018-17.jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BoygeniusKingstonEarly240823_%2845_of_45%29_%2853139726179%29.jpg/1280px-BoygeniusKingstonEarly240823_%2845_of_45%29_%2853139726179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823 (45 of 45) (53139726179).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2021_Shaky_Knees_-_Phoebe_Bridgers_%2815%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (15).jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BoygeniusKingstonEarly240823_%281_of_45%29_%2853139937090%29.jpg/1280px-BoygeniusKingstonEarly240823_%281_of_45%29_%2853139937090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823 (1 of 45) (53139937090).jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Phoebe_Bridgers_at_Marymoor_Park_Night_2_-_6.jpg/1280px-Phoebe_Bridgers_at_Marymoor_Park_Night_2_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers at Marymoor Park Night 2 - 6.jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Phoebe_Bridgers_%2828594122428%29.jpg/1280px-Phoebe_Bridgers_%2828594122428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (28594122428).jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Phoebe_Bridgers_-_Turf_Club_St._Paul_%2841608946621%29.jpg/1280px-Phoebe_Bridgers_-_Turf_Club_St._Paul_%2841608946621%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Turf Club St. Paul (41608946621).jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Phoebe_Bridgers_%2828594148498%29.jpg/1280px-Phoebe_Bridgers_%2828594148498%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (28594148498).jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2021_Shaky_Knees_-_Phoebe_Bridgers_%285%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (5).jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Harrison_and_Al_%2852312690489%29.jpg/1280px-Harrison_and_Al_%2852312690489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Harrison and Al (52312690489).jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Glastonbury2022_%28115_of_413%29_%2852182448346%29.jpg/1280px-Glastonbury2022_%28115_of_413%29_%2852182448346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glastonbury2022 (115 of 413) (52182448346).jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Glastonbury2022_%28122_of_413%29_%2852182696129%29.jpg/1280px-Glastonbury2022_%28122_of_413%29_%2852182696129%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glastonbury2022 (122 of 413) (52182696129).jpg",
+  "source": "commons"
+ },
+ "45-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2021_Shaky_Knees_-_Phoebe_Bridgers_%2832%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (32).jpg",
+  "source": "commons"
+ },
+ "46-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2021_Shaky_Knees_-_Phoebe_Bridgers_%2822%29_Nick_White.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2822%29_Nick_White.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (22) Nick White.jpg",
+  "source": "commons"
+ },
+ "47-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/BoygeniusKingstonEarly240823_%2820_of_45%29_%2853139994303%29.jpg/1280px-BoygeniusKingstonEarly240823_%2820_of_45%29_%2853139994303%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823 (20 of 45) (53139994303).jpg",
+  "source": "commons"
+ },
+ "48-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Phoebe_Bridgers_at_Marymoor_Park_Night_2_-_4.jpg/1280px-Phoebe_Bridgers_at_Marymoor_Park_Night_2_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers at Marymoor Park Night 2 - 4.jpg",
+  "source": "commons"
+ },
+ "49-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2021_Shaky_Knees_-_Phoebe_Bridgers_%2834%29.jpg/1280px-2021_Shaky_Knees_-_Phoebe_Bridgers_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2021 Shaky Knees - Phoebe Bridgers (34).jpg",
+  "source": "commons"
+ },
+ "50-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Phoebe_Bridgers_-_Theater_Roode_Bioscope%2C_Amsterdam_-_2017.jpg/1280px-Phoebe_Bridgers_-_Theater_Roode_Bioscope%2C_Amsterdam_-_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers - Theater Roode Bioscope, Amsterdam - 2017.jpg",
+  "source": "commons"
+ },
+ "51-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Phoebe_Bridgers_%2852312263191%29.jpg/1280px-Phoebe_Bridgers_%2852312263191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Phoebe Bridgers (52312263191).jpg",
+  "source": "commons"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg/500px-BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823_(29_of_45)_(53138924957)_Cropped.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sloppy_Jane_%288630792762%29.jpg/1280px-Sloppy_Jane_%288630792762%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Sloppy_Jane_(8630792762).jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg/1280px-Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Phoebe_Bridgers_%2851538569395%29.jpg/1280px-Phoebe_Bridgers_%2851538569395%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Phoebe_Bridgers_(51538569395).jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/BoygeniusKingstonEarly240823_%285_of_45%29_%2853138925377%29.jpg/1280px-BoygeniusKingstonEarly240823_%285_of_45%29_%2853138925377%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:BoygeniusKingstonEarly240823_(5_of_45)_(53138925377).jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Elliott_Smith.jpg/500px-Elliott_Smith.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Elliott_Smith.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Phoebe_Bridgers_%2842502909805%29.jpg/1280px-Phoebe_Bridgers_%2842502909805%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Phoebe_Bridgers_(42502909805).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Phoebe_Bridgers_%2841599189180%29_%28cropped_2%29.jpg/500px-Phoebe_Bridgers_%2841599189180%29_%28cropped_2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Phoebe_Bridgers_(41599189180)_(cropped_2).jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg/500px-BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:BoygeniusKingstonEarly240823_(29_of_45)_(53138924957)_Cropped.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg/1280px-Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Phoebe_Bridgers_%2842502909805%29.jpg/1280px-Phoebe_Bridgers_%2842502909805%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Phoebe_Bridgers_(42502909805).jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Phoebe_Bridgers_%2841599189180%29_%28cropped%29.jpg/1280px-Phoebe_Bridgers_%2841599189180%29_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Phoebe_Bridgers_(41599189180)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg/1280px-Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Phoebe_Bridgers_-_Haldern_Pop_Festival_2018-5.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Phoebe_Bridgers_%2841599189180%29_%28cropped%29.jpg/1280px-Phoebe_Bridgers_%2841599189180%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Phoebe_Bridgers_(41599189180)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg/500px-BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:BoygeniusKingstonEarly240823_(29_of_45)_(53138924957)_Cropped.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Phoebe_Bridgers_%2842690561454%29.jpg/1280px-Phoebe_Bridgers_%2842690561454%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Phoebe_Bridgers_(42690561454).jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Better_Oblivion_Community_Center_at_the_Showbox.jpg/1280px-Better_Oblivion_Community_Center_at_the_Showbox.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Better_Oblivion_Community_Center_at_the_Showbox.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Phoebe_Bridgers_%2851538569395%29.jpg/1280px-Phoebe_Bridgers_%2851538569395%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Phoebe_Bridgers_(51538569395).jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ba50ca67ffc3097f6ea1710a",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/b90097972a60d9d8598a79a786be1a3a/1000x1000-000000-80-0-0.jpg",
+  "note": "Playboi Carti",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?width=1200",
+  "note": "Playboi Carti, Clout Festival 2024 05 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Playboi_Carti_Finland_II.jpg/1280px-Playboi_Carti_Finland_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Playboi Carti Finland II.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Playboi_Carti_Finland_I.jpg/1280px-Playboi_Carti_Finland_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Playboi Carti Finland I.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Playboi Carti, Clout Festival 2024 05 (cropped).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg/1280px-Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Playboi Carti at Phoenix Theatre in 2017 10.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Playboi_Carti.jpg/1280px-Playboi_Carti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Playboi Carti.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Playboi_Carti_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Playboi Carti (cropped).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Playboi_Carti_at_Phoenix_Theatre_in_2017_7.jpg/1280px-Playboi_Carti_at_Phoenix_Theatre_in_2017_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Playboi Carti at Phoenix Theatre in 2017 7.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Playboi_Carti_Finland_III.jpg/1280px-Playboi_Carti_Finland_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Playboi Carti Finland III.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%22All_Red%22_by_Playboi_Carti.jpg/1280px-%22All_Red%22_by_Playboi_Carti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:\"All Red\" by Playboi Carti.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/I_Am_Music_by_Playboi_Carti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:I Am Music by Playboi Carti.jpg",
+  "source": "commons"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Playboi_Carti,_Clout_Festival_2024_05_(cropped).jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Playboi_Carti_%28cropped%29.jpg/500px-Playboi_Carti_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Playboi_Carti_(cropped).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg/1280px-Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Playboi_Carti%2C_Clout_Festival_2024_03_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Playboi_Carti,_Clout_Festival_2024_03_(cropped).jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Playboi_Carti_Mug.jpg/330px-Playboi_Carti_Mug.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Playboi_Carti_Mug.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Playboi_Carti,_Clout_Festival_2024_05_(cropped).jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Playboi_Carti_%28cropped%29.jpg/500px-Playboi_Carti_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Playboi_Carti_(cropped).jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg/1280px-Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Playboi_Carti_at_Phoenix_Theatre_in_2017_10.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Playboi_Carti%2C_Clout_Festival_2024_07_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_07_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Playboi_Carti,_Clout_Festival_2024_07_(cropped).jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Playboi_Carti_Finland_II.jpg/1280px-Playboi_Carti_Finland_II.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Playboi_Carti_Finland_II.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/A%24AP_Rocky_UIT_2013_%28cropped%29_%28cropped%29.jpg/500px-A%24AP_Rocky_UIT_2013_%28cropped%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:A$AP_Rocky_UIT_2013_(cropped)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kanye_West_Shankbone_2009_Vanity_Fair.jpg/1280px-Kanye_West_Shankbone_2009_Vanity_Fair.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_Shankbone_2009_Vanity_Fair.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/MF_Doom_The_Arches_2.jpg/1280px-MF_Doom_The_Arches_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:MF_Doom_The_Arches_2.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Playboi_Carti%2C_Clout_Festival_2024_06_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_06_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Playboi_Carti,_Clout_Festival_2024_06_(cropped).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/A%24AP_Rocky_UIT_2013_%28cropped%29_%28cropped%29.jpg/500px-A%24AP_Rocky_UIT_2013_%28cropped%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:A$AP_Rocky_UIT_2013_(cropped)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kanye_West_Lollapalooza_Chile_2011_2.jpg/500px-Kanye_West_Lollapalooza_Chile_2011_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kanye_West_Lollapalooza_Chile_2011_2.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jay-Z_concert_%28cropped%29.jpg/500px-Jay-Z_concert_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Jay-Z_concert_(cropped).jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Playboi_Carti,_Clout_Festival_2024_05_(cropped).jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Playboi_Carti,_Clout_Festival_2024_05_(cropped).jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg/1280px-Playboi_Carti%2C_Clout_Festival_2024_05_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Playboi_Carti,_Clout_Festival_2024_05_(cropped).jpg",
+  "source": "wiki"
+ }
+}

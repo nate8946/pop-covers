@@ -1,0 +1,62 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174eb5a33c4d66b1343711c1998",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/d8558a0582e6bb3b163435908f81b0ff/1000x1000-000000-80-0-0.jpg",
+  "note": "NCT 127",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/181012_NCT127_KBS_%27%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%27_%EB%A6%AC%ED%97%88%EC%84%A4_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_%EC%98%81%EC%83%81_02.png?width=1200",
+  "note": "181012 NCT127 KBS '\ubba4\uc9c1\ubc45\ud06c' \ub9ac\ud5c8\uc124 \ucd9c\uadfc\uae38 \uc9c1\ucea0 \uc601\uc0c1 02.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/241025_Mark_Lee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:241025 Mark Lee.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/181012_NCT127_KBS_%27%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%27_%EB%A6%AC%ED%97%88%EC%84%A4_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_%EC%98%81%EC%83%81_03_%28derived%29.jpg/1280px-181012_NCT127_KBS_%27%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%27_%EB%A6%AC%ED%97%88%EC%84%A4_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_%EC%98%81%EC%83%81_03_%28derived%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:181012 NCT127 KBS '\ubba4\uc9c1\ubc45\ud06c' \ub9ac\ud5c8\uc124 \ucd9c\uadfc\uae38 \uc9c1\ucea0 \uc601\uc0c1 03 (derived).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2019_Macys_Thanksgiving_Day_Parade_-_49143524086_%28cropped%29.jpg/1280px-2019_Macys_Thanksgiving_Day_Parade_-_49143524086_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2019 Macys Thanksgiving Day Parade - 49143524086 (cropped).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2019_Macys_Thanksgiving_Day_Parade_-_49143524086.jpg/1280px-2019_Macys_Thanksgiving_Day_Parade_-_49143524086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2019 Macys Thanksgiving Day Parade - 49143524086.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg/1280px-NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:NCT127 - Fact Check press conference Oct 6 2023.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/NCT127_%EC%A7%88%EC%A3%BC_%282_Baddies%29_Media_Showcase.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:NCT127 \uc9c8\uc8fc (2 Baddies) Media Showcase.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg/1280px-NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/181012_NCT127_KBS_%27%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%27_%EB%A6%AC%ED%97%88%EC%84%A4_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_%EC%98%81%EC%83%81_03_%28derived%29.jpg/1280px-181012_NCT127_KBS_%27%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%27_%EB%A6%AC%ED%97%88%EC%84%A4_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_%EC%98%81%EC%83%81_03_%28derived%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:181012_NCT127_KBS_'\ubba4\uc9c1\ubc45\ud06c'_\ub9ac\ud5c8\uc124_\ucd9c\uadfc\uae38_\uc9c1\ucea0_\uc601\uc0c1_03_(derived).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg/1280px-NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051746d72db3fd29576caa9cb821f",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/0e7b2b93b91789a054bc3f08bb3df3a8/1000x1000-000000-80-0-0.jpg",
+  "note": "Rauw Alejandro",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg?width=1200",
+  "note": "2023-11-16 Gala de los Latin Grammy, 13 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2023-11-16_Gala_de_los_Latin_Grammy%2C_40.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 40.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Rauw_Alejandro_Vice_Versa_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Rauw Alejandro Vice Versa Tour.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 13 (cropped) (2).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 13 (cropped).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2023-11-16_Gala_de_los_Latin_Grammy%2C_13.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 13.jpg",
+  "source": "commons"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2023-11-16_Gala_de_los_Latin_Grammy,_13_(cropped).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Rauw_Alejandro_Vice_Versa_Tour.jpg/500px-Rauw_Alejandro_Vice_Versa_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Rauw_Alejandro_Vice_Versa_Tour.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:2023-11-16_Gala_de_los_Latin_Grammy,_13_(cropped).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Rauw_Alejandro_Vice_Versa_Tour.jpg/500px-Rauw_Alejandro_Vice_Versa_Tour.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Rauw_Alejandro_Vice_Versa_Tour.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Raw_alejandro.jpg/500px-Raw_alejandro.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Raw_alejandro.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Raw_alejandro.jpg/500px-Raw_alejandro.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Raw_alejandro.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:2023-11-16_Gala_de_los_Latin_Grammy,_13_(cropped).jpg",
+  "source": "wiki"
+ }
+}

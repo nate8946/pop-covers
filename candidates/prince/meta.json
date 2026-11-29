@@ -1,0 +1,522 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174adf109a73dae96653131b023",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/85eec086152fb01d873ccdb0810e2660/1000x1000-000000-80-0-0.jpg",
+  "note": "Prince",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_Brussels_1986_%28retouched%29.jpg?width=1200",
+  "note": "Prince Brussels 1986 (retouched).jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png?width=1200",
+  "note": "Prince promo picture (1988; cropped and retouched).png",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Prince_Brussels_1986.jpg/1280px-Prince_Brussels_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince Brussels 1986.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Prince_with_MadCat%2C_Coachella_2008.jpg/1280px-Prince_with_MadCat%2C_Coachella_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince with MadCat, Coachella 2008.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/9283_R_Mathilde_Marie_Theresia_wiki.jpg/1280px-9283_R_Mathilde_Marie_Theresia_wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:9283 R Mathilde Marie Theresia wiki.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Prince_For_You_one_sheet.jpg/1280px-Prince_For_You_one_sheet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince For You one sheet.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Elijah_Connor_Downtown_Detroit_Music_Hall_Rooftop.jpg/1280px-Elijah_Connor_Downtown_Detroit_Music_Hall_Rooftop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Elijah Connor Downtown Detroit Music Hall Rooftop.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Prince_promo_picture_%281988%29.jpg/1280px-Prince_promo_picture_%281988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince promo picture (1988).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Freiluftgalerie_Hagen_8.JPG/1280px-Freiluftgalerie_Hagen_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Freiluftgalerie Hagen 8.JPG",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Prince_Purple_Rain_press_photo_%281984%29.jpg/1280px-Prince_Purple_Rain_press_photo_%281984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince Purple Rain press photo (1984).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/French_Silk_Pie_with_tithing_for_Prince%2C_2025_Wikipedia_Day.jpg/1280px-French_Silk_Pie_with_tithing_for_Prince%2C_2025_Wikipedia_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:French Silk Pie with tithing for Prince, 2025 Wikipedia Day.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Prince_at_Coachella_crop.jpg/1280px-Prince_at_Coachella_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince at Coachella crop.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Prince-O2-Scene-2008-0828.jpg/1280px-Prince-O2-Scene-2008-0828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince-O2-Scene-2008-0828.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Vitoria_-_Graffiti_%26_Murals_1238.jpg/1280px-Vitoria_-_Graffiti_%26_Murals_1238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Vitoria - Graffiti & Murals 1238.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Prince%2C_People_au_D%C3%A9fil%C3%A9_Channel%2C_Printemps-Et%C3%A9_2010.jpg/1280px-Prince%2C_People_au_D%C3%A9fil%C3%A9_Channel%2C_Printemps-Et%C3%A9_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince, People au D\u00e9fil\u00e9 Channel, Printemps-Et\u00e9 2010.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Prince_at_Coachella.jpg/1280px-Prince_at_Coachella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince at Coachella.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Prince_%26_Revolution_-_First_Avenue_Stars.jpg/1280px-Prince_%26_Revolution_-_First_Avenue_Stars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince & Revolution - First Avenue Stars.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Prince_at_Coachella_%28cropped%29.jpg/1280px-Prince_at_Coachella_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince at Coachella (cropped).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/1244_Russell_Avenue_North%2C_Minneapolis_2017-08-02.jpg/1280px-1244_Russell_Avenue_North%2C_Minneapolis_2017-08-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:1244 Russell Avenue North, Minneapolis 2017-08-02.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2023_GT_Celebration_-_June_2023_-_Sarah_Stierch_03.jpg/1280px-2023_GT_Celebration_-_June_2023_-_Sarah_Stierch_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2023 GT Celebration - June 2023 - Sarah Stierch 03.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2620_North_8th_Avenue%2C_Minneapolis_2017-08-02.jpg/1280px-2620_North_8th_Avenue%2C_Minneapolis_2017-08-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2620 North 8th Avenue, Minneapolis 2017-08-02.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/539_Newton_Avenue_North%2C_Minneapolis_2017-08-02.jpg/1280px-539_Newton_Avenue_North%2C_Minneapolis_2017-08-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:539 Newton Avenue North, Minneapolis 2017-08-02.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ad_hoc_shrine_%2826537285922%29.jpg/1280px-Ad_hoc_shrine_%2826537285922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ad hoc shrine (26537285922).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/After_the_Prince_show%2C_SXSW_2013%2C_Austin%2C_Texas...%28Pink_purple_via_a_broken_Canon_sensor%29_%288739399192%29.jpg/1280px-After_the_Prince_show%2C_SXSW_2013%2C_Austin%2C_Texas...%28Pink_purple_via_a_broken_Canon_sensor%29_%288739399192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:After the Prince show, SXSW 2013, Austin, Texas...(Pink purple via a broken Canon sensor) (8739399192).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Be_Kind.._Happy..._Unique_%2826393379800%29.jpg/1280px-Be_Kind.._Happy..._Unique_%2826393379800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Be Kind.. Happy... Unique (26393379800).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Boston_City_Hall_in_purple_for_Prince.jpg/1280px-Boston_City_Hall_in_purple_for_Prince.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Boston City Hall in purple for Prince.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bringing_flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2825962737373%29.jpg/1280px-Bringing_flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2825962737373%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bringing flowers for Prince at First Avenue in Minneapolis (25962737373).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Buffalo_%E2%99%A5_Prince_-_Apr_2016.jpg/1280px-Buffalo_%E2%99%A5_Prince_-_Apr_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Buffalo \u2665 Prince - Apr 2016.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Downtown_Minnesota_%2835796167601%29.jpg/1280px-Downtown_Minnesota_%2835796167601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Downtown Minnesota (35796167601).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Enger_Tower_For_Prince_%28150393599%29.jpeg/1280px-Enger_Tower_For_Prince_%28150393599%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Enger Tower For Prince (150393599).jpeg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2826292978260%29.jpg/1280px-Flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2826292978260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Flowers for Prince at First Avenue in Minneapolis (26292978260).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Hennepin_Ave_%2826600978861%29.jpg/1280px-Hennepin_Ave_%2826600978861%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Hennepin Ave (26600978861).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/I-35W_Bridge_glowing_purple_in_tribute_to_Prince%2C_Minneapolis_MN_%2833354250524%29.jpg/1280px-I-35W_Bridge_glowing_purple_in_tribute_to_Prince%2C_Minneapolis_MN_%2833354250524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:I-35W Bridge glowing purple in tribute to Prince, Minneapolis MN (33354250524).jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/In_Memory_of_Prince_Melbourne_%2826017762234%29.jpg/1280px-In_Memory_of_Prince_Melbourne_%2826017762234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:In Memory of Prince Melbourne (26017762234).jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Leaving_flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2825961157864%29.jpg/1280px-Leaving_flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2825961157864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Leaving flowers for Prince at First Avenue in Minneapolis (25961157864).jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Letrero_de_ba%C3%B1o_unisex_en_la_Legi%C3%B3n_Americana_en_la_Colonia_Condesa%2C_CDMX.jpg/1280px-Letrero_de_ba%C3%B1o_unisex_en_la_Legi%C3%B3n_Americana_en_la_Colonia_Condesa%2C_CDMX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Letrero de ba\u00f1o unisex en la Legi\u00f3n Americana en la Colonia Condesa, CDMX.jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Los_Angeles_City_Hall_in_respect_to_Prince.jpg/1280px-Los_Angeles_City_Hall_in_respect_to_Prince.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Los Angeles City Hall in respect to Prince.jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Melbourne_at_night_%2826692334226%29.jpg/1280px-Melbourne_at_night_%2826692334226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Melbourne at night (26692334226).jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Minneapolis_neighborhood_Harrison_%2852160664366%29.jpg/1280px-Minneapolis_neighborhood_Harrison_%2852160664366%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Minneapolis neighborhood Harrison (52160664366).jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Prince_Chain_Link_Fence_%2826061099524%29.jpg/1280px-Prince_Chain_Link_Fence_%2826061099524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince Chain Link Fence (26061099524).jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826902541762%29.jpg/1280px-Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826902541762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince memorial at Apollo Theater. Harlem, NY. (26902541762).jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826902543512%29.jpg/1280px-Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826902543512%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince memorial at Apollo Theater. Harlem, NY. (26902543512).jpg",
+  "source": "commons"
+ },
+ "45-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826928205401%29.jpg/1280px-Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826928205401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince memorial at Apollo Theater. Harlem, NY. (26928205401).jpg",
+  "source": "commons"
+ },
+ "46-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826996632815%29.jpg/1280px-Prince_memorial_at_Apollo_Theater._Harlem%2C_NY._%2826996632815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince memorial at Apollo Theater. Harlem, NY. (26996632815).jpg",
+  "source": "commons"
+ },
+ "47-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Prince_Painting_%2826666811635%29.jpg/1280px-Prince_Painting_%2826666811635%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Prince Painting (26666811635).jpg",
+  "source": "commons"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/1244_Russell_Avenue_North%2C_Minneapolis_2017-08-02.jpg/1280px-1244_Russell_Avenue_North%2C_Minneapolis_2017-08-02.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:1244_Russell_Avenue_North,_Minneapolis_2017-08-02.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Prince_For_You_one_sheet.jpg/1280px-Prince_For_You_one_sheet.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince_For_You_one_sheet.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Prince_1980.jpg/500px-Prince_1980.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince_1980.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Prince_1984_publicity_photo.jpg/500px-Prince_1984_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince_1984_publicity_photo.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Prince_by_jimieye.jpg/500px-Prince_by_jimieye.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince_by_jimieye.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Prince_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Prince_(cropped).jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Prince_at_Coachella_%28cropped%29.jpg/1280px-Prince_at_Coachella_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince_at_Coachella_(cropped).jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Prince%2C_People_au_D%C3%A9fil%C3%A9_Channel%2C_Printemps-Et%C3%A9_2010.jpg/1280px-Prince%2C_People_au_D%C3%A9fil%C3%A9_Channel%2C_Printemps-Et%C3%A9_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince,_People_au_D\u00e9fil\u00e9_Channel,_Printemps-Et\u00e9_2010.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Leaving_flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2825961157864%29.jpg/1280px-Leaving_flowers_for_Prince_at_First_Avenue_in_Minneapolis_%2825961157864%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Leaving_flowers_for_Prince_at_First_Avenue_in_Minneapolis_(25961157864).jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Purple_Lowry_Bridge%2C_Minneapolis%2C_Minnesota_%2827732598893%29.jpg/1280px-Purple_Lowry_Bridge%2C_Minneapolis%2C_Minnesota_%2827732598893%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Purple_Lowry_Bridge,_Minneapolis,_Minnesota_(27732598893).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20150502-PaisleyParkStudio.jpg/1280px-20150502-PaisleyParkStudio.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:20150502-PaisleyParkStudio.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Prince_%288717376428%29.jpg/500px-Prince_%288717376428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince_(8717376428).jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Freiluftgalerie_Hagen_8.JPG/1280px-Freiluftgalerie_Hagen_8.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Freiluftgalerie_Hagen_8.JPG",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Prince_%26_Revolution_-_First_Avenue_Stars.jpg/1280px-Prince_%26_Revolution_-_First_Avenue_Stars.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Prince_&_Revolution_-_First_Avenue_Stars.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Prince_1981.jpg/500px-Prince_1981.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Prince_1981.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Minneapolis_skyline_from_Prospect_Park_Water_Tower%2C_July_2014.jpg/1280px-Minneapolis_skyline_from_Prospect_Park_Water_Tower%2C_July_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Minneapolis_skyline_from_Prospect_Park_Water_Tower,_July_2014.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Prince_Brussels_1986.jpg/1280px-Prince_Brussels_1986.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Prince_Brussels_1986.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Levi_%26_Prince.jpg/500px-Levi_%26_Prince.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Levi_&_Prince.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Prince-Merchandising-O2Store-Dsc06840.jpg/1280px-Prince-Merchandising-O2Store-Dsc06840.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Prince-Merchandising-O2Store-Dsc06840.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Prince_at_Coachella_%28cropped%29.jpg/1280px-Prince_at_Coachella_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Prince_at_Coachella_(cropped).jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20150502-PaisleyParkStudio.jpg/1280px-20150502-PaisleyParkStudio.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:20150502-PaisleyParkStudio.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Prince_memorial_%40_First_Ave_2016.jpg/330px-Prince_memorial_%40_First_Ave_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Prince_memorial_@_First_Ave_2016.jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Prince_1981_%28cropped%29.jpg/500px-Prince_1981_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Prince_1981_(cropped).jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Prince_by_jimieye.jpg/500px-Prince_by_jimieye.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Prince_by_jimieye.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Prince_Brussels_1986.jpg/1280px-Prince_Brussels_1986.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Prince_Brussels_1986.jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Prince_at_Coachella.jpg/1280px-Prince_at_Coachella.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Prince_at_Coachella.jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Prince.jpg/330px-Prince.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Prince.jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yellow_Cloud.jpg/1280px-Yellow_Cloud.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Yellow_Cloud.jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/1244_Russell_Avenue_North%2C_Minneapolis_2017-08-02.jpg/1280px-1244_Russell_Avenue_North%2C_Minneapolis_2017-08-02.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:1244_Russell_Avenue_North,_Minneapolis_2017-08-02.jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mayte_Garcia_on_RumorFix.jpg/500px-Mayte_Garcia_on_RumorFix.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Mayte_Garcia_on_RumorFix.jpg",
+  "source": "wiki"
+ },
+ "78-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Balloons_and_Flowers_%2826573606632%29.jpg/1280px-Balloons_and_Flowers_%2826573606632%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Balloons_and_Flowers_(26573606632).jpg",
+  "source": "wiki"
+ },
+ "79-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Prince_1980.jpg/500px-Prince_1980.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Prince_1980.jpg",
+  "source": "wiki"
+ },
+ "80-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Prince_guitar_Smithsonian-20070301.jpg/500px-Prince_guitar_Smithsonian-20070301.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Prince_guitar_Smithsonian-20070301.jpg",
+  "source": "wiki"
+ },
+ "81-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20150502-PaisleyParkStudio.jpg/1280px-20150502-PaisleyParkStudio.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:20150502-PaisleyParkStudio.jpg",
+  "source": "wiki"
+ },
+ "82-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Prince_Sign_w_Messages_%2826573605942%29.jpg/1280px-Prince_Sign_w_Messages_%2826573605942%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Prince_Sign_w_Messages_(26573605942).jpg",
+  "source": "wiki"
+ },
+ "83-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Larry_Graham.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Datei:Larry_Graham.jpg",
+  "source": "wiki"
+ },
+ "84-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Roll_Hall_in_2004.jpg/1280px-Roll_Hall_in_2004.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Roll_Hall_in_2004.jpg",
+  "source": "wiki"
+ },
+ "85-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Greg_Boyer_and_Maceo_Parker.jpg/1280px-Greg_Boyer_and_Maceo_Parker.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Greg_Boyer_and_Maceo_Parker.jpg",
+  "source": "wiki"
+ },
+ "86-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/AliciaKeys2013%2C4.jpg/500px-AliciaKeys2013%2C4.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:AliciaKeys2013,4.jpg",
+  "source": "wiki"
+ },
+ "87-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Shiela_E.jpg/500px-Shiela_E.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Shiela_E.jpg",
+  "source": "wiki"
+ },
+ "88-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_O2_Arena%2C_Prince.jpg/1280px-The_O2_Arena%2C_Prince.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:The_O2_Arena,_Prince.jpg",
+  "source": "wiki"
+ },
+ "89-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/1280px-Amy_Winehouse_f4962007_crop.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Amy_Winehouse_f4962007_crop.jpg",
+  "source": "wiki"
+ },
+ "90-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kristin_Scott_Thomas_Cannes.jpg/330px-Kristin_Scott_Thomas_Cannes.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kristin_Scott_Thomas_Cannes.jpg",
+  "source": "wiki"
+ },
+ "91-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Spike_Lee_1996.jpg/500px-Spike_Lee_1996.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Spike_Lee_1996.jpg",
+  "source": "wiki"
+ },
+ "92-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Prince_Brussels_1986.jpg/1280px-Prince_Brussels_1986.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Prince_Brussels_1986.jpg",
+  "source": "wiki"
+ },
+ "93-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Prince_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Datei:Prince_(cropped).jpg",
+  "source": "wiki"
+ },
+ "94-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Prince.jpg/330px-Prince.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Prince.jpg",
+  "source": "wiki"
+ },
+ "95-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Purple_Minneapolis_Skyline_-_RIP_Prince_%2826503785291%29.jpg/1280px-Purple_Minneapolis_Skyline_-_RIP_Prince_%2826503785291%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Purple_Minneapolis_Skyline_-_RIP_Prince_(26503785291).jpg",
+  "source": "wiki"
+ },
+ "96-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/San_Francisco_City_Hall_dome_in_purple_light_as_Prince_tribute.jpg/1280px-San_Francisco_City_Hall_dome_in_purple_light_as_Prince_tribute.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:San_Francisco_City_Hall_dome_in_purple_light_as_Prince_tribute.jpg",
+  "source": "wiki"
+ },
+ "97-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Prince_at_Coachella_%28cropped%29.jpg/1280px-Prince_at_Coachella_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Prince_at_Coachella_(cropped).jpg",
+  "source": "wiki"
+ },
+ "98-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/First_Avenue_nightclub.jpg/500px-First_Avenue_nightclub.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:First_Avenue_nightclub.jpg",
+  "source": "wiki"
+ },
+ "99-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20150502-PaisleyParkStudio.jpg/1280px-20150502-PaisleyParkStudio.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:20150502-PaisleyParkStudio.jpg",
+  "source": "wiki"
+ },
+ "100-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Prince_Brussels_1986.jpg/1280px-Prince_Brussels_1986.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Prince_Brussels_1986.jpg",
+  "source": "wiki"
+ },
+ "101-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Prince_by_jimieye.jpg/500px-Prince_by_jimieye.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Prince_by_jimieye.jpg",
+  "source": "wiki"
+ },
+ "102-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yellow_Cloud.jpg/1280px-Yellow_Cloud.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Yellow_Cloud.jpg",
+  "source": "wiki"
+ },
+ "103-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Prince-Merchandising-O2Store-Dsc06840.jpg/1280px-Prince-Merchandising-O2Store-Dsc06840.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Prince-Merchandising-O2Store-Dsc06840.jpg",
+  "source": "wiki"
+ },
+ "104-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Prince_with_MadCat%2C_Coachella_2008.jpg/1280px-Prince_with_MadCat%2C_Coachella_2008.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Prince_with_MadCat,_Coachella_2008.jpg",
+  "source": "wiki"
+ }
+}

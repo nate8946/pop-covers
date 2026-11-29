@@ -1,0 +1,572 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517473e4d22612ac8d944b5789b4",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/eb41ddbc505b7c7e68d5d81a4be8c7f7/1000x1000-000000-80-0-0.jpg",
+  "note": "Queen",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?width=1200",
+  "note": "Queen A Night At The Opera (1975 Elektra publicity photo 02).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bohemian_Rhapsody_Track_Sheet_%28replica%29_%28edit%29_1975.jpg/1280px-Bohemian_Rhapsody_Track_Sheet_%28replica%29_%28edit%29_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Bohemian Rhapsody Track Sheet (replica) (edit) 1975.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Queen_Concert_Oakland_2.jpg/1280px-Queen_Concert_Oakland_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Queen Concert Oakland 2.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-40_%2825093771707%29.jpg/1280px-Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-40_%2825093771707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Queen And Adam Lambert - The O2 - Tuesday 12th December 2017 QueenO2121217-40 (25093771707).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Young_Queen_Elizabeth_1952.jpg/1280px-Young_Queen_Elizabeth_1952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Young Queen Elizabeth 1952.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Queen_News_Of_The_World_%281977_Press_Kit_Photo_01%29.jpg/1280px-Queen_News_Of_The_World_%281977_Press_Kit_Photo_01%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Queen News Of The World (1977 Press Kit Photo 01).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Orange_Ping_Pong_Ball_Close-up_%285864197488%29.jpg/1280px-Orange_Ping_Pong_Ball_Close-up_%285864197488%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Orange Ping Pong Ball Close-up (5864197488).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%22Teo_Torriatte_%28Let_Us_Cling_Together%29%22_Lyrics_in_handwriting_by_Freddie_Mercury.jpg/1280px-%22Teo_Torriatte_%28Let_Us_Cling_Together%29%22_Lyrics_in_handwriting_by_Freddie_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:\"Teo Torriatte (Let Us Cling Together)\" Lyrics in handwriting by Freddie Mercury.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Belouis_Some_Knebworth_9_August_%2786._Queen_Magic_Tour_jpeg.jpg/1280px-Belouis_Some_Knebworth_9_August_%2786._Queen_Magic_Tour_jpeg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Belouis Some Knebworth 9 August '86. Queen Magic Tour jpeg.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/By_ovedc_-_Graffiti_in_Florentin_-_29.jpg/1280px-By_ovedc_-_Graffiti_in_Florentin_-_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:By ovedc - Graffiti in Florentin - 29.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/By_ovedc_-_Graffiti_in_Florentin_-_83.jpg/1280px-By_ovedc_-_Graffiti_in_Florentin_-_83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:By ovedc - Graffiti in Florentin - 83.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Commemorating_1976_free_Hyde_Park_gig_%285527074777%29.jpg/1280px-Commemorating_1976_free_Hyde_Park_gig_%285527074777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Commemorating 1976 free Hyde Park gig (5527074777).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Man_with_Queen_vinyls_%28Unsplash%29.jpg/1280px-Man_with_Queen_vinyls_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Man with Queen vinyls (Unsplash).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Matrix_number_on_the_1986_vinyl_Maxi_single_A_Kind_Of_Magic_by_Queen.jpg/1280px-Matrix_number_on_the_1986_vinyl_Maxi_single_A_Kind_Of_Magic_by_Queen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Matrix number on the 1986 vinyl Maxi single A Kind Of Magic by Queen.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Museum_RockArt%2C_Queen_grootste_hits.JPG/1280px-Museum_RockArt%2C_Queen_grootste_hits.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Museum RockArt, Queen grootste hits.JPG",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Queen_29.jpg/1280px-Queen_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Queen 29.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Queen_46.jpg/1280px-Queen_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Queen 46.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Queen_and_Jessie_J.jpg/1280px-Queen_and_Jessie_J.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Queen and Jessie J.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_Cavern_Club%2C_exhibited_signed_guitars_for_memorable_performances_-_The_Rolling_Stones_%285th_November_1963%29_-_Crescent_Stratocaster%2C_Queen_%2831st_October_1970%29_-_Squier_Stratocaster_%282016-09-04_20.44.17_by_NH53%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:The Cavern Club, exhibited signed guitars for memorable performances - The Rolling Stones (5th November 1963) - Crescent Stratocaster, Queen (31st October 1970) - Squier Stratocaster (2016-09-04 20.44.17 by NH53).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_Missk_and_ARC_D.L.P_-_Kompert_street.jpg/1280px-The_Missk_and_ARC_D.L.P_-_Kompert_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:The Missk and ARC D.L.P - Kompert street.jpg",
+  "source": "commons"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/1280px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_promo_1970s.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Queen_%40_Imperial_College_campus_-_1970.jpg/500px-Queen_%40_Imperial_College_campus_-_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_@_Imperial_College_campus_-_1970.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Queen_First_Public_Performance_Here_18_July_1970.jpg/1280px-Queen_First_Public_Performance_Here_18_July_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_First_Public_Performance_Here_18_July_1970.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_Cavern_Club%2C_exhibited_signed_guitars_for_memorable_performances_-_The_Rolling_Stones_%285th_November_1963%29_-_Crescent_Stratocaster%2C_Queen_%2831st_October_1970%29_-_Squier_Stratocaster_%282016-09-04_20.44.17_by_NH53%29.jpg/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:The_Cavern_Club,_exhibited_signed_guitars_for_memorable_performances_-_The_Rolling_Stones_(5th_November_1963)_-_Crescent_Stratocaster,_Queen_(31st_October_1970)_-_Squier_Stratocaster_(2016-09-04_20.44.17_by_NH53).jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/BBC_TV_Centre.jpg/1280px-BBC_TV_Centre.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:BBC_TV_Centre.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Queen_News_Of_The_World_%281977_Press_Kit_Photo_01%29.jpg/1280px-Queen_News_Of_The_World_%281977_Press_Kit_Photo_01%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_News_Of_The_World_(1977_Press_Kit_Photo_01).jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/QueenPerforming1977.jpg/500px-QueenPerforming1977.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:QueenPerforming1977.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/79-04-24_Tokyo_04.jpg/1280px-79-04-24_Tokyo_04.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:79-04-24_Tokyo_04.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Est%C3%A1dio_do_Morumbi.jpg/1280px-Est%C3%A1dio_do_Morumbi.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Est\u00e1dio_do_Morumbi.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Queen_12041982_01_800b.jpg/500px-Queen_12041982_01_800b.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_12041982_01_800b.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Queen_1984_011.jpg/500px-Queen_1984_011.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_1984_011.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Freddy_Mercury_jacket_designed_by_Diana_Moseley.jpg/500px-Freddy_Mercury_jacket_designed_by_Diana_Moseley.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Freddy_Mercury_jacket_designed_by_Diana_Moseley.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mountain-studios.jpg/500px-Mountain-studios.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mountain-studios.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Queen_tribute_wall_in_Montreux_Queen_Studio_Experience%2C_2022.jpg/1280px-Queen_tribute_wall_in_Montreux_Queen_Studio_Experience%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_tribute_wall_in_Montreux_Queen_Studio_Experience,_2022.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Wembley_Stadium_Twin_Towers.jpg/500px-Wembley_Stadium_Twin_Towers.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Wembley_Stadium_Twin_Towers.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2010_1129_Montreux_029t.jpg/1280px-2010_1129_Montreux_029t.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2010_1129_Montreux_029t.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Queen-star-hollywood.jpg/500px-Queen-star-hollywood.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen-star-hollywood.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2005_Queen_%2B_Paul_Rodgers.jpg/500px-2005_Queen_%2B_Paul_Rodgers.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2005_Queen_+_Paul_Rodgers.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/KharkovQueenNightConcert01.JPG/500px-KharkovQueenNightConcert01.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KharkovQueenNightConcert01.JPG",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Adam_Lambert_and_Queen.jpg/1280px-Adam_Lambert_and_Queen.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Adam_Lambert_and_Queen.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/AdamQueenMSG.jpg/1280px-AdamQueenMSG.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:AdamQueenMSG.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-45_%2839066611155%29.jpg/1280px-Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-45_%2839066611155%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-45_(39066611155).jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-28_%2839066620425%29.jpg/1280px-Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-28_%2839066620425%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-28_(39066620425).jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/FreddieMercurySinging1977.jpg/330px-FreddieMercurySinging1977.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:FreddieMercurySinging1977.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/They_Still_Turn_Out_for_the_Music_of_Queen_%284913991699%29.jpg/1280px-They_Still_Turn_Out_for_the_Music_of_Queen_%284913991699%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:They_Still_Turn_Out_for_the_Music_of_Queen_(4913991699).jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Hungarian_Rhapsody_-_Queen_Live_in_Budapest_%282CD%2C_DVD%3B_inside_view%29.jpg/1280px-Hungarian_Rhapsody_-_Queen_Live_in_Budapest_%282CD%2C_DVD%3B_inside_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Hungarian_Rhapsody_-_Queen_Live_in_Budapest_(2CD,_DVD;_inside_view).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-80_%2826092172118%29.jpg/1280px-Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-80_%2826092172118%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Queen_And_Adam_Lambert_-_The_O2_-_Tuesday_12th_December_2017_QueenO2121217-80_(26092172118).jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Robb_Queen.jpg/500px-Robb_Queen.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Robb_Queen.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Museum_RockArt%2C_Queen_grootste_hits.JPG/1280px-Museum_RockArt%2C_Queen_grootste_hits.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Museum_RockArt,_Queen_grootste_hits.JPG",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Denis_Bourez_-_Madame_Tussauds%2C_London_%288748155098%29.jpg/1280px-Denis_Bourez_-_Madame_Tussauds%2C_London_%288748155098%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Denis_Bourez_-_Madame_Tussauds,_London_(8748155098).jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Thom_Yorke_Nimes_2012.jpg/1280px-Thom_Yorke_Nimes_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Thom_Yorke_Nimes_2012.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/1280px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Queen_%40_Imperial_College_campus_-_1970.jpg/500px-Queen_%40_Imperial_College_campus_-_1970.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Queen_@_Imperial_College_campus_-_1970.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Roy_Thomas_Baker_by_Tere_Baker_crop_2.jpg/500px-Roy_Thomas_Baker_by_Tere_Baker_crop_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Roy_Thomas_Baker_by_Tere_Baker_crop_2.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Queen_2005_1010016.JPG/500px-Queen_2005_1010016.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Queen_2005_1010016.JPG",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg/1280px-Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Commemorating_1976_free_Hyde_Park_gig_%285527074777%29.jpg/1280px-Commemorating_1976_free_Hyde_Park_gig_%285527074777%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Commemorating_1976_free_Hyde_Park_gig_(5527074777).jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/QueenPerforming1977.jpg/500px-QueenPerforming1977.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:QueenPerforming1977.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hannover7907.jpg/500px-Hannover7907.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Hannover7907.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bass_player_queen.jpg/330px-Bass_player_queen.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Bass_player_queen.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Brian-May_with_red_special.jpg/330px-Brian-May_with_red_special.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Brian-May_with_red_special.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bowie_1983_serious_moonlight.jpg/500px-Bowie_1983_serious_moonlight.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Bowie_1983_serious_moonlight.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Queen_12041982_01_800b.jpg/500px-Queen_12041982_01_800b.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Queen_12041982_01_800b.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Queen_1984_011.jpg/500px-Queen_1984_011.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Queen_1984_011.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Queenland_198501.jpg/330px-Queenland_198501.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Queenland_198501.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mountain-studios.jpg/500px-Mountain-studios.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Mountain-studios.jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Wembley_Stadium_Twin_Towers.jpg/500px-Wembley_Stadium_Twin_Towers.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Wembley_Stadium_Twin_Towers.jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Queen_star_walk_of_fame.jpg/1280px-Queen_star_walk_of_fame.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Queen_star_walk_of_fame.jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2005_Queen_%2B_Paul_Rodgers.jpg/500px-2005_Queen_%2B_Paul_Rodgers.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:2005_Queen_+_Paul_Rodgers.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jessie_J%2C_Somerset_House%2C_London_%2819257976784%29.jpg/1280px-Jessie_J%2C_Somerset_House%2C_London_%2819257976784%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Jessie_J,_Somerset_House,_London_(19257976784).jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/ALprofMSG.jpg/500px-ALprofMSG.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:ALprofMSG.jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Robb_Queen.jpg/500px-Robb_Queen.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Robb_Queen.jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Thom_Yorke_Nimes_2012.jpg/1280px-Thom_Yorke_Nimes_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Thom_Yorke_Nimes_2012.jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/1280px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Queen_First_Public_Performance_Here_18_July_1970.jpg/1280px-Queen_First_Public_Performance_Here_18_July_1970.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Queen_First_Public_Performance_Here_18_July_1970.jpg",
+  "source": "wiki"
+ },
+ "78-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Roy_Thomas_Baker_by_Tere_Baker_crop_2.jpg/500px-Roy_Thomas_Baker_by_Tere_Baker_crop_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Roy_Thomas_Baker_by_Tere_Baker_crop_2.jpg",
+  "source": "wiki"
+ },
+ "79-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/BrianMayNov1977.jpg/1280px-BrianMayNov1977.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:BrianMayNov1977.jpg",
+  "source": "wiki"
+ },
+ "80-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Deacon_%281977%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Ficheiro:John_Deacon_(1977).jpg",
+  "source": "wiki"
+ },
+ "81-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hannover7907.jpg/500px-Hannover7907.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Hannover7907.jpg",
+  "source": "wiki"
+ },
+ "82-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hannover7909.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Ficheiro:Hannover7909.jpg",
+  "source": "wiki"
+ },
+ "83-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Freddie_Mercury_-_Queen_%2879963868%29.jpg/1280px-Freddie_Mercury_-_Queen_%2879963868%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Freddie_Mercury_-_Queen_(79963868).jpg",
+  "source": "wiki"
+ },
+ "84-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bowie_1983_serious_moonlight.jpg/500px-Bowie_1983_serious_moonlight.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Bowie_1983_serious_moonlight.jpg",
+  "source": "wiki"
+ },
+ "85-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Queen_1984_011.jpg/500px-Queen_1984_011.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Queen_1984_011.jpg",
+  "source": "wiki"
+ },
+ "86-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Queenland_198501.jpg/330px-Queenland_198501.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Queenland_198501.jpg",
+  "source": "wiki"
+ },
+ "87-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/The_Cross_1990_Neu_Isenburg_1.jpg/500px-The_Cross_1990_Neu_Isenburg_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:The_Cross_1990_Neu_Isenburg_1.jpg",
+  "source": "wiki"
+ },
+ "88-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Konzert_Barcelona_1988.jpg/1280px-Konzert_Barcelona_1988.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Konzert_Barcelona_1988.jpg",
+  "source": "wiki"
+ },
+ "89-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Queen-star-hollywood.jpg/500px-Queen-star-hollywood.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Queen-star-hollywood.jpg",
+  "source": "wiki"
+ },
+ "90-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2005_Queen_%2B_Paul_Rodgers.jpg/500px-2005_Queen_%2B_Paul_Rodgers.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:2005_Queen_+_Paul_Rodgers.jpg",
+  "source": "wiki"
+ },
+ "91-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Queen_12041982_01_800b.jpg/500px-Queen_12041982_01_800b.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Queen_12041982_01_800b.jpg",
+  "source": "wiki"
+ },
+ "92-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Queen_1984_012.jpg/500px-Queen_1984_012.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Queen_1984_012.jpg",
+  "source": "wiki"
+ },
+ "93-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Roger_Taylor_Vienna_1.11.2008.jpg/330px-Roger_Taylor_Vienna_1.11.2008.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Roger_Taylor_Vienna_1.11.2008.jpg",
+  "source": "wiki"
+ },
+ "94-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/QueenPerforming1977.jpg/500px-QueenPerforming1977.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:QueenPerforming1977.jpg",
+  "source": "wiki"
+ },
+ "95-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/1280px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
+  "source": "wiki"
+ },
+ "96-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hannover7907.jpg/500px-Hannover7907.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Hannover7907.jpg",
+  "source": "wiki"
+ },
+ "97-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Queen_1984_012.jpg/500px-Queen_1984_012.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Queen_1984_012.jpg",
+  "source": "wiki"
+ },
+ "98-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Queenpaulkoeln.jpg/500px-Queenpaulkoeln.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Queenpaulkoeln.jpg",
+  "source": "wiki"
+ },
+ "99-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Brian_May_Costume_designed_by_Zandra_Rodes.jpg/500px-Brian_May_Costume_designed_by_Zandra_Rodes.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Brian_May_Costume_designed_by_Zandra_Rodes.jpg",
+  "source": "wiki"
+ },
+ "100-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FreddieMercuryNov1977.jpg/330px-FreddieMercuryNov1977.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:FreddieMercuryNov1977.jpg",
+  "source": "wiki"
+ },
+ "101-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hannover7907.jpg/500px-Hannover7907.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Hannover7907.jpg",
+  "source": "wiki"
+ },
+ "102-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Freddy_Mercury_costume_designed_by_Natasha_Korniloff.jpg/500px-Freddy_Mercury_costume_designed_by_Natasha_Korniloff.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Freddy_Mercury_costume_designed_by_Natasha_Korniloff.jpg",
+  "source": "wiki"
+ },
+ "103-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Queen_1984_011.jpg/500px-Queen_1984_011.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Queen_1984_011.jpg",
+  "source": "wiki"
+ },
+ "104-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Queenland_198501.jpg/330px-Queenland_198501.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Queenland_198501.jpg",
+  "source": "wiki"
+ },
+ "105-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_door_of_Montreux_Queen_Studio%2C_2022.jpg/1280px-The_door_of_Montreux_Queen_Studio%2C_2022.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:The_door_of_Montreux_Queen_Studio,_2022.jpg",
+  "source": "wiki"
+ },
+ "106-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/QueenPerforming1977.jpg/500px-QueenPerforming1977.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:QueenPerforming1977.jpg",
+  "source": "wiki"
+ },
+ "107-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/BrianMayNov1977.jpg/1280px-BrianMayNov1977.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:BrianMayNov1977.jpg",
+  "source": "wiki"
+ },
+ "108-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/QueenPerforming1977.jpg/500px-QueenPerforming1977.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:QueenPerforming1977.jpg",
+  "source": "wiki"
+ },
+ "109-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hannover7907.jpg/500px-Hannover7907.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Hannover7907.jpg",
+  "source": "wiki"
+ },
+ "110-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Queen_1984_011.jpg/500px-Queen_1984_011.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Queen_1984_011.jpg",
+  "source": "wiki"
+ },
+ "111-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Queen_1984_0009.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Fichier:Queen_1984_0009.jpg",
+  "source": "wiki"
+ },
+ "112-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/The_Cross_1990_Neu_Isenburg_1.jpg/500px-The_Cross_1990_Neu_Isenburg_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:The_Cross_1990_Neu_Isenburg_1.jpg",
+  "source": "wiki"
+ },
+ "113-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Queenpaulkoeln.jpg/500px-Queenpaulkoeln.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Queenpaulkoeln.jpg",
+  "source": "wiki"
+ },
+ "114-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Queen-star-hollywood.jpg/500px-Queen-star-hollywood.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Queen-star-hollywood.jpg",
+  "source": "wiki"
+ }
+}

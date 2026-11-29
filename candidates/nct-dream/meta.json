@@ -1,0 +1,82 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743df3b263955ef7cb1dca7608",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/7cb7c9033044888247ba3f87b609d966/1000x1000-000000-80-0-0.jpg",
+  "note": "NCT DREAM",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_2.jpg?width=1200",
+  "note": "180902 \uc2a4\uce74\uc774\ud398\uc2a4\ud2f0\ubc8c NCT DREAM 2.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_1.jpg/1280px-180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:180902 \uc2a4\uce74\uc774\ud398\uc2a4\ud2f0\ubc8c NCT DREAM 1.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_2.jpg/1280px-180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:180902 \uc2a4\uce74\uc774\ud398\uc2a4\ud2f0\ubc8c NCT DREAM 2.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/MMA_2023_NCT_Dream_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:MMA 2023 NCT Dream 1.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/NCT_Dream_at_the_MMA_2023_Awards.jpg/1280px-NCT_Dream_at_the_MMA_2023_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:NCT Dream at the MMA 2023 Awards.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/NCT_Dream_Top_Ten_Awards%2C_2022_1.jpg/1280px-NCT_Dream_Top_Ten_Awards%2C_2022_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:NCT Dream Top Ten Awards, 2022 1.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/NCT_Dream_Top_Ten_Awards%2C_2022_2.jpg/1280px-NCT_Dream_Top_Ten_Awards%2C_2022_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:NCT Dream Top Ten Awards, 2022 2.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_2.jpg/1280px-180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:180902_\uc2a4\uce74\uc774\ud398\uc2a4\ud2f0\ubc8c_NCT_DREAM_2.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/MMA_2023_NCT_Dream_1.jpg/500px-MMA_2023_NCT_Dream_1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:MMA_2023_NCT_Dream_1.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/MMA_2023_NCT_Dream_1.jpg/500px-MMA_2023_NCT_Dream_1.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:MMA_2023_NCT_Dream_1.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_2.jpg/1280px-180902_%EC%8A%A4%EC%B9%B4%EC%9D%B4%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_NCT_DREAM_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:180902_\uc2a4\uce74\uc774\ud398\uc2a4\ud2f0\ubc8c_NCT_DREAM_2.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/NCT_Dream_at_MMA_2023.jpg/500px-NCT_Dream_at_MMA_2023.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:NCT_Dream_at_MMA_2023.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/NCT_Dream_at_the_MMA_2023_Awards.jpg/1280px-NCT_Dream_at_the_MMA_2023_Awards.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:NCT_Dream_at_the_MMA_2023_Awards.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/MMA_2023_NCT_Dream_1.jpg/500px-MMA_2023_NCT_Dream_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:MMA_2023_NCT_Dream_1.jpg",
+  "source": "wiki"
+ }
+}

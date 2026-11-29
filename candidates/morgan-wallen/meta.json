@@ -1,0 +1,72 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517498a9ee5f9cac5e3efa057f30",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/99726f6c15793e8d34ec6e93597049c8/1000x1000-000000-80-0-0.jpg",
+  "note": "Morgan Wallen",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morgan_Wallen_performing_at_Bank_of_America_Stadium.png?width=1200",
+  "note": "Morgan Wallen performing at Bank of America Stadium.png",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morgan_Wallen_performing_in_Salt_Lake_City.png?width=1200",
+  "note": "Morgan Wallen performing in Salt Lake City.png",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Morgan_Wallen_%28cropped%29.jpg/1280px-Morgan_Wallen_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Morgan Wallen (cropped).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Morgan_Wallen_Concert_November_13.jpg/1280px-Morgan_Wallen_Concert_November_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Morgan Wallen Concert November 13.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Morgan_Wallen_performing_at_Freedom_Fest_2019-original.jpg/1280px-Morgan_Wallen_performing_at_Freedom_Fest_2019-original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Morgan Wallen performing at Freedom Fest 2019-original.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg/1280px-Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Morgan Wallen performing at Freedom Fest 2019.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Morgan_Wallen.jpg/1280px-Morgan_Wallen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Morgan Wallen.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg/1280px-Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg/1280px-Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg/1280px-Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Morgan_Wallen.jpg/1280px-Morgan_Wallen.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Morgan_Wallen.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg/1280px-Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Morgan_Wallen_performing_at_Freedom_Fest_2019.jpg",
+  "source": "wiki"
+ }
+}

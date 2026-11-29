@@ -1,0 +1,32 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e6252cc367480d8fe43e711f",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/10c3e126379125d8697a44c70db711e5/1000x1000-000000-80-0-0.jpg",
+  "note": "Mora",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mora_cantante_y_compositor.jpg?width=1200",
+  "note": "Mora cantante y compositor.jpg",
+  "source": "wikidata"
+ },
+ "04-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mora_cantante_y_compositor.jpg/500px-Mora_cantante_y_compositor.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mora_cantante_y_compositor.jpg",
+  "source": "wiki"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mora_cantante_y_compositor.jpg/500px-Mora_cantante_y_compositor.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Mora_cantante_y_compositor.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mora_cantante_y_compositor.jpg/500px-Mora_cantante_y_compositor.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Mora_cantante_y_compositor.jpg",
+  "source": "wiki"
+ }
+}

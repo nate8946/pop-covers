@@ -1,0 +1,57 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b08ff289b18eb08abc6864c9",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/7a402274fff4ba326e894f444cb85903/1000x1000-000000-80-0-0.jpg",
+  "note": "NCT",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NCT_going_to_a_Music_Bank_recording_in_April_2018_01.png?width=1200",
+  "note": "NCT going to a Music Bank recording in April 2018 01.png",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/160820_busan_nct_127_02.png?width=1200",
+  "note": "160820 busan nct 127 02.png",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Circuit_breaker_and_a_cut-out.jpg/1280px-Circuit_breaker_and_a_cut-out.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Circuit breaker and a cut-out.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/181012_NCT127_KBS_%27%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%27_%EB%A6%AC%ED%97%88%EC%84%A4_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_%EC%98%81%EC%83%81_03_%28derived%29.jpg/1280px-181012_NCT127_KBS_%27%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%27_%EB%A6%AC%ED%97%88%EC%84%A4_%EC%B6%9C%EA%B7%BC%EA%B8%B8_%EC%A7%81%EC%BA%A0_%EC%98%81%EC%83%81_03_%28derived%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:181012 NCT127 KBS '\ubba4\uc9c1\ubc45\ud06c' \ub9ac\ud5c8\uc124 \ucd9c\uadfc\uae38 \uc9c1\ucea0 \uc601\uc0c1 03 (derived).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Small_shopping_carts.jpg/1280px-Small_shopping_carts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Small shopping carts.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/241025_Mark_Lee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:241025 Mark Lee.jpg",
+  "source": "commons"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg/1280px-NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:NCT127_-_Fact_Check_press_conference_Oct_6_2023.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/WayV_during_fanmeeting_in_December_2019_02.jpg/1280px-WayV_during_fanmeeting_in_December_2019_02.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:WayV_during_fanmeeting_in_December_2019_02.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/230526_NCT_DOJAEJUNG.jpg/1280px-230526_NCT_DOJAEJUNG.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:230526_NCT_DOJAEJUNG.jpg",
+  "source": "wiki"
+ }
+}

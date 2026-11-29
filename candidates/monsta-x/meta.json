@@ -1,0 +1,82 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051748950dd242f5fa3cf2bf75708",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/ffe1520808bf74015ba44be3302ac9fc/1000x1000-000000-80-0-0.jpg",
+  "note": "Monsta X",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017_Dream_Concert_in_Pyeongchang.jpg?width=1200",
+  "note": "2017 Dream Concert in Pyeongchang.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Monsta_X_The_Clan_Pt._2_Guilty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Monsta X The Clan Pt. 2 Guilty.jpg",
+  "source": "commons"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MonstaX_in_Golden_Disc_Awards_2019.jpg/500px-MonstaX_in_Golden_Disc_Awards_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:MonstaX_in_Golden_Disc_Awards_2019.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/KCON_2015_Monsta_X_4.jpg/1280px-KCON_2015_Monsta_X_4.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KCON_2015_Monsta_X_4.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/MonstaX_Live_at_KCON_2016_Los_Angeles_20160731-P1010499_%2829203527652%29.jpg/1280px-MonstaX_Live_at_KCON_2016_Los_Angeles_20160731-P1010499_%2829203527652%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:MonstaX_Live_at_KCON_2016_Los_Angeles_20160731-P1010499_(29203527652).jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MonstaX_in_Golden_Disc_Awards_2019.jpg/500px-MonstaX_in_Golden_Disc_Awards_2019.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:MonstaX_in_Golden_Disc_Awards_2019.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MonstaX_in_Golden_Disc_Awards_2019.jpg/500px-MonstaX_in_Golden_Disc_Awards_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:MonstaX_in_Golden_Disc_Awards_2019.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/KCON_2015_Monsta_X_4.jpg/1280px-KCON_2015_Monsta_X_4.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:KCON_2015_Monsta_X_4.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/MonstaX_Live_at_KCON_2016_Los_Angeles_20160731-P1010499_%2829203527652%29.jpg/1280px-MonstaX_Live_at_KCON_2016_Los_Angeles_20160731-P1010499_%2829203527652%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:MonstaX_Live_at_KCON_2016_Los_Angeles_20160731-P1010499_(29203527652).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MonstaX_in_Golden_Disc_Awards_2019.jpg/500px-MonstaX_in_Golden_Disc_Awards_2019.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:MonstaX_in_Golden_Disc_Awards_2019.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2017_Dream_Concert_in_Pyeongchang.jpg/1280px-2017_Dream_Concert_in_Pyeongchang.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:2017_Dream_Concert_in_Pyeongchang.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MonstaX_in_Golden_Disc_Awards_2019.jpg/500px-MonstaX_in_Golden_Disc_Awards_2019.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:MonstaX_in_Golden_Disc_Awards_2019.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Monsta_X_fanmeeting_in_Singapore.jpg/500px-Monsta_X_fanmeeting_in_Singapore.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Monsta_X_fanmeeting_in_Singapore.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/KCON_2015_Monsta_X_4.jpg/1280px-KCON_2015_Monsta_X_4.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:KCON_2015_Monsta_X_4.jpg",
+  "source": "wiki"
+ }
+}

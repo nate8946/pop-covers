@@ -1,0 +1,52 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517490f7f9fdc4aace2429df5883",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/a25e772e5eff34271c59a4038b610056/1000x1000-000000-80-0-0.jpg",
+  "note": "NATTI NATASHA   ",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg/1280px-Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Natti Natasha Backstage Don Francisco Te Invita.jpg",
+  "source": "commons"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Natti_Natasha_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Natti Natasha 2025 02.jpg",
+  "source": "commons"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Natti_Natasha_2019.jpg/330px-Natti_Natasha_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Natti_Natasha_2019.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Natti_Natasha_2019.jpg/330px-Natti_Natasha_2019.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Natti_Natasha_2019.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg/1280px-Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Natti_Natasha_2019.jpg/330px-Natti_Natasha_2019.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Natti_Natasha_2019.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Natti_Natasha_in_2019_3.jpg/500px-Natti_Natasha_in_2019_3.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Natti_Natasha_in_2019_3.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg/1280px-Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Natti_Natasha_Backstage_Don_Francisco_Te_Invita.jpg",
+  "source": "wiki"
+ }
+}

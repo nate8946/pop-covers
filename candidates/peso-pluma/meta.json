@@ -1,0 +1,67 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e5283f5b671cf618b82a2696",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/dde2bf89c1e8da0aeb94436681bc3aac/1000x1000-000000-80-0-0.jpg",
+  "note": "Peso Pluma",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PESO_PLUMA_-_2024.09.24_%283%29.jpg?width=1200",
+  "note": "PESO PLUMA - 2024.09.24 (3).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/PESO_PLUMA_-_2024.09.24_%283%29.jpg/1280px-PESO_PLUMA_-_2024.09.24_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:PESO PLUMA - 2024.09.24 (3).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/PESO_PLUMA_-_2024.09.24_%281%29.jpg/1280px-PESO_PLUMA_-_2024.09.24_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:PESO PLUMA - 2024.09.24 (1).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/PESO_PLUMA_-_2024.09.24_%282%29.jpg/1280px-PESO_PLUMA_-_2024.09.24_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:PESO PLUMA - 2024.09.24 (2).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/PESO_PLUMA_-_Concert_2023_%281%29.jpg/1280px-PESO_PLUMA_-_Concert_2023_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:PESO PLUMA - Concert 2023 (1).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/PESO_PLUMA_2023.jpg/1280px-PESO_PLUMA_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:PESO PLUMA 2023.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Peso_Pluma_Exodo_Tour_2024_SD.jpg/1280px-Peso_Pluma_Exodo_Tour_2024_SD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Peso Pluma Exodo Tour 2024 SD.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/PESO_PLUMA_-_2024.09.24_%283%29.jpg/1280px-PESO_PLUMA_-_2024.09.24_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:PESO_PLUMA_-_2024.09.24_(3).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/PESO_PLUMA_-_2024.09.24_%283%29.jpg/1280px-PESO_PLUMA_-_2024.09.24_%283%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:PESO_PLUMA_-_2024.09.24_(3).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/PESO_PLUMA_-_2024.09.24_%283%29.jpg/1280px-PESO_PLUMA_-_2024.09.24_%283%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:PESO_PLUMA_-_2024.09.24_(3).jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/PESO_PLUMA_-_2024.09.24_%283%29.jpg/1280px-PESO_PLUMA_-_2024.09.24_%283%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:PESO_PLUMA_-_2024.09.24_(3).jpg",
+  "source": "wiki"
+ }
+}

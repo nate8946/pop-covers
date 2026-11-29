@@ -1,0 +1,22 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051745e1c48a8d1b9ce8346539acb",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/d3a7418b4e44bf8ee3ae268067a86f09/1000x1000-000000-80-0-0.jpg",
+  "note": "Myke Towers",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Viaje_F%C3%A1tima_%28Portugal_2022%29.jpg/1280px-Viaje_F%C3%A1tima_%28Portugal_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Viaje F\u00e1tima (Portugal 2022).jpg",
+  "source": "commons"
+ },
+ "04-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Myke_Towers.jpg/500px-Myke_Towers.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Myke_Towers.jpg",
+  "source": "wiki"
+ }
+}

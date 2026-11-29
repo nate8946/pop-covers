@@ -1,0 +1,157 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743202f1bcacc6d8f581f32ffd",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/36556d769dc4052d915eb78c8daf98fb/1000x1000-000000-80-0-0.jpg",
+  "note": "OneRepublic",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wetten_dass_20130323_6475.jpg?width=1200",
+  "note": "Wetten dass 20130323 6475.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/OneRepublic_in_Australia.jpg/1280px-OneRepublic_in_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic in Australia.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/OneRepublic_%2848915633313%29.jpg/1280px-OneRepublic_%2848915633313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic (48915633313).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/OneRepublic_%2848916160836%29.jpg/1280px-OneRepublic_%2848916160836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic (48916160836).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/OneRepublic_%2848916367982%29.jpg/1280px-OneRepublic_%2848916367982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic (48916367982).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/OneRepublic_2016.JPG/1280px-OneRepublic_2016.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic 2016.JPG",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/OneRepublic_at_Spotify_On_Stage_BKK_2019.jpg/1280px-OneRepublic_at_Spotify_On_Stage_BKK_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic at Spotify On Stage BKK 2019.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/OneRepublic_at_Stadium_of_Fire_%2830016379328%29.jpg/1280px-OneRepublic_at_Stadium_of_Fire_%2830016379328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic at Stadium of Fire (30016379328).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/OneRepublic_at_Stadium_of_Fire_%2842981663035%29.jpg/1280px-OneRepublic_at_Stadium_of_Fire_%2842981663035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic at Stadium of Fire (42981663035).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/OneRepublic_at_Stadium_of_Fire_%2842981664075%29.jpg/1280px-OneRepublic_at_Stadium_of_Fire_%2842981664075%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic at Stadium of Fire (42981664075).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/OneRepublic_in_Bangkok_2017.jpg/1280px-OneRepublic_in_Bangkok_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic in Bangkok 2017.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg/1280px-OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:OneRepublic performing in Toronto, Canada, Aug 2017.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stadium_of_Fire_2018_%2842981660555%29.jpg/1280px-Stadium_of_Fire_2018_%2842981660555%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Stadium of Fire 2018 (42981660555).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wetten_dass_20130323_6475.jpg/1280px-Wetten_dass_20130323_6475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Wetten dass 20130323 6475.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wetten_dass_20130323_6506.jpg/1280px-Wetten_dass_20130323_6506.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Wetten dass 20130323 6506.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Wetten_dass_20130323_6523.jpg/1280px-Wetten_dass_20130323_6523.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Wetten dass 20130323 6523.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Wetten_dass_20130323_6527.jpg/1280px-Wetten_dass_20130323_6527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Wetten dass 20130323 6527.jpg",
+  "source": "commons"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg/1280px-OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:OneRepublic_performing_in_Toronto,_Canada,_Aug_2017.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Zermatt_Unplugged-2011-OneRepublic-Marc_Kronig.jpg/500px-Zermatt_Unplugged-2011-OneRepublic-Marc_Kronig.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Zermatt_Unplugged-2011-OneRepublic-Marc_Kronig.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/OneRepublic_in_Bangkok_2017.jpg/1280px-OneRepublic_in_Bangkok_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:OneRepublic_in_Bangkok_2017.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/OneRepublic_at_Spotify_On_Stage_BKK_2019.jpg/1280px-OneRepublic_at_Spotify_On_Stage_BKK_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:OneRepublic_at_Spotify_On_Stage_BKK_2019.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/OneRepublic_in_Australia.jpg/1280px-OneRepublic_in_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:OneRepublic_in_Australia.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wetten_dass_20130323_6475.jpg/1280px-Wetten_dass_20130323_6475.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Wetten_dass_20130323_6475.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/OneRepublic_in_Bangkok_2017.jpg/1280px-OneRepublic_in_Bangkok_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:OneRepublic_in_Bangkok_2017.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ryan_Tedder_OneRepublic_Austria_2.jpg/1280px-Ryan_Tedder_OneRepublic_Austria_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ryan_Tedder_OneRepublic_Austria_2.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Onerepublic.jpg/500px-Onerepublic.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Onerepublic.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg/1280px-OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:OneRepublic_performing_in_Toronto,_Canada,_Aug_2017.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/OneRepublic2013.jpg/500px-OneRepublic2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:OneRepublic2013.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Zermatt_Unplugged-2011-OneRepublic-Marc_Kronig.jpg/500px-Zermatt_Unplugged-2011-OneRepublic-Marc_Kronig.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Zermatt_Unplugged-2011-OneRepublic-Marc_Kronig.jpg",
+  "source": "wiki"
+ }
+}
