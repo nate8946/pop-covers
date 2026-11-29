@@ -1,0 +1,57 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517422d7d6f8981c7a27bf68a382",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/d258dd0d0f08366053e67feb79e5f193/1000x1000-000000-80-0-0.jpg",
+  "note": "Tems",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tems_on_NdaniTV_Sessions_-cropped.png?width=1200",
+  "note": "Tems on NdaniTV Sessions -cropped.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tems_on_NdaniTV_Sessions_Jan_2019.jpg/1280px-Tems_on_NdaniTV_Sessions_Jan_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tems on NdaniTV Sessions Jan 2019.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Teniola_Apata.jpg/1280px-Teniola_Apata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Teniola Apata.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Afro_Plus_Fest_with_Tems_%2855514652102%29.jpg/1280px-Afro_Plus_Fest_with_Tems_%2855514652102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Afro Plus Fest with Tems (55514652102).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Afro_Plus_Fest_with_Tems_%2855515658446%29.jpg/1280px-Afro_Plus_Fest_with_Tems_%2855515658446%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Afro Plus Fest with Tems (55515658446).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tems_Afro_Plus_Fest_%2855514652102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Tems Afro Plus Fest (55514652102).jpg",
+  "source": "commons"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tems_Afro_Plus_Fest_%2855514652102%29.jpg/500px-Tems_Afro_Plus_Fest_%2855514652102%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tems_Afro_Plus_Fest_(55514652102).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tems_in_2025.jpg/330px-Tems_in_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tems_in_2025.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tems_Afro_Plus_Fest_%2855514652102%29.jpg/500px-Tems_Afro_Plus_Fest_%2855514652102%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tems_Afro_Plus_Fest_(55514652102).jpg",
+  "source": "wiki"
+ }
+}

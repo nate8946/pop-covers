@@ -1,0 +1,197 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174b6d2631a4f75a584a1b4e2bf",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/505c7afb4f26e395223ea5e7aaee49de/1000x1000-000000-80-0-0.jpg",
+  "note": "SUPER JUNIOR",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Super_Junior_for_LG_Optimus_%28Crop%29.jpg?width=1200",
+  "note": "Super Junior for LG Optimus (Crop).jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%281%29.jpg?width=1200",
+  "note": "Super Junior at Kaohsiung Arena, Taiwan(1).jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Super_Junior_performs_%22Mr._Simple%22_at_SMTown_NY.jpg/1280px-Super_Junior_performs_%22Mr._Simple%22_at_SMTown_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Super Junior performs \"Mr. Simple\" at SMTown NY.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg/1280px-KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:KCON 2015 Super Junior DSC02998 (20357930851).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/G-ELF_treffen_11.8.2012_023a.jpg/1280px-G-ELF_treffen_11.8.2012_023a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:G-ELF treffen 11.8.2012 023a.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Super_Junior_Lightstick.JPG/1280px-Super_Junior_Lightstick.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Super Junior Lightstick.JPG",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Super_Junior_LSS_Let%27s_Standing_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Super Junior LSS Let's Standing Show.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg/1280px-KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KCON_2015_Super_Junior_DSC02998_(20357930851).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Super_Junior_in_BKK.jpg/1280px-Super_Junior_in_BKK.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Super_Junior_in_BKK.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%282%29.jpg/1280px-Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Super_Junior_at_Kaohsiung_Arena,_Taiwan(2).jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Super_Junior_Cropped.jpg/500px-Super_Junior_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Super_Junior_Cropped.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg/1280px-KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:KCON_2015_Super_Junior_DSC02998_(20357930851).jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Super_Junior_in_BKK.jpg/1280px-Super_Junior_in_BKK.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Super_Junior_in_BKK.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Super_Junior_from_Acrofan_%28cropped%29.jpg/500px-Super_Junior_from_Acrofan_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Super_Junior_from_Acrofan_(cropped).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%281%29.jpg/1280px-Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Super_Junior_at_Kaohsiung_Arena,_Taiwan(1).jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Super_Junior-M_from_Acrofan.JPG/500px-Super_Junior-M_from_Acrofan.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Super_Junior-M_from_Acrofan.JPG",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/KCON_2015_Super_Junior_2.jpg/1280px-KCON_2015_Super_Junior_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:KCON_2015_Super_Junior_2.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%282%29_Cropped.JPG/1280px-Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%282%29_Cropped.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Super_Junior_at_Kaohsiung_Arena,_Taiwan(2)_Cropped.JPG",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Super_Junior_in_BKK.jpg/1280px-Super_Junior_in_BKK.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Super_Junior_in_BKK.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Super_Junior_Hanoi.jpg/500px-Super_Junior_Hanoi.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Super_Junior_Hanoi.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Super_Junior_2012.jpg/500px-Super_Junior_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Super_Junior_2012.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Super_Junior_performs_%22Mr._Simple%22_at_SMTown_NY.jpg/1280px-Super_Junior_performs_%22Mr._Simple%22_at_SMTown_NY.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Super_Junior_performs_\"Mr._Simple\"_at_SMTown_NY.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/G-ELF_treffen_11.8.2012_023a.jpg/1280px-G-ELF_treffen_11.8.2012_023a.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:G-ELF_treffen_11.8.2012_023a.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Super_junior111.jpg/500px-Super_junior111.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Super_junior111.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/pt/thumb/b/b4/8672913580_70d82b81e2_z.jpg/500px-8672913580_70d82b81e2_z.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:8672913580_70d82b81e2_z.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/KCON_2015_Super_Junior_2.jpg/1280px-KCON_2015_Super_Junior_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:KCON_2015_Super_Junior_2.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Super_Junior_performing_at_%27MBC_Korean_Music_Wave_In_Google%27_concert.jpg/1280px-Super_Junior_performing_at_%27MBC_Korean_Music_Wave_In_Google%27_concert.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Super_Junior_performing_at_'MBC_Korean_Music_Wave_In_Google'_concert.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Korea_President_Park_KPOP_cONCERT_20130628_04.jpg/1280px-Korea_President_Park_KPOP_cONCERT_20130628_04.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Korea_President_Park_KPOP_cONCERT_20130628_04.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hangeng.JPG/500px-Hangeng.JPG?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Hangeng.JPG",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Super_Junior_in_BKK.jpg/1280px-Super_Junior_in_BKK.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Super_Junior_in_BKK.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%282%29.jpg/1280px-Super_Junior_at_Kaohsiung_Arena%2C_Taiwan%282%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Super_Junior_at_Kaohsiung_Arena,_Taiwan(2).jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Super_junior111.jpg/500px-Super_junior111.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Super_junior111.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Super_Junior_in_BKK.jpg/1280px-Super_Junior_in_BKK.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Super_Junior_in_BKK.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Super_Junior_in_BKK.jpg/1280px-Super_Junior_in_BKK.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Super_Junior_in_BKK.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Super_Junior_performs_%22Mr._Simple%22_at_SMTown_NY.jpg/1280px-Super_Junior_performs_%22Mr._Simple%22_at_SMTown_NY.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Super_Junior_performs_\"Mr._Simple\"_at_SMTown_NY.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/KCON_2015_Super_Junior_2.jpg/1280px-KCON_2015_Super_Junior_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:KCON_2015_Super_Junior_2.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Super_Junior_Cropped.jpg/500px-Super_Junior_Cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Super_Junior_Cropped.jpg",
+  "source": "wiki"
+ }
+}

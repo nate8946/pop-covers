@@ -1,0 +1,182 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b13684907cd609d10d41f0b8",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/3ec6ccca154ced983a5ff05ffd123afc/1000x1000-000000-80-0-0.jpg",
+  "note": "Usher",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Usher_Milan_2026.jpg?width=1200",
+  "note": "Usher Milan 2026.jpg",
+  "source": "wikidata"
+ },
+ "04-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Usher_Milan_2026.jpg/330px-Usher_Milan_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_Milan_2026.jpg",
+  "source": "wiki"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Usher04.jpg/330px-Usher04.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher04.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Usher_Looking_To_Obama.jpg/500px-Usher_Looking_To_Obama.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_Looking_To_Obama.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Usher_at_Madison_Square_Garden_by_Loren_Wohl.jpg/500px-Usher_at_Madison_Square_Garden_by_Loren_Wohl.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_at_Madison_Square_Garden_by_Loren_Wohl.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Usher_OMG_Houston.jpg/500px-Usher_OMG_Houston.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_OMG_Houston.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Usher_SAP_Arena_%28cropped%29.jpg/1280px-Usher_SAP_Arena_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_SAP_Arena_(cropped).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Usher_%2816571645134%29_%28cropped%29.jpg/1280px-Usher_%2816571645134%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_(16571645134)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/First_Lady_Melania_Trump_at_the_Kennedy_Center_%2848688952977%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:First_Lady_Melania_Trump_at_the_Kennedy_Center_(48688952977)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Michael_Jackson1_1988.jpg/500px-Michael_Jackson1_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Michael_Jackson1_1988.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Usherraymond_%28300dpi%29.jpg/1280px-Usherraymond_%28300dpi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usherraymond_(300dpi).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Usher_on_USS_Kearsarge_2_%28cropped%29.jpg/500px-Usher_on_USS_Kearsarge_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_on_USS_Kearsarge_2_(cropped).jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/American_Artist_Usher_Delivers_Remarks_at_the_2015_Kennedy_Center_Honors_Dinner_in_Washington_%2823586745516%29.jpg/1280px-American_Artist_Usher_Delivers_Remarks_at_the_2015_Kennedy_Center_Honors_Dinner_in_Washington_%2823586745516%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:American_Artist_Usher_Delivers_Remarks_at_the_2015_Kennedy_Center_Honors_Dinner_in_Washington_(23586745516).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Usher_Raymond_by_Sandra_Alphonse_2.jpg/330px-Usher_Raymond_by_Sandra_Alphonse_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_Raymond_by_Sandra_Alphonse_2.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Usher_Ring_%28cropped%29.jpg/500px-Usher_Ring_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_Ring_(cropped).jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Usher_speech.jpg/500px-Usher_speech.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Usher_speech.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rozonda_Thomas.jpg/500px-Rozonda_Thomas.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Rozonda_Thomas.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Usher_Milan_2026.jpg/330px-Usher_Milan_2026.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Usher_Milan_2026.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Usher_and_Shakira_at_the_Obama_inauguration%2C_2009.jpg/1280px-Usher_and_Shakira_at_the_Obama_inauguration%2C_2009.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Usher_and_Shakira_at_the_Obama_inauguration,_2009.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/American_Artist_Usher_Delivers_Remarks_at_the_2015_Kennedy_Center_Honors_Dinner_in_Washington_%2823586745516%29.jpg/1280px-American_Artist_Usher_Delivers_Remarks_at_the_2015_Kennedy_Center_Honors_Dinner_in_Washington_%2823586745516%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:American_Artist_Usher_Delivers_Remarks_at_the_2015_Kennedy_Center_Honors_Dinner_in_Washington_(23586745516).jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Usher_Cannes_2016_retusche.jpg/500px-Usher_Cannes_2016_retusche.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Usher_Cannes_2016_retusche.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dallas_Downtown.jpg/500px-Dallas_Downtown.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Dallas_Downtown.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Usher_Miami.jpg/1280px-Usher_Miami.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Usher_Miami.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Usher_and_Shakira_at_the_Obama_inauguration%2C_2009.jpg/1280px-Usher_and_Shakira_at_the_Obama_inauguration%2C_2009.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Usher_and_Shakira_at_the_Obama_inauguration,_2009.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Usher_OMG_Houston.jpg/500px-Usher_OMG_Houston.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Usher_OMG_Houston.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Usher_Ring.jpg/500px-Usher_Ring.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Usher_Ring.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Usher_Raymond_by_Sandra_Alphonse_%28Straighten_Crop%29.jpg/500px-Usher_Raymond_by_Sandra_Alphonse_%28Straighten_Crop%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Usher_Raymond_by_Sandra_Alphonse_(Straighten_Crop).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Usher_Cannes_2016_retusche.jpg/500px-Usher_Cannes_2016_retusche.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Usher_Cannes_2016_retusche.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Usher_OMG_Houston.jpg/500px-Usher_OMG_Houston.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Usher_OMG_Houston.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Usher_Cannes_2016_retusche.jpg/500px-Usher_Cannes_2016_retusche.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Usher_Cannes_2016_retusche.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Usher_Miami.jpg/1280px-Usher_Miami.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Usher_Miami.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Looking_to_Obama.jpg/1280px-Looking_to_Obama.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Looking_to_Obama.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Usher_OMG_Houston.jpg/500px-Usher_OMG_Houston.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Usher_OMG_Houston.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/First_Lady_Melania_Trump_at_the_Kennedy_Center_%2848688952977%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Fichier:First_Lady_Melania_Trump_at_the_Kennedy_Center_(48688952977)_(cropped).jpg",
+  "source": "wiki"
+ }
+}

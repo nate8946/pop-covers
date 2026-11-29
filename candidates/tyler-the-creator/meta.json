@@ -1,0 +1,337 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174df2728294ff77dd11eeb18fb",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/5eceecd683beab6dd901a7931294a121/1000x1000-000000-80-0-0.jpg",
+  "note": "Tyler, The Creator",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg?width=1200",
+  "note": "Tyler, The Creator (8048745695) (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Tyler_The_Creator_Toronto_2025.jpg/1280px-Tyler_The_Creator_Toronto_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler The Creator Toronto 2025.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Don%27t_Tap_The_Glass_Reveal.jpg/1280px-Don%27t_Tap_The_Glass_Reveal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Don't Tap The Glass Reveal.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg/1280px-Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler the Creator (52163761341) (cropped).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_03.jpg/1280px-2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 Tyler, The Creator in Ziggo Dome in Amsterdam, the Netherlands 03.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Tyler%2C_the_Creator_performing_%22Darling%2C_I%22_at_the_Barclays_Center_for_the_Chromakopia_World_Tour_%282025%29.jpg/1280px-Tyler%2C_the_Creator_performing_%22Darling%2C_I%22_at_the_Barclays_Center_for_the_Chromakopia_World_Tour_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, the Creator performing \"Darling, I\" at the Barclays Center for the Chromakopia World Tour (2025).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_05.jpg/1280px-2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 Tyler, The Creator in Ziggo Dome in Amsterdam, the Netherlands 05.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tyler_the_Creator_and_Frank_Ocean_Coachella_2012.jpg/1280px-Tyler_the_Creator_and_Frank_Ocean_Coachella_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler the Creator and Frank Ocean Coachella 2012.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tyler%2C_The_Creator_%288048745695%29.jpg/1280px-Tyler%2C_The_Creator_%288048745695%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, The Creator (8048745695).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_06.jpg/1280px-2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 Tyler, The Creator in Ziggo Dome in Amsterdam, the Netherlands 06.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tyler%2C_the_Creator_and_Earl_Sweatshirt..jpg/1280px-Tyler%2C_the_Creator_and_Earl_Sweatshirt..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, the Creator and Earl Sweatshirt..jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_07.jpg/1280px-2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 Tyler, The Creator in Ziggo Dome in Amsterdam, the Netherlands 07.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Closing_of_the_Chromakopia_World_Tour.jpg/1280px-Closing_of_the_Chromakopia_World_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Closing of the Chromakopia World Tour.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ending_of_Balloon_on_the_Chromakopia_World_Tour.jpg/1280px-Ending_of_Balloon_on_the_Chromakopia_World_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ending of Balloon on the Chromakopia World Tour.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tyler%2C_The_Creator_X_Earl_Sweatshirt_%40_Fox_Theater_Pomona.jpg/1280px-Tyler%2C_The_Creator_X_Earl_Sweatshirt_%40_Fox_Theater_Pomona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, The Creator X Earl Sweatshirt @ Fox Theater Pomona.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_02.jpg/1280px-2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 Tyler, The Creator in Ziggo Dome in Amsterdam, the Netherlands 02.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_01.jpg/1280px-2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 Tyler, The Creator in Ziggo Dome in Amsterdam, the Netherlands 01.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Tyler%2C_the_Creator_at_the_2016_Governors_Ball_%284%29.jpg/1280px-Tyler%2C_the_Creator_at_the_2016_Governors_Ball_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, the Creator at the 2016 Governors Ball (4).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tyler%2C_The_Creator_preforming_Like_Him_during_the_Chromakopia_World_Tour.jpg/1280px-Tyler%2C_The_Creator_preforming_Like_Him_during_the_Chromakopia_World_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, The Creator preforming Like Him during the Chromakopia World Tour.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Tyler, The Creator (8048745695) (cropped).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chromakopia_The_World_Tour_-_Ziggo_Dome_004.jpg/1280px-Chromakopia_The_World_Tour_-_Ziggo_Dome_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Chromakopia The World Tour - Ziggo Dome 004.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Chromakopia_The_World_Tour_-_Ziggo_Dome_002.jpg/1280px-Chromakopia_The_World_Tour_-_Ziggo_Dome_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Chromakopia The World Tour - Ziggo Dome 002.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Chromakopia_The_World_Tour_-_Ziggo_Dome_006.jpg/1280px-Chromakopia_The_World_Tour_-_Ziggo_Dome_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Chromakopia The World Tour - Ziggo Dome 006.jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tyler_the_Creator_by_David_Hwang.jpg/1280px-Tyler_the_Creator_by_David_Hwang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler the Creator by David Hwang.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tyler%2C_The_Creator_on_The_Chromakopia_World_Tour.jpg/1280px-Tyler%2C_The_Creator_on_The_Chromakopia_World_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, The Creator on The Chromakopia World Tour.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Tyler%2C_The_Creator_preforming_during_the_Chromakopia_World_Tour.jpg/1280px-Tyler%2C_The_Creator_preforming_during_the_Chromakopia_World_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, The Creator preforming during the Chromakopia World Tour.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Tyler_the_Creator_by_David_Hwang_3.jpg/1280px-Tyler_the_Creator_by_David_Hwang_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler the Creator by David Hwang 3.jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tyler%2C_the_Creator_Performing_at_The_Barclays_Center_for_the_Chromakopia_World_Tour_%282025%29.jpg/1280px-Tyler%2C_the_Creator_Performing_at_The_Barclays_Center_for_the_Chromakopia_World_Tour_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, the Creator Performing at The Barclays Center for the Chromakopia World Tour (2025).jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tyler_The_Creator.jpg/1280px-Tyler_The_Creator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler The Creator.jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_04.jpg/1280px-2025_Tyler%2C_The_Creator_in_Ziggo_Dome_in_Amsterdam%2C_the_Netherlands_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025 Tyler, The Creator in Ziggo Dome in Amsterdam, the Netherlands 04.jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Chromakopia_The_World_Tour_-_Ziggo_Dome_001.jpg/1280px-Chromakopia_The_World_Tour_-_Ziggo_Dome_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Chromakopia The World Tour - Ziggo Dome 001.jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tyler%2C_the_Creator_with_Pharrell_Coachella2011_0350.jpg/1280px-Tyler%2C_the_Creator_with_Pharrell_Coachella2011_0350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler, the Creator with Pharrell Coachella2011 0350.jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Tyler_the_Creator_by_David_Hwang_2.jpg/1280px-Tyler_the_Creator_by_David_Hwang_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tyler the Creator by David Hwang 2.jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Okra_Tyler_the_Creator.jpg/1280px-Okra_Tyler_the_Creator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Okra Tyler the Creator.jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Brooklyn%2C_New_York_Chromakopia_Concert.jpg/1280px-Brooklyn%2C_New_York_Chromakopia_Concert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Brooklyn, New York Chromakopia Concert.jpg",
+  "source": "commons"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg/1280px-Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tyler_The_Creator_Toronto_2025_(cropped).jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tyler_the_creator.jpg/500px-Tyler_the_creator.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tyler_the_creator.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg/500px-Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tyler,_The_Creator_(8048745695)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tyler%2C_the_Creator_-_Bimmer_Moscow_%28crop%29.jpeg/500px-Tyler%2C_the_Creator_-_Bimmer_Moscow_%28crop%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tyler,_the_Creator_-_Bimmer_Moscow_(crop).jpeg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tyler_In_Pittsburgh.jpg/500px-Tyler_In_Pittsburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tyler_In_Pittsburgh.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg/1280px-Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tyler_the_Creator_(52163761341)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg/1280px-Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tyler_on_his_pink_BMX_%288048750942%29.jpg/1280px-Tyler_on_his_pink_BMX_%288048750942%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tyler_on_his_pink_BMX_(8048750942).jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg/1280px-Tyler_The_Creator_Toronto_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tyler_The_Creator_Toronto_2025_(cropped).jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tyler_the_creator.jpg/500px-Tyler_the_creator.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tyler_the_creator.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tyler%2C_the_Creator_at_the_2016_Governors_Ball.jpg/1280px-Tyler%2C_the_Creator_at_the_2016_Governors_Ball.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tyler,_the_Creator_at_the_2016_Governors_Ball.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg/1280px-Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tyler_on_his_pink_BMX_%288048750942%29.jpg/1280px-Tyler_on_his_pink_BMX_%288048750942%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tyler_on_his_pink_BMX_(8048750942).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg/1280px-Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tyler_the_Creator_(52163761341)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg/500px-Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tyler,_The_Creator_(8048745695)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tyler_the_creator.jpg/500px-Tyler_the_creator.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tyler_the_creator.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tyler%2C_the_Creator_and_Earl_Sweatshirt..jpg/1280px-Tyler%2C_the_Creator_and_Earl_Sweatshirt..jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tyler,_the_Creator_and_Earl_Sweatshirt..jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tyler%2C_the_Creator_-_Bimmer_Moscow_%28crop%29.jpeg/500px-Tyler%2C_the_Creator_-_Bimmer_Moscow_%28crop%29.jpeg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tyler,_the_Creator_-_Bimmer_Moscow_(crop).jpeg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tyler_on_his_pink_BMX_%288048750942%29.jpg/1280px-Tyler_on_his_pink_BMX_%288048750942%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tyler_on_his_pink_BMX_(8048750942).jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg/500px-Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Tyler,_The_Creator_(8048745695)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg/1280px-Tyler_the_Creator_%2852163761341%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tyler_the_Creator_(52163761341)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tyler_the_creator.jpg/500px-Tyler_the_creator.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tyler_the_creator.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg/500px-Tyler%2C_The_Creator_%288048745695%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tyler,_The_Creator_(8048745695)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tyler%2C_the_Creator_-_Bimmer_Moscow_%28crop%29.jpeg/500px-Tyler%2C_the_Creator_-_Bimmer_Moscow_%28crop%29.jpeg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tyler,_the_Creator_-_Bimmer_Moscow_(crop).jpeg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tyler_In_Pittsburgh.jpg/500px-Tyler_In_Pittsburgh.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tyler_In_Pittsburgh.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Tyler_The_Creator_Toronto_2025.jpg/1280px-Tyler_The_Creator_Toronto_2025.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tyler_The_Creator_Toronto_2025.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg/1280px-Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Pharrell_Williams_-_Global_Citizen_Festival_Hamburg_02.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tyler_on_his_pink_BMX_%288048750942%29.jpg/1280px-Tyler_on_his_pink_BMX_%288048750942%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tyler_on_his_pink_BMX_(8048750942).jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tyler_the_creator.jpg/500px-Tyler_the_creator.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tyler_the_creator.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tyler%2C_the_Creator_and_Earl_Sweatshirt..jpg/1280px-Tyler%2C_the_Creator_and_Earl_Sweatshirt..jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tyler,_the_Creator_and_Earl_Sweatshirt..jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051740e64fb94acbb752960c823e9",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/3f543331d94e4d51c4b562a0f02c7123/1000x1000-000000-80-0-0.jpg",
+  "note": "Sam Smith",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SamSmith-byPhilipRomano.jpg?width=1200",
+  "note": "SamSmith-byPhilipRomano.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sam_Smith_Lollapalooza_2015-1_cropped.jpg/1280px-Sam_Smith_Lollapalooza_2015-1_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sam Smith Lollapalooza 2015-1 cropped.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sam_Smith%27s_The_Thrill_of_It_All_Tour_in_Manila.jpg/1280px-Sam_Smith%27s_The_Thrill_of_It_All_Tour_in_Manila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sam Smith's The Thrill of It All Tour in Manila.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SamSmith-byPhilipRomano.jpg/1280px-SamSmith-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:SamSmith-byPhilipRomano.jpg",
+  "source": "commons"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sam_Smith_2_%2815425586230%29.jpg/1280px-Sam_Smith_2_%2815425586230%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Sam_Smith_2_(15425586230).jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Sam_Smith_Lollapalooza_2015-3.jpg/1280px-Sam_Smith_Lollapalooza_2015-3.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Sam_Smith_Lollapalooza_2015-3.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sam_Smith_Xcel_Energy_Center_8-24-2018_-_0001_129.jpg/1280px-Sam_Smith_Xcel_Energy_Center_8-24-2018_-_0001_129.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Sam_Smith_Xcel_Energy_Center_8-24-2018_-_0001_129.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Calvin_Harris%2C_Rag%27n%27Bone_Man%2C_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019_3.jpg/1280px-Calvin_Harris%2C_Rag%27n%27Bone_Man%2C_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019_3.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Calvin_Harris,_Rag'n'Bone_Man,_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019_3.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Sam_Smith_live_in_the_Netherlands.jpg/1280px-Sam_Smith_live_in_the_Netherlands.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Sam_Smith_live_in_the_Netherlands.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/ADELE_LIVE_2016_-_HELLO_-_ST.PAUL_-_night_1_-_Copy.jpg/1280px-ADELE_LIVE_2016_-_HELLO_-_ST.PAUL_-_night_1_-_Copy.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ADELE_LIVE_2016_-_HELLO_-_ST.PAUL_-_night_1_-_Copy.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/1280px-Amy_Winehouse_f4962007_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Amy_Winehouse_f4962007_crop.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SamSmith-byPhilipRomano.jpg/1280px-SamSmith-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:SamSmith-byPhilipRomano.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/20150319174535%21Sam_Smith_%28Oct.jpg/1280px-20150319174535%21Sam_Smith_%28Oct.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:20150319174535!Sam_Smith_(Oct.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sam_Smith_Lollapalooza_2015-6_cropped.jpg/1280px-Sam_Smith_Lollapalooza_2015-6_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Sam_Smith_Lollapalooza_2015-6_cropped.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flickr_Whitney_Houston_performing_on_GMA_2009_4.jpg/1280px-Flickr_Whitney_Houston_performing_on_GMA_2009_4.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Flickr_Whitney_Houston_performing_on_GMA_2009_4.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Lady_Gaga_performing_Poker_Face_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2_%28edited%29.jpg/1280px-Lady_Gaga_performing_Poker_Face_on_The_Monster_Ball_Tour%2C_Newcastle%2C_March_2010-2_%28edited%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Lady_Gaga_performing_Poker_Face_on_The_Monster_Ball_Tour,_Newcastle,_March_2010-2_(edited).jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sam_Smith_Lollapalooza_2015-1_cropped.jpg/1280px-Sam_Smith_Lollapalooza_2015-1_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Sam_Smith_Lollapalooza_2015-1_cropped.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/London_Skyline.jpg/1280px-London_Skyline.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:London_Skyline.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/20150319174535%21Sam_Smith_%28Oct.jpg/1280px-20150319174535%21Sam_Smith_%28Oct.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:20150319174535!Sam_Smith_(Oct.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/pt/thumb/b/ba/In_the_Lonely_Hour.jpg/330px-In_the_Lonely_Hour.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:In_the_Lonely_Hour.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Amy_Winehouse_-Virgin_Festival%2C_Pimlico%2C_Baltimore%2C_Maryland-4August2007_%28cropped%29.jpg/1280px-Amy_Winehouse_-Virgin_Festival%2C_Pimlico%2C_Baltimore%2C_Maryland-4August2007_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Amy_Winehouse_-Virgin_Festival,_Pimlico,_Baltimore,_Maryland-4August2007_(cropped).jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Lady_Gaga_Toronto_Film_Festival_2017_%28cropped%29.jpg/500px-Lady_Gaga_Toronto_Film_Festival_2017_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Lady_Gaga_Toronto_Film_Festival_2017_(cropped).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Michael.jpeg/1280px-George_Michael.jpeg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:George_Michael.jpeg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Sam_Smith_Lollapalooza_2015-9_%28cropped%29.jpg/500px-Sam_Smith_Lollapalooza_2015-9_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Sam_Smith_Lollapalooza_2015-9_(cropped).jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sam_Smith_Lollapalooza_2015_%28cropped%29.jpg/1280px-Sam_Smith_Lollapalooza_2015_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Sam_Smith_Lollapalooza_2015_(cropped).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sam_Smith_%28Oct._23%2C_2014%29_02.jpg/1280px-Sam_Smith_%28Oct._23%2C_2014%29_02.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Sam_Smith_(Oct._23,_2014)_02.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Sam_Smith_performs_at_the_Respect_for_Marriage_Act_bill_signing_%2852651190884%29.jpg/1280px-Sam_Smith_performs_at_the_Respect_for_Marriage_Act_bill_signing_%2852651190884%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Sam_Smith_performs_at_the_Respect_for_Marriage_Act_bill_signing_(52651190884).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SamSmith-byPhilipRomano.jpg/1280px-SamSmith-byPhilipRomano.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:SamSmith-byPhilipRomano.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sam_Smith_in_Boston.jpg/1280px-Sam_Smith_in_Boston.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Sam_Smith_in_Boston.jpg",
+  "source": "wiki"
+ }
+}

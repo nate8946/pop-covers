@@ -1,0 +1,172 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e412a782245eb20d9626c601",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/879015e713cc6ad6ffaeec154c027505/1000x1000-000000-80-0-0.jpg",
+  "note": "Tame Impala",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tame_Impala.jpg?width=1200",
+  "note": "Tame Impala.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tame_Impala-3760_%2818222291464%29.jpg?width=1200",
+  "note": "Tame Impala-3760 (18222291464).jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tame_Impala_Lollapalooza_2015-8.jpg/1280px-Tame_Impala_Lollapalooza_2015-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tame Impala Lollapalooza 2015-8.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg/1280px-Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tame Impala Deadbeat Tour in Lyon on 10th April 2026.jpg",
+  "source": "commons"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/1280px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tame_Impala.jpg/1280px-Tame_Impala.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tame_Impala_%40_Somerville_Auditorium_%2826_4_2009%29_%283493410996%29.jpg/330px-Tame_Impala_%40_Somerville_Auditorium_%2826_4_2009%29_%283493410996%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_@_Somerville_Auditorium_(26_4_2009)_(3493410996).jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tame_Impala_%40_Sir_Stewart_Bovell_Park_%283_1_2011%29_%285359140996%29.jpg/330px-Tame_Impala_%40_Sir_Stewart_Bovell_Park_%283_1_2011%29_%285359140996%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_@_Sir_Stewart_Bovell_Park_(3_1_2011)_(5359140996).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Tame-impala-1350426199.jpg/500px-Tame-impala-1350426199.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame-impala-1350426199.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tame_Impala-3730_%2818222361334%29.jpg/1280px-Tame_Impala-3730_%2818222361334%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala-3730_(18222361334).jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Tame_Impala_Lollapalooza_2015-9.jpg/1280px-Tame_Impala_Lollapalooza_2015-9.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_Lollapalooza_2015-9.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tame_Impala_Red_Rocks_08.31.16_%2829359902166%29.jpg/1280px-Tame_Impala_Red_Rocks_08.31.16_%2829359902166%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_Red_Rocks_08.31.16_(29359902166).jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tame_Impala_Primavera19_-255_%2848986107241%29.jpg/1280px-Tame_Impala_Primavera19_-255_%2848986107241%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_Primavera19_-255_(48986107241).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tame_Impala_-_Southside_Festival_2019_7452.jpg/1280px-Tame_Impala_-_Southside_Festival_2019_7452.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_-_Southside_Festival_2019_7452.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg/1280px-Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tame_Impala-3760_%2818222291464%29.jpg/1280px-Tame_Impala-3760_%2818222291464%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala-3760_(18222291464).jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tame_Impala_%40_La_Riviera%2C_Madrid_%289280795653%29.jpg/1280px-Tame_Impala_%40_La_Riviera%2C_Madrid_%289280795653%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tame_Impala_@_La_Riviera,_Madrid_(9280795653).jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/1280px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tame_Impala.jpg/1280px-Tame_Impala.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tame_Impala.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tame_Impala_Lollapalooza_2015-10.jpg/1280px-Tame_Impala_Lollapalooza_2015-10.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tame_Impala_Lollapalooza_2015-10.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tame_Impala_%40_La_Riviera%2C_Madrid_%289280795653%29.jpg/1280px-Tame_Impala_%40_La_Riviera%2C_Madrid_%289280795653%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tame_Impala_@_La_Riviera,_Madrid_(9280795653).jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/1280px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tame_Impala_%40_Somerville_Auditorium_%2826_4_2009%29_%283493410996%29.jpg/330px-Tame_Impala_%40_Somerville_Auditorium_%2826_4_2009%29_%283493410996%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tame_Impala_@_Somerville_Auditorium_(26_4_2009)_(3493410996).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tame_Impala_%40_Sir_Stewart_Bovell_Park_%283_1_2011%29_%285359140996%29.jpg/330px-Tame_Impala_%40_Sir_Stewart_Bovell_Park_%283_1_2011%29_%285359140996%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tame_Impala_@_Sir_Stewart_Bovell_Park_(3_1_2011)_(5359140996).jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_Red_Rocks_08.31.16_%2829394101205%29.jpg/1280px-Tame_Impala_Red_Rocks_08.31.16_%2829394101205%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tame_Impala_Red_Rocks_08.31.16_(29394101205).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tame_Impala_Surly_Brewing_in_Minneapolis_2019_%2848419382936%29.jpg/1280px-Tame_Impala_Surly_Brewing_in_Minneapolis_2019_%2848419382936%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tame_Impala_Surly_Brewing_in_Minneapolis_2019_(48419382936).jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tame_Impala-3760_%2818222291464%29.jpg/1280px-Tame_Impala-3760_%2818222291464%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tame_Impala-3760_(18222291464).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tame_Impala-3760_%2818222291464%29.jpg/1280px-Tame_Impala-3760_%2818222291464%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Tame_Impala-3760_(18222291464).jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/1280px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/1280px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tame_Impala_%40_Sir_Stewart_Bovell_Park_%283_1_2011%29_%285358527155%29.jpg/500px-Tame_Impala_%40_Sir_Stewart_Bovell_Park_%283_1_2011%29_%285358527155%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tame_Impala_@_Sir_Stewart_Bovell_Park_(3_1_2011)_(5358527155).jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg/1280px-Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tame_Impala_Deadbeat_Tour_in_Lyon_on_10th_April_2026.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174946efd7262fe76ff1f08e776",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/23c876ef117595c52e3d7844769d122b/1000x1000-000000-80-0-0.jpg",
+  "note": "TREASURE",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/230415_%ED%8A%B8%EB%A0%88%EC%A0%80_Hello_Tour_in_Manila.jpg?width=1200",
+  "note": "230415 \ud2b8\ub808\uc800 Hello Tour in Manila.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/20230806_TREASURE_%28%ED%8A%B8%EB%A0%88%EC%A0%80%29.jpg/1280px-20230806_TREASURE_%28%ED%8A%B8%EB%A0%88%EC%A0%80%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:20230806 TREASURE (\ud2b8\ub808\uc800).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/230415_%ED%8A%B8%EB%A0%88%EC%A0%80_Hello_Tour_in_Manila.jpg/1280px-230415_%ED%8A%B8%EB%A0%88%EC%A0%80_Hello_Tour_in_Manila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:230415 \ud2b8\ub808\uc800 Hello Tour in Manila.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/230707_TREASURE%28%ED%8A%B8%EB%A0%88%EC%A0%80%29_Doyoung_in_Incheon_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:230707 TREASURE(\ud2b8\ub808\uc800) Doyoung in Incheon Airport.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/230707_TREASURE%28%ED%8A%B8%EB%A0%88%EC%A0%80%29_Haruto_in_Incheon_Airport.jpg/1280px-230707_TREASURE%28%ED%8A%B8%EB%A0%88%EC%A0%80%29_Haruto_in_Incheon_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:230707 TREASURE(\ud2b8\ub808\uc800) Haruto in Incheon Airport.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/230707_TREASURE%28%ED%8A%B8%EB%A0%88%EC%A0%80%29_Junghwan_ICN.jpg/1280px-230707_TREASURE%28%ED%8A%B8%EB%A0%88%EC%A0%80%29_Junghwan_ICN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:230707 TREASURE(\ud2b8\ub808\uc800) Junghwan ICN.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/230806_%ED%8A%B8%EB%A0%88%EC%A0%80_%28TREASURE%29_SBS_%ED%8C%8C%EC%9B%8CFM_%EB%91%90%EC%8B%9C%ED%83%88%EC%B6%9C_%EC%BB%AC%ED%88%AC%EC%87%BC.jpg/1280px-230806_%ED%8A%B8%EB%A0%88%EC%A0%80_%28TREASURE%29_SBS_%ED%8C%8C%EC%9B%8CFM_%EB%91%90%EC%8B%9C%ED%83%88%EC%B6%9C_%EC%BB%AC%ED%88%AC%EC%87%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:230806 \ud2b8\ub808\uc800 (TREASURE) SBS \ud30c\uc6ccFM \ub450\uc2dc\ud0c8\ucd9c \uceec\ud22c\uc1fc.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/240405_%ED%8A%B8%EB%A0%88%EC%A0%80_TTA_Malaysia_1st_Place.jpg/1280px-240405_%ED%8A%B8%EB%A0%88%EC%A0%80_TTA_Malaysia_1st_Place.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:240405 \ud2b8\ub808\uc800 TTA Malaysia 1st Place.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Treasure_in_Manila_2023_%28cropped%29.jpeg/1280px-Treasure_in_Manila_2023_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Treasure in Manila 2023 (cropped).jpeg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Treasure_in_Manila_2023.jpeg/1280px-Treasure_in_Manila_2023.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Treasure in Manila 2023.jpeg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/TREASURE.jpg/1280px-TREASURE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:TREASURE.jpg",
+  "source": "commons"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/240405_%ED%8A%B8%EB%A0%88%EC%A0%80_TTA_Malaysia_1st_Place.jpg/1280px-240405_%ED%8A%B8%EB%A0%88%EC%A0%80_TTA_Malaysia_1st_Place.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:240405_\ud2b8\ub808\uc800_TTA_Malaysia_1st_Place.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/230415_%ED%8A%B8%EB%A0%88%EC%A0%80_Hello_Tour_in_Manila.jpg/1280px-230415_%ED%8A%B8%EB%A0%88%EC%A0%80_Hello_Tour_in_Manila.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:230415_\ud2b8\ub808\uc800_Hello_Tour_in_Manila.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/230806_%ED%8A%B8%EB%A0%88%EC%A0%80_%28TREASURE%29_SBS_%ED%8C%8C%EC%9B%8CFM_%EB%91%90%EC%8B%9C%ED%83%88%EC%B6%9C_%EC%BB%AC%ED%88%AC%EC%87%BC.jpg/1280px-230806_%ED%8A%B8%EB%A0%88%EC%A0%80_%28TREASURE%29_SBS_%ED%8C%8C%EC%9B%8CFM_%EB%91%90%EC%8B%9C%ED%83%88%EC%B6%9C_%EC%BB%AC%ED%88%AC%EC%87%BC.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:230806_\ud2b8\ub808\uc800_(TREASURE)_SBS_\ud30c\uc6ccFM_\ub450\uc2dc\ud0c8\ucd9c_\uceec\ud22c\uc1fc.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/230415_%ED%8A%B8%EB%A0%88%EC%A0%80_Hello_Tour_in_Manila.jpg/1280px-230415_%ED%8A%B8%EB%A0%88%EC%A0%80_Hello_Tour_in_Manila.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:230415_\ud2b8\ub808\uc800_Hello_Tour_in_Manila.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/TREASURE.jpg/1280px-TREASURE.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:TREASURE.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/TREASURE.jpg/1280px-TREASURE.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:TREASURE.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/20230806_TREASURE_%28%ED%8A%B8%EB%A0%88%EC%A0%80%29.jpg/1280px-20230806_TREASURE_%28%ED%8A%B8%EB%A0%88%EC%A0%80%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:20230806_TREASURE_(\ud2b8\ub808\uc800).jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/TREASURE.jpg/1280px-TREASURE.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:TREASURE.jpg",
+  "source": "wiki"
+ }
+}

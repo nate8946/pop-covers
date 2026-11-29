@@ -1,0 +1,332 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517422102415297132237b78829d",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/6dfabac67edec77d322a2d85be60d87a/1000x1000-000000-80-0-0.jpg",
+  "note": "Tina Turner",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tina_Turner_Breaks_All_the_Rules.png?width=1200",
+  "note": "Tina Turner Breaks All the Rules.png",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tina_Turner_1970.jpg?width=1200",
+  "note": "Tina Turner 1970.jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tina_Turner.jpg/1280px-Tina_Turner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Tina_Turner_1970.jpg/1280px-Tina_Turner_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner 1970.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Tina_Turner_2311720045.jpg/1280px-Tina_Turner_2311720045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner 2311720045.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tina_Turner_star_on_the_St._Louis_Walk_of_Fame_in_University_City%2C_Missouri.jpg/1280px-Tina_Turner_star_on_the_St._Louis_Walk_of_Fame_in_University_City%2C_Missouri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner star on the St. Louis Walk of Fame in University City, Missouri.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tina_Turner-1971.jpg/1280px-Tina_Turner-1971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner-1971.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tina_Turner_50th_Anniversary_Tour.jpg/1280px-Tina_Turner_50th_Anniversary_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner 50th Anniversary Tour.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tina_Turner_2311720060.jpg/1280px-Tina_Turner_2311720060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner 2311720060.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/MAL134_Tina_Turner_39_x_30_mm._Artysta_malarz_Pawe%C5%82_Brodzisz_alkid_na_p%C5%82%C3%B3tnie_2025._Eksponat_Muzeum_Miniaturowej_Sztuki_Profesjonalnej_Henryk_Jan_Dominiak_w_Tychach.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:MAL134 Tina Turner 39 x 30 mm. Artysta malarz Pawe\u0142 Brodzisz alkid na p\u0142\u00f3tnie 2025. Eksponat Muzeum Miniaturowej Sztuki Profesjonalnej Henryk Jan Dominiak w Tychach.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Hard_Rock_Cafe_Atlanta_Tina_Turner.JPG/1280px-Hard_Rock_Cafe_Atlanta_Tina_Turner.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Hard Rock Cafe Atlanta Tina Turner.JPG",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Hrc_-_dublin_-_tina_turner.JPG/1280px-Hrc_-_dublin_-_tina_turner.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Hrc - dublin - tina turner.JPG",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Neulerchenfeld%2C_1160_Wien%2C_Austria_-_panoramio.jpg/1280px-Neulerchenfeld%2C_1160_Wien%2C_Austria_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Neulerchenfeld, 1160 Wien, Austria - panoramio.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Stax_Records%2C_Memphis%2C_TN%2C_US.jpg/1280px-Stax_Records%2C_Memphis%2C_TN%2C_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Stax Records, Memphis, TN, US.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tina_%2852002529985%29.jpg/1280px-Tina_%2852002529985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina (52002529985).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tina_Turner_Memorial_outside_the_Aldwych_Theatre%2C_London_%2801%29.jpg/1280px-Tina_Turner_Memorial_outside_the_Aldwych_Theatre%2C_London_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner Memorial outside the Aldwych Theatre, London (01).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tina_Turner_Memorial_outside_the_Aldwych_Theatre%2C_London_%2802%29.jpg/1280px-Tina_Turner_Memorial_outside_the_Aldwych_Theatre%2C_London_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner Memorial outside the Aldwych Theatre, London (02).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tina_Turner_Memorial_outside_the_Aldwych_Theatre%2C_London_%2803%29.jpg/1280px-Tina_Turner_Memorial_outside_the_Aldwych_Theatre%2C_London_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tina Turner Memorial outside the Aldwych Theatre, London (03).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg/1280px-TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:TINA TURNER STAR ON HOLLYWOOD BLVD 20230528 155650 2.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/USA_For_Africa_1985_%28US_Press_Kit_001%29.jpg/1280px-USA_For_Africa_1985_%28US_Press_Kit_001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:USA For Africa 1985 (US Press Kit 001).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/What%27s_Love_Got_to_Do_With_It%3F.jpg/1280px-What%27s_Love_Got_to_Do_With_It%3F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:What's Love Got to Do With It?.jpg",
+  "source": "commons"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg/1280px-Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ike_&_Tina_Turner_-_Cash_Box_1962.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ike_and_Tina_Turner_1965.jpg/500px-Ike_and_Tina_Turner_1965.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ike_and_Tina_Turner_1965.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tina_Turner_Tulane_Stadium_24_Oct_1970_-_01.jpg/330px-Tina_Turner_Tulane_Stadium_24_Oct_1970_-_01.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tina_Turner_Tulane_Stadium_24_Oct_1970_-_01.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ike_%26_Tina_Turner_231172_Dia32.jpg/1280px-Ike_%26_Tina_Turner_231172_Dia32.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ike_&_Tina_Turner_231172_Dia32.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tina_Turner_1977.jpg/500px-Tina_Turner_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tina_Turner_1977.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tina_turner_21021985_01_350.jpg/330px-Tina_turner_21021985_01_350.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tina_turner_21021985_01_350.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/President_George_W._Bush_congratulates_Tina_Turner_at_the_Kennedy_Center_Honors.jpg/1280px-President_George_W._Bush_congratulates_Tina_Turner_at_the_Kennedy_Center_Honors.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:President_George_W._Bush_congratulates_Tina_Turner_at_the_Kennedy_Center_Honors.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tina_Turner_50th_Anniversary_Tour.jpg/1280px-Tina_Turner_50th_Anniversary_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tina_Turner_50th_Anniversary_Tour.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Tina_at_Aldwych_Theatre_in_London.jpg/500px-Tina_at_Aldwych_Theatre_in_London.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tina_at_Aldwych_Theatre_in_London.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ike_%26_Tina_Turner_%281971%29.jpg/1280px-Ike_%26_Tina_Turner_%281971%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ike_&_Tina_Turner_(1971).jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Villa_Algonquin_Flowers.jpeg/1280px-Villa_Algonquin_Flowers.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Villa_Algonquin_Flowers.jpeg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg/1280px-TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Don_Grierson_with_Tina_Turner.jpg/330px-Don_Grierson_with_Tina_Turner.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Don_Grierson_with_Tina_Turner.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tina_Turner_star_on_the_St._Louis_Walk_of_Fame_in_University_City%2C_Missouri.jpg/1280px-Tina_Turner_star_on_the_St._Louis_Walk_of_Fame_in_University_City%2C_Missouri.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tina_Turner_star_on_the_St._Louis_Walk_of_Fame_in_University_City,_Missouri.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg/1280px-Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Ike_&_Tina_Turner_-_Cash_Box_1962.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Tina_Turner_1970.jpg/1280px-Tina_Turner_1970.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tina_Turner_1970.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tina_Turner_50th_Anniversary_Tour.jpg/1280px-Tina_Turner_50th_Anniversary_Tour.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tina_Turner_50th_Anniversary_Tour.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ike_%26_Tina_Turner_%281971%29.jpg/1280px-Ike_%26_Tina_Turner_%281971%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Ike_&_Tina_Turner_(1971).jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Villa_Algonquin_Flowers.jpeg/1280px-Villa_Algonquin_Flowers.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Villa_Algonquin_Flowers.jpeg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Don_Grierson_with_Tina_Turner.jpg/330px-Don_Grierson_with_Tina_Turner.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Don_Grierson_with_Tina_Turner.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/President_George_W._Bush_congratulates_Tina_Turner_at_the_Kennedy_Center_Honors.jpg/1280px-President_George_W._Bush_congratulates_Tina_Turner_at_the_Kennedy_Center_Honors.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:President_George_W._Bush_congratulates_Tina_Turner_at_the_Kennedy_Center_Honors.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg/1280px-Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ike_&_Tina_Turner_-_Cash_Box_1962.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Tina_Turner_1970.jpg/1280px-Tina_Turner_1970.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tina_Turner_1970.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tina_Turner_Tulane_Stadium_24_Oct_1970_-_01.jpg/330px-Tina_Turner_Tulane_Stadium_24_Oct_1970_-_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tina_Turner_Tulane_Stadium_24_Oct_1970_-_01.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ike_%26_Tina_Turner_Midnight_Special_1974.jpg/1280px-Ike_%26_Tina_Turner_Midnight_Special_1974.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ike_&_Tina_Turner_Midnight_Special_1974.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tina_turner_21021985_01_350.jpg/330px-Tina_turner_21021985_01_350.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tina_turner_21021985_01_350.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tina_Turner_50th_Anniversary_Tour.jpg/1280px-Tina_Turner_50th_Anniversary_Tour.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Tina_Turner_50th_Anniversary_Tour.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ike_%26_Tina_Turner%2C_Bestanddeelnr_924-2170_-_Restoration.jpg/1280px-Ike_%26_Tina_Turner%2C_Bestanddeelnr_924-2170_-_Restoration.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Ike_&_Tina_Turner,_Bestanddeelnr_924-2170_-_Restoration.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Don_Grierson_with_Tina_Turner.jpg/330px-Don_Grierson_with_Tina_Turner.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Don_Grierson_with_Tina_Turner.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tina_turner_21021985_01_350.jpg/330px-Tina_turner_21021985_01_350.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Tina_turner_21021985_01_350.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tina_Turner_50th_Anniversary_Tour.jpg/1280px-Tina_Turner_50th_Anniversary_Tour.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tina_Turner_50th_Anniversary_Tour.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ike_%26_Tina_Turner_231172_Dia32.jpg/1280px-Ike_%26_Tina_Turner_231172_Dia32.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Ike_&_Tina_Turner_231172_Dia32.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tina_turner_21021985_01_350.jpg/330px-Tina_turner_21021985_01_350.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tina_turner_21021985_01_350.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Algonquin_K%C3%BCsnacht.jpeg/1280px-Algonquin_K%C3%BCsnacht.jpeg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Algonquin_K\u00fcsnacht.jpeg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Villa_Algonquin_Flowers.jpeg/1280px-Villa_Algonquin_Flowers.jpeg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Villa_Algonquin_Flowers.jpeg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tina_Turner_Lionel_Richie.jpg/1280px-Tina_Turner_Lionel_Richie.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Tina_Turner_Lionel_Richie.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg/1280px-TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg/1280px-TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:TINA_TURNER_STAR_ON_HOLLYWOOD_BLVD_20230528_155650_2.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg/1280px-Ike_%26_Tina_Turner_-_Cash_Box_1962.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ike_&_Tina_Turner_-_Cash_Box_1962.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ike_%26_Tina_Turner%2C_Bestanddeelnr_924-2170_-_Restoration.jpg/1280px-Ike_%26_Tina_Turner%2C_Bestanddeelnr_924-2170_-_Restoration.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Ike_&_Tina_Turner,_Bestanddeelnr_924-2170_-_Restoration.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Tina_Turner_2311720045.jpg/1280px-Tina_Turner_2311720045.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tina_Turner_2311720045.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tina_turner_21021985_01_350.jpg/330px-Tina_turner_21021985_01_350.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Tina_turner_21021985_01_350.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Walk_of_Fame_-_Graham_McNamee_star.jpg/1280px-Walk_of_Fame_-_Graham_McNamee_star.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Walk_of_Fame_-_Graham_McNamee_star.jpg",
+  "source": "wiki"
+ }
+}

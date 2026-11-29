@@ -1,0 +1,392 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c19a88576ebe6fcbb325c297",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/ecee555cd9f4af2617272852ff8562d2/1000x1000-000000-80-0-0.jpg",
+  "note": "Snoop Dogg",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Snoop_Dogg_2019_by_Glenn_Francis.jpg?width=1200",
+  "note": "Snoop Dogg 2019 by Glenn Francis.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Snoop_Dogg%2C_WrestleMania_XL.jpg/1280px-Snoop_Dogg%2C_WrestleMania_XL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg, WrestleMania XL.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Snoop_Dogg%2C_Sydney%2C_2023_-_53775197311.jpg/1280px-Snoop_Dogg%2C_Sydney%2C_2023_-_53775197311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg, Sydney, 2023 - 53775197311.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Snoop_Dogg%2C_Sydney%2C_2023_-_53775518219.jpg/1280px-Snoop_Dogg%2C_Sydney%2C_2023_-_53775518219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg, Sydney, 2023 - 53775518219.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Snoop_Dogg%2C_Sydney%2C_2023_-_53775518109.jpg/1280px-Snoop_Dogg%2C_Sydney%2C_2023_-_53775518109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg, Sydney, 2023 - 53775518109.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Snoop_dog-02.jpg/1280px-Snoop_dog-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop dog-02.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Snoop_Dogg_and_members_of_the_TUCP_%285553517293%29.jpg/1280px-Snoop_Dogg_and_members_of_the_TUCP_%285553517293%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg and members of the TUCP (5553517293).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Snoop_Dogg_in_car2.jpg/1280px-Snoop_Dogg_in_car2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg in car2.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Snoop_Dogg_2015.jpg/1280px-Snoop_Dogg_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg 2015.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Snoop_Dogg_%2816462595826%29.jpg/1280px-Snoop_Dogg_%2816462595826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg (16462595826).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Snoop_Dogg%2C_2008.jpg/1280px-Snoop_Dogg%2C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg, 2008.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Snoop_Dogg_and_Ted_Chung.jpg/1280px-Snoop_Dogg_and_Ted_Chung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg and Ted Chung.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Snoop_Dogg_%2828545509002%29.jpg/1280px-Snoop_Dogg_%2828545509002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg (28545509002).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Snoop_Dogg_Supafest_%285606380428%29.jpg/1280px-Snoop_Dogg_Supafest_%285606380428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg Supafest (5606380428).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Snoop_Dogg_and_Dr._Dre_4.jpg/1280px-Snoop_Dogg_and_Dr._Dre_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg and Dr. Dre 4.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Snoop_Dogg_2023_%2853775197331%29.jpg/1280px-Snoop_Dogg_2023_%2853775197331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg 2023 (53775197331).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Snoop Dogg, WrestleMania XL (cropped) (cropped).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Snoop_Dogg_%2828036137833%29.jpg/1280px-Snoop_Dogg_%2828036137833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg (28036137833).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Snoop_Dogg_%2828036133423%29.jpg/1280px-Snoop_Dogg_%2828036133423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg (28036133423).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Summerjam_20130705_Snoop_Lion_DSC_0275_by_Emha.jpg/1280px-Summerjam_20130705_Snoop_Lion_DSC_0275_by_Emha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Summerjam 20130705 Snoop Lion DSC 0275 by Emha.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Snoop_Dogg_%2828652531185%29.jpg/1280px-Snoop_Dogg_%2828652531185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg (28652531185).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Snoop_Dogg_speaking_at_press_conference.jpg/1280px-Snoop_Dogg_speaking_at_press_conference.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg speaking at press conference.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Snoop_Dogg_%2820985801623%29.jpg/1280px-Snoop_Dogg_%2820985801623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg (20985801623).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Snoop_Dogg_Live.jpg/1280px-Snoop_Dogg_Live.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg Live.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Snoop_Dogg_Hawaii.jpg/1280px-Snoop_Dogg_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg Hawaii.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Coachella_-_Dr_Dre_%26_Snoop_Dogg.jpg/1280px-Coachella_-_Dr_Dre_%26_Snoop_Dogg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Coachella - Dr Dre & Snoop Dogg.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Snoop_Dogg%2C_2011.jpg/1280px-Snoop_Dogg%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg, 2011.jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg/1280px-Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Summerjam 20130705 Snoop Lion DSC 0304 by Emha.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Snoop_Dogg_2%2C_2008.jpg/1280px-Snoop_Dogg_2%2C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg 2, 2008.jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Snoop_Dogg_2%2C_2012.jpg/1280px-Snoop_Dogg_2%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg 2, 2012.jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Snoop_Dogg_Supafest_%285606380438%29.jpg/1280px-Snoop_Dogg_Supafest_%285606380438%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg Supafest (5606380438).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2016_Hall_of_Fame_2016-04-02_21-30-06_DSC-HX90V_2513_DxO_%2827526973776%29.jpg/1280px-2016_Hall_of_Fame_2016-04-02_21-30-06_DSC-HX90V_2513_DxO_%2827526973776%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2016 Hall of Fame 2016-04-02 21-30-06 DSC-HX90V 2513 DxO (27526973776).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Snoop_Dogg_-_City_Stages.jpg/1280px-Snoop_Dogg_-_City_Stages.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg - City Stages.jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Snoop_Dogg_%40_D%C3%B8gnvill_2009_03.jpg/1280px-Snoop_Dogg_%40_D%C3%B8gnvill_2009_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg @ D\u00f8gnvill 2009 03.jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Snoop_Dogg_2011.jpg/1280px-Snoop_Dogg_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg 2011.jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kurupt_and_Snoop_Dogg.jpg/1280px-Kurupt_and_Snoop_Dogg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kurupt and Snoop Dogg.jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Snoop_Dogg_Memphis_in_May_-_panoramio.jpg/1280px-Snoop_Dogg_Memphis_in_May_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Snoop Dogg Memphis in May - panoramio.jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2016_Hall_of_Fame_2016-04-02_21-33-33_ILCE-6000_8387_DxO_%2827561149915%29.jpg/1280px-2016_Hall_of_Fame_2016-04-02_21-33-33_ILCE-6000_8387_DxO_%2827561149915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2016 Hall of Fame 2016-04-02 21-33-33 ILCE-6000 8387 DxO (27561149915).jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Radish_pic.jpg/1280px-Radish_pic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Radish pic.jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/SnoopDogg_M%C3%BCnchen.jpg/1280px-SnoopDogg_M%C3%BCnchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:SnoopDogg M\u00fcnchen.jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/SnoopDogg.jpg/1280px-SnoopDogg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:SnoopDogg.jpg",
+  "source": "commons"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg/500px-Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg,_WrestleMania_XL_(cropped)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Snoop_dog-02.jpg/1280px-Snoop_dog-02.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_dog-02.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Snoop_Dogg_Hawaii.jpg/1280px-Snoop_Dogg_Hawaii.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg_Hawaii.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Snoop_Dogg_snapped_attending_a_press_conference_in_India.jpg/500px-Snoop_Dogg_snapped_attending_a_press_conference_in_India.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg_snapped_attending_a_press_conference_in_India.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Jamiroquai_2018_Coachella18W1-147_%2841157702225%29.jpg/1280px-Jamiroquai_2018_Coachella18W1-147_%2841157702225%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Jamiroquai_2018_Coachella18W1-147_(41157702225).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/BunnyMania.jpg/330px-BunnyMania.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:BunnyMania.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Snoop_Dogg_%2820985801623%29.jpg/1280px-Snoop_Dogg_%2820985801623%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg_(20985801623).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Snoop_Dogg%2C_WrestleMania_XL.jpg/1280px-Snoop_Dogg%2C_WrestleMania_XL.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg,_WrestleMania_XL.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Snoop_Dogg_on_Stage.jpg/1280px-Snoop_Dogg_on_Stage.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg_on_Stage.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Snoop_Dogg_speaking_at_press_conference.jpg/1280px-Snoop_Dogg_speaking_at_press_conference.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg_speaking_at_press_conference.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Snoop_Dogg_mugshot.jpg/500px-Snoop_Dogg_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Snoop_Dogg_mugshot.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dog_Rastafar_2_Snoop_Dog_Tel_Aviv_Abarnabel.jpg/1280px-Dog_Rastafar_2_Snoop_Dog_Tel_Aviv_Abarnabel.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Dog_Rastafar_2_Snoop_Dog_Tel_Aviv_Abarnabel.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Snoop_Dogg_2019_by_Glenn_Francis.jpg/1280px-Snoop_Dogg_2019_by_Glenn_Francis.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Snoop_Dogg_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Snoop_Dogg_at_City_Stages.jpg/1280px-Snoop_Dogg_at_City_Stages.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Snoop_Dogg_at_City_Stages.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg/1280px-Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Snoop_Dogg_%2828545522392%29.jpg/1280px-Snoop_Dogg_%2828545522392%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Snoop_Dogg_(28545522392).jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/BunnyMania.jpg/330px-BunnyMania.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:BunnyMania.jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Snoop_Dogg_2019_by_Glenn_Francis.jpg/1280px-Snoop_Dogg_2019_by_Glenn_Francis.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Snoop_Dogg_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Snoop_Dogg_Hawaii.jpg/1280px-Snoop_Dogg_Hawaii.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Snoop_Dogg_Hawaii.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Snoop_Dogg_2%2C_2012.jpg/1280px-Snoop_Dogg_2%2C_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Snoop_Dogg_2,_2012.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kurupt_Young_Gotti_in_Abu_Dhabi.jpg/330px-Kurupt_Young_Gotti_in_Abu_Dhabi.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kurupt_Young_Gotti_in_Abu_Dhabi.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Snoop_Dogg_on_Stage.jpg/1280px-Snoop_Dogg_on_Stage.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Snoop_Dogg_on_Stage.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Snoop_Dogg_mugshot.jpg/500px-Snoop_Dogg_mugshot.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Snoop_Dogg_mugshot.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Snoop_Dogg_in_2022_-_2.jpg/500px-Snoop_Dogg_in_2022_-_2.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Snoop_Dogg_in_2022_-_2.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Snoop_Dogg_2023_%2853775197331%29_%28cropped%29.jpg/500px-Snoop_Dogg_2023_%2853775197331%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Snoop_Dogg_2023_(53775197331)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Snoop_Dogg_Hawaii.jpg/1280px-Snoop_Dogg_Hawaii.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Snoop_Dogg_Hawaii.jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Snoop_dog-02.jpg/1280px-Snoop_dog-02.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Snoop_dog-02.jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Snoop_Dogg_on_Stage.jpg/1280px-Snoop_Dogg_on_Stage.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Snoop_Dogg_on_Stage.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg/1280px-Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Summerjam_20130705_Snoop_Lion_DSC_0304_by_Emha.jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/SnoopDogg_M%C3%BCnchen.jpg/1280px-SnoopDogg_M%C3%BCnchen.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:SnoopDogg_M\u00fcnchen.jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Snoop_Dogg_Live.jpg/1280px-Snoop_Dogg_Live.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Snoop_Dogg_Live.jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Snoop_Dogg_2019_by_Glenn_Francis.jpg/1280px-Snoop_Dogg_2019_by_Glenn_Francis.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Snoop_Dogg_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Snoop_Dogg_Hawaii.jpg/1280px-Snoop_Dogg_Hawaii.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Snoop_Dogg_Hawaii.jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Snoop_Dogg_2012.jpg/1280px-Snoop_Dogg_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Snoop_Dogg_2012.jpg",
+  "source": "wiki"
+ },
+ "78-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Snoop_Dogg_mugshot.jpg/500px-Snoop_Dogg_mugshot.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Snoop_Dogg_mugshot.jpg",
+  "source": "wiki"
+ }
+}

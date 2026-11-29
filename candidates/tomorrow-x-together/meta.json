@@ -1,0 +1,77 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174adca5d6212eebbc619dcf58d",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/4b04ae513b382d40803a8b3addbb0c49/1000x1000-000000-80-0-0.jpg",
+  "note": "TOMORROW X TOGETHER",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TXT_at_Soribada_Awards_on_August_23%2C_2019.png?width=1200",
+  "note": "TXT at Soribada Awards on August 23, 2019.png",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomorrow_X_Together_at_a_Dior_event%2C_April_18%2C_2025.png?width=1200",
+  "note": "Tomorrow X Together at a Dior event, April 18, 2025.png",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/TXT_Showcase_LA.jpg/1280px-TXT_Showcase_LA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:TXT Showcase LA.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/241014_Yeonjun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:241014 Yeonjun.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Small_shopping_carts.jpg/1280px-Small_shopping_carts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Small shopping carts.jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/TXT_Showcase_LA.jpg/1280px-TXT_Showcase_LA.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:TXT_Showcase_LA.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/TXT_Showcase_LA.jpg/1280px-TXT_Showcase_LA.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:TXT_Showcase_LA.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/TXT_Showcase_LA.jpg/1280px-TXT_Showcase_LA.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:TXT_Showcase_LA.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/TXT_Showcase_LA.jpg/1280px-TXT_Showcase_LA.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:TXT_Showcase_LA.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Yeonjun_250625.jpg/500px-Yeonjun_250625.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Yeonjun_250625.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg/1280px-Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Choi_Beom-gyu_at_a_Dior_event_in_2025_02.jpg/1280px-Choi_Beom-gyu_at_a_Dior_event_in_2025_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Choi_Beom-gyu_at_a_Dior_event_in_2025_02.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HueningKai_at_a_Dior_event_in_2025_02.jpg/1280px-HueningKai_at_a_Dior_event_in_2025_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:HueningKai_at_a_Dior_event_in_2025_02.jpg",
+  "source": "wiki"
+ }
+}

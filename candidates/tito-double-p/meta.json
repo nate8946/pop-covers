@@ -1,0 +1,27 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517479b74405edeed5efbd268398",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/2805995954743be78279fe502f5cbf07/1000x1000-000000-80-0-0.jpg",
+  "note": "Tito Double P",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tito_Double_P.jpg?width=1200",
+  "note": "Tito Double P.jpg",
+  "source": "wikidata"
+ },
+ "04-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tito_Double_P.jpg/500px-Tito_Double_P.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Tito_Double_P.jpg",
+  "source": "wiki"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tito_Double_P.jpg/500px-Tito_Double_P.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Tito_Double_P.jpg",
+  "source": "wiki"
+ }
+}

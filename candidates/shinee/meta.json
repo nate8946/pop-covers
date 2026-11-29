@@ -1,0 +1,17 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b607c694d0007d4d18d23e88",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/bb0772d5607502ea2a606a6f6c6d58be/1000x1000-000000-80-0-0.jpg",
+  "note": "SHINee",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Onew_-_Marie_Claire_Korea_Aug_2021.jpg/1280px-Onew_-_Marie_Claire_Korea_Aug_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Onew - Marie Claire Korea Aug 2021.jpg",
+  "source": "commons"
+ }
+}

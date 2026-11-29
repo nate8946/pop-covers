@@ -1,0 +1,77 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517458b4b9419486550f6fda0535",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/3d8ed563d628c5c61ec4569d032ab682/1000x1000-000000-80-0-0.jpg",
+  "note": "Shawn Mendes",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/191125_Shawn_Mendes_at_the_2019_American_Music_Awards.png?width=1200",
+  "note": "191125 Shawn Mendes at the 2019 American Music Awards.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Monnaie_-_Bronze%2C_Attuda%2C_Carie%2C_Hadrien_-_btv1b85222005_%282_of_2%29.jpg/1280px-Monnaie_-_Bronze%2C_Attuda%2C_Carie%2C_Hadrien_-_btv1b85222005_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Monnaie - Bronze, Attuda, Carie, Hadrien - btv1b85222005 (2 of 2).jpg",
+  "source": "commons"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Shawn_Mendes_live_in_concert.jpg/1280px-Shawn_Mendes_live_in_concert.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Shawn_Mendes_live_in_concert.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Shawn_Mendes_Performs_%22In_My_Blood%22_MTV_VMAs_in_2018_Part_4_%28cropped%29.jpg/500px-Shawn_Mendes_Performs_%22In_My_Blood%22_MTV_VMAs_in_2018_Part_4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Shawn_Mendes_Performs_\"In_My_Blood\"_MTV_VMAs_in_2018_Part_4_(cropped).jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/QueenbdayRAH210418-28_%2826886325387%29_%28cropped%29.jpg/1280px-QueenbdayRAH210418-28_%2826886325387%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:QueenbdayRAH210418-28_(26886325387)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/JohnMayerin2019.jpg/1280px-JohnMayerin2019.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:JohnMayerin2019.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ed_Sheeran_2013.jpg/500px-Ed_Sheeran_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ed_Sheeran_2013.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Shawn_Mendes_02_%2817686893403%29.jpg/1280px-Shawn_Mendes_02_%2817686893403%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Shawn_Mendes_02_(17686893403).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Shawn_Mendes_Live_in_Concert_%28cropped%29.jpg/500px-Shawn_Mendes_Live_in_Concert_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Shawn_Mendes_Live_in_Concert_(cropped).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/QueenbdayRAH210418-28_%2826886325387%29_%28cropped%29.jpg/1280px-QueenbdayRAH210418-28_%2826886325387%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:QueenbdayRAH210418-28_(26886325387)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Shawn_Mendes_Performs_%22In_My_Blood%22_MTV_VMAs_in_2018_Part_4.jpg/500px-Shawn_Mendes_Performs_%22In_My_Blood%22_MTV_VMAs_in_2018_Part_4.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Shawn_Mendes_Performs_\"In_My_Blood\"_MTV_VMAs_in_2018_Part_4.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mendes_em_Show_no_Brasil_-_%22Climate_Action_Now%22.jpg/500px-Mendes_em_Show_no_Brasil_-_%22Climate_Action_Now%22.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Mendes_em_Show_no_Brasil_-_\"Climate_Action_Now\".jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Shawn_Mendes_Live_in_Concert.jpg/1280px-Shawn_Mendes_Live_in_Concert.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Shawn_Mendes_Live_in_Concert.jpg",
+  "source": "wiki"
+ }
+}

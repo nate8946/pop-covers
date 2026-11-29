@@ -1,0 +1,92 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517490671876e11f39f835ececa4",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/b1ace3bd4ae0519faad8222ebbda6b24/1000x1000-000000-80-0-0.jpg",
+  "note": "Sebastian Yatra",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg?width=1200",
+  "note": "2023-11-16 Gala de los Latin Grammy, 05 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sebasti%C3%A1n_Yatra.jpg/1280px-Sebasti%C3%A1n_Yatra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sebasti\u00e1n Yatra.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018_%28cropped%29.jpg/1280px-SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:SEBASTI\u00c1N YATRA EN BABAHOYO 2018 (cropped).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sebasti%C3%A1n_Yatra_2.jpg/1280px-Sebasti%C3%A1n_Yatra_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sebasti\u00e1n Yatra 2.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 05 (cropped).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018.jpg/1280px-SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:SEBASTI\u00c1N YATRA EN BABAHOYO 2018.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2023-11-16_Gala_de_los_Latin_Grammy%2C_05.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2023-11-16 Gala de los Latin Grammy, 05.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sebasti%C3%A1n_Yatra_2022.jpg/1280px-Sebasti%C3%A1n_Yatra_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sebasti\u00e1n Yatra 2022.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sebasti%C3%A1n_Yatra_Lo_Nuestro_2023.jpg/1280px-Sebasti%C3%A1n_Yatra_Lo_Nuestro_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Sebasti\u00e1n Yatra Lo Nuestro 2023.jpg",
+  "source": "commons"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2023-11-16_Gala_de_los_Latin_Grammy,_05_(cropped).jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018_%28cropped%29.jpg/1280px-SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:SEBASTI\u00c1N_YATRA_EN_BABAHOYO_2018_(cropped).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sebasti%C3%A1n_Yatra.jpg/1280px-Sebasti%C3%A1n_Yatra.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Sebasti\u00e1n_Yatra.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:2023-11-16_Gala_de_los_Latin_Grammy,_05_(cropped).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018_%28cropped%29.jpg/1280px-SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:SEBASTI\u00c1N_YATRA_EN_BABAHOYO_2018_(cropped).jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_05_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:2023-11-16_Gala_de_los_Latin_Grammy,_05_(cropped).jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018.jpg/1280px-SEBASTI%C3%81N_YATRA_EN_BABAHOYO_2018.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:SEBASTI\u00c1N_YATRA_EN_BABAHOYO_2018.jpg",
+  "source": "wiki"
+ }
+}
