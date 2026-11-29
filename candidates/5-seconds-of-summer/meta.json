@@ -1,0 +1,182 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517487cde49a53cfbdbecf68fe02",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/18649acf58b5af865c76af0f0b443e2c/1000x1000-000000-80-0-0.jpg",
+  "note": "5 Seconds Of Summer",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5sos-NZ4A4323.jpg?width=1200",
+  "note": "5sos-NZ4A4323.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Seconds_of_Summer_2014.jpg?width=1200",
+  "note": "5 Seconds of Summer 2014.jpg",
+  "source": "wikidata"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/5sos-NZ4A4323.jpg/1280px-5sos-NZ4A4323.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:5sos-NZ4A4323.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Annandale_Hotel_on_the_corner_of_Parramatta_Rd_and_Nelson_St_in_Annandale.jpg/1280px-Annandale_Hotel_on_the_corner_of_Parramatta_Rd_and_Nelson_St_in_Annandale.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Annandale_Hotel_on_the_corner_of_Parramatta_Rd_and_Nelson_St_in_Annandale.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/5_Seconds_of_Summer_Metro_Theatre_25_Nov_2012.jpg/1280px-5_Seconds_of_Summer_Metro_Theatre_25_Nov_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:5_Seconds_of_Summer_Metro_Theatre_25_Nov_2012.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/5_Seconds_of_Summer_at_Enmore_Theatre%2C_Sydney%2C_30.04.14.jpg/1280px-5_Seconds_of_Summer_at_Enmore_Theatre%2C_Sydney%2C_30.04.14.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:5_Seconds_of_Summer_at_Enmore_Theatre,_Sydney,_30.04.14.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/5SOS-foto-verona-2016.jpg/500px-5SOS-foto-verona-2016.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:5SOS-foto-verona-2016.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/GOYK9566-5SOS.jpg/1280px-GOYK9566-5SOS.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:GOYK9566-5SOS.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/5_Seconds_of_Summer_at_The_O2_Arena%2C_London%2C_2_April_2026_%2823%29.jpg/1280px-5_Seconds_of_Summer_at_The_O2_Arena%2C_London%2C_2_April_2026_%2823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:5_Seconds_of_Summer_at_The_O2_Arena,_London,_2_April_2026_(23).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/5sos-NZ4A4323.jpg/1280px-5sos-NZ4A4323.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5sos-NZ4A4323.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/5_Seconds_of_Summer_First_USA_Acoustic_IMG_3732_%2814665346358%29.jpg/1280px-5_Seconds_of_Summer_First_USA_Acoustic_IMG_3732_%2814665346358%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5_Seconds_of_Summer_First_USA_Acoustic_IMG_3732_(14665346358).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/5sosWWAT.jpg/1280px-5sosWWAT.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5sosWWAT.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/5SOS_%28122%29.jpg/330px-5SOS_%28122%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5SOS_(122).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/5_Seconds_of_Summer_2014.jpg/1280px-5_Seconds_of_Summer_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5_Seconds_of_Summer_2014.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/GOYK9566-5SOS.jpg/1280px-GOYK9566-5SOS.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:GOYK9566-5SOS.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/5_Seconds_of_Summer_Aria_Awards_2014.jpg/1280px-5_Seconds_of_Summer_Aria_Awards_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5_Seconds_of_Summer_Aria_Awards_2014.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Michael_Clifford_ARIA.jpg/1280px-Michael_Clifford_ARIA.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Michael_Clifford_ARIA.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/5_Seconds_of_Summer_%2815880332541%29.jpg/1280px-5_Seconds_of_Summer_%2815880332541%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5_Seconds_of_Summer_(15880332541).jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/5_Seconds_of_Summer_%2815694806448%29.jpg/1280px-5_Seconds_of_Summer_%2815694806448%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5_Seconds_of_Summer_(15694806448).jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/5SOS-foto-verona-2016.jpg/500px-5SOS-foto-verona-2016.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:5SOS-foto-verona-2016.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/5_Seconds_Of_Summer_%285SOS%29.jpg/1280px-5_Seconds_Of_Summer_%285SOS%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:5_Seconds_Of_Summer_(5SOS).jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/5_Seconds_of_Summer_Metro_Theatre_25_Nov_2012.jpg/1280px-5_Seconds_of_Summer_Metro_Theatre_25_Nov_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:5_Seconds_of_Summer_Metro_Theatre_25_Nov_2012.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/5SOS-foto-verona-2016.jpg/500px-5SOS-foto-verona-2016.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:5SOS-foto-verona-2016.jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/5_Seconds_of_Summer_2014.jpg/1280px-5_Seconds_of_Summer_2014.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:5_Seconds_of_Summer_2014.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/5_Seconds_of_Summer_Aria_Awards_2014.jpg/1280px-5_Seconds_of_Summer_Aria_Awards_2014.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:5_Seconds_of_Summer_Aria_Awards_2014.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Michael_Clifford_ARIA.jpg/1280px-Michael_Clifford_ARIA.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Michael_Clifford_ARIA.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/5_Seconds_of_Summer_%2815694803998%29.jpg/1280px-5_Seconds_of_Summer_%2815694803998%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:5_Seconds_of_Summer_(15694803998).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ashton_Irwin_ARIA.jpg/1280px-Ashton_Irwin_ARIA.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Ashton_Irwin_ARIA.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/5_Seconds_Of_Summer_%285SOS%29.jpg/1280px-5_Seconds_Of_Summer_%285SOS%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:5_Seconds_Of_Summer_(5SOS).jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/5sosuktour2014.jpg/1280px-5sosuktour2014.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:5sosuktour2014.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/5sos-NZ4A4323.jpg/1280px-5sos-NZ4A4323.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:5sos-NZ4A4323.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/5_Seconds_of_Summer_at_Enmore_Theatre%2C_Sydney%2C_30.04.14.jpg/1280px-5_Seconds_of_Summer_at_Enmore_Theatre%2C_Sydney%2C_30.04.14.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:5_Seconds_of_Summer_at_Enmore_Theatre,_Sydney,_30.04.14.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/5_Seconds_of_Summer_2014.jpg/1280px-5_Seconds_of_Summer_2014.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:5_Seconds_of_Summer_2014.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/5_Seconds_Of_Summer_%285SOS%29.jpg/1280px-5_Seconds_Of_Summer_%285SOS%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:5_Seconds_Of_Summer_(5SOS).jpg",
+  "source": "wiki"
+ }
+}

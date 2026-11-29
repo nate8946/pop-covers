@@ -1,0 +1,117 @@
+{
+"artist": "Girls Aloud",
+"id": "12EtLdLfJ41vUOoVzPZIUy",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Ten (Deluxe Edition)",
+"streams": 425863937,
+"flag": true
+},
+{
+"title": "Ten",
+"streams": 413275628,
+"flag": false
+},
+{
+"title": "The Collection - Studio Albums / B Sides / Live",
+"streams": 393256401,
+"flag": true
+},
+{
+"title": "The Sound Of Girls Aloud",
+"streams": 295276321,
+"flag": false
+},
+{
+"title": "What Will The Neighbours Say? (20th Anniversary Edition)",
+"streams": 150523275,
+"flag": false
+},
+{
+"title": "What Will The Neighbours Say?",
+"streams": 148021467,
+"flag": false
+},
+{
+"title": "Sound Of The Underground (Deluxe Edition)",
+"streams": 141805943,
+"flag": false
+},
+{
+"title": "Sound Of The Underground",
+"streams": 140450509,
+"flag": false
+},
+{
+"title": "Sound Of The Underground",
+"streams": 86936346,
+"flag": false
+},
+{
+"title": "Chemistry (20th Anniversary Edition)",
+"streams": 76691753,
+"flag": false
+},
+{
+"title": "Tangled Up (Deluxe)",
+"streams": 63015773,
+"flag": false
+},
+{
+"title": "Chemistry",
+"streams": 53943002,
+"flag": false
+},
+{
+"title": "Tangled Up (Deluxe)",
+"streams": 42188764,
+"flag": false
+},
+{
+"title": "Tangled Up",
+"streams": 42116375,
+"flag": false
+},
+{
+"title": "The Promise EP",
+"streams": 39621504,
+"flag": false
+},
+{
+"title": "Chemistry",
+"streams": 37666771,
+"flag": false
+},
+{
+"title": "Something New EP",
+"streams": 26452421,
+"flag": false
+},
+{
+"title": "Christmas 'Round At Ours",
+"streams": 16282783,
+"flag": true
+},
+{
+"title": "Can't Speak French EP",
+"streams": 14389812,
+"flag": false
+},
+{
+"title": "Out Of Control",
+"streams": 14048462,
+"flag": false
+},
+{
+"title": "The Whole Damn Show Megamix",
+"streams": 2882176,
+"flag": true
+},
+{
+"title": "The Girls Aloud Show (Live)",
+"streams": 1162181,
+"flag": false
+}
+]
+}

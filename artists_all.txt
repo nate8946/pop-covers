@@ -1,0 +1,921 @@
+Drake
+Bad Bunny
+The Weeknd
+Justin Bieber
+Ariana Grande
+Kanye West
+Travis Scott
+Eminem
+Ed Sheeran
+Rihanna
+Bruno Mars
+Billie Eilish
+Kendrick Lamar
+BTS
+Post Malone
+J Balvin
+Future
+Ozuna
+Coldplay
+Juice WRLD
+Chris Brown
+David Guetta
+Lana Del Rey
+Nicki Minaj
+Dua Lipa
+Daddy Yankee
+Anuel AA
+Rauw Alejandro
+Lil Wayne
+Imagine Dragons
+XXXTENTACION
+SZA
+KAROL G
+21 Savage
+Lady Gaga
+Maroon 5
+Lil Baby
+Khalid
+Beyoncé
+Maluma
+Feid
+Calvin Harris
+Linkin Park
+Myke Towers
+Peso Pluma
+Shakira
+J. Cole
+Lil Uzi Vert
+Morgan Wallen
+Sia
+Olivia Rodrigo
+Doja Cat
+Young Thug
+Harry Styles
+Farruko
+Shawn Mendes
+Queen
+Fuerza Regida
+Katy Perry
+Sam Smith
+One Direction
+Metro Boomin
+Adele
+Arctic Monkeys
+Junior H
+Gunna
+Tyler, The Creator
+Michael Jackson
+Selena Gomez
+Pitbull
+The Beatles
+Playboi Carti
+Nicky Jam
+Halsey
+Wiz Khalifa
+Frank Ocean
+JAŸ-Z
+A$AP Rocky
+Miley Cyrus
+The Chainsmokers
+Marshmello
+Twenty One Pilots
+Arcángel
+Cardi B
+Red Hot Chili Peppers
+Camila Cabello
+OneRepublic
+Don Omar
+Romeo Santos
+Natanael Cano
+Don Toliver
+50 Cent
+Avicii
+Snoop Dogg
+Diplo
+Mac Miller
+YoungBoy Never Broke Again
+Zach Bryan
+The Neighbourhood
+DaBaby
+Sech
+Tate McRae
+Kygo
+Luke Combs
+Elton John
+Quavo
+Manuel Turizo
+Metallica
+Kali Uchis
+Lil Peep
+Trippie Redd
+USHER
+Justin Timberlake
+Tiësto
+Charlie Puth
+Kodak Black
+Jason Derulo
+Luis Miguel
+JHAYCO
+Daft Punk
+BLACKPINK
+Bebe Rexha
+Carín León
+Demi Lovato
+AC/DC
+Fleetwood Mac
+Radiohead
+Ellie Goulding
+Hozier
+Alan Walker
+Flo Rida
+Daniel Caesar
+Britney Spears
+Nirvana
+Sebastian Yatra
+Tory Lanez
+Black Eyed Peas
+Big Sean
+James Arthur
+Pop Smoke
+Pharrell Williams
+DJ Snake
+Anitta
+Gucci Mane
+Green Day
+The Kid LAROI
+Bizarrap
+Stray Kids
+Migos
+Duki
+Tito Double P
+Tame Impala
+Ne-Yo
+Lil Durk
+Polo G
+Justin Quiles
+Quevedo
+PARTYNEXTDOOR
+Charli xcx
+Noah Kahan
+Zara Larsson
+Grupo Frontera
+Joji
+ROSALÍA
+Bob Marley & The Wailers
+G-Eazy
+Fall Out Boy
+Gorillaz
+Panic! At The Disco
+Offset
+Lenny Tavárez
+2Pac
+Camilo
+Bryson Tiller
+Lewis Capaldi
+Guns N' Roses
+Rels B
+Brent Faiyaz
+2 Chainz
+Cigarettes After Sex
+Wisin & Yandel
+Mariah Carey
+NF
+Megan Thee Stallion
+Christian Nodal
+Roddy Ricch
+Pink Floyd
+Mora
+Miguel
+Ñengo Flow
+Dr. Dre
+Martin Garrix
+ABBA
+System Of A Down
+Childish Gambino
+Wisin
+Yandel
+Major Lazer
+Enrique Iglesias
+Lil Nas X
+5 Seconds of Summer
+TWICE
+Becky G
+Bryant Myers
+Jack Harlow
+ZAYN
+The Rolling Stones
+Ava Max
+Macklemore
+Frank Sinatra
+Logic
+Michael Bublé
+Kesha
+Eladio Carrion
+Robin Schulz
+Chris Stapleton
+Lauv
+Tainy
+Reik
+Lil Tecca
+Paramore
+Meghan Trainor
+Elvis Presley
+Oasis
+Troye Sivan
+Zedd
+Lil Tjay
+Creedence Clearwater Revival
+Wizkid
+Jung Kook
+Chance the Rapper
+Skrillex
+Steve Lacy
+The Notorious B.I.G.
+Bon Jovi
+The Killers
+Aventura
+Chencho Corleone
+Burna Boy
+blink-182
+David Bowie
+Clean Bandit
+Darell
+U2
+Foo Fighters
+Labrinth
+Danny Ocean
+Maria Becerra
+Gracie Abrams
+The 1975
+Yeat
+Ludacris
+My Chemical Romance
+Conan Gray
+Meek Mill
+Benson Boone
+Maná
+Nickelback
+Central Cee
+Bring Me The Horizon
+Mac DeMarco
+Alessia Cara
+Alok
+ScHoolboy Q
+Timbaland
+Paulo Londra
+Marc Anthony
+Måneskin
+Led Zeppelin
+Dalex
+Florida Georgia Line
+Teddy Swims
+Prince Royce
+Alejandro Sanz
+Billy Joel
+Gabito Ballesteros
+Jeremih
+GIVĒON
+Bastille
+Muse
+Jonas Blue
+Luke Bryan
+Juanes
+T.I.
+NATTI NATASHA
+Bruce Springsteen
+Dave
+Jonas Brothers
+Kings of Leon
+Amy Winehouse
+Chappell Roan
+Backstreet Boys
+JENNIE
+Lost Frequencies
+Glass Animals
+TINI
+Jimin
+Mark Ronson
+Stevie Wonder
+NAV
+Bee Gees
+Aerosmith
+NLE Choppa
+SEVENTEEN
+Eslabon Armado
+Niall Horan
+The Strokes
+The Police
+Phil Collins
+Eagles
+Dire Straits
+Dominic Fike
+Bon Iver
+NewJeans
+Rae Sremmurd
+Ricardo Arjona
+felix jaehn
+Rex Orange County
+Nelly Furtado
+ENHYPEN
+Nelly
+Mumford & Sons
+Disclosure
+Alesso
+Bryan Adams
+LANY
+Alex Warren
+Jason Aldean
+Tom Odell
+Johnny Cash
+Tiago PZK
+Thomas Rhett
+Empire of the Sun
+Moneybagg Yo
+TOMORROW X TOGETHER
+Fetty Wap
+The Cure
+Nicki Nicole
+benny blanco
+Kane Brown
+Jason Mraz
+Jesse & Joy
+Steve Aoki
+Alec Benjamin
+MGMT
+Dean Lewis
+sombr
+LE SSERAFIM
+Rema
+Swedish House Mafia
+Mustard
+The Cranberries
+AFROJACK
+Pablo Alborán
+Lord Huron
+Hailee Steinfeld
+Ricky Martin
+Trey Songz
+Gwen Stefani
+Jelly Roll
+Journey
+Marvin Gaye
+Aitana
+George Ezra
+Tyler Childers
+Lizzo
+Cazzu
+Cage The Elephant
+Tems
+Sade
+Depeche Mode
+Armin van Buuren
+Madison Beer
+Bob Dylan
+Latto
+Evanescence
+Jessie J
+Earth, Wind & Fire
+TOTO
+aespa
+Flume
+V
+Zac Brown Band
+ROSÉ
+Carlos Vives
+Tinashe
+Fred again..
+Galantis
+Lunay
+Paul McCartney
+Foster The People
+Nas
+Rod Stewart
+LISA
+AJR
+The Goo Goo Dolls
+MEDUZA
+Ice Cube
+Blake Shelton
+Becky Hill
+Rich The Kid
+JVKE
+Enya
+George Michael
+The Doors
+Eric Church
+C. Tangana
+Girl in Red
+Carly Rae Jepsen
+R3HAB
+Emilia
+ILLENIUM
+Tim McGraw
+Lynyrd Skynyrd
+Dan + Shay
+Passenger
+Topic
+KATSEYE
+George Strait
+The Beach Boys
+Dolly Parton
+Ivan Cornejo
+Maren Morris
+Noah Cyrus
+Iggy Azalea
+Adam Levine
+Cody Johnson
+Nat King Cole
+Tears For Fears
+Xavi
+Norah Jones
+Sleepy Hallow
+Ms. Lauryn Hill
+The Black Keys
+Cheat Codes
+Bill Withers
+Alan Jackson
+Pierce The Veil
+Stormzy
+Lil Mosey
+Mike Posner
+Tyla
+Eric Clapton
+Ruth B.
+Dido
+Simon & Garfunkel
+Lil Pump
+Shania Twain
+Dermot Kennedy
+Jorja Smith
+Chayanne
+WILLOW
+Prince
+alt-J
+Sam Hunt
+Rudimental
+Sigala
+Imanbek
+CNCO
+j-hope
+Asake
+i-dle
+RÜFÜS DU SOL
+Sting
+Sum 41
+a-ha
+Roxette
+Sufjan Stevens
+Beach House
+Dimitri Vegas & Like Mike
+Olly Alexander (Years & Years)
+Wham!
+Ella Mai
+Joel Corry
+Joyner Lucas
+Ciara
+HUNTR/X
+ATEEZ
+Djo
+Brray
+Dean Martin
+Nick Jonas
+Keith Urban
+Jordan Davis
+Riley Green
+Santana
+Bad Gyal
+Jimi Hendrix
+Willie Nelson
+Ayra Starr
+Aretha Franklin
+Bailey Zimmerman
+Zendaya
+EXO
+Ice Spice
+Kodaline
+John Lennon
+Jin
+Sam Feldt
+*NSYNC
+Ella Fitzgerald
+Cyndi Lauper
+Why Don't We
+Queens of the Stone Age
+The Pussycat Dolls
+Tina Turner
+Westlife
+Shaboozey
+BROCKHAMPTON
+Jessie Reyez
+Miranda Lambert
+Liam Payne
+Davido
+Rag'n'Bone Man
+Fergie
+Louis Armstrong
+FISHER
+Gesaffelstein
+Agust D
+Of Monsters and Men
+Selena
+HARDY
+Red Velvet
+Ke Personajes
+Jaden
+Gryffin
+ODESZA
+Lionel Richie
+IVE
+Mabel
+Otis Redding
+Two Door Cinema Club
+Jessie Murph
+Kelsea Ballerini
+Gigi D'Agostino
+KAYTRANADA
+Kate Bush
+Wallows
+Colbie Caillat
+Jon Bellion
+Lizzy McAlpine
+ITZY
+Dove Cameron
+The Jackson 5
+Kungs
+IU
+ILLIT
+Keyshia Cole
+Duran Duran
+Simple Plan
+Old Dominion
+Loud Luxury
+RM
+Powfu
+Gotye
+Blondie
+Sam Fender
+Lady A
+Gigi Perez
+Axwell Λ Ingrosso
+Kenny Rogers
+Nina Simone
+Purple Disco Machine
+Lainey Wilson
+NCT DREAM
+Khruangbin
+Talking Heads
+Def Leppard
+Louis Tomlinson
+Neil Young
+Counting Crows
+Tom Petty and the Heartbreakers
+Matoma
+NCT 127
+Eurythmics
+Hardwell
+Carpenters
+Koe Wetzel
+Majid Jordan
+Chris Young
+BIGBANG
+Timmy Trumpet
+Don Diablo
+Alanis Morissette
+M.I.A.
+Olly Murs
+Ben Howard
+Vampire Weekend
+Flo Milli
+Genesis
+Gregory Alan Isakov
+Boyz II Men
+Matchbox Twenty
+John Summit
+The Temptations
+Sara Bareilles
+Dynoro
+Ravyn Lenae
+Neil Diamond
+Ray Charles
+Sam Cooke
+deadmau5
+Etta James
+Hayley Williams
+Arcade Fire
+Omar Apollo
+W&W
+Chuck Berry
+Brett Young
+BIA
+Tommy Richman
+BABYMONSTER
+Lola Indigo
+Vintage Culture
+Sofia Carson
+Heart
+Men I Trust
+Duke Dumont
+City Girls
+HWASA
+Brad Paisley
+Takeoff
+The Chicks
+Ben E. King
+MK
+HAIM
+Faye Webster
+Simple Minds
+Phantogram
+Paulina Rubio
+Boston
+Oliver Heldens
+Roy Orbison
+Diana Ross
+Al Green
+Yeah Yeah Yeahs
+Third Eye Blind
+Sheryl Crow
+The Ronettes
+Rush
+Brandy
+Leonard Cohen
+Tom Grennan
+ZHU
+Dillon Francis
+ROLE MODEL
+August Alsina
+Kaskade
+Barry White
+Nessa Barrett
+DAY6
+Eve
+Death Cab for Cutie
+Stevie Nicks
+Nico & Vinz
+The Wombats
+Lil' Kim
+The Wanted
+Billy Talent
+Parker McCollum
+Bryce Vine
+Lauren Spencer-Smith
+Sixpence None The Richer
+Yellow Claw
+Gloria Estefan
+Rich Music LTD
+Bonobo
+TAEYEON
+Whethan
+FIFTY FIFTY
+Hannah Montana
+Vanessa Hudgens
+G-DRAGON
+AOA
+XG
+Take That
+Nicky Romero
+Suki Waterhouse
+Cassie
+bôa
+Mariah the Scientist
+Leon Thomas
+MONSTA X
+FKA twigs
+Billie Holiday
+Chris Lake
+TREASURE
+Toni Braxton
+Roy Woods
+Dusty Springfield
+Cedric Gervais
+Eric Prydz
+Corinne Bailey Rae
+Donna Summer
+Mxmtoon
+PSY
+Justice
+Big Time Rush
+Mandy Moore
+MAMAMOO
+Muni Long
+Luther Vandross
+Rico Nasty
+The Supremes
+LEEHI
+Jay Park
+Faith Hill
+Louis The Child
+Nate Smith
+SUGA
+Vicetone
+Barbra Streisand
+Sturgill Simpson
+Zach Top
+Kshmr
+Dom Dolla
+Tucker Wetmore
+Girls' Generation
+Chaka Khan
+Gloria Gaynor
+NMIXX
+DVBBS
+Vengaboys
+CORTIS
+Sophie Ellis-Bextor
+Dasha
+Lil Xan
+GOT7
+Brandi Carlile
+Lucky Daye
+Peter Gabriel
+JISOO
+Janis Joplin
+Pretenders
+Four Tops
+Passion Pit
+Culture Club
+Porter Robinson
+Natalie Imbruglia
+TAEYANG
+Joan Jett & the Blackhearts
+Spandau Ballet
+SHINee
+Santigold
+Mýa
+Peggy Gou
+Nicole Scherzinger
+iKON
+Joni Mitchell
+Pat Benatar
+KISS OF LIFE
+BAEKHYUN
+Carole King
+Walker Hayes
+The Bangles
+BIBI
+Eiffel 65
+Remy Ma
+Feist
+Azealia Banks
+LeAnn Rimes
+Metric
+Bridgit Mendler
+Little Richard
+Crush
+Austin Mahone
+Bella Poarch
+Roberta Flack
+DEAN
+PRETTYMUCH
+The Four Seasons
+Ryan Tedder
+BOYNEXTDOOR
+Linda Ronstadt
+ZICO
+Joe Jonas
+Blue
+IZ*ONE
+Loco
+Sinéad O'Connor
+Dionne Warwick
+Salt-N-Pepa
+Bobby Darin
+Hootie & The Blowfish
+STAYC
+SUPER JUNIOR
+CHUNG HA
+Princess Nokia
+Anastacia
+GFRIEND
+KT Tunstall
+Cody Simpson
+Jennifer Hudson
+The Rose
+The Everly Brothers
+LOONA
+Curtis Mayfield
+JT
+China Anne McClain
+D.O.
+EVERGLOW
+Sugababes
+RIIZE
+2NE1
+SUNMI
+Charlotte Cardin
+Falco
+KAI
+AKMU
+Hanson
+Hearts2Hearts
+Peggy Lee
+Mau P
+Patsy Cline
+CHANYEOL
+Boyzone
+Buddy Holly
+Semisonic
+Lights
+Wet Leg
+Coco Jones
+Joss Stone
+P1Harmony
+NCT
+Jewel
+Heize
+McFly
+ZEROBASEONE
+Fantasia
+Jackie Wilson
+Josh Ross
+CL
+WINNER
+The Neptunes
+Teddy Pendergrass
+Jacob Collier
+En Vogue
+&TEAM
+New Edition
+Atomic Kitten
+Bananarama
+Colde
+MOMOLAND
+Aly & AJ
+Gin Blossoms
+10CM
+Epik High
+Smokey Robinson
+New Kids On The Block
+TWS
+MEOVV
+98º
+PENTAGON
+THE BOYZ
+Kep1er
+Busted
+Marcy Playground
+Neil Sedaka
+Girls Aloud
+All Saints
+Xdinary Heroes
+HyunA
+Trina
+Mk.gee
+Foxy Brown
+WENDY
+Percy Sledge
+R5
+Fats Domino
+Queen Latifah
+Ashley Tisdale
+Kash Doll
+Katy B
+Tkay Maidza
+Rapsody
+Eve 6
+SEULGI
+Gladys Knight
+JLS
+Vertical Horizon
+SOYEON
+Tyler Shaw
+Monaleo
+VIVIZ
+SOYOU
+Isaac Hayes
+2PM
+Bobby Vinton
+YUQI
+A1
+Shirley Bassey
+ONEUS
+4Minute
+HYOLYN
+Da Brat
+Hedley
+Garth Brooks
+Menudo
+SF9
+Lady Leshurr
+Fastball
+INFINITE
+Toad The Wet Sprocket
+Paul Kim
+Ross Lynch
+Corbin Bleu
+MINNIE
+Brave Girls
+Aaron Carter
+Danity Kane
+Yung Miami
+Lil Mama
+Cimorelli
+Miranda Cosgrove
+Lola Brooke
+JAY B
+Lindsay Lohan
+Lisa Loeb
+MIYEON
+IRENE
+JoJo Siwa

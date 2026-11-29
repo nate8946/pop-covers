@@ -1,0 +1,112 @@
+{
+"artist": "Hanson",
+"id": "0SdiiPkr02EUdekHZJkt58",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Middle of Everywhere: The Greatest Hits",
+"streams": 430668803,
+"flag": true
+},
+{
+"title": "MmmBop : The Collection",
+"streams": 352585245,
+"flag": true
+},
+{
+"title": "Middle Of Nowhere",
+"streams": 332914989,
+"flag": true
+},
+{
+"title": "The Best Of Hanson 20th Century Masters The Millennium Collection",
+"streams": 237991986,
+"flag": true
+},
+{
+"title": "This Time Around",
+"streams": 90365366,
+"flag": false
+},
+{
+"title": "Snowed In",
+"streams": 86562877,
+"flag": false
+},
+{
+"title": "Underneath: Complete",
+"streams": 21467620,
+"flag": false
+},
+{
+"title": "Finally It’s Christmas",
+"streams": 20498643,
+"flag": false
+},
+{
+"title": "Finally It’s Christmas",
+"streams": 20497247,
+"flag": false
+},
+{
+"title": "Underneath",
+"streams": 20463239,
+"flag": false
+},
+{
+"title": "Shout It Out",
+"streams": 12545472,
+"flag": false
+},
+{
+"title": "String Theory",
+"streams": 12251066,
+"flag": false
+},
+{
+"title": "Greatest Hits 2.0 (Guest Features Edition)",
+"streams": 11703018,
+"flag": false
+},
+{
+"title": "Anthem",
+"streams": 9427325,
+"flag": false
+},
+{
+"title": "The Walk",
+"streams": 8530978,
+"flag": false
+},
+{
+"title": "The Best of Hanson Live and Electric",
+"streams": 6077673,
+"flag": true
+},
+{
+"title": "Red Green Blue",
+"streams": 4298839,
+"flag": false
+},
+{
+"title": "Live From Albertane",
+"streams": 4051707,
+"flag": false
+},
+{
+"title": "Perennial: A Hanson Net Collection",
+"streams": 3399823,
+"flag": false
+},
+{
+"title": "Against the World",
+"streams": 2624377,
+"flag": false
+},
+{
+"title": "MMMBop",
+"streams": 801127,
+"flag": true
+}
+]
+}

@@ -1,0 +1,402 @@
+{
+"artist": "Snoop Dogg",
+"id": "7hJcb9fa4alzcOq3EaNPoG",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Snoop Doggy Dogg",
+"streams": 2399908371,
+"flag": true
+},
+{
+"title": "Mac and Devin Go to High School (Music from and Inspired by the Movie)",
+"streams": 2149614484,
+"flag": false
+},
+{
+"title": "Massive R&B Spring 2012",
+"streams": 1941703199,
+"flag": true
+},
+{
+"title": "Doggystyle (30th Anniversary Edition)",
+"streams": 1565535915,
+"flag": false
+},
+{
+"title": "Doggystyle",
+"streams": 1564038997,
+"flag": false
+},
+{
+"title": "Doggystyle",
+"streams": 1363936410,
+"flag": false
+},
+{
+"title": "Hip Hop 2000",
+"streams": 1312664349,
+"flag": true
+},
+{
+"title": "R&G (Rhythm & Gangsta): The Masterpiece",
+"streams": 1156648069,
+"flag": false
+},
+{
+"title": "Lodi Dodi",
+"streams": 1129895707,
+"flag": false
+},
+{
+"title": "The Chronic",
+"streams": 946147865,
+"flag": false
+},
+{
+"title": "The Best Of Snoop Dogg",
+"streams": 842031447,
+"flag": true
+},
+{
+"title": "The Best Of Snoop Dogg",
+"streams": 819301000,
+"flag": true
+},
+{
+"title": "Tha Blue Carpet Treatment",
+"streams": 527429023,
+"flag": false
+},
+{
+"title": "Paid Tha Cost To Be Da Bo$$",
+"streams": 482314572,
+"flag": false
+},
+{
+"title": "Doggumentary",
+"streams": 455107011,
+"flag": false
+},
+{
+"title": "Hip-Hop - West Coast All Stars",
+"streams": 417977428,
+"flag": true
+},
+{
+"title": "What Does The Fox Say About Hip Hop",
+"streams": 413850146,
+"flag": true
+},
+{
+"title": "Workout Playlist",
+"streams": 413850146,
+"flag": true
+},
+{
+"title": "Bad Blood Hip Hop",
+"streams": 413850146,
+"flag": true
+},
+{
+"title": "Hip Hop Workout",
+"streams": 413850146,
+"flag": true
+},
+{
+"title": "Tha Blue Carpet Treatment",
+"streams": 343106010,
+"flag": false
+},
+{
+"title": "No Limit Top Dogg",
+"streams": 299312323,
+"flag": false
+},
+{
+"title": "Sexy Songs 2020",
+"streams": 210460453,
+"flag": true
+},
+{
+"title": "Tha Last Meal",
+"streams": 151601751,
+"flag": false
+},
+{
+"title": "Missionary (with Instrumentals)",
+"streams": 116384340,
+"flag": false
+},
+{
+"title": "Missionary",
+"streams": 114094525,
+"flag": false
+},
+{
+"title": "BUSH",
+"streams": 113029476,
+"flag": false
+},
+{
+"title": "Ego Trippin'",
+"streams": 108052074,
+"flag": false
+},
+{
+"title": "I Wanna Thank Me",
+"streams": 103543140,
+"flag": false
+},
+{
+"title": "Rolling Papers (Deluxe 10 Year Anniversary Edition)",
+"streams": 100827547,
+"flag": false
+},
+{
+"title": "I Wanna Thank Me",
+"streams": 88880256,
+"flag": false
+},
+{
+"title": "Neva Left",
+"streams": 86942797,
+"flag": false
+},
+{
+"title": "BODR",
+"streams": 69359982,
+"flag": false
+},
+{
+"title": "COOLAID",
+"streams": 68636211,
+"flag": false
+},
+{
+"title": "Malice 'N Wonderland",
+"streams": 67777893,
+"flag": false
+},
+{
+"title": "More Malice",
+"streams": 56452741,
+"flag": false
+},
+{
+"title": "More Malice",
+"streams": 56171000,
+"flag": false
+},
+{
+"title": "More Malice",
+"streams": 55441087,
+"flag": false
+},
+{
+"title": "Doggumentary",
+"streams": 55277536,
+"flag": false
+},
+{
+"title": "Pitch Perfect 2 - Special Edition (Original Motion Picture Soundtrack)",
+"streams": 49824691,
+"flag": true
+},
+{
+"title": "Tha Doggfather",
+"streams": 47496016,
+"flag": false
+},
+{
+"title": "SNOOP CUBE 40 $HORT",
+"streams": 46695584,
+"flag": false
+},
+{
+"title": "Ego Trippin'",
+"streams": 42628217,
+"flag": false
+},
+{
+"title": "Da Game Is To Be Sold, Not To Be Told",
+"streams": 38375277,
+"flag": false
+},
+{
+"title": "Snoop Dogg Presents Algorithm (Global Edition)",
+"streams": 30334899,
+"flag": true
+},
+{
+"title": "Snoop Dogg Presents Algorithm",
+"streams": 26700932,
+"flag": true
+},
+{
+"title": "Snoop Dogg Presents Bible of Love",
+"streams": 26537841,
+"flag": false
+},
+{
+"title": "Snoop Dogg Presents Death Row Summer 2022",
+"streams": 25969468,
+"flag": false
+},
+{
+"title": "From Tha Streets 2 Tha Suites",
+"streams": 24130038,
+"flag": false
+},
+{
+"title": "Make America Crip Again",
+"streams": 21833075,
+"flag": false
+},
+{
+"title": "Da Game Is To Be Sold, Not To Be Told",
+"streams": 18443160,
+"flag": false
+},
+{
+"title": "Getcha Girl Dogg",
+"streams": 17832597,
+"flag": true
+},
+{
+"title": "Iz It a Crime?",
+"streams": 16537783,
+"flag": false
+},
+{
+"title": "Tha Doggfather",
+"streams": 15281900,
+"flag": false
+},
+{
+"title": "The Snoop Story",
+"streams": 15243194,
+"flag": false
+},
+{
+"title": "10 Til' Midnight",
+"streams": 12688884,
+"flag": false
+},
+{
+"title": "220",
+"streams": 11333488,
+"flag": false
+},
+{
+"title": "6WA",
+"streams": 9240813,
+"flag": false
+},
+{
+"title": "Presents Welcome To Tha Chuuch Tha Album",
+"streams": 7564072,
+"flag": false
+},
+{
+"title": "Cuzznz",
+"streams": 6844587,
+"flag": false
+},
+{
+"title": "Metaverse: The NFT Drop, Vol. 2",
+"streams": 6386958,
+"flag": false
+},
+{
+"title": "Stoner's EP",
+"streams": 5978663,
+"flag": false
+},
+{
+"title": "7 Days of Funk",
+"streams": 5527753,
+"flag": false
+},
+{
+"title": "Live At Coachella (2012)",
+"streams": 5493278,
+"flag": false
+},
+{
+"title": "Gangsta Grillz: I Still Got It",
+"streams": 5242328,
+"flag": false
+},
+{
+"title": "Christmas In The Dogghouse",
+"streams": 4880412,
+"flag": true
+},
+{
+"title": "Metaverse: The NFT Drop, Vol. 1",
+"streams": 3465395,
+"flag": false
+},
+{
+"title": "Death Row: The Lost Sessions, Vol. 1",
+"streams": 2202611,
+"flag": false
+},
+{
+"title": "The Underdoggs (Original Motion Picture Soundtrack)",
+"streams": 2035590,
+"flag": false
+},
+{
+"title": "Boss' Life",
+"streams": 1828348,
+"flag": false
+},
+{
+"title": "California Times",
+"streams": 1752063,
+"flag": false
+},
+{
+"title": "Kush",
+"streams": 1477851,
+"flag": false
+},
+{
+"title": "Bosco (Original Motion Picture Soundtrack) - Side A",
+"streams": 1220367,
+"flag": false
+},
+{
+"title": "7 Days Instrumentals",
+"streams": 1126098,
+"flag": false
+},
+{
+"title": "Sessions @ AOL",
+"streams": 1118288,
+"flag": false
+},
+{
+"title": "Let Me Find out, Part. 2 (Maxi Single Special)",
+"streams": 682443,
+"flag": false
+},
+{
+"title": "Funky Christmas",
+"streams": 559870,
+"flag": false
+},
+{
+"title": "Globalhead",
+"streams": 183773,
+"flag": false
+},
+{
+"title": "Mandatory Business Ringtones (Clean)",
+"streams": 105670,
+"flag": true
+}
+]
+}

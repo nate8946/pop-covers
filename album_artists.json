@@ -1,0 +1,818 @@
+[
+{
+"id": "5pKCCKE2ajJHZ9KAiaK11H",
+"name": "Rihanna"
+},
+{
+"id": "06HL4z0CvFAxyc27GXpf02",
+"name": "Taylor Swift"
+},
+{
+"id": "66CXWjxzNUsdJxJ2JdwvnR",
+"name": "Ariana Grande"
+},
+{
+"id": "6tbjWDEIzxoDsBA1FuhfPW",
+"name": "Madonna"
+},
+{
+"id": "4iHNK0tOyZPYnBU7nGAgpQ",
+"name": "Mariah Carey"
+},
+{
+"id": "26dSoYclwsYLMAKD3tpOr4",
+"name": "Britney Spears"
+},
+{
+"id": "6jJ0s89eD6GaHleKKya26X",
+"name": "Katy Perry"
+},
+{
+"id": "0hCNtLu0JehylgoiP8L4Gh",
+"name": "Nicki Minaj"
+},
+{
+"id": "0EmeFodog0BfCgMzAIvKQp",
+"name": "Shakira"
+},
+{
+"id": "41MozSoPIsD1dJM0CLPjZF",
+"name": "BLACKPINK"
+},
+{
+"id": "1l7ZsJRRS8wlW3WfJfPfNS",
+"name": "Christina Aguilera"
+},
+{
+"id": "4qwGe91Bz9K2T8jXTZ815W",
+"name": "Janet Jackson"
+},
+{
+"id": "3TVXtAsR1Inumwj472S9r4",
+"name": "Drake"
+},
+{
+"id": "2YZyLoL8N0Wb9xBt1NhZWg",
+"name": "Kendrick Lamar"
+},
+{
+"id": "0Y5tJX1MQlPlqiwlOH1tJY",
+"name": "Travis Scott"
+},
+{
+"id": "7dGJo4pcD2V6oG8kP0tJRR",
+"name": "Eminem"
+},
+{
+"id": "6l3HvQ5sa6mXTsMTB19rO5",
+"name": "J. Cole"
+},
+{
+"id": "1RyvyyTE3xzB2ZywiAwp0i",
+"name": "Future"
+},
+{
+"id": "4MCBfE4596Uoi2O4DtmEMz",
+"name": "Juice WRLD"
+},
+{
+"id": "15UsOTVnJzReFVN1VCnxy4",
+"name": "XXXTENTACION"
+},
+{
+"id": "5f7VJjfbwm532GiveGC0ZK",
+"name": "Lil Baby"
+},
+{
+"id": "1URnnhqYAYcrqrcwql10ft",
+"name": "21 Savage"
+},
+{
+"id": "5K4W6rqBFWDnAN6FQUkS6x",
+"name": "Kanye West"
+},
+{
+"id": "246dkjvS1zLTtiykXe5h60",
+"name": "Post Malone"
+},
+{
+"id": "55Aa2cqylxrFIXC767Z865",
+"name": "Lil Wayne"
+},
+{
+"id": "4kYSro6naA4h99UJvo89HB",
+"name": "Cardi B"
+},
+{
+"id": "181bsRPaVXVlUKXrxwZfHK",
+"name": "Megan Thee Stallion"
+},
+{
+"id": "5cj0lLjcoR7YOSnhnX0Po5",
+"name": "Doja Cat"
+},
+{
+"id": "699OTQXzgjhIYAHMy9RyPD",
+"name": "Playboi Carti"
+},
+{
+"id": "0iEtIxbK0KxaSlF7G42ZOp",
+"name": "Metro Boomin"
+},
+{
+"id": "3nFkdlSjzX9mRTtwJOzDYB",
+"name": "JAŸ-Z"
+},
+{
+"id": "3q7HBObVc0L8jNeTe5Gofh",
+"name": "50 Cent"
+},
+{
+"id": "7hJcb9fa4alzcOq3EaNPoG",
+"name": "Snoop Dogg"
+},
+{
+"id": "13ubrt8QOOCPljQ2FL1Kca",
+"name": "A$AP Rocky"
+},
+{
+"id": "4O15NlyKLIASxsJ0PrXPfz",
+"name": "Lil Uzi Vert"
+},
+{
+"id": "6oMuImdp5ZcFhWP0ESe6mG",
+"name": "Migos"
+},
+{
+"id": "757aE44tKEUQEqRuT6GnEB",
+"name": "Roddy Ricch"
+},
+{
+"id": "7jVv8c5Fj3E9VhNjxT4snq",
+"name": "Lil Nas X"
+},
+{
+"id": "4Gso3d4CscCijv0lmajZWs",
+"name": "Don Toliver"
+},
+{
+"id": "3Nrfpe0tUJi4K4DXYWgMUX",
+"name": "BTS"
+},
+{
+"id": "2dIgFjalVxs4ThymZ67YCE",
+"name": "Stray Kids"
+},
+{
+"id": "7nqOGRxlXj7N2JYbgNEjYH",
+"name": "SEVENTEEN"
+},
+{
+"id": "7n2Ycct7Beij7Dj7meI4X0",
+"name": "TWICE"
+},
+{
+"id": "6HvZYsbFfjnjFrWF950C9d",
+"name": "NewJeans"
+},
+{
+"id": "6RHTUrRF63xao58xh9FXYJ",
+"name": "IVE"
+},
+{
+"id": "6YVMFz59CuY7ngCxTxjpxE",
+"name": "aespa"
+},
+{
+"id": "0ghlgldX5Dd6720Q3qFyQB",
+"name": "TOMORROW X TOGETHER"
+},
+{
+"id": "5t5FqBwTcgKTaWmfEbwQY9",
+"name": "ENHYPEN"
+},
+{
+"id": "7f4ignuCJhLXfZ9giKT7rH",
+"name": "NCT 127"
+},
+{
+"id": "1gBUSTR3TyDdTVFIaQnc02",
+"name": "NCT DREAM"
+},
+{
+"id": "4SpbR6yFEvexJuaBpgAU5p",
+"name": "LE SSERAFIM"
+},
+{
+"id": "2KC9Qb60EaY0kW4eH68vr3",
+"name": "ITZY"
+},
+{
+"id": "3cjEqqelV9zb4BYE3qDQ4O",
+"name": "EXO"
+},
+{
+"id": "1z4g3DjTBBZKhvAroFlhOM",
+"name": "Red Velvet"
+},
+{
+"id": "68KmkJeZGfwe1OUaivBa2L",
+"name": "ATEEZ"
+},
+{
+"id": "6HaGTQPmzraVmaVxvz6EUc",
+"name": "Jung Kook"
+},
+{
+"id": "1oSPZhvZMIrWW5I41kPkkY",
+"name": "Jimin"
+},
+{
+"id": "3JsHnjpbhX4SnySpvpa9DK",
+"name": "V"
+},
+{
+"id": "5vV3bFXnN6D6N3Nj4xRvaV",
+"name": "Jin"
+},
+{
+"id": "2hRQKC0gqlZGPrmUKbcchR",
+"name": "SHINee"
+},
+{
+"id": "0Sadg1vgvaPqGTOjxu0N6c",
+"name": "Girls' Generation"
+},
+{
+"id": "0XATRDCYuuGhk0oE7C0o5G",
+"name": "MAMAMOO"
+},
+{
+"id": "4Kxlr1PRlDKEB0ekOCyHgX",
+"name": "BIGBANG"
+},
+{
+"id": "36cgvBn0aadzOijnjjwqMN",
+"name": "ILLIT"
+},
+{
+"id": "28ot3wh4oNmoFOdVajibBl",
+"name": "NMIXX"
+},
+{
+"id": "3KonOYiLsU53m4yT7gNotP",
+"name": "TREASURE"
+},
+{
+"id": "3JjvsPeGMbDJqsphe2z8xU",
+"name": "P1Harmony"
+},
+{
+"id": "4q3ewBCX7sLwd24euuV69X",
+"name": "Bad Bunny"
+},
+{
+"id": "1vyhD5VmyZ7KMfW5gqLgo5",
+"name": "J Balvin"
+},
+{
+"id": "790FomKkXshlbRYZFtlgla",
+"name": "Karol G"
+},
+{
+"id": "4VMYDCV2IEDYJArk749S6m",
+"name": "Daddy Yankee"
+},
+{
+"id": "1i8SpTcr7yvPOmcqrbnVXY",
+"name": "Ozuna"
+},
+{
+"id": "2R21vXR83lH98kGeO99Y66",
+"name": "Anuel AA"
+},
+{
+"id": "1r4hJ1h58CWwUQe3MxPuau",
+"name": "Maluma"
+},
+{
+"id": "2LRoIwlKmHjgvigdNGBHNo",
+"name": "Feid"
+},
+{
+"id": "12GqGscKJx3aE4t07u7eVZ",
+"name": "Peso Pluma"
+},
+{
+"id": "1mcTU81TzQhprhouKaTkpq",
+"name": "Rauw Alejandro"
+},
+{
+"id": "7iK8PXO48WeuP03g8YR51W",
+"name": "Myke Towers"
+},
+{
+"id": "7ltDVBr6mKbRvohxheJ9h1",
+"name": "ROSALÍA"
+},
+{
+"id": "7FNnA9vBm6EKceENgCGRMb",
+"name": "Anitta"
+},
+{
+"id": "4obzFoKoKRHIphyHzJ35G3",
+"name": "Becky G"
+},
+{
+"id": "1GDbiv3spRmZ1XdM1jQbT7",
+"name": "NATTI NATASHA"
+},
+{
+"id": "07YUOmWljBTXwIseAUd9TW",
+"name": "Sebastian Yatra"
+},
+{
+"id": "1SupJlEpv7RS2tPNRaHViT",
+"name": "Nicky Jam"
+},
+{
+"id": "1wZtkThiXbVNtj6hee6dz9",
+"name": "Wisin & Yandel"
+},
+{
+"id": "7qG3b048QCHVRO5Pv1T5lw",
+"name": "Enrique Iglesias"
+},
+{
+"id": "28gNT5KBp7IjEOQoevXf9N",
+"name": "Camilo"
+},
+{
+"id": "0Q8NcsJwoCbZOHHW63su5S",
+"name": "Mora"
+},
+{
+"id": "5XJDexmWFLWOkjOEjOVX3e",
+"name": "Eladio Carrion"
+},
+{
+"id": "52iwsT98xCoGgiGntTiR7K",
+"name": "Quevedo"
+},
+{
+"id": "6XkjpgcEsYab502Vr1bBeW",
+"name": "Grupo Frontera"
+},
+{
+"id": "0ys2OFYzWYB5hRDLCsBqxt",
+"name": "Fuerza Regida"
+},
+{
+"id": "7Gi6gjaWy3DxyilpF1a8Is",
+"name": "Junior H"
+},
+{
+"id": "0XwVARXT135rw8lyw1EeWP",
+"name": "Christian Nodal"
+},
+{
+"id": "7slfeZO9LsJbWgpkIoXBUJ",
+"name": "Ricky Martin"
+},
+{
+"id": "2DlGxzQSjYe5N6G9nkYghR",
+"name": "Jennifer Lopez"
+},
+{
+"id": "4wLXwxDeWQ8mtUIRPxGiD6",
+"name": "Marc Anthony"
+},
+{
+"id": "4vhNDa5ycK0ST968ek7kRr",
+"name": "Carlos Vives"
+},
+{
+"id": "6qqNVTkY8uBg9cP3Jd7DAH",
+"name": "Billie Eilish"
+},
+{
+"id": "6M2wZ9GZgrQXHCFfjv46we",
+"name": "Dua Lipa"
+},
+{
+"id": "1McMsnEElThX1knmY4oliG",
+"name": "Olivia Rodrigo"
+},
+{
+"id": "0C8ZW7ezQVs4URX5aX7Kqx",
+"name": "Selena Gomez"
+},
+{
+"id": "1HY2Jd0NmPuamShAr6KMms",
+"name": "Lady Gaga"
+},
+{
+"id": "5YGY8feqx7naU7z4HrwZM6",
+"name": "Miley Cyrus"
+},
+{
+"id": "74KM79TiuVKeVCqs8QtB0B",
+"name": "Sabrina Carpenter"
+},
+{
+"id": "7tYKF4w9nC0nq9CsPZTHyP",
+"name": "Sza"
+},
+{
+"id": "26VFTg2z8YR0cCuwLzESi2",
+"name": "Halsey"
+},
+{
+"id": "6S2OmqARrzebs0tKUEyXyp",
+"name": "Demi Lovato"
+},
+{
+"id": "4nDoRrQiYLoBzwC5BhVJzF",
+"name": "Camila Cabello"
+},
+{
+"id": "163tK9Wjr9P9DmM0AVK7lm",
+"name": "Lorde"
+},
+{
+"id": "00FQb4jTyendYWaN8pK0wa",
+"name": "Lana Del Rey"
+},
+{
+"id": "45dkTj5sMRSjrmBSBeiHym",
+"name": "Tate McRae"
+},
+{
+"id": "25uiPmTg16RbhZWAqwLBy5",
+"name": "Charli xcx"
+},
+{
+"id": "5WUlDfRSoLAfcVSX1WnrxN",
+"name": "Sia"
+},
+{
+"id": "4dpARuHxo51G3z768sgnrY",
+"name": "Adele"
+},
+{
+"id": "6LqNN22kT3074XbTVUrhzX",
+"name": "Kesha"
+},
+{
+"id": "3BmGtnKgCSGYIUhmivXKWX",
+"name": "Kelly Clarkson"
+},
+{
+"id": "1KCSPY1glIKqW2TotWuXOR",
+"name": "P!nk"
+},
+{
+"id": "6JL8zeS1NmiOftqZTRgdTz",
+"name": "Meghan Trainor"
+},
+{
+"id": "0X2BH1fck6amBIoJhDVmmJ",
+"name": "Ellie Goulding"
+},
+{
+"id": "1Xylc3o4UrD53lo9CvFvVg",
+"name": "Zara Larsson"
+},
+{
+"id": "4tuJ0bMpJh08umKkEXKUI5",
+"name": "Gracie Abrams"
+},
+{
+"id": "7GlBOeep6PqTfFi59PTUUN",
+"name": "Chappell Roan"
+},
+{
+"id": "2wY79sveU1sp5g7SokKOiI",
+"name": "Sam Smith"
+},
+{
+"id": "56oDRnqbIiwx4mymNEv7dS",
+"name": "Lizzo"
+},
+{
+"id": "7n2wHs1TKAczGzO7Dd2rGr",
+"name": "Shawn Mendes"
+},
+{
+"id": "6KImCVD70vtIoJWnq6nGn3",
+"name": "Harry Styles"
+},
+{
+"id": "3e7awlrlDSwF3iM0WBjGMp",
+"name": "Little Mix"
+},
+{
+"id": "1l8Fu6IkuTP0U5QetQJ5Xt",
+"name": "Fifth Harmony"
+},
+{
+"id": "0uq5PttqEjj3IH1bzwcrXF",
+"name": "Spice Girls"
+},
+{
+"id": "1Y8cdNmUJH7yBTd9yOvr5i",
+"name": "Destiny's Child"
+},
+{
+"id": "6wPhSqRtPu1UhRCDX5yaDJ",
+"name": "The Pussycat Dolls"
+},
+{
+"id": "0TImkz4nPqjegtVSMZnMRq",
+"name": "TLC"
+},
+{
+"id": "4GJ6xDCF5jaUqD6avOuQT6",
+"name": "FIFTY FIFTY"
+},
+{
+"id": "4Ui2kfOqGujY81UcPrb5KE",
+"name": "HAIM"
+},
+{
+"id": "5fikk4h5qbEebqK2Fc6e48",
+"name": "En Vogue"
+},
+{
+"id": "7wqtxqI3eo7Gn1P7SpP6cQ",
+"name": "Salt-N-Pepa"
+},
+{
+"id": "57bUPid8xztkieZfS7OlEV",
+"name": "The Supremes"
+},
+{
+"id": "3sc7iUG1Wwpwx7bHeZolgx",
+"name": "Bananarama"
+},
+{
+"id": "5TDVKqW9uhqGjwwwKGuma4",
+"name": "All Saints"
+},
+{
+"id": "6JMHws5haIO6V35YNYDnDw",
+"name": "Atomic Kitten"
+},
+{
+"id": "7rZNSLWMjTbwdLNskFbzFf",
+"name": "Sugababes"
+},
+{
+"id": "12EtLdLfJ41vUOoVzPZIUy",
+"name": "Girls Aloud"
+},
+{
+"id": "6XpaIBNiVzIetEPCWDvAFP",
+"name": "Whitney Houston"
+},
+{
+"id": "4S9EykWXhStSc15wEx8QFK",
+"name": "Céline Dion"
+},
+{
+"id": "6vWDO969PvNqNYHIOW5v0m",
+"name": "Beyoncé"
+},
+{
+"id": "7nwUJBm0HE4ZxD3f5cy5ok",
+"name": "Aretha Franklin"
+},
+{
+"id": "7jmTilWYlKOuavFfmQAcu6",
+"name": "Barbra Streisand"
+},
+{
+"id": "3MdG05syQeRYPPcClLaUGl",
+"name": "Diana Ross"
+},
+{
+"id": "1zuJe6b1roixEKMOtyrEak",
+"name": "Tina Turner"
+},
+{
+"id": "72OaDtakiy6yFqkt4TsiFt",
+"name": "Cher"
+},
+{
+"id": "2eogQKWWoohI3BSnoG7E2U",
+"name": "Donna Summer"
+},
+{
+"id": "5IFCkqu9J6xdWeYMk5I889",
+"name": "Gloria Estefan"
+},
+{
+"id": "3X458ddYA2YcVWuVIGGOYe",
+"name": "Toni Braxton"
+},
+{
+"id": "3DiDSECUqqY1AuBP8qtaIa",
+"name": "Alicia Keys"
+},
+{
+"id": "35GL8Cu2GKTcHzKGi75xl5",
+"name": "Jennifer Hudson"
+},
+{
+"id": "2JSjCHK79gdaiPWdKiNUNp",
+"name": "Dionne Warwick"
+},
+{
+"id": "1XkoF8ryArs86LZvFOkbyr",
+"name": "Mary J. Blige"
+},
+{
+"id": "0du5cEVh5yTK9QJze8zA0C",
+"name": "Bruno Mars"
+},
+{
+"id": "6Q192DXotxtaysaqNPy5yR",
+"name": "Amy Winehouse"
+},
+{
+"id": "2Kx7MNY7cI1ENniW7vT30N",
+"name": "Norah Jones"
+},
+{
+"id": "4tZwfgrHOc3mvqYlEYSvVi",
+"name": "Daft Punk"
+},
+{
+"id": "3fMbdgg4jU18AjLCKBhRSm",
+"name": "Michael Jackson"
+},
+{
+"id": "08GQAI4eElDnROBrJRGE0X",
+"name": "Fleetwood Mac"
+},
+{
+"id": "7guDJrEfX3qb6FEbdPA5qi",
+"name": "Stevie Wonder"
+},
+{
+"id": "6ogn9necmbUdCppmNnGOdi",
+"name": "Alanis Morissette"
+},
+{
+"id": "6GI52t8N5F02MxU0g5U69P",
+"name": "Santana"
+},
+{
+"id": "6PAt558ZEZl0DmdXlnjMgD",
+"name": "Eric Clapton"
+},
+{
+"id": "1Mxqyy3pSjf8kZZL4QVxS0",
+"name": "Frank Sinatra"
+},
+{
+"id": "70kkdajctXSbqSMJbQO424",
+"name": "Kacey Musgraves"
+},
+{
+"id": "3gd8FJtBJtkRxdfbTu19U2",
+"name": "Mumford & Sons"
+},
+{
+"id": "3kjuyTCjPG1WMFCiyc5IuB",
+"name": "Arcade Fire"
+},
+{
+"id": "1eYhYunlNJlDoQhtYBvPsi",
+"name": "Ray Charles"
+},
+{
+"id": "25IG9fa7cbdmCIy3OnuH57",
+"name": "The Chicks"
+},
+{
+"id": "6eUKZXaKkcviH0Ku9w2n3V",
+"name": "Ed Sheeran"
+},
+{
+"id": "4AK6F7OLvEQ5QYCBNiQWHq",
+"name": "One Direction"
+},
+{
+"id": "5rSXSAkZ67PYJSvpUpkOr7",
+"name": "Backstreet Boys"
+},
+{
+"id": "6Ff53KvcvAj5U7Z1vojB5o",
+"name": "*NSYNC"
+},
+{
+"id": "7gOdHgIoIKoe4i9Tta6qdD",
+"name": "Jonas Brothers"
+},
+{
+"id": "2jnIB6XdLvnJUeNTy5A0J2",
+"name": "Why Don't We"
+},
+{
+"id": "5Z1CCuBsyhEHngq3U5IraY",
+"name": "Westlife"
+},
+{
+"id": "55qiaow2sDYtjqu1mwRua6",
+"name": "New Kids On The Block"
+},
+{
+"id": "6O74knDqdv3XaWtkII7Xjp",
+"name": "Boyz II Men"
+},
+{
+"id": "5Rl15oVamLq7FbSb0NNBNy",
+"name": "5 Seconds of Summer"
+},
+{
+"id": "0GWCNkPi54upO9WLlwjAHd",
+"name": "Big Time Rush"
+},
+{
+"id": "2NhdGz9EDv2FeUw6udu2g1",
+"name": "The Wanted"
+},
+{
+"id": "5xi3SZpllRPAkoPVbjB6nc",
+"name": "JLS"
+},
+{
+"id": "1XgFuvRd7r5g0h844A5ZUQ",
+"name": "Take That"
+},
+{
+"id": "53XhwfbYqKCa1cC15pYq2q",
+"name": "Imagine Dragons"
+},
+{
+"id": "04gDigrS5kc9YWfZHwBETP",
+"name": "Maroon 5"
+},
+{
+"id": "4TnGh5PKbSjpYqpIdlW5nz",
+"name": "MONSTA X"
+},
+{
+"id": "6X9aYHnQ75YI8o08aoa0iS",
+"name": "Boyzone"
+},
+{
+"id": "5lPsVvHVDr6R5mDxRUXdOs",
+"name": "A1"
+},
+{
+"id": "2yEkZBBjhzKzt6LF5XMaFi",
+"name": "Blue"
+},
+{
+"id": "0SdiiPkr02EUdekHZJkt58",
+"name": "Hanson"
+},
+{
+"id": "3Edq1eT7m7GX0PvHW7yEDF",
+"name": "Menudo"
+},
+{
+"id": "0eecdvMrqBftK0M1VKhaF4",
+"name": "CNCO"
+},
+{
+"id": "7okwEbXzyT2VffBmyQBWLz",
+"name": "Maná"
+},
+{
+"id": "4GgBKgxhc649frZDHcXIEz",
+"name": "TWS"
+},
+{
+"id": "7cjg7EkeZy3OI5o9Qthc6n",
+"name": "ZEROBASEONE"
+},
+{
+"id": "6nfDaffa50mKtEOwR8g4df",
+"name": "GOT7"
+},
+{
+"id": "5iRPbkcPmqAFFwDUj6ywVS",
+"name": "2PM"
+},
+{
+"id": "6gzXCdfYfFe5XKhPKkYqxV",
+"name": "SUPER JUNIOR"
+},
+{
+"id": "2iE18Oxc8YSumAU232n4rW",
+"name": "The Jackson 5"
+}
+]

@@ -1,0 +1,237 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174508ccc1e658fc54e5de6f8df",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/bad25f2acb3eb34706b681b729d93dd9/1000x1000-000000-80-0-0.jpg",
+  "note": "Alessia Cara",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03672_%2842017819824%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03672_%2842017819824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03672 (42017819824).jpg",
+  "source": "commons"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Alessia_Cara_in_Sydney_2025.jpg/1280px-Alessia_Cara_in_Sydney_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Alessia Cara in Sydney 2025.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03656_%2842017806694%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03656_%2842017806694%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03656 (42017806694).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03579_%2840924882940%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03579_%2840924882940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03579 (40924882940).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03647_%2842735350411%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03647_%2842735350411%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03647 (42735350411).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Alessia_Cara_at_WFUV_%28cropped%29.jpg/1280px-Alessia_Cara_at_WFUV_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Alessia Cara at WFUV (cropped).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03683_%2840925011010%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03683_%2840925011010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03683 (40925011010).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03555_%2841835487535%29_%28cropped%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03555_%2841835487535%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03555 (41835487535) (cropped).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03622_%2842685897602%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03622_%2842685897602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03622 (42685897602).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03644_%2828861747828%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03644_%2828861747828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03644 (28861747828).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03620_%2842685891522%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03620_%2842685891522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03620 (42685891522).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03672_%2842017819824%29_%28cropped%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03672_%2842017819824%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03672 (42017819824) (cropped).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03567_%2840924872960%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03567_%2840924872960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03567 (40924872960).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03625_%2841835631575%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03625_%2841835631575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03625 (41835631575).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03632_%2841835637785%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03632_%2841835637785%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03632 (41835637785).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03624_%2842685903542%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03624_%2842685903542%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03624 (42685903542).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03593_%2827866318467%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03593_%2827866318467%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03593 (27866318467).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03588_%2827866314307%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03588_%2827866314307%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03588 (27866314307).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03611_%2827866356027%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03611_%2827866356027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03611 (27866356027).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03597_%2827866332977%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03597_%2827866332977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03597 (27866332977).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03640_%2841835640825%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03640_%2841835640825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03640 (41835640825).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03701_%2841835707665%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03701_%2841835707665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03701 (41835707665).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03698_%2840925017920%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03698_%2840925017920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03698 (40925017920).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03692_%2827866477317%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03692_%2827866477317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03692 (27866477317).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Capital_Pride_Festival_DC_2018_%2843299110211%29.jpg/1280px-Capital_Pride_Festival_DC_2018_%2843299110211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Capital Pride Festival DC 2018 (43299110211).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03646_%2842735345201%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03646_%2842735345201%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03646 (42735345201).jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03561_%2840924868510%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03561_%2840924868510%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03561 (40924868510).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03585_%2828861649948%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03585_%2828861649948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03585 (28861649948).jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03631_%2841835635405%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03631_%2841835635405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03631 (41835635405).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alessia_Cara_performs_during_the_Opening_Ceremony_%2837021705220%29.jpg/1280px-Alessia_Cara_performs_during_the_Opening_Ceremony_%2837021705220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Alessia Cara performs during the Opening Ceremony (37021705220).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremony%2837023162840%29.jpg/1280px-Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremony%2837023162840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Alessia Cara performs for the 2017 Invictus Games opening ceremony(37023162840).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03595_%2827866326087%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03595_%2827866326087%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2018.06.10 Alessia Cara at the Capital Pride Concert with a Sony A7III, Washington, DC USA 03595 (27866326087).jpg",
+  "source": "commons"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03651_%2842017803734%29_%28cropped%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03651_%2842017803734%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III,_Washington,_DC_USA_03651_(42017803734)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Recording_artist_Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremonies_-_170923-D-DB155-038.jpg/1280px-Recording_artist_Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremonies_-_170923-D-DB155-038.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Recording_artist_Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremonies_-_170923-D-DB155-038.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Alessia_Cara_performing_in_Sydney.jpg/1280px-Alessia_Cara_performing_in_Sydney.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Alessia_Cara_performing_in_Sydney.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Alessia_Cara_in_Sydney_2025.jpg/1280px-Alessia_Cara_in_Sydney_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Alessia_Cara_in_Sydney_2025.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Alessia_Cara_at_the_Capital_Pride_Concert.jpeg/330px-Alessia_Cara_at_the_Capital_Pride_Concert.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Alessia_Cara_at_the_Capital_Pride_Concert.jpeg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03555_%2841835487535%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03555_%2841835487535%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III,_Washington,_DC_USA_03555_(41835487535).jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03613_%2842685878212%29_%28cropped%29.jpg/500px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03613_%2842685878212%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III,_Washington,_DC_USA_03613_(42685878212)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alessia_Cara_press_photo_2015.jpg/500px-Alessia_Cara_press_photo_2015.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Alessia_Cara_press_photo_2015.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03645_%2828861751308%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03645_%2828861751308%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III,_Washington,_DC_USA_03645_(28861751308).jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremony%2837023162840%29_%28cropped%29.jpg/500px-Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremony%2837023162840%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Alessia_Cara_performs_for_the_2017_Invictus_Games_opening_ceremony(37023162840)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03670_%2842017813324%29.jpg/1280px-2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III%2C_Washington%2C_DC_USA_03670_%2842017813324%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:2018.06.10_Alessia_Cara_at_the_Capital_Pride_Concert_with_a_Sony_A7III,_Washington,_DC_USA_03670_(42017813324).jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Alessia_Cara_at_the_Capital_Pride_Concert.jpeg/330px-Alessia_Cara_at_the_Capital_Pride_Concert.jpeg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Alessia_Cara_at_the_Capital_Pride_Concert.jpeg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Alessia_Cara_performing_in_Sydney.jpg/1280px-Alessia_Cara_performing_in_Sydney.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Alessia_Cara_performing_in_Sydney.jpg",
+  "source": "wiki"
+ }
+}

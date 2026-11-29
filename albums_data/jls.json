@@ -1,0 +1,47 @@
+{
+"artist": "JLS",
+"id": "5xi3SZpllRPAkoPVbjB6nc",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Goodbye The Greatest Hits",
+"streams": 281219254,
+"flag": true
+},
+{
+"title": "J15 - Anniversary Edition",
+"streams": 173552920,
+"flag": false
+},
+{
+"title": "JLS",
+"streams": 173418516,
+"flag": false
+},
+{
+"title": "Outta This World",
+"streams": 76722285,
+"flag": false
+},
+{
+"title": "Jukebox",
+"streams": 55278511,
+"flag": false
+},
+{
+"title": "2.0",
+"streams": 21204207,
+"flag": false
+},
+{
+"title": "Evolution (Expanded Edition)",
+"streams": 13507916,
+"flag": false
+},
+{
+"title": "Remixes",
+"streams": 795017,
+"flag": true
+}
+]
+}

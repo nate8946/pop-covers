@@ -1,0 +1,47 @@
+{
+"artist": "Jin",
+"id": "5vV3bFXnN6D6N3Nj4xRvaV",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Echo (+1db)",
+"streams": 1451728177,
+"flag": false
+},
+{
+"title": "Echo (+2db)",
+"streams": 1450764666,
+"flag": false
+},
+{
+"title": "Echo (+3db)",
+"streams": 1449268352,
+"flag": false
+},
+{
+"title": "Echo",
+"streams": 1437378211,
+"flag": false
+},
+{
+"title": "Don't Say You Love Me (Remixes)",
+"streams": 1076572512,
+"flag": false
+},
+{
+"title": "Happy - :D (Remixes)",
+"streams": 964483610,
+"flag": false
+},
+{
+"title": "Happy - :') (Remixes)",
+"streams": 957281495,
+"flag": false
+},
+{
+"title": "Happy",
+"streams": 942701993,
+"flag": false
+}
+]
+}

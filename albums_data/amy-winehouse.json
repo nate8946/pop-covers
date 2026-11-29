@@ -1,0 +1,77 @@
+{
+"artist": "Amy Winehouse",
+"id": "6Q192DXotxtaysaqNPy5yR",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Back To Black (Deluxe Edition)",
+"streams": 6005386208,
+"flag": true
+},
+{
+"title": "Back To Black: Songs From The Original Motion Picture",
+"streams": 5019489386,
+"flag": true
+},
+{
+"title": "Back To Black",
+"streams": 4990732519,
+"flag": false
+},
+{
+"title": "Back To Black",
+"streams": 4928951521,
+"flag": false
+},
+{
+"title": "AMY (Original Motion Picture Soundtrack)",
+"streams": 3605089926,
+"flag": false
+},
+{
+"title": "At The BBC",
+"streams": 908914897,
+"flag": true
+},
+{
+"title": "Lioness: Hidden Treasures",
+"streams": 852639657,
+"flag": false
+},
+{
+"title": "Frank (US Clean e-Version)",
+"streams": 713979819,
+"flag": false
+},
+{
+"title": "Frank (Deluxe Edition)",
+"streams": 696487399,
+"flag": false
+},
+{
+"title": "Frank (Deluxe Edition)",
+"streams": 659967147,
+"flag": false
+},
+{
+"title": "Frank",
+"streams": 638759262,
+"flag": false
+},
+{
+"title": "Frank",
+"streams": 606993556,
+"flag": false
+},
+{
+"title": "Love Is Blind",
+"streams": 518355406,
+"flag": true
+},
+{
+"title": "Frank",
+"streams": 140103844,
+"flag": false
+}
+]
+}

@@ -1,0 +1,937 @@
+{
+"artist": "Frank Sinatra",
+"id": "1Mxqyy3pSjf8kZZL4QVxS0",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Essential Classics, Vol. 817: Frank Sinatra",
+"streams": 6336323993,
+"flag": true
+},
+{
+"title": "Ultimate Sinatra: The Centennial Collection",
+"streams": 6115349776,
+"flag": true
+},
+{
+"title": "Ultimate Sinatra: The Centennial Collection",
+"streams": 6110260616,
+"flag": true
+},
+{
+"title": "Collected",
+"streams": 5500577616,
+"flag": true
+},
+{
+"title": "Sinatra: Best Of The Best",
+"streams": 4661078163,
+"flag": true
+},
+{
+"title": "Ultimate Sinatra",
+"streams": 4560166617,
+"flag": true
+},
+{
+"title": "Ultimate Sinatra",
+"streams": 4551914091,
+"flag": true
+},
+{
+"title": "Nothing But The Best (2008 Remastered)",
+"streams": 4146377449,
+"flag": true
+},
+{
+"title": "Sinatra The Musical: His Way - The Originals",
+"streams": 3982201228,
+"flag": false
+},
+{
+"title": "My Way (The Best Of Frank Sinatra)",
+"streams": 3821302724,
+"flag": true
+},
+{
+"title": "Concepts",
+"streams": 3590157782,
+"flag": true
+},
+{
+"title": "Frank Sinatra chante Noël",
+"streams": 2443107540,
+"flag": true
+},
+{
+"title": "The Christmas Album",
+"streams": 1908123202,
+"flag": true
+},
+{
+"title": "The Kings of Christmas",
+"streams": 1907755230,
+"flag": true
+},
+{
+"title": "Christmas Songs",
+"streams": 1741169216,
+"flag": true
+},
+{
+"title": "Frank Sinatra Featuring: Mistletoe & Holly",
+"streams": 1633874895,
+"flag": true
+},
+{
+"title": "A Jolly Christmas From Frank Sinatra",
+"streams": 1584829129,
+"flag": false
+},
+{
+"title": "Platinum",
+"streams": 1532027818,
+"flag": true
+},
+{
+"title": "Classic Songs",
+"streams": 1512565015,
+"flag": true
+},
+{
+"title": "Sinatra 80th: All The Best",
+"streams": 1451807932,
+"flag": true
+},
+{
+"title": "FRANK SINATRA INTEGRAL 1953 - 1956",
+"streams": 1416012881,
+"flag": true
+},
+{
+"title": "Classic Sinatra - His Great Performances 1953-1960",
+"streams": 1394706592,
+"flag": true
+},
+{
+"title": "A Man And His Music",
+"streams": 1344007921,
+"flag": false
+},
+{
+"title": "Nothing But The Best",
+"streams": 1338695333,
+"flag": true
+},
+{
+"title": "The Sound Of Bleu Eyes (Deluxe Edition)",
+"streams": 1214717938,
+"flag": true
+},
+{
+"title": "Ultimate Christmas",
+"streams": 1214243950,
+"flag": true
+},
+{
+"title": "Classic Tracks",
+"streams": 1159758247,
+"flag": true
+},
+{
+"title": "Christmas Hits by Frank Sinatra",
+"streams": 1120555643,
+"flag": true
+},
+{
+"title": "The Columbia Years (1943-1952) The Complete Recordings",
+"streams": 1118785214,
+"flag": true
+},
+{
+"title": "Let It Snow! Let It Snow! Let It Snow!",
+"streams": 1099583906,
+"flag": true
+},
+{
+"title": "Christmas Songs by Sinatra",
+"streams": 1071706085,
+"flag": true
+},
+{
+"title": "The Rat Pack - Christmas Hits - Sinatra / Dean / Davis - The Very Best of the Ratpack at Xmas",
+"streams": 1062419818,
+"flag": true
+},
+{
+"title": "The Classic Christmas Album",
+"streams": 1059056331,
+"flag": true
+},
+{
+"title": "Frank Sinatra: The Complete Capitol Singles Collection",
+"streams": 1035180799,
+"flag": true
+},
+{
+"title": "Sinatra/Basie: The Complete Reprise Studio Recordings",
+"streams": 1026397289,
+"flag": false
+},
+{
+"title": "Christmas",
+"streams": 1001080312,
+"flag": true
+},
+{
+"title": "It Might As Well Be Swing",
+"streams": 997230129,
+"flag": false
+},
+{
+"title": "ビック・アーティスト・アルバム フランク・シナトラ",
+"streams": 987068224,
+"flag": false
+},
+{
+"title": "Four Classic Albums Plus (Swing Easy / Songs for Young Lovers / Songs for Swinging Lovers / Come Da",
+"streams": 984541040,
+"flag": true
+},
+{
+"title": "Frank Sinatra Jazz Monument (2024 Remastered)",
+"streams": 983829562,
+"flag": true
+},
+{
+"title": "My Way (50th Anniversary Edition)",
+"streams": 888610204,
+"flag": true
+},
+{
+"title": "My Way (Expanded Edition)",
+"streams": 854671580,
+"flag": false
+},
+{
+"title": "My Way (Remastered 2024)",
+"streams": 850829174,
+"flag": false
+},
+{
+"title": "The World We Knew",
+"streams": 849553289,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 11",
+"streams": 752186244,
+"flag": true
+},
+{
+"title": "I've Got You Under My Skin",
+"streams": 733853147,
+"flag": true
+},
+{
+"title": "Sinatra: Romance (The Classic Hits)",
+"streams": 669511078,
+"flag": true
+},
+{
+"title": "Romance: Songs From The Heart",
+"streams": 603215711,
+"flag": true
+},
+{
+"title": "Songs For Swingin' Lovers! (Remastered)",
+"streams": 586110379,
+"flag": false
+},
+{
+"title": "That's Life",
+"streams": 506301554,
+"flag": false
+},
+{
+"title": "That's Life (Remastered 2024)",
+"streams": 505216005,
+"flag": false
+},
+{
+"title": "Seduction: Sinatra Sings Of Love (Deluxe Edition Remastered)",
+"streams": 504380995,
+"flag": true
+},
+{
+"title": "Sinatra, With Love",
+"streams": 495087803,
+"flag": true
+},
+{
+"title": "Seduction: Sinatra Sings Of Love (Remastered)",
+"streams": 475068894,
+"flag": true
+},
+{
+"title": "Strangers In The Night (Expanded Edition)",
+"streams": 471085452,
+"flag": false
+},
+{
+"title": "Sinatra's Sinatra",
+"streams": 450996830,
+"flag": false
+},
+{
+"title": "Simply ... Blue Eyes! (The 2020 Remasters)",
+"streams": 435500201,
+"flag": true
+},
+{
+"title": "ビッグ・アーティスト・ライブラリー・ジャズ フランク・シナトラ",
+"streams": 433626099,
+"flag": false
+},
+{
+"title": "Alain Tercinet présente Frank Sinatra",
+"streams": 418921747,
+"flag": true
+},
+{
+"title": "Simply ... Blue Eyes! (The 2020 Remasters)",
+"streams": 411745454,
+"flag": false
+},
+{
+"title": "Christmas Jazz",
+"streams": 406233742,
+"flag": true
+},
+{
+"title": "Duets (20th Anniversary Deluxe Edition)",
+"streams": 404109743,
+"flag": false
+},
+{
+"title": "Days Of Wine And Roses, Moon River And Other Academy Award Winners",
+"streams": 386815327,
+"flag": false
+},
+{
+"title": "Sinatra In Japan (Live At The Budokan/1985)",
+"streams": 357108725,
+"flag": false
+},
+{
+"title": "Come Fly With Me (Expanded Edition)",
+"streams": 347796814,
+"flag": true
+},
+{
+"title": "Frank Sinatra Sings the Songbooks, Vol. 5",
+"streams": 343125734,
+"flag": false
+},
+{
+"title": "Come Fly With Me (Mono Version)",
+"streams": 277997178,
+"flag": false
+},
+{
+"title": "Sinatra/Jobim: The Complete Reprise Recordings",
+"streams": 266117495,
+"flag": false
+},
+{
+"title": "Greatest Hits, Vol. 2",
+"streams": 238498628,
+"flag": true
+},
+{
+"title": "Frank Sinatra Sings the Songbooks, Vol. 8",
+"streams": 224255593,
+"flag": false
+},
+{
+"title": "The Rat Pack - Cool Cat Classics",
+"streams": 223891330,
+"flag": true
+},
+{
+"title": "Francis Albert Sinatra & Antonio Carlos Jobim (50th Anniversary Edition)",
+"streams": 190270426,
+"flag": true
+},
+{
+"title": "The Christmas Collection",
+"streams": 188420649,
+"flag": true
+},
+{
+"title": "The Best Of The Columbia Years 1943 - 1952",
+"streams": 184502698,
+"flag": true
+},
+{
+"title": "The Essential Frank Sinatra",
+"streams": 172157649,
+"flag": true
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 9",
+"streams": 163086952,
+"flag": true
+},
+{
+"title": "Frank Sinatra New Christmas Mono to Stereo Mixes",
+"streams": 160253449,
+"flag": false
+},
+{
+"title": "Best Of Duets",
+"streams": 158128544,
+"flag": true
+},
+{
+"title": "Come Swing With Me! (Remastered)",
+"streams": 156613671,
+"flag": false
+},
+{
+"title": "Sinatra's Swingin' Session!!! And More (Remastered / Expanded Edition)",
+"streams": 150541207,
+"flag": false
+},
+{
+"title": "My Songs Volume III",
+"streams": 145739014,
+"flag": false
+},
+{
+"title": "The Song Is You",
+"streams": 135008164,
+"flag": true
+},
+{
+"title": "My Songs Volume II",
+"streams": 133974357,
+"flag": false
+},
+{
+"title": "A Swingin' Affair! (Remastered / Expanded Edition)",
+"streams": 130607942,
+"flag": false
+},
+{
+"title": "Trilogy: Past, Present & Future",
+"streams": 129116161,
+"flag": false
+},
+{
+"title": "Come Dance With Me! (Remastered)",
+"streams": 126943441,
+"flag": false
+},
+{
+"title": "Baby Blue Eyes",
+"streams": 126602506,
+"flag": true
+},
+{
+"title": "In The Wee Small Hours",
+"streams": 108938842,
+"flag": false
+},
+{
+"title": "Sinatra ’65",
+"streams": 107599232,
+"flag": false
+},
+{
+"title": "16 Most Requested Songs",
+"streams": 106016442,
+"flag": true
+},
+{
+"title": "Cycles",
+"streams": 97143305,
+"flag": false
+},
+{
+"title": "Songs For Young Lovers",
+"streams": 93731805,
+"flag": false
+},
+{
+"title": "Frank Sinatra Sings the Songbooks, Vol. 1",
+"streams": 93369581,
+"flag": false
+},
+{
+"title": "Frank Sinatra - New Mono-To-Stereo Mixes",
+"streams": 92542077,
+"flag": false
+},
+{
+"title": "Nice 'n' Easy (Remastered / Expanded Edition)",
+"streams": 90116453,
+"flag": false
+},
+{
+"title": "Sinatra Sings Alan & Marilyn Bergman",
+"streams": 87050692,
+"flag": true
+},
+{
+"title": "Sinatra & Company",
+"streams": 86926611,
+"flag": false
+},
+{
+"title": "Sinatra Sings His Greatest Hits",
+"streams": 85789494,
+"flag": true
+},
+{
+"title": "ラヴ・イン・トリプリケート～シナトラ・シングス・グレイト・アメリカン・ソングブック",
+"streams": 81572007,
+"flag": false
+},
+{
+"title": "Nice 'n' Easy (2020 Mix / Expanded Edition)",
+"streams": 79478380,
+"flag": false
+},
+{
+"title": "Frank Sinatra - Greatest Hits - The Early Years",
+"streams": 77330747,
+"flag": true
+},
+{
+"title": "Frank Sinatra Sings the Songbooks, Vol. 6",
+"streams": 75195987,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 1",
+"streams": 74133119,
+"flag": true
+},
+{
+"title": "September Of My Years (Expanded Edition)",
+"streams": 72711480,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 3",
+"streams": 72240114,
+"flag": true
+},
+{
+"title": "My Kind Of Broadway",
+"streams": 60289486,
+"flag": false
+},
+{
+"title": "Where Are You? (Remastered / Expanded Edition)",
+"streams": 59311412,
+"flag": false
+},
+{
+"title": "Ring-A-Ding-Ding! (50th Anniversary Edition)",
+"streams": 59047502,
+"flag": false
+},
+{
+"title": "Sings the Songbooks - Frank Sinatra, Vol. 4",
+"streams": 57121688,
+"flag": false
+},
+{
+"title": "Nice 'N' Easy (Remastered 2024)",
+"streams": 56011259,
+"flag": false
+},
+{
+"title": "Sinatra And Swingin' Brass",
+"streams": 54791847,
+"flag": false
+},
+{
+"title": "Collections",
+"streams": 54178861,
+"flag": true
+},
+{
+"title": "Highlights From Duets",
+"streams": 50061816,
+"flag": true
+},
+{
+"title": "Sings the Songbooks - Frank Sinatra, Vol. 3",
+"streams": 49796199,
+"flag": false
+},
+{
+"title": "Standing Room Only",
+"streams": 47661345,
+"flag": true
+},
+{
+"title": "Sinatra At The Sands",
+"streams": 47634141,
+"flag": false
+},
+{
+"title": "My Songs",
+"streams": 47544671,
+"flag": false
+},
+{
+"title": "Selections From A Voice On Air (1935-1955)",
+"streams": 44013866,
+"flag": true
+},
+{
+"title": "The Sinatra Family Wish You A Merry Christmas",
+"streams": 42594309,
+"flag": false
+},
+{
+"title": "Sinatra, Frank: The Early Years, Vol. 2 (1939-1944)",
+"streams": 42247724,
+"flag": true
+},
+{
+"title": "The Great American Songbook",
+"streams": 36342595,
+"flag": true
+},
+{
+"title": "ベスト・アーティスト・コレクション・フランク・シナトラ",
+"streams": 35848338,
+"flag": false
+},
+{
+"title": "Swing Easy!",
+"streams": 33365362,
+"flag": false
+},
+{
+"title": "World On A String (Live)",
+"streams": 31670398,
+"flag": true
+},
+{
+"title": "All of Me",
+"streams": 31085459,
+"flag": true
+},
+{
+"title": "Sinatra And Sextet: Live In Paris",
+"streams": 30860708,
+"flag": false
+},
+{
+"title": "The Columbia Years 1943-1952 The V-Discs",
+"streams": 30642030,
+"flag": true
+},
+{
+"title": "Close To You And More (Remastered)",
+"streams": 29428073,
+"flag": false
+},
+{
+"title": "Ol' Blue Eyes Is Back",
+"streams": 29369028,
+"flag": false
+},
+{
+"title": "London",
+"streams": 29199371,
+"flag": true
+},
+{
+"title": "Vegas (Live)",
+"streams": 27672110,
+"flag": true
+},
+{
+"title": "Close to You (Remastered 2024)",
+"streams": 27311984,
+"flag": false
+},
+{
+"title": "Sinatra-Basie: An Historic Musical First",
+"streams": 25846485,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 2",
+"streams": 25029323,
+"flag": true
+},
+{
+"title": "No One Cares (Remastered / Expanded Edition)",
+"streams": 24770405,
+"flag": false
+},
+{
+"title": "Sinatra Sings Great Songs From Great Britain",
+"streams": 24206827,
+"flag": false
+},
+{
+"title": "Sinatra Sings Gershwin",
+"streams": 24197871,
+"flag": true
+},
+{
+"title": "Best Of Vegas",
+"streams": 23869482,
+"flag": true
+},
+{
+"title": "The Voice of Frank Sinatra",
+"streams": 23810830,
+"flag": false
+},
+{
+"title": "Young At Heart (Bonus Tracks)",
+"streams": 22746075,
+"flag": false
+},
+{
+"title": "Watertown (Deluxe Edition / 2022 Mix)",
+"streams": 22390404,
+"flag": false
+},
+{
+"title": "Frank Sinatra Sings the Songbooks, Vol. 7",
+"streams": 22177562,
+"flag": false
+},
+{
+"title": "The Concert Sinatra (Expanded Edition)",
+"streams": 20248686,
+"flag": false
+},
+{
+"title": "Some Nice Things I've Missed",
+"streams": 19102314,
+"flag": false
+},
+{
+"title": "Francis A. & Edward K.",
+"streams": 18813297,
+"flag": false
+},
+{
+"title": "A Man Alone: The Words And Music Of McKuen",
+"streams": 18735781,
+"flag": false
+},
+{
+"title": "Reprise Rarities (Vol. 5)",
+"streams": 18055358,
+"flag": true
+},
+{
+"title": "Sings For Only The Lonely (1958 Mono Mix / Expanded Edition)",
+"streams": 17608193,
+"flag": false
+},
+{
+"title": "She Shot Me Down",
+"streams": 16892020,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 8",
+"streams": 16733986,
+"flag": true
+},
+{
+"title": "L.A. Is My Lady",
+"streams": 16550944,
+"flag": false
+},
+{
+"title": "Live At The Meadowlands",
+"streams": 16090809,
+"flag": false
+},
+{
+"title": "Sings the Songbooks - Frank Sinatra, Vol. 9",
+"streams": 15794060,
+"flag": false
+},
+{
+"title": "Sinatra, Frank: The Early Years, Vol. 1 (1940-1942)",
+"streams": 15044158,
+"flag": true
+},
+{
+"title": "Frankieboy",
+"streams": 14483101,
+"flag": true
+},
+{
+"title": "Point Of No Return (Remastered / Expanded Edition)",
+"streams": 14271228,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 4",
+"streams": 13062252,
+"flag": true
+},
+{
+"title": "Reprise Rarities (Vol. 2)",
+"streams": 12672166,
+"flag": true
+},
+{
+"title": "Reprise Rarities (Vol. 3)",
+"streams": 12247023,
+"flag": true
+},
+{
+"title": "Swing Along With Me",
+"streams": 12042705,
+"flag": false
+},
+{
+"title": "L.A. Is My Lady (Deluxe Edition / 2024 Mix)",
+"streams": 10360810,
+"flag": true
+},
+{
+"title": "A Man Alone (Remastered 2024)",
+"streams": 9567921,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 6",
+"streams": 8218434,
+"flag": true
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 7",
+"streams": 8098922,
+"flag": true
+},
+{
+"title": "Reprise Rarities (Vol. 1)",
+"streams": 7099136,
+"flag": true
+},
+{
+"title": "New York",
+"streams": 6462639,
+"flag": true
+},
+{
+"title": "Moonlight Sinatra",
+"streams": 6367485,
+"flag": false
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 5",
+"streams": 6061931,
+"flag": true
+},
+{
+"title": "Sinatra & Strings",
+"streams": 5620332,
+"flag": false
+},
+{
+"title": "Sinatra Sings Cole Porter",
+"streams": 5535877,
+"flag": true
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 12",
+"streams": 5290055,
+"flag": true
+},
+{
+"title": "Softly, As I Leave You",
+"streams": 4753552,
+"flag": false
+},
+{
+"title": "Reprise Rarities (Vol. 4)",
+"streams": 4705392,
+"flag": true
+},
+{
+"title": "I Remember Tommy",
+"streams": 4657746,
+"flag": false
+},
+{
+"title": "Sings For Only The Lonely (2018 Stereo Mix)",
+"streams": 3879030,
+"flag": false
+},
+{
+"title": "The Main Event (Live)",
+"streams": 3702667,
+"flag": false
+},
+{
+"title": "Frank Sinatra Sings the Songbooks, Vol. 2",
+"streams": 3641795,
+"flag": false
+},
+{
+"title": "Frank Sinatra Sings the Songbooks, Vol. 10",
+"streams": 3549647,
+"flag": false
+},
+{
+"title": "All Alone",
+"streams": 3000158,
+"flag": false
+},
+{
+"title": "Frank Sinatra Sings Rodgers & Hammerstein",
+"streams": 2539712,
+"flag": true
+},
+{
+"title": "The Columbia Years (1943-1952): The Complete Recordings: Volume 10",
+"streams": 2388789,
+"flag": true
+},
+{
+"title": "Frank Sinatra Conducts Tone Poems Of Color (Remastered)",
+"streams": 1578719,
+"flag": false
+},
+{
+"title": "Sinatra At The Sands - 60th Anniversary",
+"streams": 1432620,
+"flag": false
+},
+{
+"title": "20 Éxitos de Frank Sinatra",
+"streams": 1357922,
+"flag": true
+},
+{
+"title": "America, I Hear You Singing",
+"streams": 462694,
+"flag": false
+},
+{
+"title": "Love Means Love",
+"streams": 415987,
+"flag": false
+}
+]
+}

@@ -1,0 +1,97 @@
+{
+"artist": "Daft Punk",
+"id": "4tZwfgrHOc3mvqYlEYSvVi",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Random Access Memories (10th Anniversary Edition)",
+"streams": 3232286820,
+"flag": false
+},
+{
+"title": "Random Access Memories",
+"streams": 3148535288,
+"flag": false
+},
+{
+"title": "Discovery",
+"streams": 3058053453,
+"flag": false
+},
+{
+"title": "Musique, Vol. 1",
+"streams": 1752983887,
+"flag": true
+},
+{
+"title": "Homework (25th Anniversary Edition)",
+"streams": 886673845,
+"flag": false
+},
+{
+"title": "Homework",
+"streams": 879571928,
+"flag": false
+},
+{
+"title": "TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack)",
+"streams": 853848857,
+"flag": false
+},
+{
+"title": "TRON: Legacy",
+"streams": 802422105,
+"flag": false
+},
+{
+"title": "Alive 2007",
+"streams": 361038796,
+"flag": false
+},
+{
+"title": "Alive 2007",
+"streams": 344076442,
+"flag": false
+},
+{
+"title": "Human After All",
+"streams": 334822084,
+"flag": false
+},
+{
+"title": "TRON: Legacy Reconfigured",
+"streams": 155702147,
+"flag": false
+},
+{
+"title": "TRON: Legacy Reconfigured (Australian Version)",
+"streams": 146810969,
+"flag": false
+},
+{
+"title": "Random Access Memories (Drumless Edition)",
+"streams": 129659322,
+"flag": false
+},
+{
+"title": "Daft Club",
+"streams": 67941745,
+"flag": false
+},
+{
+"title": "Human After All (Remixes)",
+"streams": 15299457,
+"flag": false
+},
+{
+"title": "Daft Punk | Random Access Memories | The Collaborators",
+"streams": 13009922,
+"flag": false
+},
+{
+"title": "Alive 1997",
+"streams": 2051458,
+"flag": false
+}
+]
+}

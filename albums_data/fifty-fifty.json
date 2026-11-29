@@ -1,0 +1,47 @@
+{
+"artist": "FIFTY FIFTY",
+"id": "4GJ6xDCF5jaUqD6avOuQT6",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "The Beginning",
+"streams": 1625288634,
+"flag": false
+},
+{
+"title": "The Beginning",
+"streams": 1608337074,
+"flag": false
+},
+{
+"title": "Love Tune",
+"streams": 59117258,
+"flag": false
+},
+{
+"title": "Barbie The Album",
+"streams": 51918698,
+"flag": true
+},
+{
+"title": "Day & Night",
+"streams": 28416585,
+"flag": false
+},
+{
+"title": "Imperfect-I'mperfect",
+"streams": 6862869,
+"flag": false
+},
+{
+"title": "Love Tune: Rewired",
+"streams": 4947739,
+"flag": false
+},
+{
+"title": "See You At Work Tomorrow! (Original Television Soundtrack), Pt. 1",
+"streams": 664241,
+"flag": false
+}
+]
+}

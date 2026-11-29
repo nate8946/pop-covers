@@ -1,0 +1,67 @@
+{
+"artist": "All Saints",
+"id": "5TDVKqW9uhqGjwwwKGuma4",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "All Hits (Special Edition)",
+"streams": 428705860,
+"flag": true
+},
+{
+"title": "Saints & Sinners (25th Anniversary Edition)",
+"streams": 264569552,
+"flag": false
+},
+{
+"title": "Saints & Sinners",
+"streams": 263565286,
+"flag": false
+},
+{
+"title": "00's Hits Massive Bangers",
+"streams": 236321108,
+"flag": true
+},
+{
+"title": "Pop Decades: 00s",
+"streams": 236321108,
+"flag": true
+},
+{
+"title": "All Saints",
+"streams": 171236937,
+"flag": false
+},
+{
+"title": "Red Flag",
+"streams": 14340755,
+"flag": false
+},
+{
+"title": "Songs for the Car",
+"streams": 10411355,
+"flag": true
+},
+{
+"title": "90s",
+"streams": 10411355,
+"flag": true
+},
+{
+"title": "Studio 1",
+"streams": 7783795,
+"flag": false
+},
+{
+"title": "Testament",
+"streams": 7450683,
+"flag": false
+},
+{
+"title": "The Remix Album",
+"streams": 4997923,
+"flag": true
+}
+]
+}

@@ -1,0 +1,117 @@
+{
+"artist": "New Kids On The Block",
+"id": "55qiaow2sDYtjqu1mwRua6",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Greatest Hits",
+"streams": 322342298,
+"flag": true
+},
+{
+"title": "Greatest Hits",
+"streams": 321822426,
+"flag": true
+},
+{
+"title": "Super Hits",
+"streams": 276339516,
+"flag": true
+},
+{
+"title": "NKOTBSB",
+"streams": 260795155,
+"flag": false
+},
+{
+"title": "Hangin' Tough (30th Anniversary)",
+"streams": 203057527,
+"flag": false
+},
+{
+"title": "Hangin' Tough",
+"streams": 191271128,
+"flag": false
+},
+{
+"title": "Step by Step (35th Anniversary)",
+"streams": 159997632,
+"flag": false
+},
+{
+"title": "Step By Step",
+"streams": 156846765,
+"flag": false
+},
+{
+"title": "The Block Revisited (Deluxe Edition)",
+"streams": 84648781,
+"flag": false
+},
+{
+"title": "The Block (Deluxe Version)",
+"streams": 77952955,
+"flag": false
+},
+{
+"title": "The Block",
+"streams": 76151892,
+"flag": false
+},
+{
+"title": "The Block",
+"streams": 75213861,
+"flag": false
+},
+{
+"title": "The Block",
+"streams": 74866027,
+"flag": false
+},
+{
+"title": "Merry, Merry Christmas",
+"streams": 23102579,
+"flag": false
+},
+{
+"title": "10",
+"streams": 20263900,
+"flag": false
+},
+{
+"title": "10",
+"streams": 18740101,
+"flag": false
+},
+{
+"title": "Face The Music",
+"streams": 13323796,
+"flag": false
+},
+{
+"title": "Still Kids",
+"streams": 12399014,
+"flag": false
+},
+{
+"title": "New Kids On The Block",
+"streams": 9930841,
+"flag": false
+},
+{
+"title": "Thankful (Unwrapped)",
+"streams": 7948327,
+"flag": false
+},
+{
+"title": "No More Games/The Remix Album",
+"streams": 4901365,
+"flag": false
+},
+{
+"title": "Selections From Philadelphia 2022",
+"streams": 603350,
+"flag": false
+}
+]
+}

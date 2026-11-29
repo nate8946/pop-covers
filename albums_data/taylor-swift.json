@@ -1,0 +1,327 @@
+{
+"artist": "Taylor Swift",
+"id": "06HL4z0CvFAxyc27GXpf02",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Lover",
+"streams": 15150679033,
+"flag": false
+},
+{
+"title": "Midnights (The Til Dawn Edition)",
+"streams": 12596271705,
+"flag": false
+},
+{
+"title": "folklore: the long pond studio sessions (from the Disney+ special) [deluxe edition]",
+"streams": 12492842928,
+"flag": false
+},
+{
+"title": "reputation Stadium Tour Surprise Song Playlist",
+"streams": 12222613626,
+"flag": false
+},
+{
+"title": "folklore (deluxe version)",
+"streams": 12060392640,
+"flag": false
+},
+{
+"title": "Midnights (3am Edition)",
+"streams": 11856148567,
+"flag": false
+},
+{
+"title": "folklore",
+"streams": 11837776846,
+"flag": false
+},
+{
+"title": "reputation (Big Machine Radio Release Special)",
+"streams": 11486264787,
+"flag": false
+},
+{
+"title": "reputation",
+"streams": 11480417175,
+"flag": false
+},
+{
+"title": "1989 (Deluxe)",
+"streams": 11245517401,
+"flag": false
+},
+{
+"title": "1989 (Deluxe Edition)",
+"streams": 11064016725,
+"flag": false
+},
+{
+"title": "THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY",
+"streams": 10621298287,
+"flag": false
+},
+{
+"title": "1989 (Big Machine Radio Release Special)",
+"streams": 10554483111,
+"flag": false
+},
+{
+"title": "1989",
+"streams": 10550403649,
+"flag": false
+},
+{
+"title": "Midnights",
+"streams": 9993179823,
+"flag": false
+},
+{
+"title": "The More Lover Chapter",
+"streams": 7820004660,
+"flag": true
+},
+{
+"title": "Red (Taylor's Version)",
+"streams": 7701402311,
+"flag": false
+},
+{
+"title": "THE TORTURED POETS DEPARTMENT",
+"streams": 7579883299,
+"flag": false
+},
+{
+"title": "1989 (Taylor's Version) [Deluxe]",
+"streams": 6724883654,
+"flag": false
+},
+{
+"title": "evermore (deluxe version)",
+"streams": 6671718399,
+"flag": false
+},
+{
+"title": "1989 (Taylor's Version)",
+"streams": 6581620779,
+"flag": false
+},
+{
+"title": "Fearless (Taylor's Version)",
+"streams": 6095155909,
+"flag": false
+},
+{
+"title": "The Life of a Showgirl: The Encore",
+"streams": 6018431305,
+"flag": false
+},
+{
+"title": "evermore",
+"streams": 5966559953,
+"flag": false
+},
+{
+"title": "The Life of a Showgirl + Acoustic Collection",
+"streams": 5794004424,
+"flag": false
+},
+{
+"title": "The Life of a Showgirl (Track by Track Version)",
+"streams": 5721712824,
+"flag": false
+},
+{
+"title": "The Life of a Showgirl",
+"streams": 5704756820,
+"flag": false
+},
+{
+"title": "folklore: the escapism chapter",
+"streams": 4792597249,
+"flag": true
+},
+{
+"title": "folklore: the yeah I showed up at your party chapter",
+"streams": 4601010791,
+"flag": true
+},
+{
+"title": "folklore: the saltbox house chapter",
+"streams": 4409895409,
+"flag": true
+},
+{
+"title": "THE TORTURED POETS DEPARTMENT | TS The Eras Tour Setlist",
+"streams": 4404510211,
+"flag": true
+},
+{
+"title": "Red (Deluxe Edition)",
+"streams": 4316094738,
+"flag": false
+},
+{
+"title": "Red (Big Machine Radio Release Special)",
+"streams": 4147664280,
+"flag": false
+},
+{
+"title": "Red",
+"streams": 4141413514,
+"flag": false
+},
+{
+"title": "Speak Now (Deluxe Package)",
+"streams": 4075471765,
+"flag": false
+},
+{
+"title": "Speak Now (Taylor's Version)",
+"streams": 4044180509,
+"flag": false
+},
+{
+"title": "Fearless",
+"streams": 4022229707,
+"flag": false
+},
+{
+"title": "the \"ladies lunching\" chapter",
+"streams": 3896169825,
+"flag": true
+},
+{
+"title": "folklore: the sleepless nights chapter",
+"streams": 3891147264,
+"flag": true
+},
+{
+"title": "Speak Now (Big Machine Radio Release Special)",
+"streams": 3692971729,
+"flag": false
+},
+{
+"title": "Fearless",
+"streams": 3685570072,
+"flag": false
+},
+{
+"title": "Fearless (International Version)",
+"streams": 3684148041,
+"flag": false
+},
+{
+"title": "Speak Now",
+"streams": 3371268825,
+"flag": false
+},
+{
+"title": "Fearless (Taylor’s Version): The I Remember What You Said Last Night Chapter",
+"streams": 3245924741,
+"flag": true
+},
+{
+"title": "The More Fearless (Taylor’s Version) Chapter",
+"streams": 3221341973,
+"flag": false
+},
+{
+"title": "the \"forever is the sweetest con\" chapter",
+"streams": 3170644472,
+"flag": true
+},
+{
+"title": "Fearless Platinum Edition",
+"streams": 3154029423,
+"flag": false
+},
+{
+"title": "Fearless (Big Machine Radio Release Special)",
+"streams": 3015739199,
+"flag": false
+},
+{
+"title": "Fearless",
+"streams": 3011142910,
+"flag": false
+},
+{
+"title": "The More Red (Taylor’s Version) Chapter",
+"streams": 2906950204,
+"flag": false
+},
+{
+"title": "the \"dropped your hand while dancing\" chapter",
+"streams": 2243154823,
+"flag": true
+},
+{
+"title": "Taylor Swift (Big Machine Radio Release Special)",
+"streams": 1912879719,
+"flag": false
+},
+{
+"title": "Taylor Swift",
+"streams": 1909934537,
+"flag": false
+},
+{
+"title": "Taylor Swift",
+"streams": 1702992198,
+"flag": false
+},
+{
+"title": "Speak Now World Tour Live",
+"streams": 147929218,
+"flag": false
+},
+{
+"title": "The Taylor Swift Holiday Collection",
+"streams": 99331086,
+"flag": false
+},
+{
+"title": "Live From Clear Channel Stripped 2008",
+"streams": 13064257,
+"flag": false
+},
+{
+"title": "Taylor Swift Karaoke: reputation",
+"streams": 8465831,
+"flag": false
+},
+{
+"title": "Taylor Swift Karaoke: 1989 (Deluxe)",
+"streams": 6825800,
+"flag": false
+},
+{
+"title": "Taylor Swift Karaoke: 1989",
+"streams": 6255885,
+"flag": false
+},
+{
+"title": "Red",
+"streams": 5063020,
+"flag": false
+},
+{
+"title": "Fearless (Karaoke Version)",
+"streams": 3791787,
+"flag": false
+},
+{
+"title": "Speak Now (Karaoke Version)",
+"streams": 2773930,
+"flag": false
+},
+{
+"title": "Taylor Swift (Karaoke Version)",
+"streams": 1906599,
+"flag": false
+}
+]
+}

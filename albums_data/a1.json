@@ -1,0 +1,52 @@
+{
+"artist": "A1",
+"id": "5lPsVvHVDr6R5mDxRUXdOs",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "The Greatest Hits",
+"streams": 165426919,
+"flag": true
+},
+{
+"title": "Here We Come",
+"streams": 154909760,
+"flag": false
+},
+{
+"title": "Caught in the Middle: The Collection",
+"streams": 121968339,
+"flag": true
+},
+{
+"title": "Make It Good",
+"streams": 56777591,
+"flag": false
+},
+{
+"title": "The a List",
+"streams": 54793270,
+"flag": false
+},
+{
+"title": "Waiting for Daylight",
+"streams": 12747859,
+"flag": false
+},
+{
+"title": "Waiting For Daylight (International Version)",
+"streams": 12647034,
+"flag": false
+},
+{
+"title": "Waiting For Daylight",
+"streams": 7585544,
+"flag": false
+},
+{
+"title": "Rediscovered",
+"streams": 2473413,
+"flag": false
+}
+]
+}

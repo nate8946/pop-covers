@@ -1,0 +1,102 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174a23ceb177745632b517cb7b2",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/d128822eb60817b362b9d6e8c696e933/1000x1000-000000-80-0-0.jpg",
+  "note": "Anuel AA",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anuel_AA_in_2022_2.jpg?width=1200",
+  "note": "Anuel AA in 2022 2.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pinwheel_Sideshow.jpg/1280px-Pinwheel_Sideshow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Pinwheel Sideshow.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kleinm%C3%B6lsen_1989-06-24_06.jpg/1280px-Kleinm%C3%B6lsen_1989-06-24_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kleinm\u00f6lsen 1989-06-24 06.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Anuel_AA_%2851913737852%29.jpg/1280px-Anuel_AA_%2851913737852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Anuel AA (51913737852).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Anuel_AA_%2851913739287%29.jpg/1280px-Anuel_AA_%2851913739287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Anuel AA (51913739287).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Anuel_AA_22.jpg/1280px-Anuel_AA_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Anuel AA 22.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Anuel_AA_and_Alex_Toussaint_%2851915246130%29.jpg/1280px-Anuel_AA_and_Alex_Toussaint_%2851915246130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Anuel AA and Alex Toussaint (51915246130).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Anuel_AA_in_2022_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Anuel AA in 2022 2.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Karol_G_%26_Anuel_AA_en_El_Salvador_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Karol G & Anuel AA en El Salvador 2019.jpg",
+  "source": "commons"
+ },
+ "12-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Anuel_AA_concierto.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Anuel_AA_concierto.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Anuel_AA_in_2022_2.jpg/500px-Anuel_AA_in_2022_2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Anuel_AA_in_2022_2.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Anuel_AA_concierto.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Archivo:Anuel_AA_concierto.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Karol_G_%26_Anuel_AA_en_El_Salvador_2019.jpg/500px-Karol_G_%26_Anuel_AA_en_El_Salvador_2019.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Karol_G_&_Anuel_AA_en_El_Salvador_2019.jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Karol_G_Telemedell%C3%ADn.jpg/500px-Karol_G_Telemedell%C3%ADn.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Karol_G_Telemedell\u00edn.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Anuel_AA_22.jpg/1280px-Anuel_AA_22.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Anuel_AA_22.jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Anuel_AA_concierto.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Ficheiro:Anuel_AA_concierto.jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Anuel_AA.jpg/500px-Anuel_AA.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Anuel_AA.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Anuel_AA_in_2022_2.jpg/500px-Anuel_AA_in_2022_2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Anuel_AA_in_2022_2.jpg",
+  "source": "wiki"
+ }
+}

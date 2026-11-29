@@ -1,0 +1,37 @@
+{
+"artist": "Adele",
+"id": "4dpARuHxo51G3z768sgnrY",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "21",
+"streams": 10148004847,
+"flag": false
+},
+{
+"title": "21",
+"streams": 10147638189,
+"flag": false
+},
+{
+"title": "25",
+"streams": 9103779633,
+"flag": false
+},
+{
+"title": "30",
+"streams": 4925639860,
+"flag": false
+},
+{
+"title": "19",
+"streams": 3849677590,
+"flag": false
+},
+{
+"title": "19",
+"streams": 3647913857,
+"flag": false
+}
+]
+}

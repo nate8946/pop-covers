@@ -1,0 +1,82 @@
+{
+"artist": "Westlife",
+"id": "5Z1CCuBsyhEHngq3U5IraY",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Greatest Hits",
+"streams": 2544248793,
+"flag": true
+},
+{
+"title": "25 - The Ultimate Collection",
+"streams": 2297333534,
+"flag": false
+},
+{
+"title": "Coast To Coast (Expanded Edition)",
+"streams": 1183954273,
+"flag": false
+},
+{
+"title": "Westlife",
+"streams": 1057749303,
+"flag": false
+},
+{
+"title": "World of Our Own (Expanded Edition)",
+"streams": 793212114,
+"flag": false
+},
+{
+"title": "Face To Face",
+"streams": 240913570,
+"flag": false
+},
+{
+"title": "The Love Album",
+"streams": 222869395,
+"flag": false
+},
+{
+"title": "Spectrum",
+"streams": 193936054,
+"flag": false
+},
+{
+"title": "Back Home",
+"streams": 126347316,
+"flag": false
+},
+{
+"title": "Where We Are",
+"streams": 119117930,
+"flag": false
+},
+{
+"title": "Turnaround",
+"streams": 116660900,
+"flag": false
+},
+{
+"title": "Gravity",
+"streams": 63081242,
+"flag": false
+},
+{
+"title": "Wild Dreams (Deluxe Edition)",
+"streams": 52938047,
+"flag": false
+},
+{
+"title": "B-Sides, Rarities and Remixes",
+"streams": 44232641,
+"flag": true
+},
+{
+"title": "Allow Us to Be Frank",
+"streams": 18981423,
+"flag": false
+}
+]
+}

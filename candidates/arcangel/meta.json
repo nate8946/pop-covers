@@ -1,0 +1,47 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747aab347977373ccf5cb172c1",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/5a22a430550494389bc1b3725a53e7bd/1000x1000-000000-80-0-0.jpg",
+  "note": "Arcangel",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arc%C3%A1ngel_2023_Interview_-_Tony_Dandrades.png?width=1200",
+  "note": "Arc\u00e1ngel 2023 Interview - Tony Dandrades.png",
+  "source": "wikidata"
+ },
+ "04-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arca_en_vivo._%28cropped%29.JPG/1280px-Arca_en_vivo._%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Arca_en_vivo._(cropped).JPG",
+  "source": "wiki"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Arc%C3%A1ngel_%22La_Entrevista%22_-_A_solas_con_Tony_Dandrades.jpg/500px-Arc%C3%A1ngel_%22La_Entrevista%22_-_A_solas_con_Tony_Dandrades.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Arc\u00e1ngel_\"La_Entrevista\"_-_A_solas_con_Tony_Dandrades.jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arca_en_vivo._%28cropped%29.JPG/1280px-Arca_en_vivo._%28cropped%29.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Arca_en_vivo._(cropped).JPG",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Arc%C3%A1ngel_%22La_Entrevista%22_-_A_solas_con_Tony_Dandrades.jpg/500px-Arc%C3%A1ngel_%22La_Entrevista%22_-_A_solas_con_Tony_Dandrades.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Arc\u00e1ngel_\"La_Entrevista\"_-_A_solas_con_Tony_Dandrades.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Don_Omar%2C_Arcangel_y_Tego_Calder%C3%B3n.jpg/1280px-Don_Omar%2C_Arcangel_y_Tego_Calder%C3%B3n.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Don_Omar,_Arcangel_y_Tego_Calder\u00f3n.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arca_en_vivo._%28cropped%29.JPG/1280px-Arca_en_vivo._%28cropped%29.JPG?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Arca_en_vivo._(cropped).JPG",
+  "source": "wiki"
+ }
+}

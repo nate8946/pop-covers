@@ -1,0 +1,72 @@
+{
+"artist": "Bananarama",
+"id": "3sc7iUG1Wwpwx7bHeZolgx",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Glorious – The Ultimate Collection",
+"streams": 574193744,
+"flag": true
+},
+{
+"title": "Bananarama (Collector's Edition)",
+"streams": 268573665,
+"flag": false
+},
+{
+"title": "True Confessions (Collector's Edition)",
+"streams": 232769541,
+"flag": false
+},
+{
+"title": "True Confessions (40th Anniversary Edition)",
+"streams": 231580567,
+"flag": false
+},
+{
+"title": "Wow ! (Collector's Edition)",
+"streams": 78560606,
+"flag": false
+},
+{
+"title": "Deep Sea Skiving (Collector's Edition)",
+"streams": 19625329,
+"flag": false
+},
+{
+"title": "Fun Boy Three",
+"streams": 9778326,
+"flag": false
+},
+{
+"title": "Help!",
+"streams": 5958545,
+"flag": false
+},
+{
+"title": "Masquerade (The Unmasked Edition)",
+"streams": 1977039,
+"flag": false
+},
+{
+"title": "Masquerade",
+"streams": 1813519,
+"flag": false
+},
+{
+"title": "Baby It's Christmas",
+"streams": 511901,
+"flag": false
+},
+{
+"title": "Live In Stereo",
+"streams": 320124,
+"flag": false
+},
+{
+"title": "Glorious (Live in London)",
+"streams": 187729,
+"flag": false
+}
+]
+}

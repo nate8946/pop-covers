@@ -1,93 +1,100 @@
-Madonna
-Christina Aguilera
-Janet Jackson
-Jennifer Lopez
-Fergie
-Nelly Furtado
-Gwen Stefani
-Alanis Morissette
-Amy Winehouse
-Alicia Keys
-Shania Twain
-Kylie Minogue
-Cher
-Lizzo
-Carly Rae Jepsen
-Gracie Abrams
-Olivia Dean
-Doechii
-Tyla
-Ice Spice
-Latto
-GloRilla
-Missy Elliott
-Aaliyah
-Ciara
-Tinashe
-Addison Rae
-Florence + The Machine
-Lauryn Hill
-Destiny's Child
-Kelly Clarkson
-Avril Lavigne
-Lorde
-Whitney Houston
-Céline Dion
-Kesha
-Meghan Trainor
-Spice Girls
-TLC
-Fifth Harmony
-Little Mix
-No Doubt
-Pussycat Dolls
-Mary J. Blige
-Brandy
-Monica
-Ashanti
-Keri Hilson
-JoJo
-Hilary Duff
-Mandy Moore
-Jessica Simpson
-Ashlee Simpson
-Natasha Bedingfield
-Vanessa Carlton
-Michelle Branch
-Leona Lewis
-Duffy
-Lily Allen
-Jordin Sparks
-Rita Ora
-Anne-Marie
-Jess Glynne
-Tove Lo
-Kim Petras
-Reneé Rapp
-RAYE
-Lola Young
-PinkPantheress
-JADE
-Laufey
-Clairo
-beabadoobee
-Mitski
-Phoebe Bridgers
-Normani
-Victoria Monét
-Summer Walker
-Jhené Aiko
-Kehlani
-H.E.R.
-Iggy Azalea
-Saweetie
-Sexyy Red
-Coi Leray
-Carrie Underwood
-Kacey Musgraves
-Megan Moroney
-Ella Langley
-Thalía
-Young Miko
-Ludmilla
-Luísa Sonza
+Sade|Diamond Life|sade--diamond-life.jpg
+Sade|Promise|sade--promise.jpg
+Sade|Stronger Than Pride|sade--stronger-than-pride.jpg
+Sade|Love Deluxe|sade--love-deluxe.jpg
+Sade|Lovers Rock|sade--lovers-rock.jpg
+Sade|Soldier of Love|sade--soldier-of-love.jpg
+Miranda Lambert|Kerosene|miranda-lambert--kerosene.jpg
+Miranda Lambert|Crazy Ex-Girlfriend|miranda-lambert--crazy-ex-girlfriend.jpg
+Miranda Lambert|Revolution|miranda-lambert--revolution.jpg
+Miranda Lambert|Four the Record|miranda-lambert--four-the-record.jpg
+Miranda Lambert|The Weight of These Wings|miranda-lambert--the-weight-of-these-wings.jpg
+Miranda Lambert|Wildcard|miranda-lambert--wildcard.jpg
+Miranda Lambert|Palomino|miranda-lambert--palomino.jpg
+Miranda Lambert|Postcards from Texas|miranda-lambert--postcards-from-texas.jpg
+The Chicks|Wide Open Spaces|the-chicks--wide-open-spaces.jpg
+The Chicks|Fly|the-chicks--fly.jpg
+The Chicks|Home|the-chicks--home.jpg
+The Chicks|Taking the Long Way|the-chicks--taking-the-long-way.jpg
+The Chicks|Gaslighter|the-chicks--gaslighter.jpg
+Norah Jones|Come Away with Me|norah-jones--come-away-with-me.jpg
+Norah Jones|Feels Like Home|norah-jones--feels-like-home.jpg
+Norah Jones|Not Too Late|norah-jones--not-too-late.jpg
+Robyn|Robyn|robyn--robyn.jpg
+Robyn|Body Talk|robyn--body-talk.jpg
+Robyn|Honey|robyn--honey.jpg
+Maggie Rogers|Heard It in a Past Life|maggie-rogers--heard-it-in-a-past-life.jpg
+Maggie Rogers|Surrender|maggie-rogers--surrender.jpg
+Maggie Rogers|Don't Forget Me|maggie-rogers--don-t-forget-me.jpg
+Jessie J|Who You Are|jessie-j--who-you-are.jpg
+Jessie J|Alive|jessie-j--alive.jpg
+Jessie J|R.O.S.E.|jessie-j--r-o-s-e.jpg
+Alessia Cara|The Pains of Growing|alessia-cara--the-pains-of-growing.jpg
+Alessia Cara|In the Meantime|alessia-cara--in-the-meantime.jpg
+Alessia Cara|Love & Hyperbole|alessia-cara--love-hyperbole.jpg
+Melanie Martinez|Cry Baby|melanie-martinez--cry-baby.jpg
+Melanie Martinez|K-12|melanie-martinez--k-12.jpg
+Melanie Martinez|PORTALS|melanie-martinez--portals.jpg
+MARINA|The Family Jewels|marina--the-family-jewels.jpg
+MARINA|Electra Heart|marina--electra-heart.jpg
+MARINA|FROOT|marina--froot.jpg
+Sheryl Crow|Tuesday Night Music Club|sheryl-crow--tuesday-night-music-club.jpg
+Sheryl Crow|Sheryl Crow|sheryl-crow--sheryl-crow.jpg
+Sheryl Crow|The Globe Sessions|sheryl-crow--the-globe-sessions.jpg
+Fiona Apple|Tidal|fiona-apple--tidal.jpg
+Fiona Apple|When the Pawn...|fiona-apple--when-the-pawn.jpg
+Fiona Apple|Fetch the Bolt Cutters|fiona-apple--fetch-the-bolt-cutters.jpg
+Björk|Debut|bjork--debut.jpg
+Björk|Post|bjork--post.jpg
+Björk|Homogenic|bjork--homogenic.jpg
+FKA twigs|LP1|fka-twigs--lp1.jpg
+FKA twigs|MAGDALENE|fka-twigs--magdalene.jpg
+FKA twigs|EUSEXUA|fka-twigs--eusexua.jpg
+Dolly Parton|Coat of Many Colors|dolly-parton--coat-of-many-colors.jpg
+Dolly Parton|9 to 5 and Odd Jobs|dolly-parton--9-to-5-and-odd-jobs.jpg
+Dolly Parton|Rockstar|dolly-parton--rockstar.jpg
+Joni Mitchell|Ladies of the Canyon|joni-mitchell--ladies-of-the-canyon.jpg
+Joni Mitchell|Court and Spark|joni-mitchell--court-and-spark.jpg
+Joni Mitchell|Hejira|joni-mitchell--hejira.jpg
+Dido|No Angel|dido--no-angel.jpg
+Dido|Life for Rent|dido--life-for-rent.jpg
+Toni Braxton|Toni Braxton|toni-braxton--toni-braxton.jpg
+Toni Braxton|Secrets|toni-braxton--secrets.jpg
+Erykah Badu|Baduizm|erykah-badu--baduizm.jpg
+Erykah Badu|Mama's Gun|erykah-badu--mama-s-gun.jpg
+Tina Turner|Break Every Rule|tina-turner--break-every-rule.jpg
+Tina Turner|Foreign Affair|tina-turner--foreign-affair.jpg
+Donna Summer|I Remember Yesterday|donna-summer--i-remember-yesterday.jpg
+Donna Summer|She Works Hard for the Money|donna-summer--she-works-hard-for-the-money.jpg
+Kate Bush|The Kick Inside|kate-bush--the-kick-inside.jpg
+Kate Bush|Never for Ever|kate-bush--never-for-ever.jpg
+Madison Beer|Silence Between Songs|madison-beer--silence-between-songs.jpg
+Madison Beer|locket|madison-beer--locket.jpg
+Natasha Bedingfield|Pocketful of Sunshine|natasha-bedingfield--pocketful-of-sunshine.jpg
+Natasha Bedingfield|N.B.|natasha-bedingfield--n-b.jpg
+girl in red|if i could make it go quiet|girl-in-red--if-i-could-make-it-go-quiet.jpg
+girl in red|I'M DOING IT AGAIN BABY!|girl-in-red--i-m-doing-it-again-baby.jpg
+Birdy|Birdy|birdy--birdy.jpg
+Birdy|Fire Within|birdy--fire-within.jpg
+Grimes|Visions|grimes--visions.jpg
+Grimes|Art Angels|grimes--art-angels.jpg
+AURORA|All My Demons Greeting Me as a Friend|aurora--all-my-demons-greeting-me-as-a-friend.jpg
+AURORA|The Gods We Can Touch|aurora--the-gods-we-can-touch.jpg
+TINI|Cupido|tini--cupido.jpg
+TINI|Un Mechón de Pelo|tini--un-mechon-de-pelo.jpg
+Nathy Peluso|Calambre|nathy-peluso--calambre.jpg
+Nathy Peluso|GRASA|nathy-peluso--grasa.jpg
+Stevie Nicks|Bella Donna|stevie-nicks--bella-donna.jpg
+Aretha Franklin|Lady Soul|aretha-franklin--lady-soul.jpg
+Cyndi Lauper|True Colors|cyndi-lauper--true-colors.jpg
+Ella Mai|Heart on My Sleeve|ella-mai--heart-on-my-sleeve.jpg
+Jorja Smith|falling or flying|jorja-smith--falling-or-flying.jpg
+Mabel|High Expectations|mabel--high-expectations.jpg
+boygenius|the record|boygenius--the-record.jpg
+Selena|Dreaming of You|selena--dreaming-of-you.jpg
+Keyshia Cole|The Way It Is|keyshia-cole--the-way-it-is.jpg
+Carole King|Tapestry|carole-king--tapestry.jpg
+Janis Joplin|Pearl|janis-joplin--pearl.jpg
+The Cranberries|Everybody Else Is Doing It, So Why Can't We?|the-cranberries--everybody-else-is-doing-it-so-why-can-t-we.jpg
+Sheryl Crow|C'mon, C'mon|sheryl-crow--c-mon-c-mon.jpg
+Dolly Parton|Here You Come Again|dolly-parton--here-you-come-again.jpg

@@ -1,0 +1,42 @@
+{
+"artist": "Spice Girls",
+"id": "0uq5PttqEjj3IH1bzwcrXF",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Greatest Hits",
+"streams": 2499930326,
+"flag": true
+},
+{
+"title": "Spice (25th Anniversary / Deluxe Edition)",
+"streams": 2220126015,
+"flag": false
+},
+{
+"title": "Spice",
+"streams": 2202320179,
+"flag": false
+},
+{
+"title": "Wannabe",
+"streams": 1564352447,
+"flag": false
+},
+{
+"title": "Spiceworld (25th Anniversary)",
+"streams": 692342198,
+"flag": false
+},
+{
+"title": "Spiceworld",
+"streams": 679297514,
+"flag": false
+},
+{
+"title": "Forever",
+"streams": 97787885,
+"flag": false
+}
+]
+}

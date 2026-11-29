@@ -1,0 +1,107 @@
+{
+"artist": "Shawn Mendes",
+"id": "7n2wHs1TKAczGzO7Dd2rGr",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "The Shawn Mendes Foundation Playlist",
+"streams": 13431393694,
+"flag": true
+},
+{
+"title": "Illuminate (Deluxe)",
+"streams": 9662385805,
+"flag": false
+},
+{
+"title": "Illuminate (10th Anniversary Edition) Deluxe",
+"streams": 9476484285,
+"flag": false
+},
+{
+"title": "Illuminate (10th Anniversary Edition)",
+"streams": 9475419354,
+"flag": false
+},
+{
+"title": "Illuminate",
+"streams": 9229558126,
+"flag": false
+},
+{
+"title": "Shawn Mendes (Deluxe)",
+"streams": 8517557924,
+"flag": false
+},
+{
+"title": "Handwritten (Deluxe)",
+"streams": 5959250656,
+"flag": false
+},
+{
+"title": "Handwritten",
+"streams": 5260785770,
+"flag": false
+},
+{
+"title": "Handwritten (Deluxe)",
+"streams": 5115926596,
+"flag": false
+},
+{
+"title": "Handwritten (Revisited)",
+"streams": 5037475074,
+"flag": false
+},
+{
+"title": "Handwritten",
+"streams": 4417461710,
+"flag": false
+},
+{
+"title": "Shawn Mendes",
+"streams": 3829643641,
+"flag": false
+},
+{
+"title": "Wonder (Deluxe)",
+"streams": 2098573580,
+"flag": false
+},
+{
+"title": "Wonder (Holiday Deluxe)",
+"streams": 2057877329,
+"flag": false
+},
+{
+"title": "Wonder",
+"streams": 1967333855,
+"flag": false
+},
+{
+"title": "Sleeping Songs 2020",
+"streams": 575175736,
+"flag": true
+},
+{
+"title": "Shawn",
+"streams": 407292916,
+"flag": false
+},
+{
+"title": "MTV Unplugged",
+"streams": 197900249,
+"flag": false
+},
+{
+"title": "Live At Madison Square Garden",
+"streams": 66100420,
+"flag": false
+},
+{
+"title": "HOME",
+"streams": 5793422,
+"flag": false
+}
+]
+}

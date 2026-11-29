@@ -1,0 +1,57 @@
+{
+"artist": "The Chicks",
+"id": "25IG9fa7cbdmCIy3OnuH57",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "The Essential The Chicks",
+"streams": 1833612337,
+"flag": true
+},
+{
+"title": "Playlist: The Very Best of The Chicks",
+"streams": 1147786134,
+"flag": true
+},
+{
+"title": "Fly",
+"streams": 600112775,
+"flag": false
+},
+{
+"title": "Home",
+"streams": 561113689,
+"flag": false
+},
+{
+"title": "Wide Open Spaces",
+"streams": 538280529,
+"flag": false
+},
+{
+"title": "Taking The Long Way (20th Anniversary Edition)",
+"streams": 249811779,
+"flag": false
+},
+{
+"title": "Taking The Long Way",
+"streams": 249264915,
+"flag": false
+},
+{
+"title": "Gaslighter",
+"streams": 150053863,
+"flag": false
+},
+{
+"title": "DCX MMXVI Live",
+"streams": 55808377,
+"flag": false
+},
+{
+"title": "Top of the World Tour Live",
+"streams": 17607592,
+"flag": false
+}
+]
+}

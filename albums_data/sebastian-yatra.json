@@ -1,0 +1,62 @@
+{
+"artist": "Sebastian Yatra",
+"id": "07YUOmWljBTXwIseAUd9TW",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Éxitos de Yatra",
+"streams": 7131192212,
+"flag": true
+},
+{
+"title": "MANTRA",
+"streams": 4496115468,
+"flag": false
+},
+{
+"title": "Dharma +",
+"streams": 3770287959,
+"flag": false
+},
+{
+"title": "Dharma",
+"streams": 3621698960,
+"flag": false
+},
+{
+"title": "Hecho x Sebas: ¡Vamos de Fiesta!",
+"streams": 2931981024,
+"flag": true
+},
+{
+"title": "FANTASÍA",
+"streams": 1805160722,
+"flag": false
+},
+{
+"title": "Extended Play Yatra",
+"streams": 1615890627,
+"flag": false
+},
+{
+"title": "Milagro",
+"streams": 1057174697,
+"flag": false
+},
+{
+"title": "¡Los Niños También Queremos Bailar!",
+"streams": 905959044,
+"flag": true
+},
+{
+"title": "VIVES",
+"streams": 879461691,
+"flag": false
+},
+{
+"title": "The Mixtape JukeBox, Vol. 1",
+"streams": 61336074,
+"flag": false
+}
+]
+}

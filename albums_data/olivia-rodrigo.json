@@ -1,0 +1,37 @@
+{
+"artist": "Olivia Rodrigo",
+"id": "1McMsnEElThX1knmY4oliG",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "SOUR",
+"streams": 18238396640,
+"flag": false
+},
+{
+"title": "GUTS (spilled)",
+"streams": 7623623516,
+"flag": false
+},
+{
+"title": "GUTS",
+"streams": 6517745276,
+"flag": false
+},
+{
+"title": "you seem pretty sad for a girl so in love",
+"streams": 3572004382,
+"flag": false
+},
+{
+"title": "Best of High School Musical: The Musical: The Series",
+"streams": 2039033785,
+"flag": true
+},
+{
+"title": "The Hunger Games: The Ballad of Songbirds & Snakes (Music From & Inspired By)",
+"streams": 576315399,
+"flag": false
+}
+]
+}

@@ -1,0 +1,362 @@
+{
+"artist": "Fleetwood Mac",
+"id": "08GQAI4eElDnROBrJRGE0X",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Fleetwood Mac 1975 to 1987",
+"streams": 14590871921,
+"flag": true
+},
+{
+"title": "Greatest Hits (Deluxe Edition)",
+"streams": 13891393259,
+"flag": true
+},
+{
+"title": "The Very Best Of Fleetwood Mac",
+"streams": 13218368077,
+"flag": true
+},
+{
+"title": "50 Years - Don't Stop",
+"streams": 12818098607,
+"flag": true
+},
+{
+"title": "Greatest Hits",
+"streams": 10050276033,
+"flag": true
+},
+{
+"title": "Rumours (Super Deluxe)",
+"streams": 9315540997,
+"flag": false
+},
+{
+"title": "Rumours (Deluxe Edition)",
+"streams": 9274720248,
+"flag": false
+},
+{
+"title": "Rumours",
+"streams": 8580587883,
+"flag": false
+},
+{
+"title": "Tango In the Night (Deluxe Edition)",
+"streams": 2957603313,
+"flag": false
+},
+{
+"title": "Tango in the Night",
+"streams": 2680493683,
+"flag": false
+},
+{
+"title": "Fleetwood Mac (Deluxe Edition)",
+"streams": 2466331540,
+"flag": false
+},
+{
+"title": "Fleetwood Mac (2017 Remaster)",
+"streams": 2451699564,
+"flag": false
+},
+{
+"title": "Fleetwood Mac",
+"streams": 2416957562,
+"flag": false
+},
+{
+"title": "Mirage",
+"streams": 770746721,
+"flag": false
+},
+{
+"title": "Tusk (Deluxe Edition)",
+"streams": 613276897,
+"flag": false
+},
+{
+"title": "Tusk (Expanded)",
+"streams": 600386243,
+"flag": false
+},
+{
+"title": "Tusk (2015 Remaster)",
+"streams": 534129939,
+"flag": false
+},
+{
+"title": "The Dance",
+"streams": 280365142,
+"flag": false
+},
+{
+"title": "3 CD Slipcase",
+"streams": 269107303,
+"flag": true
+},
+{
+"title": "Black Magic Woman - The Best Of",
+"streams": 260849926,
+"flag": true
+},
+{
+"title": "The Essential",
+"streams": 243962575,
+"flag": true
+},
+{
+"title": "The Best of Peter Green's Fleetwood Mac",
+"streams": 231347581,
+"flag": true
+},
+{
+"title": "Fleetwood Mac's Greatest Hits",
+"streams": 220045613,
+"flag": true
+},
+{
+"title": "Simply The Best - Fleetwood Mac",
+"streams": 220021225,
+"flag": true
+},
+{
+"title": "English Rose",
+"streams": 197368730,
+"flag": true
+},
+{
+"title": "Mirage (Deluxe Edition)",
+"streams": 195087408,
+"flag": false
+},
+{
+"title": "The Pious Bird of Good Omen",
+"streams": 186880170,
+"flag": false
+},
+{
+"title": "Say You Will",
+"streams": 180516210,
+"flag": false
+},
+{
+"title": "Best of 1969-1974",
+"streams": 169510494,
+"flag": true
+},
+{
+"title": "Albatross / Christine Perfect",
+"streams": 122994129,
+"flag": true
+},
+{
+"title": "Mystery to Me",
+"streams": 87354009,
+"flag": false
+},
+{
+"title": "Fleetwood Mac / Mr Wonderful",
+"streams": 72920609,
+"flag": true
+},
+{
+"title": "Then Play On (2013 Remaster; Expanded Edition)",
+"streams": 64449321,
+"flag": false
+},
+{
+"title": "Peter Green's Fleetwood Mac (Deluxe)",
+"streams": 48335256,
+"flag": false
+},
+{
+"title": "Like Crying: The Songs of Danny Kirwan",
+"streams": 47835447,
+"flag": true
+},
+{
+"title": "Behind the Mask",
+"streams": 31932980,
+"flag": false
+},
+{
+"title": "Men of the World: The Early Years",
+"streams": 28918943,
+"flag": true
+},
+{
+"title": "Live in Boston",
+"streams": 26710289,
+"flag": false
+},
+{
+"title": "Mr. Wonderful (Deluxe)",
+"streams": 24585353,
+"flag": false
+},
+{
+"title": "Bare Trees",
+"streams": 23761703,
+"flag": false
+},
+{
+"title": "Mr. Wonderful",
+"streams": 23457264,
+"flag": false
+},
+{
+"title": "Future Games",
+"streams": 21330148,
+"flag": false
+},
+{
+"title": "Before the Beginning - 1968-1970 Rare Live & Demo Sessions (Remastered)",
+"streams": 20312351,
+"flag": true
+},
+{
+"title": "Rumours Live",
+"streams": 19808912,
+"flag": false
+},
+{
+"title": "Time",
+"streams": 19279030,
+"flag": false
+},
+{
+"title": "Live",
+"streams": 18113326,
+"flag": false
+},
+{
+"title": "Live (Deluxe Edition)",
+"streams": 17186879,
+"flag": false
+},
+{
+"title": "Kiln House",
+"streams": 13733070,
+"flag": false
+},
+{
+"title": "The Original Fleetwood Mac",
+"streams": 11914993,
+"flag": false
+},
+{
+"title": "Shrine '69",
+"streams": 11111340,
+"flag": false
+},
+{
+"title": "Mirage Tour '82 (Live)",
+"streams": 9931360,
+"flag": false
+},
+{
+"title": "Heroes Are Hard to Find",
+"streams": 9310180,
+"flag": false
+},
+{
+"title": "Penguin",
+"streams": 7796776,
+"flag": false
+},
+{
+"title": "Boston",
+"streams": 6747856,
+"flag": true
+},
+{
+"title": "Blues Jam in Chicago, Vol. 2",
+"streams": 5923649,
+"flag": false
+},
+{
+"title": "Boston",
+"streams": 5880304,
+"flag": true
+},
+{
+"title": "Fleetwood Mac: Live 1975",
+"streams": 5025237,
+"flag": false
+},
+{
+"title": "Madison Blues",
+"streams": 4696260,
+"flag": true
+},
+{
+"title": "Blues Jam in Chicago, Vol. 1",
+"streams": 4065353,
+"flag": false
+},
+{
+"title": "Live in Boston, Vol. 1",
+"streams": 3471103,
+"flag": true
+},
+{
+"title": "In Chicago",
+"streams": 3257876,
+"flag": true
+},
+{
+"title": "Live From The Record Plant (December 15, 1974)",
+"streams": 3038133,
+"flag": false
+},
+{
+"title": "Crazy About the Blues",
+"streams": 2459709,
+"flag": true
+},
+{
+"title": "Transmission Impossible",
+"streams": 2314325,
+"flag": false
+},
+{
+"title": "Preaching the Blues",
+"streams": 2236551,
+"flag": true
+},
+{
+"title": "Live In Boston Remastered Vol. 3",
+"streams": 1863402,
+"flag": true
+},
+{
+"title": "Hey Baby",
+"streams": 1558998,
+"flag": true
+},
+{
+"title": "The Shape I'm In (Live 1972)",
+"streams": 1465613,
+"flag": false
+},
+{
+"title": "Live in Boston, Vol. 2",
+"streams": 1082458,
+"flag": true
+},
+{
+"title": "7936 South Rhodes (2005 Remaster)",
+"streams": 969245,
+"flag": false
+},
+{
+"title": "LA Forum 1977 2nd Night - 30th August 1977 (Live from LA Forum)",
+"streams": 123658,
+"flag": false
+}
+]
+}

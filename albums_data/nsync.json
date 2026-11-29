@@ -1,0 +1,82 @@
+{
+"artist": "*NSYNC",
+"id": "6Ff53KvcvAj5U7Z1vojB5o",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "The Essential *NSYNC",
+"streams": 2711901580,
+"flag": true
+},
+{
+"title": "Greatest Hits",
+"streams": 2618441512,
+"flag": true
+},
+{
+"title": "The Collection",
+"streams": 2602246134,
+"flag": true
+},
+{
+"title": "Greatest Hits",
+"streams": 2578639307,
+"flag": true
+},
+{
+"title": "No Strings Attached",
+"streams": 2275599125,
+"flag": false
+},
+{
+"title": "No Strings Attached",
+"streams": 2260079244,
+"flag": false
+},
+{
+"title": "'N Sync UK Version",
+"streams": 698102125,
+"flag": false
+},
+{
+"title": "'N Sync",
+"streams": 645546008,
+"flag": false
+},
+{
+"title": "The Winter Album",
+"streams": 456283360,
+"flag": false
+},
+{
+"title": "The Meaning Of Christmas",
+"streams": 438032306,
+"flag": false
+},
+{
+"title": "Home For Christmas (Deluxe Version)",
+"streams": 396664332,
+"flag": false
+},
+{
+"title": "Home For Christmas",
+"streams": 381715147,
+"flag": false
+},
+{
+"title": "Celebrity",
+"streams": 285061726,
+"flag": false
+},
+{
+"title": "Celebrity",
+"streams": 259172904,
+"flag": false
+},
+{
+"title": "*NSYNC",
+"streams": 58116445,
+"flag": false
+}
+]
+}

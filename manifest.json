@@ -4209,6 +4209,306 @@
    "artist": "Natasha Bedingfield",
    "album": "Unwritten",
    "file": "albums/natasha-bedingfield--unwritten.jpg"
+  },
+  {
+   "artist": "Madonna",
+   "album": "Hard Candy",
+   "file": "albums/madonna--hard-candy.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Views",
+   "file": "albums/drake--views.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "More Life",
+   "file": "albums/drake--more-life.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Take Care",
+   "file": "albums/drake--take-care.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Certified Lover Boy",
+   "file": "albums/drake--certified-lover-boy.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Nothing Was the Same",
+   "file": "albums/drake--nothing-was-the-same.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "For All the Dogs",
+   "file": "albums/drake--for-all-the-dogs.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Dark Lane Demo Tapes",
+   "file": "albums/drake--dark-lane-demo-tapes.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "If You're Reading This It's Too Late",
+   "file": "albums/drake--if-you-re-reading-this-it-s-too-late.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Thank Me Later",
+   "file": "albums/drake--thank-me-later.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Honestly, Nevermind",
+   "file": "albums/drake--honestly-nevermind.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "Iceman",
+   "file": "albums/drake--iceman.jpg"
+  },
+  {
+   "artist": "Drake",
+   "album": "So Far Gone",
+   "file": "albums/drake--so-far-gone.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "Starboy",
+   "file": "albums/the-weeknd--starboy.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "Beauty Behind the Madness",
+   "file": "albums/the-weeknd--beauty-behind-the-madness.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "Dawn FM",
+   "file": "albums/the-weeknd--dawn-fm.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "My Dear Melancholy,",
+   "file": "albums/the-weeknd--my-dear-melancholy.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "Hurry Up Tomorrow",
+   "file": "albums/the-weeknd--hurry-up-tomorrow.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "House of Balloons",
+   "file": "albums/the-weeknd--house-of-balloons.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "Kiss Land",
+   "file": "albums/the-weeknd--kiss-land.jpg"
+  },
+  {
+   "artist": "The Weeknd",
+   "album": "Trilogy",
+   "file": "albums/the-weeknd--trilogy.jpg"
+  },
+  {
+   "artist": "Post Malone",
+   "album": "Hollywood's Bleeding",
+   "file": "albums/post-malone--hollywood-s-bleeding.jpg"
+  },
+  {
+   "artist": "Post Malone",
+   "album": "Stoney",
+   "file": "albums/post-malone--stoney.jpg"
+  },
+  {
+   "artist": "Post Malone",
+   "album": "Austin",
+   "file": "albums/post-malone--austin.jpg"
+  },
+  {
+   "artist": "Post Malone",
+   "album": "Twelve Carat Toothache",
+   "file": "albums/post-malone--twelve-carat-toothache.jpg"
+  },
+  {
+   "artist": "Post Malone",
+   "album": "F-1 Trillion",
+   "file": "albums/post-malone--f-1-trillion.jpg"
+  },
+  {
+   "artist": "Bad Bunny",
+   "album": "X 100pre",
+   "file": "albums/bad-bunny--x-100pre.jpg"
+  },
+  {
+   "artist": "Bad Bunny",
+   "album": "El Último Tour Del Mundo",
+   "file": "albums/bad-bunny--el-ltimo-tour-del-mundo.jpg"
+  },
+  {
+   "artist": "Bad Bunny",
+   "album": "Nadie Sabe Lo Que Va a Pasar Mañana",
+   "file": "albums/bad-bunny--nadie-sabe-lo-que-va-a-pasar-manana.jpg"
+  },
+  {
+   "artist": "Bad Bunny",
+   "album": "DeBÍ TiRAR MáS FOToS",
+   "file": "albums/bad-bunny--debi-tirar-mas-fotos.jpg"
+  },
+  {
+   "artist": "Queen",
+   "album": "Greatest Hits",
+   "file": "albums/queen--greatest-hits.jpg"
+  },
+  {
+   "artist": "Queen",
+   "album": "News of the World",
+   "file": "albums/queen--news-of-the-world.jpg"
+  },
+  {
+   "artist": "Queen",
+   "album": "Jazz",
+   "file": "albums/queen--jazz.jpg"
+  },
+  {
+   "artist": "Queen",
+   "album": "The Game",
+   "file": "albums/queen--the-game.jpg"
+  },
+  {
+   "artist": "Queen",
+   "album": "Sheer Heart Attack",
+   "file": "albums/queen--sheer-heart-attack.jpg"
+  },
+  {
+   "artist": "Fleetwood Mac",
+   "album": "Tusk",
+   "file": "albums/fleetwood-mac--tusk.jpg"
+  },
+  {
+   "artist": "Fleetwood Mac",
+   "album": "Fleetwood Mac",
+   "file": "albums/fleetwood-mac--fleetwood-mac.jpg"
+  },
+  {
+   "artist": "Fleetwood Mac",
+   "album": "Tango in the Night",
+   "file": "albums/fleetwood-mac--tango-in-the-night.jpg"
+  },
+  {
+   "artist": "Fleetwood Mac",
+   "album": "Mirage",
+   "file": "albums/fleetwood-mac--mirage.jpg"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "album": "DAMN.",
+   "file": "albums/kendrick-lamar--damn.jpg"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "album": "To Pimp a Butterfly",
+   "file": "albums/kendrick-lamar--to-pimp-a-butterfly.jpg"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "album": "Mr. Morale & the Big Steppers",
+   "file": "albums/kendrick-lamar--mr-morale-the-big-steppers.jpg"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "album": "GNX",
+   "file": "albums/kendrick-lamar--gnx.jpg"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "album": "Section.80",
+   "file": "albums/kendrick-lamar--section-80.jpg"
+  },
+  {
+   "artist": "Michael Jackson",
+   "album": "Bad",
+   "file": "albums/michael-jackson--bad.jpg"
+  },
+  {
+   "artist": "Michael Jackson",
+   "album": "Off the Wall",
+   "file": "albums/michael-jackson--off-the-wall.jpg"
+  },
+  {
+   "artist": "Michael Jackson",
+   "album": "Dangerous",
+   "file": "albums/michael-jackson--dangerous.jpg"
+  },
+  {
+   "artist": "Michael Jackson",
+   "album": "Invincible",
+   "file": "albums/michael-jackson--invincible.jpg"
+  },
+  {
+   "artist": "Prince",
+   "album": "1999",
+   "file": "albums/prince--1999.jpg"
+  },
+  {
+   "artist": "Prince",
+   "album": "Sign o' the Times",
+   "file": "albums/prince--sign-o-the-times.jpg"
+  },
+  {
+   "artist": "Prince",
+   "album": "Diamonds and Pearls",
+   "file": "albums/prince--diamonds-and-pearls.jpg"
+  },
+  {
+   "artist": "Morgan Wallen",
+   "album": "Dangerous: The Double Album",
+   "file": "albums/morgan-wallen--dangerous-the-double-album.jpg"
+  },
+  {
+   "artist": "Morgan Wallen",
+   "album": "If I Know Me",
+   "file": "albums/morgan-wallen--if-i-know-me.jpg"
+  },
+  {
+   "artist": "Morgan Wallen",
+   "album": "I'm the Problem",
+   "file": "albums/morgan-wallen--i-m-the-problem.jpg"
+  },
+  {
+   "artist": "Luke Combs",
+   "album": "This One's for You",
+   "file": "albums/luke-combs--this-one-s-for-you.jpg"
+  },
+  {
+   "artist": "Luke Combs",
+   "album": "Growin' Up",
+   "file": "albums/luke-combs--growin-up.jpg"
+  },
+  {
+   "artist": "Luke Combs",
+   "album": "Gettin' Old",
+   "file": "albums/luke-combs--gettin-old.jpg"
+  },
+  {
+   "artist": "Luke Combs",
+   "album": "Fathers & Sons",
+   "file": "albums/luke-combs--fathers-sons.jpg"
+  },
+  {
+   "artist": "Bad Bunny",
+   "album": "Las Que No Iban a Salir",
+   "file": "albums/bad-bunny--las-que-no-iban-a-salir.jpg"
+  },
+  {
+   "artist": "Shakira",
+   "album": "Fijación Oral Vol. 1",
+   "file": "albums/shakira--fijacion-oral-vol-1.jpg"
   }
  ],
  "artists": [

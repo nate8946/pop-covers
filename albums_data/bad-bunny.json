@@ -1,0 +1,62 @@
+{
+"artist": "Bad Bunny",
+"id": "4q3ewBCX7sLwd24euuV69X",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Un Verano Sin Ti",
+"streams": 24679864379,
+"flag": false
+},
+{
+"title": "DeBÍ TiRAR MáS FOToS",
+"streams": 13945356489,
+"flag": false
+},
+{
+"title": "YHLQMDLG",
+"streams": 13104180745,
+"flag": false
+},
+{
+"title": "EL ÚLTIMO TOUR DEL MUNDO",
+"streams": 8525162450,
+"flag": false
+},
+{
+"title": "nadie sabe lo que va a pasar mañana",
+"streams": 7626628304,
+"flag": false
+},
+{
+"title": "X 100PRE",
+"streams": 7521031930,
+"flag": false
+},
+{
+"title": "OASIS",
+"streams": 5861412653,
+"flag": false
+},
+{
+"title": "LAS QUE NO IBAN A SALIR",
+"streams": 2778997381,
+"flag": false
+},
+{
+"title": "Summer Love",
+"streams": 2773597828,
+"flag": true
+},
+{
+"title": "El Comienzo",
+"streams": 1648214259,
+"flag": false
+},
+{
+"title": "Cosa Nuestra",
+"streams": 1172664508,
+"flag": false
+}
+]
+}

@@ -1,0 +1,92 @@
+{
+"artist": "Post Malone",
+"id": "246dkjvS1zLTtiykXe5h60",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "The Diamond Collection (Deluxe)",
+"streams": 32297982514,
+"flag": true
+},
+{
+"title": "The Diamond Collection (Deluxe)",
+"streams": 31869778243,
+"flag": true
+},
+{
+"title": "The Diamond Collection",
+"streams": 21929646256,
+"flag": true
+},
+{
+"title": "Hollywood's Bleeding",
+"streams": 16185731354,
+"flag": false
+},
+{
+"title": "beerbongs & bentleys",
+"streams": 13576036326,
+"flag": false
+},
+{
+"title": "Stoney (Complete Edition)",
+"streams": 10568650923,
+"flag": false
+},
+{
+"title": "Stoney (Deluxe)",
+"streams": 10557250480,
+"flag": false
+},
+{
+"title": "Stoney",
+"streams": 9412049139,
+"flag": false
+},
+{
+"title": "F-1 Trillion: Long Bed",
+"streams": 3406831240,
+"flag": false
+},
+{
+"title": "Twelve Carat Toothache (Deluxe)",
+"streams": 3270606912,
+"flag": false
+},
+{
+"title": "F-1 Trillion",
+"streams": 3240180175,
+"flag": false
+},
+{
+"title": "Twelve Carat Toothache",
+"streams": 3118333412,
+"flag": false
+},
+{
+"title": "AUSTIN (Bonus)",
+"streams": 1993672942,
+"flag": false
+},
+{
+"title": "AUSTIN",
+"streams": 1969987897,
+"flag": false
+},
+{
+"title": "THE TORTURED POETS DEPARTMENT",
+"streams": 1269814917,
+"flag": false
+},
+{
+"title": "August 26",
+"streams": 251056151,
+"flag": false
+},
+{
+"title": "I’m The Problem",
+"streams": 203362840,
+"flag": false
+}
+]
+}

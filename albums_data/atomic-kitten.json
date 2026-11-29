@@ -1,0 +1,52 @@
+{
+"artist": "Atomic Kitten",
+"id": "6JMHws5haIO6V35YNYDnDw",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "Whole Again - The Best Of Atomic Kitten",
+"streams": 611493863,
+"flag": true
+},
+{
+"title": "Greatest Hits",
+"streams": 609051608,
+"flag": true
+},
+{
+"title": "Atomic Kitten",
+"streams": 588572310,
+"flag": true
+},
+{
+"title": "Feels So Good",
+"streams": 518782006,
+"flag": false
+},
+{
+"title": "Feels So Good",
+"streams": 313988695,
+"flag": false
+},
+{
+"title": "Right Now",
+"streams": 275782040,
+"flag": false
+},
+{
+"title": "The Collection",
+"streams": 237311357,
+"flag": true
+},
+{
+"title": "Ladies Night",
+"streams": 28236790,
+"flag": false
+},
+{
+"title": "Access All Areas: Remixed & B-Side",
+"streams": 7793632,
+"flag": true
+}
+]
+}

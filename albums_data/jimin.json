@@ -1,0 +1,37 @@
+{
+"artist": "Jimin",
+"id": "1oSPZhvZMIrWW5I41kPkkY",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "MUSE (WONDER ver.)",
+"streams": 4289153838,
+"flag": false
+},
+{
+"title": "MUSE (WANDER ver.)",
+"streams": 4251983104,
+"flag": false
+},
+{
+"title": "MUSE",
+"streams": 4065875376,
+"flag": false
+},
+{
+"title": "Who (Remixes)",
+"streams": 2992718686,
+"flag": false
+},
+{
+"title": "FACE",
+"streams": 2857189625,
+"flag": false
+},
+{
+"title": "Like Crazy (Remixes)",
+"streams": 2001052018,
+"flag": false
+}
+]
+}

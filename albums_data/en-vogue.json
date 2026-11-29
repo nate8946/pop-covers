@@ -1,0 +1,82 @@
+{
+"artist": "En Vogue",
+"id": "5fikk4h5qbEebqK2Fc6e48",
+"pulled": "2026-11-09",
+"rows": [
+{
+"title": "The Very Best of En Vogue",
+"streams": 452750795,
+"flag": true
+},
+{
+"title": "Best Of",
+"streams": 448118868,
+"flag": true
+},
+{
+"title": "The Platinum Collection",
+"streams": 411737637,
+"flag": true
+},
+{
+"title": "Funky Divas",
+"streams": 187693062,
+"flag": false
+},
+{
+"title": "Funky Divas (Expanded Edition) [2022 Remaster]",
+"streams": 186913006,
+"flag": false
+},
+{
+"title": "EV3",
+"streams": 171595788,
+"flag": false
+},
+{
+"title": "Born to Sing (30th Anniversary Expanded Edition; 2020 Remaster)",
+"streams": 60986232,
+"flag": false
+},
+{
+"title": "Born to Sing",
+"streams": 60573425,
+"flag": false
+},
+{
+"title": "90's RnB Playlist, vol. 2",
+"streams": 45346863,
+"flag": true
+},
+{
+"title": "90's The Collection",
+"streams": 14362742,
+"flag": true
+},
+{
+"title": "Masterpiece Theatre",
+"streams": 5148071,
+"flag": false
+},
+{
+"title": "Electric Cafe (Bonus Track Edition)",
+"streams": 4224390,
+"flag": false
+},
+{
+"title": "Electric Café (Bonus Track Edition)",
+"streams": 4108141,
+"flag": false
+},
+{
+"title": "Remix to Sing",
+"streams": 1869834,
+"flag": false
+},
+{
+"title": "The Gift Of Christmas",
+"streams": 734795,
+"flag": false
+}
+]
+}
