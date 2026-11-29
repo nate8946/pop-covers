@@ -1,0 +1,77 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b5496c4b788e181679069ee8",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/c66afc8b2577dc7356e43422e5138ad0/1000x1000-000000-80-0-0.jpg",
+  "note": "Wisin & Yandel",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wisin_%26_Yandel.jpg?width=1200",
+  "note": "Wisin & Yandel.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wisin_%26_Yandel.jpg/1280px-Wisin_%26_Yandel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Wisin & Yandel.jpg",
+  "source": "commons"
+ },
+ "05-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wisin_y_Yandel_en_Acceso_Total_%285349984581%29_%28cropped%29.jpg/500px-Wisin_y_Yandel_en_Acceso_Total_%285349984581%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Wisin_y_Yandel_en_Acceso_Total_(5349984581)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Wisin2.jpg/500px-Wisin2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Wisin2.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Yandel2.jpg/1280px-Yandel2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Yandel2.jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wisin_y_Yandel_en_Acceso_Total_%285349984581%29_%28cropped%29.jpg/500px-Wisin_y_Yandel_en_Acceso_Total_%285349984581%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Wisin_y_Yandel_en_Acceso_Total_(5349984581)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wisin_%26_Yandel.jpg/1280px-Wisin_%26_Yandel.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Wisin_&_Yandel.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Yandel.jpg/500px-Yandel.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Yandel.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Wisin2.jpg/500px-Wisin2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Wisin2.jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Yandel2.jpg/1280px-Yandel2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Yandel2.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wisin_%26_Yandel.jpg/1280px-Wisin_%26_Yandel.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Wisin_&_Yandel.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wisin_%26_Yandel.jpg/1280px-Wisin_%26_Yandel.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Wisin_&_Yandel.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wisin_y_Yandel_en_Acceso_Total_%285349984581%29_%28cropped%29.jpg/500px-Wisin_y_Yandel_en_Acceso_Total_%285349984581%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Wisin_y_Yandel_en_Acceso_Total_(5349984581)_(cropped).jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,955 @@
+Alicia Keys | Alicia Keys | fans 5814920 | 
+Kylie Minogue | Kylie Minogue | fans 1426462 | 
+Olivia Dean | Olivia Dean | fans 167573 | 
+Doechii | Doechii | fans 156824 | 
+GloRilla | GloRilla | fans 113556 | 
+Missy Elliott | Missy Elliott | fans 847389 | 
+Aaliyah | Aaliyah | fans 798913 | 
+Addison Rae | Addison Rae | fans 100566 | 
+Florence + The Machine | Florence + The Machine | fans 1699286 | 
+Destiny's Child | Destiny's Child | fans 1807248 | 
+Kelly Clarkson | Kelly Clarkson | fans 3153537 | 
+Avril Lavigne | Avril Lavigne | fans 5720624 | 
+Lorde | Lorde | fans 2094676 | 
+Whitney Houston | Whitney Houston | fans 3942376 | 
+Céline Dion | Céline Dion | fans 3744781 | 
+Spice Girls | Spice Girls | fans 411417 | 
+TLC | TLC | fans 618799 | 
+Fifth Harmony | Fifth Harmony | fans 2702850 | 
+Little Mix | Little Mix | fans 3752498 | 
+No Doubt | No Doubt | fans 861094 | 
+Mary J. Blige | Mary J. Blige | fans 1529195 | 
+Monica | Monica | fans 316870 | 
+Ashanti | Ashanti | fans 439656 | 
+JoJo | JoJo | fans 1474 | 
+Hilary Duff | Hilary Duff | fans 603375 | 
+Jessica Simpson | Jessica Simpson | fans 26177 | 
+Ashlee Simpson | Ashlee Simpson | fans 44995 | 
+Natasha Bedingfield | Natasha Bedingfield | fans 159303 | 
+Vanessa Carlton | Vanessa Carlton | fans 55810 | 
+Michelle Branch | Michelle Branch | fans 36415 | 
+Leona Lewis | Leona Lewis | fans 864500 | 
+Duffy | Duffy | fans 374904 | 
+Lily Allen | Lily Allen | fans 1200559 | 
+Jordin Sparks | Jordin Sparks | fans 333486 | 
+Rita Ora | Rita Ora | fans 2776040 | 
+Anne-Marie | Anne-Marie | fans 1868755 | 
+Jess Glynne | Jess Glynne | fans 591651 | 
+Tove Lo | Tove Lo | fans 1667574 | 
+Kim Petras | Kim Petras | fans 145460 | 
+Reneé Rapp | Reneé Rapp | fans 100663 | 
+RAYE | Raye | fans 493235 | 
+Lola Young | Lola Young | fans 100097 | 
+PinkPantheress | PinkPantheress | fans 248273 | 
+JADE | JADE | fans 13458 | 
+Laufey | Laufey | fans 254675 | 
+Clairo | Clairo | fans 486755 | 
+beabadoobee | beabadoobee | fans 212851 | 
+Mitski | Mitski | fans 531041 | 
+Phoebe Bridgers | Phoebe Bridgers | fans 210409 | 
+Normani | Normani | fans 427351 | 
+Victoria Monét | Victoria Monét | fans 90283 | 
+Summer Walker | Summer Walker | fans 717096 | 
+Jhené Aiko | Jhené Aiko | fans 1339214 | 
+Kehlani | Kehlani | fans 719036 | 
+H.E.R. | H.E.R. | fans 1001688 | 
+Saweetie | Saweetie | fans 398895 | 
+Sexyy Red | Sexyy Red | fans 80354 | 
+Coi Leray | Coi Leray | fans 61597 | 
+Carrie Underwood | Carrie Underwood | fans 517748 | 
+Kacey Musgraves | Kacey Musgraves | fans 80125 | 
+Megan Moroney | Megan Moroney | fans 12979 | 
+Ella Langley | Ella Langley | fans 38056 | 
+Thalía | Thalia | fans 1490022 | 
+Young Miko | Young Miko | fans 137891 | 
+Ludmilla | LUDMILLA | fans 3276106 | 
+Luísa Sonza | Luísa Sonza | fans 2376936 | 
+Drake | Drake | fans 24129674 | 
+Bad Bunny | Bad Bunny | fans 8072401 | 
+The Weeknd | The Weeknd | fans 14788901 | 
+Justin Bieber | Justin Bieber | fans 11186912 | 
+Ariana Grande | Ariana Grande | fans 13466642 | 
+Kanye West | Kanye West | fans 4561727 | 
+Travis Scott | Travis Scott | fans 3158482 | 
+Eminem | Eminem | fans 19175134 | 
+Ed Sheeran | Ed Sheeran | fans 20962236 | 
+Rihanna | Rihanna | fans 18156577 | 
+Bruno Mars | Bruno Mars | fans 12859168 | 
+Kendrick Lamar | Kendrick Lamar | fans 6201190 | 
+BTS | BTS | fans 3875687 | 
+Post Malone | Post Malone | fans 4219988 | 
+J Balvin | J Balvin | fans 10350697 | 
+Future | Future | fans 3997016 | 
+Ozuna | Ozuna | fans 4741410 | 
+Coldplay | Coldplay | fans 18453324 | 
+Juice WRLD | Juice Wrld | fans 2514028 | 
+Chris Brown | Chris Brown | fans 9090888 | 
+David Guetta | David Guetta | fans 20171248 | 
+Lana Del Rey | Lana Del Rey | fans 5843932 | 
+Nicki Minaj | Nicki Minaj | fans 7421344 | 
+Dua Lipa | Dua Lipa | fans 8811498 | 
+Daddy Yankee | Daddy Yankee | fans 7171645 | 
+Anuel AA | Anuel AA | fans 2487940 | 
+Rauw Alejandro | Rauw Alejandro | fans 2144656 | 
+Lil Wayne | Lil Wayne | fans 5847556 | 
+Imagine Dragons | Imagine Dragons | fans 9561502 | 
+XXXTENTACION | XXXTentacion | fans 4710271 | 
+SZA | SZA | fans 1345660 | 
+21 Savage | 21 Savage | fans 1536336 | 
+Lady Gaga | Lady Gaga | fans 9348878 | 
+Maroon 5 | Maroon 5 | fans 11439319 | 
+Lil Baby | Lil Baby | fans 1454255 | 
+Khalid | Khalid | fans 1763441 | 
+Beyoncé | Beyoncé | fans 12875762 | 
+Maluma | Maluma | fans 8082598 | 
+Feid | Feid | fans 911540 | 
+Calvin Harris | Calvin Harris | fans 12347143 | 
+Linkin Park | Linkin Park | fans 12274106 | 
+Myke Towers | Myke Towers | fans 1713159 | 
+Peso Pluma | Peso Pluma | fans 512411 | 
+Shakira | Shakira | fans 11798174 | 
+J. Cole | J. Cole | fans 2750955 | 
+Lil Uzi Vert | Lil Uzi Vert | fans 1254789 | 
+Morgan Wallen | Morgan Wallen | fans 307614 | 
+Olivia Rodrigo | Olivia Rodrigo | fans 1853877 | 
+Doja Cat | Doja Cat | fans 2520986 | 
+Young Thug | Young Thug | fans 1561686 | 
+Harry Styles | Harry Styles | fans 2215804 | 
+Farruko | Farruko | fans 3314196 | 
+Shawn Mendes | Shawn Mendes | fans 6793417 | 
+Queen | Queen | fans 12862556 | 
+Fuerza Regida | Fuerza Regida | fans 748000 | 
+Katy Perry | Katy Perry | fans 9821635 | 
+Sam Smith | Sam Smith | fans 5592747 | 
+One Direction | One Direction | fans 6595827 | 
+Metro Boomin | Metro Boomin | fans 763464 | 
+Adele | Adele | fans 15519066 | 
+Arctic Monkeys | Arctic Monkeys | fans 4980700 | 
+Junior H | Junior H | fans 770440 | 
+Gunna | Gunna | fans 741578 | 
+Tyler, The Creator | Tyler, The Creator | fans 1394435 | 
+Michael Jackson | Michael Jackson | fans 13261454 | 
+Selena Gomez | Selena Gomez | fans 5554942 | 
+Pitbull | Pitbull | fans 7278708 | 
+The Beatles | The Beatles | fans 8168798 | 
+Playboi Carti | Playboi Carti | fans 849166 | 
+Nicky Jam | Nicky Jam | fans 6435738 | 
+Wiz Khalifa | Wiz Khalifa | fans 6915762 | 
+Frank Ocean | Frank Ocean | fans 1277916 | 
+JAŸ-Z | JAY Z | fans 3582955 | 
+A$AP Rocky | A$AP Rocky | fans 2117671 | 
+Miley Cyrus | Miley Cyrus | fans 7259279 | 
+The Chainsmokers | The Chainsmokers | fans 5851961 | 
+Marshmello | Marshmello | fans 3120272 | 
+Twenty One Pilots | Twenty One Pilots | fans 5017395 | 
+Arcángel | Arcangel | fans 1709106 | 
+Cardi B | Cardi B | fans 2607775 | 
+Red Hot Chili Peppers | Red Hot Chili Peppers | fans 7733296 | 
+OneRepublic | OneRepublic | fans 4359763 | 
+Don Omar | Don Omar | fans 4041988 | 
+Romeo Santos | Romeo Santos | fans 3906949 | 
+Natanael Cano | Natanael Cano | fans 1151718 | 
+Don Toliver | Don Toliver | fans 516647 | 
+50 Cent | 50 Cent | fans 7888619 | 
+Avicii | Avicii | fans 8377170 | 
+Snoop Dogg | Snoop Dogg | fans 7994941 | 
+Diplo | Diplo | fans 1303288 | 
+Mac Miller | MAC MILLER | fans 1291280 | 
+YoungBoy Never Broke Again | YoungBoy Never Broke Again | fans 717790 | 
+Zach Bryan | Zach Bryan | fans 126141 | 
+The Neighbourhood | The Neighbourhood | fans 1684613 | 
+DaBaby | DaBaby | fans 1147098 | 
+Sech | Sech | fans 1580980 | 
+Tate McRae | Tate McRae | fans 622283 | 
+Kygo | Kygo | fans 2399689 | 
+Luke Combs | Luke Combs | fans 367677 | 
+Elton John | Elton John | fans 3024577 | 
+Quavo | Quavo | fans 771410 | 
+Manuel Turizo | Manuel Turizo | fans 1570437 | 
+Metallica | Metallica | fans 8183158 | 
+Kali Uchis | Kali Uchis | fans 535566 | 
+Lil Peep | Lil Peep | fans 1276095 | 
+Trippie Redd | Trippie Redd | fans 731692 | 
+USHER | Usher | fans 7233463 | 
+Justin Timberlake | Justin Timberlake | fans 6720450 | 
+Tiësto | Tiësto | fans 4101879 | 
+Charlie Puth | Charlie Puth | fans 2311360 | 
+Kodak Black | Kodak Black | fans 675999 | 
+Jason Derulo | Jason Derulo | fans 5611487 | 
+Luis Miguel | Luis Miguel | fans 1935718 | 
+JHAYCO | JHAYCO | fans 248135 | 
+Daft Punk | Daft Punk | fans 5234478 | 
+BLACKPINK | BLACKPINK | fans 2663438 | 
+Bebe Rexha | Bebe Rexha | fans 1842514 | 
+Carín León | Carin Leon | fans 1066953 | 
+AC/DC | AC/DC | fans 9971380 | 
+Fleetwood Mac | Fleetwood Mac | fans 1689133 | 
+Radiohead | Radiohead | fans 4118723 | 
+Hozier | Hozier | fans 1418437 | 
+Alan Walker | Alan Walker | fans 4060084 | 
+Flo Rida | Flo Rida | fans 4747704 | 
+Daniel Caesar | Daniel Caesar | fans 424533 | 
+Britney Spears | Britney Spears | fans 5473961 | 
+Nirvana | Nirvana | fans 10105697 | 
+Sebastian Yatra | Sebastian Yatra | fans 2380922 | 
+Tory Lanez | Tory Lanez | fans 772117 | 
+Black Eyed Peas | Black Eyed Peas | fans 6121925 | 
+Big Sean | Big Sean | fans 1644076 | 
+James Arthur | James Arthur | fans 1543139 | 
+Pop Smoke | Pop Smoke | fans 1511987 | 
+Pharrell Williams | Pharrell Williams | fans 3236426 | 
+DJ Snake | DJ Snake | fans 5806358 | 
+Anitta | Anitta | fans 7420046 | 
+Gucci Mane | Gucci Mane | fans 938471 | 
+Green Day | Green Day | fans 5254878 | 
+The Kid LAROI | The Kid Laroi | fans 456304 | 
+Bizarrap | Bizarrap | fans 1127525 | 
+Stray Kids | Stray Kids | fans 1282100 | 
+Migos | Migos | fans 2927941 | 
+Duki | DUKI | fans 824354 | 
+Tito Double P | Tito Double P | fans 166248 | 
+Tame Impala | Tame Impala | fans 1167025 | 
+Ne-Yo | Ne-Yo | fans 3907578 | 
+Lil Durk | Lil Durk | fans 641810 | 
+Polo G | POLO G | fans 757847 | 
+Justin Quiles | Justin Quiles | fans 962358 | 
+Quevedo | Quevedo | fans 305031 | 
+PARTYNEXTDOOR | PARTYNEXTDOOR | fans 909789 | 
+Charli xcx | Charli xcx | fans 1898675 | 
+Noah Kahan | Noah Kahan | fans 205024 | 
+Zara Larsson | Zara Larsson | fans 1669062 | 
+Grupo Frontera | Grupo Frontera | fans 320870 | 
+Joji | Joji | fans 566242 | 
+ROSALÍA | ROSALÍA | fans 1069876 | 
+Bob Marley & The Wailers | Bob Marley & The Wailers | fans 12307191 | 
+G-Eazy | G-Eazy | fans 1087640 | 
+Fall Out Boy | Fall Out Boy | fans 2620589 | 
+Gorillaz | Gorillaz | fans 3036826 | 
+Panic! At The Disco | Panic! At the Disco | fans 1709916 | 
+Offset | Offset | fans 853610 | 
+Lenny Tavárez | Lenny Tavarez | fans 1041721 | 
+2Pac | 2Pac | fans 4145712 | 
+Camilo | Camilo | fans 2280794 | 
+Bryson Tiller | Bryson Tiller | fans 1001511 | 
+Lewis Capaldi | Lewis Capaldi | fans 1215813 | 
+Guns N' Roses | Guns N' Roses | fans 8628507 | 
+Rels B | Rels B | fans 946057 | 
+Brent Faiyaz | Brent Faiyaz | fans 349464 | 
+2 Chainz | 2 Chainz | fans 1354224 | 
+Cigarettes After Sex | Cigarettes After Sex | fans 915946 | 
+Wisin & Yandel | Wisin & Yandel | fans 3349725 | 
+Mariah Carey | Mariah Carey | fans 3466996 | 
+NF | NF | fans 662244 | 
+Megan Thee Stallion | Megan Thee Stallion | fans 939959 | 
+Christian Nodal | Christian Nodal | fans 2514563 | 
+Roddy Ricch | Roddy Ricch | fans 797843 | 
+Pink Floyd | Pink Floyd | fans 6843883 | 
+Mora | Mora | fans 245324 | 
+Miguel | Miguel | fans 1940 | 
+Ñengo Flow | Ñengo Flow | fans 1349303 | 
+Dr. Dre | Dr. Dre | fans 4499916 | 
+Martin Garrix | Martin Garrix | fans 7601190 | 
+ABBA | ABBA | fans 3207008 | 
+System Of A Down | System of a Down | fans 5823421 | 
+Childish Gambino | Childish Gambino | fans 1655506 | 
+Wisin | Wisin | fans 2116514 | 
+Yandel | Yandel | fans 1812543 | 
+Major Lazer | Major Lazer | fans 7656292 | 
+Enrique Iglesias | Enrique Iglesias | fans 5961992 | 
+Lil Nas X | Lil Nas X | fans 1733361 | 
+5 Seconds of Summer | 5 Seconds Of Summer | fans 1978168 | 
+TWICE | TWICE | fans 1363185 | 
+Bryant Myers | Bryant Myers | fans 1022739 | 
+Jack Harlow | Jack Harlow | fans 344365 | 
+ZAYN | ZAYN | fans 2710165 | 
+The Rolling Stones | The Rolling Stones | fans 7125380 | 
+Macklemore | Macklemore | fans 997686 | 
+Frank Sinatra | Frank Sinatra | fans 2490067 | 
+Logic | Logic | fans 485665 | 
+Michael Bublé | Michael Bublé | fans 1593190 | 
+Eladio Carrion | Eladio Carrion | fans 618055 | 
+Robin Schulz | Robin Schulz | fans 1764604 | 
+Chris Stapleton | Chris Stapleton | fans 331479 | 
+Lauv | Lauv | fans 418699 | 
+Tainy | Tainy | fans 371790 | 
+Reik | Reik | fans 2918063 | 
+Lil Tecca | Lil Tecca | fans 723394 | 
+Paramore | Paramore | fans 3156033 | 
+Elvis Presley | Elvis Presley | fans 3276753 | 
+Oasis | Oasis | fans 4718373 | 
+Troye Sivan | Troye Sivan | fans 675902 | 
+Zedd | ZEDD | fans 1984642 | 
+Lil Tjay | Lil Tjay | fans 706614 | 
+Creedence Clearwater Revival | Creedence Clearwater Revival | fans 1604348 | 
+Wizkid | Wizkid | fans 1003960 | 
+Jung Kook | Jungkook | fans 475983 | 
+Chance the Rapper | Chance the Rapper | fans 167963 | 
+Skrillex | Skrillex | fans 3852497 | 
+Steve Lacy | Steve Lacy | fans 287725 | 
+The Notorious B.I.G. | The Notorious B.I.G. | fans 1969522 | 
+Bon Jovi | Bon Jovi | fans 5294832 | 
+The Killers | The Killers | fans 2246242 | 
+Aventura | Aventura | fans 2080937 | 
+Chencho Corleone | Chencho Corleone | fans 627271 | 
+Burna Boy | Burna Boy | fans 1086616 | 
+blink-182 | blink-182 | fans 2341658 | 
+David Bowie | David Bowie | fans 2481204 | 
+Clean Bandit | Clean Bandit | fans 4177083 | 
+Darell | Darell | fans 661191 | 
+U2 | U2 | fans 7370297 | 
+Foo Fighters | Foo Fighters | fans 4603100 | 
+Labrinth | Labrinth | fans 758140 | 
+Danny Ocean | Danny Ocean | fans 814199 | 
+Maria Becerra | Maria Becerra | fans 380477 | 
+The 1975 | The 1975 | fans 608679 | 
+Yeat | Yeat | fans 232369 | 
+Ludacris | Ludacris | fans 2212652 | 
+My Chemical Romance | My Chemical Romance | fans 1844991 | 
+Conan Gray | Conan Gray | fans 875319 | 
+Meek Mill | Meek Mill | fans 1342485 | 
+Benson Boone | Benson Boone | fans 512285 | 
+Maná | Maná | fans 1781525 | 
+Nickelback | Nickelback | fans 3189976 | 
+Central Cee | Central Cee | fans 673292 | 
+Bring Me The Horizon | Bring Me the Horizon | fans 1319196 | 
+Mac DeMarco | Mac Demarco | fans 569115 | 
+Alessia Cara | Alessia Cara | fans 701553 | 
+Alok | Alok | fans 4539840 | 
+ScHoolboy Q | Schoolboy Q | fans 545468 | 
+Timbaland | Timbaland | fans 1187036 | 
+Paulo Londra | Paulo Londra | fans 1855999 | 
+Marc Anthony | Marc Anthony | fans 2607593 | 
+Måneskin | Måneskin | fans 1012890 | 
+Led Zeppelin | Led Zeppelin | fans 5559085 | 
+Dalex | Dalex | fans 795363 | 
+Florida Georgia Line | Florida Georgia Line | fans 341420 | 
+Teddy Swims | Teddy Swims | fans 434245 | 
+Prince Royce | Prince Royce | fans 2631360 | 
+Alejandro Sanz | Alejandro Sanz | fans 1417371 | 
+Billy Joel | Billy Joel | fans 867675 | 
+Gabito Ballesteros | Gabito Ballesteros | fans 132633 | 
+Jeremih | Jeremih | fans 943335 | 
+GIVĒON | GIVĒON | fans 339790 | 
+Bastille | Bastille | fans 2252407 | 
+Muse | Muse | fans 5056862 | 
+Jonas Blue | Jonas Blue | fans 728601 | 
+Luke Bryan | Luke Bryan | fans 624837 | 
+Juanes | Juanes | fans 1626324 | 
+T.I. | T.I. | fans 2642182 | 
+NATTI NATASHA | NATTI NATASHA    | fans 1307069 | 
+Bruce Springsteen | Bruce Springsteen | fans 1821866 | 
+Dave | Dave | fans 543119 | 
+Jonas Brothers | Jonas Brothers | fans 1690644 | 
+Kings of Leon | Kings of Leon | fans 2399655 | 
+Chappell Roan | Chappell Roan | fans 321128 | 
+Backstreet Boys | Backstreet Boys | fans 1150436 | 
+Lost Frequencies | Lost Frequencies | fans 958129 | 
+Glass Animals | Glass Animals | fans 324804 | 
+TINI | TINI | fans 913529 | 
+Jimin | Jimin | fans 409982 | 
+Mark Ronson | Mark Ronson | fans 757447 | 
+Stevie Wonder | Stevie Wonder | fans 2461760 | 
+NAV | NAV | fans 196856 | 
+Bee Gees | Bee Gees | fans 2621885 | 
+Aerosmith | Aerosmith | fans 5347241 | 
+NLE Choppa | NLE Choppa | fans 679453 | 
+SEVENTEEN | SEVENTEEN | fans 646399 | 
+Eslabon Armado | Eslabon Armado | fans 322240 | 
+Niall Horan | Niall Horan | fans 1033188 | 
+The Strokes | The Strokes | fans 1760344 | 
+The Police | The Police | fans 3340851 | 
+Phil Collins | Phil Collins | fans 2857813 | 
+Eagles | Eagles | fans 1403259 | 
+Dire Straits | Dire Straits | fans 2308487 | 
+Dominic Fike | Dominic Fike | fans 85563 | 
+Bon Iver | Bon Iver | fans 550640 | 
+NewJeans | NewJeans | fans 357806 | 
+Rae Sremmurd | Rae Sremmurd | fans 1066294 | 
+Ricardo Arjona | Ricardo Arjona | fans 2920652 | 
+felix jaehn | Felix Jaehn | fans 751650 | 
+Rex Orange County | Rex Orange County | fans 269492 | 
+ENHYPEN | ENHYPEN | fans 540268 | 
+Nelly | Nelly | fans 1612660 | 
+Mumford & Sons | Mumford & Sons | fans 1063918 | 
+Disclosure | Disclosure | fans 987710 | 
+Alesso | Alesso | fans 2719248 | 
+Bryan Adams | Bryan Adams | fans 1760274 | 
+LANY | LANY | fans 104270 | 
+Alex Warren | Alex Warren | fans 176113 | 
+Jason Aldean | Jason Aldean | fans 402579 | 
+Tom Odell | Tom Odell | fans 786636 | 
+Johnny Cash | Johnny Cash | fans 1829224 | 
+Tiago PZK | Tiago PZK | fans 273742 | 
+Thomas Rhett | Thomas Rhett | fans 182386 | 
+Empire of the Sun | Empire of the Sun | fans 450080 | 
+Moneybagg Yo | Moneybagg Yo | fans 328732 | 
+TOMORROW X TOGETHER | TOMORROW X TOGETHER | fans 937475 | 
+Fetty Wap | Fetty Wap | fans 439217 | 
+The Cure | The Cure | fans 2548523 | 
+Nicki Nicole | Nicki Nicole | fans 609993 | 
+benny blanco | Benny Blanco | fans 254847 | 
+Kane Brown | Kane Brown | fans 255765 | 
+Jason Mraz | Jason Mraz | fans 2418654 | 
+Jesse & Joy | Jesse & Joy | fans 1281840 | 
+Steve Aoki | Steve Aoki | fans 2111462 | 
+Alec Benjamin | Alec Benjamin | fans 420822 | 
+MGMT | MGMT | fans 1203455 | 
+Dean Lewis | Dean Lewis | fans 425284 | 
+sombr | sombr | fans 176882 | 
+LE SSERAFIM | LE SSERAFIM | fans 337670 | 
+Rema | Rema | fans 578886 | 
+Swedish House Mafia | Swedish House Mafia | fans 2172381 | 
+Mustard | Mustard | fans 141878 | 
+The Cranberries | The Cranberries | fans 1943805 | 
+AFROJACK | Afrojack | fans 2172577 | 
+Pablo Alborán | Pablo Alboran | fans 950175 | 
+Lord Huron | Lord Huron | fans 121505 | 
+Hailee Steinfeld | Hailee Steinfeld | fans 426624 | 
+Ricky Martin | Ricky Martin | fans 2219311 | 
+Trey Songz | Trey Songz | fans 3193618 | 
+Jelly Roll | Jelly Roll | fans 230836 | 
+Journey | Journey | fans 665962 | 
+Marvin Gaye | Marvin Gaye | fans 1952036 | 
+Aitana | Aitana | fans 349462 | 
+George Ezra | George Ezra | fans 1289838 | 
+Tyler Childers | Tyler Childers | fans 42425 | 
+Cazzu | Cazzu | fans 601932 | 
+Cage The Elephant | Cage The Elephant | fans 581462 | 
+Tems | Tems | fans 272293 | 
+Sade | Sade | fans 1465864 | 
+Depeche Mode | Depeche Mode | fans 3292724 | 
+Armin van Buuren | Armin van Buuren | fans 1941442 | 
+Madison Beer | Madison Beer | fans 752857 | 
+Bob Dylan | Bob Dylan | fans 2132060 | 
+Evanescence | Evanescence | fans 3794015 | 
+Jessie J | Jessie J | fans 5097408 | 
+Earth, Wind & Fire | Earth, Wind & Fire | fans 1275873 | 
+TOTO | Toto | fans 987389 | 
+aespa | aespa | fans 471051 | 
+Flume | Flume | fans 376416 | 
+V | V | fans 335300 | 
+Zac Brown Band | Zac Brown Band | fans 325873 | 
+Carlos Vives | Carlos Vives | fans 2447589 | 
+Fred again.. | Fred again.. | fans 127868 | 
+Galantis | Galantis | fans 1671555 | 
+Lunay | Lunay | fans 889085 | 
+Paul McCartney | Paul McCartney | fans 1808958 | 
+Foster The People | Foster the People | fans 1115686 | 
+Nas | Nas | fans 1217059 | 
+Rod Stewart | Rod Stewart | fans 1464320 | 
+LISA | LISA | fans 607282 | 
+AJR | AJR | fans 184578 | 
+The Goo Goo Dolls | The Goo Goo Dolls | fans 460665 | 
+MEDUZA | Meduza | fans 272221 | 
+Ice Cube | Ice Cube | fans 2574072 | 
+Blake Shelton | Blake Shelton | fans 738187 | 
+Becky Hill | Becky Hill | fans 245434 | 
+Rich The Kid | Rich The Kid | fans 394548 | 
+JVKE | Jvke | fans 146168 | 
+Enya | Enya | fans 464500 | 
+George Michael | George Michael | fans 1511540 | 
+The Doors | The Doors | fans 3814249 | 
+Eric Church | Eric Church | fans 257096 | 
+C. Tangana | C. Tangana | fans 184671 | 
+Girl in Red | girl in red | fans 821154 | 
+R3HAB | R3HAB | fans 1816026 | 
+Emilia | Emilia | fans 108323 | 
+ILLENIUM | Illenium | fans 130134 | 
+Tim McGraw | Tim McGraw | fans 380342 | 
+Lynyrd Skynyrd | Lynyrd Skynyrd | fans 1052040 | 
+Dan + Shay | Dan + Shay | fans 126121 | 
+Passenger | Passenger | fans 1359856 | 
+Topic | Topic | fans 155738 | 
+KATSEYE | KATSEYE | fans 272260 | 
+George Strait | George Strait | fans 306537 | 
+The Beach Boys | The Beach Boys | fans 726699 | 
+Dolly Parton | Dolly Parton | fans 461976 | 
+Ivan Cornejo | Ivan Cornejo | fans 54865 | 
+Maren Morris | Maren Morris | fans 82570 | 
+Noah Cyrus | Noah Cyrus | fans 157770 | 
+Adam Levine | Adam Levine | fans 613606 | 
+Cody Johnson | Cody Johnson | fans 64208 | 
+Nat King Cole | Nat King Cole | fans 1004651 | 
+Tears For Fears | Tears for Fears | fans 1198680 | 
+Xavi | Xavi | fans 145562 | 
+Norah Jones | Norah Jones | fans 2395615 | 
+Sleepy Hallow | Sleepy Hallow | fans 75113 | 
+Ms. Lauryn Hill | Ms. Lauryn Hill | fans 557606 | 
+The Black Keys | The Black Keys | fans 1099904 | 
+Cheat Codes | Cheat Codes | fans 173876 | 
+Bill Withers | Bill Withers | fans 454681 | 
+Alan Jackson | Alan Jackson | fans 472850 | 
+Pierce The Veil | Pierce the Veil | fans 330296 | 
+Stormzy | Stormzy | fans 859095 | 
+Lil Mosey | Lil Mosey | fans 458320 | 
+Mike Posner | Mike Posner | fans 718133 | 
+Eric Clapton | Eric Clapton | fans 2816502 | 
+Ruth B. | Ruth B. | fans 134058 | 
+Dido | Dido | fans 719059 | 
+Simon & Garfunkel | Simon & Garfunkel | fans 1171314 | 
+Lil Pump | Lil Pump | fans 674795 | 
+Dermot Kennedy | Dermot Kennedy | fans 175300 | 
+Jorja Smith | Jorja Smith | fans 848683 | 
+Chayanne | Chayanne | fans 1730839 | 
+WILLOW | Willow | fans 705297 | 
+Prince | Prince | fans 1379065 | 
+alt-J | alt-J | fans 613316 | 
+Sam Hunt | Sam Hunt | fans 261700 | 
+Rudimental | Rudimental | fans 586698 | 
+Sigala | Sigala | fans 285305 | 
+Imanbek | Imanbek | fans 53732 | 
+CNCO | CNCO | fans 1213509 | 
+j-hope | j-hope | fans 317088 | 
+Asake | Asake | fans 137175 | 
+i-dle | i-dle | fans 672264 | 
+RÜFÜS DU SOL | RÜFÜS DU SOL | fans 144353 | 
+Sting | Sting | fans 1793772 | 
+Sum 41 | Sum 41 | fans 1367941 | 
+a-ha | a-ha | fans 1183826 | 
+Roxette | Roxette | fans 1184462 | 
+Sufjan Stevens | Sufjan Stevens | fans 272940 | 
+Beach House | Beach House | fans 300029 | 
+Dimitri Vegas & Like Mike | Dimitri Vegas & Like Mike | fans 2203628 | 
+Olly Alexander (Years & Years) | Olly Alexander (Years & Years) | fans 946168 | 
+Wham! | Wham! | fans 374184 | 
+Ella Mai | Ella Mai | fans 825921 | 
+Joel Corry | Joel Corry | fans 104453 | 
+Joyner Lucas | Joyner Lucas | fans 325801 | 
+HUNTR/X | HUNTR/X | fans 234724 | 
+ATEEZ | ATEEZ | fans 670910 | 
+Djo | Djo | fans 112073 | 
+Brray | Brray | fans 29092 | 
+Dean Martin | Dean Martin | fans 372463 | 
+Nick Jonas | Nick Jonas | fans 1265290 | 
+Keith Urban | Keith Urban | fans 399653 | 
+Jordan Davis | Jordan Davis | fans 57515 | 
+Riley Green | Riley Green | fans 36831 | 
+Santana | Santana | fans 1334385 | 
+Bad Gyal | Bad Gyal | fans 107390 | 
+Jimi Hendrix | Jimi Hendrix | fans 4272529 | 
+Willie Nelson | Willie Nelson | fans 372042 | 
+Ayra Starr | Ayra Starr | fans 240798 | 
+Aretha Franklin | Aretha Franklin | fans 1874888 | 
+Bailey Zimmerman | Bailey Zimmerman | fans 55263 | 
+Zendaya | Zendaya | fans 701809 | 
+EXO | EXO | fans 443444 | 
+Kodaline | Kodaline | fans 462860 | 
+John Lennon | John Lennon | fans 2609727 | 
+Jin | JIN | fans 248198 | 
+Sam Feldt | Sam Feldt | fans 140042 | 
+*NSYNC | *NSYNC | fans 311055 | 
+Ella Fitzgerald | Ella Fitzgerald | fans 1258293 | 
+Cyndi Lauper | Cyndi Lauper | fans 1057102 | 
+Why Don't We | Why Don't We | fans 185441 | 
+Queens of the Stone Age | Queens of the Stone Age | fans 1377321 | 
+The Pussycat Dolls | The Pussycat Dolls | fans 1127297 | 
+Tina Turner | Tina Turner | fans 1664504 | 
+Westlife | Westlife | fans 497858 | 
+Shaboozey | Shaboozey | fans 72130 | 
+BROCKHAMPTON | BROCKHAMPTON | fans 85613 | 
+Jessie Reyez | Jessie Reyez | fans 118043 | 
+Miranda Lambert | Miranda Lambert | fans 306913 | 
+Liam Payne | Liam Payne | fans 1155243 | 
+Davido | DaVido | fans 905177 | 
+Rag'n'Bone Man | Rag'n'Bone Man | fans 1221438 | 
+Louis Armstrong | Louis Armstrong | fans 2067097 | 
+FISHER | Fisher | fans 88001 | 
+Gesaffelstein | Gesaffelstein | fans 333728 | 
+Agust D | Agust D | fans 730111 | 
+Of Monsters and Men | Of Monsters And Men | fans 561383 | 
+Selena | Selena | fans 606816 | 
+HARDY | Hardy | fans 34231 | 
+Red Velvet | Red Velvet | fans 801712 | 
+Ke Personajes | Ke personajes | fans 59130 | 
+Jaden | Jaden | fans 163689 | 
+Gryffin | Gryffin | fans 60155 | 
+ODESZA | ODESZA | fans 149565 | 
+Lionel Richie | Lionel Richie | fans 1373190 | 
+IVE | IVE | fans 274541 | 
+Mabel | Mabel | fans 370315 | 
+Otis Redding | Otis Redding | fans 1042169 | 
+Two Door Cinema Club | Two Door Cinema Club | fans 610211 | 
+Jessie Murph | Jessie Murph | fans 41325 | 
+Kelsea Ballerini | Kelsea Ballerini | fans 66791 | 
+Gigi D'Agostino | Gigi D'Agostino | fans 290825 | 
+KAYTRANADA | KAYTRANADA | fans 172003 | 
+Kate Bush | Kate Bush | fans 403590 | 
+Wallows | Wallows | fans 209005 | 
+Colbie Caillat | Colbie Caillat | fans 667037 | 
+Jon Bellion | Jon Bellion | fans 70527 | 
+Lizzy McAlpine | Lizzy McAlpine | fans 132472 | 
+ITZY | ITZY | fans 909000 | 
+Dove Cameron | Dove Cameron | fans 677821 | 
+The Jackson 5 | Jackson 5 | fans 1619347 | FUZZY
+Kungs | Kungs | fans 750312 | 
+IU | IU | fans 307294 | 
+ILLIT | ILLIT  | fans 184234 | 
+Keyshia Cole | Keyshia Cole | fans 535287 | 
+Duran Duran | Duran Duran | fans 1294035 | 
+Simple Plan | Simple Plan | fans 1707529 | 
+Old Dominion | Old Dominion | fans 68015 | 
+Loud Luxury | Loud Luxury | fans 58611 | 
+RM | Rm | fans 275579 | 
+Powfu | Powfu | fans 108364 | 
+Gotye | Gotye | fans 421713 | 
+Blondie | Blondie | fans 828082 | 
+Sam Fender | Sam Fender | fans 87940 | 
+Lady A | Lady A | fans 610493 | 
+Gigi Perez | Gigi Perez | fans 68949 | 
+Axwell Λ Ingrosso | Axwell /\ Ingrosso | fans 375199 | 
+Kenny Rogers | Kenny Rogers | fans 412546 | 
+Nina Simone | Nina Simone | fans 2565734 | 
+Purple Disco Machine | Purple Disco Machine | fans 166673 | 
+Lainey Wilson | Lainey Wilson | fans 57717 | 
+NCT DREAM | NCT DREAM | fans 417041 | 
+Khruangbin | Khruangbin | fans 99606 | 
+Talking Heads | Talking Heads | fans 449101 | 
+Def Leppard | Def Leppard | fans 895624 | 
+Louis Tomlinson | Louis Tomlinson | fans 872323 | 
+Neil Young | Neil Young | fans 835627 | 
+Counting Crows | Counting Crows | fans 424716 | 
+Tom Petty and the Heartbreakers | Tom Petty and the Heartbreakers | fans 234543 | 
+Matoma | Matoma | fans 138636 | 
+NCT 127 | NCT 127 | fans 503260 | 
+Eurythmics | Eurythmics | fans 832330 | 
+Hardwell | Hardwell | fans 2085492 | 
+Carpenters | Carpenters | fans 257887 | 
+Koe Wetzel | Koe Wetzel | fans 10460 | 
+Majid Jordan | Majid Jordan | fans 35567 | 
+Chris Young | Chris Young | fans 186487 | 
+BIGBANG | BIGBANG | fans 729047 | 
+Timmy Trumpet | Timmy Trumpet | fans 545902 | 
+Don Diablo | Don Diablo | fans 373054 | 
+M.I.A. | M.I.A. | fans 370155 | 
+Olly Murs | Olly Murs | fans 2019652 | 
+Ben Howard | Ben Howard | fans 528234 | 
+Vampire Weekend | Vampire Weekend | fans 475459 | 
+Flo Milli | Flo Milli | fans 85847 | 
+Genesis | Genesis | fans 1201450 | 
+Gregory Alan Isakov | Gregory Alan Isakov | fans 42279 | 
+Boyz II Men | Boyz II Men | fans 653637 | 
+Matchbox Twenty | Matchbox Twenty | fans 199945 | 
+John Summit | John Summit | fans 21106 | 
+The Temptations | The Temptations | fans 613535 | 
+Sara Bareilles | Sara Bareilles | fans 155120 | 
+Dynoro | Dynoro | fans 67695 | 
+Ravyn Lenae | Ravyn Lenae | fans 27056 | 
+Neil Diamond | Neil Diamond | fans 386484 | 
+Ray Charles | Ray Charles | fans 2936208 | 
+Sam Cooke | Sam Cooke | fans 227953 | 
+deadmau5 | Deadmau5 | fans 1121231 | 
+Etta James | Etta James | fans 1176606 | 
+Hayley Williams | Hayley Williams | fans 510465 | 
+Arcade Fire | Arcade Fire | fans 723981 | 
+Omar Apollo | Omar Apollo | fans 20626 | 
+W&W | W&W | fans 869421 | 
+Chuck Berry | Chuck Berry | fans 733191 | 
+Brett Young | Brett Young | fans 109215 | 
+BIA | BIA | fans 37787 | 
+Tommy Richman | Tommy Richman | fans 19875 | 
+BABYMONSTER | BABYMONSTER | fans 224905 | 
+Lola Indigo | Lola Indigo | fans 100237 | 
+Vintage Culture | Vintage Culture | fans 534219 | 
+Sofia Carson | Sofia Carson | fans 446802 | 
+Heart | Heart | fans 125547 | 
+Men I Trust | Men I Trust | fans 77425 | 
+Duke Dumont | Duke Dumont | fans 1078009 | 
+City Girls | City Girls | fans 214000 | 
+HWASA | HWASA | fans 297673 | 
+Brad Paisley | Brad Paisley | fans 335999 | 
+Takeoff | Takeoff | fans 328280 | 
+The Chicks | The Chicks | fans 114737 | 
+Ben E. King | Ben E. King | fans 142118 | 
+MK | MK | fans 54100 | 
+HAIM | HAIM | fans 131365 | 
+Faye Webster | Faye Webster | fans 35486 | 
+Simple Minds | Simple Minds | fans 775753 | 
+Phantogram | PHANTOGRAM | fans 90573 | 
+Paulina Rubio | Paulina Rubio | fans 673390 | 
+Boston | Boston | fans 234401 | 
+Oliver Heldens | Oliver Heldens | fans 386114 | 
+Roy Orbison | Roy Orbison | fans 422986 | 
+Diana Ross | Diana Ross | fans 1012781 | 
+Al Green | Al Green | fans 447007 | 
+Yeah Yeah Yeahs | Yeah Yeah Yeahs | fans 351509 | 
+Third Eye Blind | Third Eye Blind | fans 73944 | 
+Sheryl Crow | Sheryl Crow | fans 219277 | 
+The Ronettes | The Ronettes | fans 52820 | 
+Rush | Rush | fans 530048 | 
+Leonard Cohen | Leonard Cohen | fans 741886 | 
+Tom Grennan | Tom Grennan | fans 95391 | 
+ZHU | Zhu | fans 250797 | 
+Dillon Francis | Dillon Francis | fans 626862 | 
+ROLE MODEL | Role Model | fans 26027 | 
+August Alsina | August Alsina | fans 409806 | 
+Kaskade | Kaskade | fans 172534 | 
+Barry White | Barry White | fans 1142608 | 
+Nessa Barrett | Nessa Barrett | fans 108630 | 
+DAY6 | DAY6  | fans 239039 | 
+Eve | Eve | fans 156433 | 
+Death Cab for Cutie | Death Cab for Cutie | fans 201241 | 
+Stevie Nicks | Stevie Nicks | fans 249111 | 
+Nico & Vinz | Nico & Vinz | fans 317156 | 
+The Wombats | The Wombats | fans 153648 | 
+Lil' Kim | Lil' Kim | fans 209867 | 
+The Wanted | The Wanted | fans 925235 | 
+Billy Talent | Billy Talent | fans 419504 | 
+Parker McCollum | Parker McCollum | fans 5790 | 
+Bryce Vine | Bryce Vine | fans 9857 | 
+Lauren Spencer-Smith | Lauren Spencer Smith | fans 32009 | 
+Sixpence None The Richer | Sixpence None the Richer | fans 107899 | 
+Yellow Claw | Yellow Claw | fans 371750 | 
+Gloria Estefan | Gloria Estefan | fans 298370 | 
+Rich Music LTD | RICH MUSIC LTD | fans 173073 | 
+Bonobo | Bonobo | fans 366485 | 
+TAEYEON | TAEYEON | fans 153105 | 
+Whethan | Whethan | fans 10387 | 
+FIFTY FIFTY | FIFTY FIFTY | fans 39230 | 
+Hannah Montana | Hannah Montana | fans 1003887 | 
+Vanessa Hudgens | Vanessa Hudgens | fans 160292 | 
+G-DRAGON | G-DRAGON | fans 336076 | 
+AOA | AOA | fans 49877 | 
+XG | XG | fans 101555 | 
+Take That | Take That | fans 406991 | 
+Nicky Romero | Nicky Romero | fans 1504870 | 
+Suki Waterhouse | Suki Waterhouse | fans 28393 | 
+Cassie | Cassie | fans 381653 | 
+bôa | BoA | fans 47072 | 
+Mariah the Scientist | Mariah the Scientist | fans 28596 | 
+Leon Thomas | Leon Thomas | fans 41293 | 
+MONSTA X | Monsta X | fans 558009 | 
+FKA twigs | FKA twigs | fans 145760 | 
+Billie Holiday | Billie Holiday | fans 726173 | 
+Chris Lake | Chris Lake | fans 303761 | 
+TREASURE | TREASURE | fans 68024 | 
+Toni Braxton | Toni Braxton | fans 937758 | 
+Roy Woods | Roy Woods | fans 26328 | 
+Dusty Springfield | Dusty Springfield | fans 74296 | 
+Cedric Gervais | Cedric Gervais | fans 640160 | 
+Eric Prydz | Eric Prydz | fans 209595 | 
+Corinne Bailey Rae | Corinne Bailey Rae | fans 118448 | 
+Donna Summer | Donna Summer | fans 853291 | 
+Mxmtoon | mxmtoon | fans 152878 | 
+PSY | Psy | fans 895095 | 
+Justice | Justice | fans 814486 | 
+Big Time Rush | Big Time Rush | fans 964133 | 
+MAMAMOO | MAMAMOO | fans 673334 | 
+Muni Long | Muni Long | fans 31704 | 
+Luther Vandross | Luther Vandross | fans 577320 | 
+Rico Nasty | Rico Nasty | fans 33194 | 
+The Supremes | The Supremes | fans 270655 | 
+LEEHI | LEEHI | fans 30741 | 
+Jay Park | Jay Park | fans 274073 | 
+Faith Hill | Faith Hill | fans 186993 | 
+Louis The Child | Louis The Child | fans 16890 | 
+Nate Smith | Nate Smith | fans 21165 | 
+SUGA | Suga | fans 79870 | 
+Vicetone | Vicetone | fans 192438 | 
+Barbra Streisand | Barbra Streisand | fans 447923 | 
+Sturgill Simpson | Sturgill Simpson | fans 19528 | 
+Zach Top | Zach Top | fans 7128 | 
+Kshmr | KSHMR | fans 362170 | 
+Dom Dolla | Dom Dolla | fans 20604 | 
+Tucker Wetmore | Tucker Wetmore | fans 4967 | 
+Girls' Generation | Girls' Generation | fans 322371 | 
+Chaka Khan | Chaka Khan | fans 401244 | 
+Gloria Gaynor | Gloria Gaynor | fans 598104 | 
+NMIXX | NMIXX | fans 179487 | 
+DVBBS | DVBBS | fans 902306 | 
+Vengaboys | Vengaboys | fans 86313 | 
+CORTIS | CORTIS | fans 73449 | 
+Sophie Ellis-Bextor | Sophie Ellis-Bextor | fans 102549 | 
+Dasha | Dasha | fans 26253 | 
+Lil Xan | Lil Xan | fans 266511 | 
+GOT7 | GOT7 | fans 723584 | 
+Brandi Carlile | Brandi Carlile | fans 52363 | 
+Lucky Daye | Lucky Daye | fans 57186 | 
+Peter Gabriel | Peter Gabriel | fans 521726 | 
+Janis Joplin | Janis Joplin | fans 1789425 | 
+Pretenders | Pretenders | fans 95176 | 
+Four Tops | Four Tops | fans 153953 | 
+Passion Pit | Passion Pit | fans 175572 | 
+Culture Club | Culture Club | fans 209489 | 
+Porter Robinson | Porter Robinson | fans 170447 | 
+Natalie Imbruglia | Natalie Imbruglia | fans 207217 | 
+TAEYANG | TAEYANG | fans 175484 | 
+Joan Jett & the Blackhearts | Joan Jett and the Blackhearts | fans 299973 | FUZZY
+Spandau Ballet | Spandau Ballet | fans 174507 | 
+SHINee | SHINee | fans 481147 | 
+Santigold | Santigold | fans 94488 | 
+Mýa | Mýa | fans 120184 | 
+Peggy Gou | Peggy Gou | fans 203652 | 
+Nicole Scherzinger | Nicole Scherzinger | fans 743396 | 
+iKON | iKON | fans 355785 | 
+Joni Mitchell | Joni Mitchell | fans 116682 | 
+Pat Benatar | Pat Benatar | fans 105576 | 
+KISS OF LIFE | KISS OF LIFE | fans 105732 | 
+BAEKHYUN | BAEKHYUN | fans 241738 | 
+Carole King | Carole King | fans 82350 | 
+Walker Hayes | Walker Hayes | fans 56110 | 
+The Bangles | The Bangles | fans 118315 | 
+BIBI | BIBI | fans 101509 | 
+Eiffel 65 | Eiffel 65 | fans 85463 | 
+Remy Ma | Remy Ma | fans 80043 | 
+Feist | Feist | fans 202965 | 
+LeAnn Rimes | LeAnn Rimes | fans 131332 | 
+Metric | Metric | fans 137170 | 
+Bridgit Mendler | Bridgit Mendler | fans 635305 | 
+Little Richard | Little Richard | fans 311666 | 
+Crush | Crush | fans 27086 | 
+Austin Mahone | Austin Mahone | fans 1040811 | 
+Bella Poarch | Bella Poarch | fans 158123 | 
+Roberta Flack | Roberta Flack | fans 108168 | 
+DEAN | Dean | fans 78645 | 
+PRETTYMUCH | PRETTYMUCH | fans 46818 | 
+The Four Seasons | The Four Seasons | fans 20312 | 
+Ryan Tedder | Ryan Tedder | fans 12041 | 
+BOYNEXTDOOR | BOYNEXTDOOR | fans 53694 | 
+Linda Ronstadt | Linda Ronstadt | fans 60706 | 
+ZICO | Zico | fans 152123 | 
+Joe Jonas | Joe Jonas | fans 624340 | 
+Blue | Blue | fans 142071 | 
+IZ*ONE | IZ*ONE | fans 260263 | 
+Loco | Loco | fans 53552 | 
+Sinéad O'Connor | Sinéad O'Connor | fans 135574 | 
+Dionne Warwick | Dionne Warwick | fans 229702 | 
+Salt-N-Pepa | Salt-N-Pepa | fans 65717 | 
+Bobby Darin | Bobby Darin | fans 95583 | 
+Hootie & The Blowfish | Hootie & the Blowfish | fans 21252 | 
+STAYC | STAYC | fans 144480 | 
+SUPER JUNIOR | SUPER JUNIOR | fans 341560 | 
+CHUNG HA | CHUNG HA | fans 254138 | 
+Princess Nokia | Princess Nokia | fans 36162 | 
+Anastacia | Anastacia | fans 123727 | 
+GFRIEND | GFRIEND | fans 85970 | 
+KT Tunstall | KT Tunstall | fans 92462 | 
+Cody Simpson | Cody Simpson | fans 768593 | 
+Jennifer Hudson | Jennifer Hudson | fans 427037 | 
+The Rose | The Rose | fans 194172 | 
+The Everly Brothers | The Everly Brothers | fans 95249 | 
+LOONA | LOONA | fans 197812 | 
+Curtis Mayfield | Curtis Mayfield | fans 206134 | 
+JT | JT | fans 19427 | 
+China Anne McClain | China Anne McClain | fans 222689 | 
+D.O. | D.O. | fans 83818 | 
+EVERGLOW | EVERGLOW | fans 564531 | 
+Sugababes | Sugababes | fans 57464 | 
+RIIZE | RIIZE | fans 43968 | 
+2NE1 | 2NE1 | fans 405281 | 
+SUNMI | SUNMI | fans 322527 | 
+Charlotte Cardin | Charlotte Cardin | fans 288277 | 
+Falco | Falco | fans 105222 | 
+KAI | KAI | fans 150088 | 
+AKMU | AKMU | fans 38889 | 
+Hanson | Hanson | fans 96130 | 
+Hearts2Hearts | Hearts2Hearts | fans 25846 | 
+Peggy Lee | Peggy Lee | fans 241483 | 
+Mau P | Mau P | fans 8309 | 
+Patsy Cline | Patsy Cline | fans 59538 | 
+CHANYEOL | CHANYEOL | fans 84871 | 
+Boyzone | Boyzone | fans 129919 | 
+Buddy Holly | Buddy Holly | fans 107080 | 
+Semisonic | Semisonic | fans 38411 | 
+Lights | LIGHTS | fans 71136 | 
+Wet Leg | Wet Leg | fans 63383 | 
+Coco Jones | CoCo Jones | fans 148068 | 
+Joss Stone | Joss Stone | fans 348166 | 
+P1Harmony | P1Harmony | fans 111689 | 
+NCT | NCT | fans 118336 | 
+Jewel | Jewel | fans 37588 | 
+Heize | HEIZE | fans 38850 | 
+McFly | McFly | fans 241834 | 
+ZEROBASEONE | ZEROBASEONE | fans 36979 | 
+Fantasia | Fantasia | fans 165356 | 
+Jackie Wilson | Jackie Wilson | fans 21094 | 
+Josh Ross | Josh Ross | fans 603 | 
+CL | CL | fans 137299 | 
+WINNER | WINNER | fans 162841 | 
+The Neptunes | The Neptunes | fans 12292 | 
+Teddy Pendergrass | Teddy Pendergrass | fans 150226 | 
+Jacob Collier | Jacob Collier | fans 51551 | 
+En Vogue | En Vogue | fans 95235 | 
+&TEAM | &TEAM | fans 22596 | 
+New Edition | New Edition | fans 114469 | 
+Atomic Kitten | Atomic Kitten | fans 38008 | 
+Bananarama | Bananarama | fans 68238 | 
+Colde | Colde | fans 17573 | 
+MOMOLAND | momoland | fans 46437 | 
+Aly & AJ | Aly & AJ | fans 32505 | 
+Gin Blossoms | Gin Blossoms | fans 21875 | 
+10CM | 10cm | fans 21092 | 
+Epik High | Epik High | fans 34240 | 
+Smokey Robinson | Smokey Robinson | fans 67565 | 
+New Kids On The Block | New Kids on the Block | fans 115254 | 
+TWS | TWS | fans 12841 | 
+MEOVV | MEOVV | fans 50864 | 
+98º | 98º | fans 8725 | 
+PENTAGON | PENTAGON | fans 92556 | 
+THE BOYZ | THE BOYZ  | fans 114689 | 
+Kep1er | Kep1er | fans 91551 | 
+Busted | Busted | fans 40693 | 
+Marcy Playground | Marcy Playground | fans 8054 | 
+Neil Sedaka | Neil Sedaka | fans 37543 | 
+Girls Aloud | Girls Aloud | fans 80148 | 
+All Saints | All Saints | fans 41336 | 
+Xdinary Heroes | Xdinary Heroes | fans 46636 | 
+HyunA | HyunA | fans 200004 | 
+Trina | Trina | fans 125558 | 
+Mk.gee | Mk.gee | fans 13170 | 
+Foxy Brown | Foxy Brown | fans 38650 | 
+WENDY | WENDY | fans 9018 | 
+Percy Sledge | Percy Sledge | fans 70087 | 
+R5 | R5 | fans 616247 | 
+Fats Domino | Fats Domino | fans 103368 | 
+Queen Latifah | Queen Latifah | fans 69642 | 
+Ashley Tisdale | Ashley Tisdale | fans 126496 | 
+Kash Doll | Kash Doll | fans 19020 | 
+Katy B | Katy B | fans 103613 | 
+Tkay Maidza | Tkay Maidza | fans 24299 | 
+Rapsody | Rapsody | fans 14324 | 
+Eve 6 | Eve 6 | fans 9182 | 
+SEULGI | SEULGI | fans 22928 | 
+Gladys Knight | Gladys Knight | fans 35566 | 
+JLS | JLS | fans 204353 | 
+Vertical Horizon | Vertical Horizon | fans 26416 | 
+SOYEON | Soyeon | fans 6162 | 
+Tyler Shaw | Tyler Shaw | fans 3942 | 
+Monaleo | Monaleo | fans 7592 | 
+VIVIZ | VIVIZ | fans 17145 | 
+SOYOU | SOYOU | fans 5359 | 
+Isaac Hayes | Isaac Hayes | fans 90023 | 
+2PM | 2PM | fans 81272 | 
+Bobby Vinton | Bobby Vinton | fans 16036 | 
+YUQI | Yuqi | fans 16757 | 
+A1 | A1 | fans 16968 | 
+Shirley Bassey | Shirley Bassey | fans 33331 | 
+ONEUS | ONEUS | fans 104548 | 
+4Minute | 4Minute | fans 82444 | 
+HYOLYN | Hyolyn | fans 24620 | 
+Da Brat | Da Brat | fans 15697 | 
+Hedley | Hedley | fans 59562 | 
+Garth Brooks | Garth Brooks | fans 63460 | 
+Menudo | Menudo | fans 19955 | 
+SF9 | SF9 | fans 41021 | 
+Lady Leshurr | Lady Leshurr | fans 67816 | 
+Fastball | Fastball | fans 6628 | 
+INFINITE | INFINITE | fans 65333 | 
+Toad The Wet Sprocket | Toad the Wet Sprocket | fans 10344 | 
+Paul Kim | Paul Kim | fans 7704 | 
+Ross Lynch | Ross Lynch | fans 231454 | 
+Corbin Bleu | Corbin Bleu | fans 26687 | 
+MINNIE | Minnie | fans 8441 | 
+Brave Girls | Brave Girls | fans 8905 | 
+Aaron Carter | Aaron Carter | fans 23950 | 
+Danity Kane | Danity Kane | fans 12163 | 
+Yung Miami | Yung Miami | fans 2589 | 
+Lil Mama | Lil Mama | fans 95432 | 
+Cimorelli | Cimorelli | fans 175647 | 
+Miranda Cosgrove | Miranda Cosgrove | fans 1096020 | 
+Lola Brooke | Lola Brooke | fans 6944 | 
+JAY B | JAY B | fans 8820 | 
+Lindsay Lohan | Lindsay Lohan | fans 38634 | 
+Lisa Loeb | Lisa Loeb | fans 20356 | 
+MIYEON | MIYEON | fans 6992 | 
+IRENE | IRENE | fans 3076 | 
+JoJo Siwa | JoJo Siwa | fans 15918 | 

@@ -1,0 +1,9 @@
+artist,file,source,pick,usable,why_rejected,faces,face_frac,sharpness,id_distance,url
+Don Toliver,01-spotify.jpg,spotify,,no,small 320x320,,0,,,https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c52b798deb89eb8414a51b7b
+Don Toliver,02-deezer.jpg,deezer,2,yes,,,0,1662.5,,https://cdn-images.dzcdn.net/images/artist/2670219ffd5035c27aab2295dca242dd/1000x1000-000000-80-0-0.jpg
+Don Toliver,03-wikidata.jpg,wikidata,1,yes,,,0,1343.7,,https://commons.wikimedia.org/wiki/Special:FilePath/Don_Toliver_by_Sanchez_Productions.jpg?width=1200
+Don Toliver,04-wiki.jpg,wiki,,yes,near-duplicate,,0,1343.7,,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Don_Toliver_by_Sanchez_Productions.jpg/1280px-Don_Toliver_by_Sanchez_Productions.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+Don Toliver,05-wiki.jpg,wiki,,yes,near-duplicate,,0,1343.7,,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Don_Toliver_by_Sanchez_Productions.jpg/1280px-Don_Toliver_by_Sanchez_Productions.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+Don Toliver,06-wiki.jpg,wiki,,yes,near-duplicate,,0,1343.7,,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Don_Toliver_by_Sanchez_Productions.jpg/1280px-Don_Toliver_by_Sanchez_Productions.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+Don Toliver,07-wiki.jpg,wiki,,yes,near-duplicate,,0,1343.7,,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Don_Toliver_by_Sanchez_Productions.jpg/1280px-Don_Toliver_by_Sanchez_Productions.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+Don Toliver,08-wiki.jpg,wiki,,yes,near-duplicate,,0,1343.7,,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Don_Toliver_by_Sanchez_Productions.jpg/1280px-Don_Toliver_by_Sanchez_Productions.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail

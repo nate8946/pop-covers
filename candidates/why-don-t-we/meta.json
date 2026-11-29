@@ -1,0 +1,57 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749160fac7a1ecb8ee89a633ac",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/ca8347c0c1d4f84efdd85ac1ee07e36a/1000x1000-000000-80-0-0.jpg",
+  "note": "Why Don't We",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg?width=1200",
+  "note": "Why Don't We at B96 Pepsi Jingle Bash 2018.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg/1280px-Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Why Don't We at B96 Pepsi Jingle Bash 2018.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E5%BE%B7%E8%BC%94%E9%81%93%E8%A5%BF_Des_Voeux_Road_West_October_2020_SS2_17.jpg/1280px-HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E5%BE%B7%E8%BC%94%E9%81%93%E8%A5%BF_Des_Voeux_Road_West_October_2020_SS2_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:HK SYP \u897f\u74b0 Sai Ying Pun \u5fb7\u8f14\u9053\u897f Des Voeux Road West October 2020 SS2 17.jpg",
+  "source": "commons"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg/1280px-Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Why_Don't_We_at_B96_Pepsi_Jingle_Bash_2018.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Why_Don%27t_We_%28Boy_band%29.jpg/500px-Why_Don%27t_We_%28Boy_band%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Why_Don't_We_(Boy_band).jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg/1280px-Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Why_Don't_We_at_B96_Pepsi_Jingle_Bash_2018.jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg/1280px-Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Why_Don't_We_at_B96_Pepsi_Jingle_Bash_2018.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg/1280px-Why_Don%27t_We_at_B96_Pepsi_Jingle_Bash_2018.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Why_Don't_We_at_B96_Pepsi_Jingle_Bash_2018.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/WDW-GOYK8722_%28cropped%29.jpg/1280px-WDW-GOYK8722_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:WDW-GOYK8722_(cropped).jpg",
+  "source": "wiki"
+ }
+}

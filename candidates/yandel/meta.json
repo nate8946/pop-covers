@@ -1,0 +1,37 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517472446b98874ac69ee62a1b5c",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/1d6fdd7f4dfd5ca9fdf057f86bd9ef08/1000x1000-000000-80-0-0.jpg",
+  "note": "Yandel",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yandel_-_Como_Si_El_Mundo_Se_Fuera_A_Acabar_-_Behind_to_Scenes.png?width=1200",
+  "note": "Yandel - Como Si El Mundo Se Fuera A Acabar - Behind to Scenes.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Yandel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Yandel.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Yandel_Conferencia_Mexico_-_De_lider_a_Leyenda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Yandel Conferencia Mexico - De lider a Leyenda.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Yandel2.jpg/1280px-Yandel2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Yandel2.jpg",
+  "source": "commons"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Yandel2_%28cropped%29.jpg/330px-Yandel2_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Yandel2_(cropped).jpg",
+  "source": "wiki"
+ }
+}

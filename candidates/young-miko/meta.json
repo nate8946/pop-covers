@@ -1,0 +1,22 @@
+{
+ "01-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/5912325ca89e72e925de22d05001ed4a/1000x1000-000000-80-0-0.jpg",
+  "note": "Young Miko",
+  "source": "deezer"
+ },
+ "02-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young_Miko_en_2023.jpg?width=1200",
+  "note": "Young Miko en 2023.jpg",
+  "source": "wikidata"
+ },
+ "03-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Young_Miko_en_2023.jpg/500px-Young_Miko_en_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Young_Miko_en_2023.jpg",
+  "source": "wiki"
+ },
+ "04-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Young_Miko_en_2023.jpg/500px-Young_Miko_en_2023.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Young_Miko_en_2023.jpg",
+  "source": "wiki"
+ }
+}
