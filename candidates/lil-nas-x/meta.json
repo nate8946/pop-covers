@@ -1,0 +1,252 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741fef0cc0f10539ed9b35d50d",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/1ca412353f85efec0825c88cc1a5f24c/1000x1000-000000-80-0-0.jpg",
+  "note": "Lil Nas X",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019.jpg?width=1200",
+  "note": "Lil Nas X back stage at the MTV Video Music Awards 2019.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/191125_Lil_Nas_X_at_the_2019_American_Music_Awards.png?width=1200",
+  "note": "191125 Lil Nas X at the 2019 American Music Awards.png",
+  "source": "wikidata"
+ },
+ "05-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lil_Nas_X_Talks_About_Gaining_His_Father%27s_Acceptance%2C_Growing_Up_in_Atlanta%2C_%26_FINDING_HIMSELF_7-32_screenshot_%28headshot%29.jpg?width=1200",
+  "note": "Lil Nas X Talks About Gaining His Father's Acceptance, Growing Up in Atlanta, & FINDING HIMSELF 7-32 screenshot (headshot).jpg",
+  "source": "wikidata"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Glasto2023_%28347_of_468%29_%2853008939086%29.jpg/1280px-Glasto2023_%28347_of_468%29_%2853008939086%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (347 of 468) (53008939086).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Glasto2023_%28339_of_468%29_%2853008345012%29.jpg/1280px-Glasto2023_%28339_of_468%29_%2853008345012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (339 of 468) (53008345012).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Glasto2023_%28362_of_468%29_%2853009320110%29.jpg/1280px-Glasto2023_%28362_of_468%29_%2853009320110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (362 of 468) (53009320110).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Glasto2023_%28364_of_468%29_%2853009095344%29.jpg/1280px-Glasto2023_%28364_of_468%29_%2853009095344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (364 of 468) (53009095344).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Glasto2023_%28349_of_468%29_%2853009419823%29.jpg/1280px-Glasto2023_%28349_of_468%29_%2853009419823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (349 of 468) (53009419823).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Glasto2023_%28354_of_468%29_%2853009419718%29.jpg/1280px-Glasto2023_%28354_of_468%29_%2853009419718%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (354 of 468) (53009419718).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019_%28cropped%29.jpg/1280px-Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Lil Nas X back stage at the MTV Video Music Awards 2019 (cropped).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Glasto2023_%28351_of_468%29_%2853009320520%29.jpg/1280px-Glasto2023_%28351_of_468%29_%2853009320520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (351 of 468) (53009320520).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Glasto2023_%28348_of_468%29_%2853009419903%29.jpg/1280px-Glasto2023_%28348_of_468%29_%2853009419903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (348 of 468) (53009419903).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg/1280px-Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (348 of 468) (53009419903) (cropped).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Glasto2023_%28358_of_468%29_%2853009101149%29.jpg/1280px-Glasto2023_%28358_of_468%29_%2853009101149%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (358 of 468) (53009101149).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Glasto2023_%28343_of_468%29_%2853008939166%29.jpg/1280px-Glasto2023_%28343_of_468%29_%2853008939166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (343 of 468) (53008939166).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Glasto2023_%28367_of_468%29_%2853008344057%29.jpg/1280px-Glasto2023_%28367_of_468%29_%2853008344057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (367 of 468) (53008344057).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Glasto2023_%28342_of_468%29_%2853009095334%29.jpg/1280px-Glasto2023_%28342_of_468%29_%2853009095334%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (342 of 468) (53009095334).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Glasto2023_%28346_of_468%29_%2853009320620%29.jpg/1280px-Glasto2023_%28346_of_468%29_%2853009320620%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (346 of 468) (53009320620).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Glasto2023_%28341_of_468%29_%2853008345027%29.jpg/1280px-Glasto2023_%28341_of_468%29_%2853008345027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (341 of 468) (53008345027).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Glasto2023_%28368_of_468%29_%2853009095284%29.jpg/1280px-Glasto2023_%28368_of_468%29_%2853009095284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (368 of 468) (53009095284).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Glasto2023_%28355_of_468%29_%2853009419803%29.jpg/1280px-Glasto2023_%28355_of_468%29_%2853009419803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (355 of 468) (53009419803).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Glasto2023_%28350_of_468%29_%2853008938961%29.jpg/1280px-Glasto2023_%28350_of_468%29_%2853008938961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (350 of 468) (53008938961).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Glasto2023_%28356_of_468%29_%2853008344472%29.jpg/1280px-Glasto2023_%28356_of_468%29_%2853008344472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (356 of 468) (53008344472).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Glasto2023_%28352_of_468%29_%2853008338782%29.jpg/1280px-Glasto2023_%28352_of_468%29_%2853008338782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (352 of 468) (53008338782).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Glasto2023_%28360_of_468%29_%2853009320175%29.jpg/1280px-Glasto2023_%28360_of_468%29_%2853009320175%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (360 of 468) (53009320175).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BiznessBoi%2C_Lil_Nas_X_%26_Boyband.jpg/1280px-BiznessBoi%2C_Lil_Nas_X_%26_Boyband.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BiznessBoi, Lil Nas X & Boyband.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Glasto2023_%28359_of_468%29_%2853009320290%29.jpg/1280px-Glasto2023_%28359_of_468%29_%2853009320290%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (359 of 468) (53009320290).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Glasto2023_%28361_of_468%29_%2853009100999%29.jpg/1280px-Glasto2023_%28361_of_468%29_%2853009100999%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (361 of 468) (53009100999).jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Glasto2023_%28357_of_468%29_%2853009101209%29.jpg/1280px-Glasto2023_%28357_of_468%29_%2853009101209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (357 of 468) (53009101209).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Glasto2023_%28340_of_468%29_%2853009320825%29.jpg/1280px-Glasto2023_%28340_of_468%29_%2853009320825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (340 of 468) (53009320825).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Glasto2023_%28366_of_468%29_%2853008344172%29.jpg/1280px-Glasto2023_%28366_of_468%29_%2853008344172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (366 of 468) (53008344172).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Glasto2023_%28344_of_468%29_%2853009101569%29.jpg/1280px-Glasto2023_%28344_of_468%29_%2853009101569%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (344 of 468) (53009101569).jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019.jpg/1280px-Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Lil Nas X back stage at the MTV Video Music Awards 2019.jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Glasto2023_%28362_of_468%29_%2853009320110%29_%28cropped%29.jpg/1280px-Glasto2023_%28362_of_468%29_%2853009320110%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (362 of 468) (53009320110) (cropped).jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Glasto2023_%28345_of_468%29_%2853008344767%29.jpg/1280px-Glasto2023_%28345_of_468%29_%2853008344767%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (345 of 468) (53008344767).jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Glasto2023_%28363_of_468%29_%2853009320105%29.jpg/1280px-Glasto2023_%28363_of_468%29_%2853009320105%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (363 of 468) (53009320105).jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Glasto2023_%28353_of_468%29_%2853009320420%29.jpg/1280px-Glasto2023_%28353_of_468%29_%2853009320420%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (353 of 468) (53009320420).jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Glasto2023_%28365_of_468%29_%2853008938551%29.jpg/1280px-Glasto2023_%28365_of_468%29_%2853008938551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Glasto2023 (365 of 468) (53008938551).jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Lil_Nas_X_-_7.jpg/1280px-Lil_Nas_X_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Lil Nas X - 7.jpg",
+  "source": "commons"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lil_Nas_X_%28cropped%29.jpg/500px-Lil_Nas_X_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Lil_Nas_X_(cropped).jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019_%28cropped%29.jpg/1280px-Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Lil_Nas_X_back_stage_at_the_MTV_Video_Music_Awards_2019_(cropped).jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg/1280px-Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Glasto2023_(348_of_468)_(53009419903)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Glasto2023_%28343_of_468%29_%2853008939166%29.jpg/1280px-Glasto2023_%28343_of_468%29_%2853008939166%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Glasto2023_(343_of_468)_(53008939166).jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lil_Nas_X_%28cropped%29.jpg/500px-Lil_Nas_X_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Lil_Nas_X_(cropped).jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg/1280px-Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Glasto2023_(348_of_468)_(53009419903)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg/1280px-Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Glasto2023_(348_of_468)_(53009419903)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg/1280px-Glasto2023_%28348_of_468%29_%2853009419903%29_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Glasto2023_(348_of_468)_(53009419903)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lil_Nas_X_%28cropped%29.jpg/500px-Lil_Nas_X_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Lil_Nas_X_(cropped).jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f8349dfb619a7f842242de77",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/bbb526b9666c7e31dee295bcabbbdd8e/1000x1000-000000-80-0-0.jpg",
+  "note": "Maroon 5",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maroon_5_performing_in_Sydney.jpg?width=1200",
+  "note": "Maroon 5 performing in Sydney.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maroon_5_2016.jpg?width=1200",
+  "note": "Maroon 5 2016.jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Maroon_5_%40_HSBC_Arena_%283016389516%29.jpg/1280px-Maroon_5_%40_HSBC_Arena_%283016389516%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 @ HSBC Arena (3016389516).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mawazine_2015.jpg/1280px-Mawazine_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mawazine 2015.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Maroon_5_performing_in_Sydney.jpg/1280px-Maroon_5_performing_in_Sydney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 performing in Sydney.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Lamborghini_Huracan_Evo_Spyder_Genf_2019_1Y7A5556.jpg/1280px-Lamborghini_Huracan_Evo_Spyder_Genf_2019_1Y7A5556.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Lamborghini Huracan Evo Spyder Genf 2019 1Y7A5556.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Egypt_2022_at_the_pyramids.jpg/1280px-Egypt_2022_at_the_pyramids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Egypt 2022 at the pyramids.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kanye_West_Maroon_5.jpg/1280px-Kanye_West_Maroon_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kanye West Maroon 5.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Maroon_5_2016.jpg/1280px-Maroon_5_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 2016.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Maroon_5_%40_PNC_%282754002476%29.jpg/1280px-Maroon_5_%40_PNC_%282754002476%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 @ PNC (2754002476).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Maroon_5_at_Gulfport_Music_Fest.jpg/1280px-Maroon_5_at_Gulfport_Music_Fest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 at Gulfport Music Fest.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Maroon_5_at_Jakarta_International_Stadium.jpg/1280px-Maroon_5_at_Jakarta_International_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 at Jakarta International Stadium.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/1280px-Maroon_5_at_JIS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 at JIS.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Maroon_5_At_Nashville.jpg/1280px-Maroon_5_At_Nashville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 At Nashville.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Maroon_5_at_the_Jakarta_International_Stadium.jpg/1280px-Maroon_5_at_the_Jakarta_International_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 at the Jakarta International Stadium.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/1280px-Maroon_5_Current_Lineup_Collage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 Current Lineup Collage.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Maroon_5_live_in_Jakarta_2025.jpg/1280px-Maroon_5_live_in_Jakarta_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 live in Jakarta 2025.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Maroon_5_live_in_Jakarta.jpg/1280px-Maroon_5_live_in_Jakarta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 live in Jakarta.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Maroon_5_live.jpg/1280px-Maroon_5_live.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5 live.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Maroon_5%2C_2011.jpg/1280px-Maroon_5%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon 5, 2011.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Maroon5.jpg/1280px-Maroon5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maroon5.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Red_Pill_Blues_Tour_%2843272840690%29.jpg/1280px-Red_Pill_Blues_Tour_%2843272840690%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Red Pill Blues Tour (43272840690).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Red_Pill_Blues_Tour_%2843272840820%29.jpg/1280px-Red_Pill_Blues_Tour_%2843272840820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Red Pill Blues Tour (43272840820).jpg",
+  "source": "commons"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/1280px-Maroon_5_Current_Lineup_Collage.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Maroon_5_Current_Lineup_Collage.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kanye_West_Maroon_5.jpg/1280px-Kanye_West_Maroon_5.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_Maroon_5.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Maroon_5_Live_in_Hong_Kong_27.jpg/500px-Maroon_5_Live_in_Hong_Kong_27.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Maroon_5_Live_in_Hong_Kong_27.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Maroon_5_2016.jpg/1280px-Maroon_5_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Maroon_5_2016.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Red_Pill_Blues_Tour_%2843272841140%29.jpg/1280px-Red_Pill_Blues_Tour_%2843272841140%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Red_Pill_Blues_Tour_(43272841140).jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Maroon_5_performing_in_Sydney.jpg/1280px-Maroon_5_performing_in_Sydney.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Maroon_5_performing_in_Sydney.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mickey_Madden_2007.11.29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "File:Mickey_Madden_2007.11.29.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Egypt_2022_at_the_pyramids.jpg/1280px-Egypt_2022_at_the_pyramids.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Egypt_2022_at_the_pyramids.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hard_Rock_Cafe_London_%284987021811%29.jpg/500px-Hard_Rock_Cafe_London_%284987021811%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Hard_Rock_Cafe_London_(4987021811).jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/1280px-Maroon_5_Current_Lineup_Collage.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Maroon_5_Current_Lineup_Collage.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/1280px-Maroon_5_Current_Lineup_Collage.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Maroon_5_Current_Lineup_Collage.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Maroon_5_Live_in_Hong_Kong_29.jpg/1280px-Maroon_5_Live_in_Hong_Kong_29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Maroon_5_Live_in_Hong_Kong_29.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/1280px-Maroon_5_Current_Lineup_Collage.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Maroon_5_Current_Lineup_Collage.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Maroon5.jpg/1280px-Maroon5.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Maroon5.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kanye_West_Maroon_5.jpg/1280px-Kanye_West_Maroon_5.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Kanye_West_Maroon_5.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Maroon_5.jpg/1280px-Maroon_5.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Maroon_5.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/1280px-Maroon_5_Current_Lineup_Collage.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Maroon_5_Current_Lineup_Collage.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Maroon_5_1286796956.jpg/500px-Maroon_5_1286796956.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Maroon_5_1286796956.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/1280px-Maroon_5_Current_Lineup_Collage.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Maroon_5_Current_Lineup_Collage.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kanye_West_Maroon_5.jpg/1280px-Kanye_West_Maroon_5.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_Maroon_5.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Maroon_5%2C_2011.jpg/1280px-Maroon_5%2C_2011.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Maroon_5,_2011.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Maroon_5_2016.jpg/1280px-Maroon_5_2016.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Maroon_5_2016.jpg",
+  "source": "wiki"
+ }
+}

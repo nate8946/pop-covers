@@ -1,0 +1,422 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051746e835a500e791bf9c27a422a",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg?width=1200",
+  "note": "Kanye West at the 2009 Tribeca Film Festival (crop 2).jpg",
+  "source": "wikidata"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanye_West_at_the_Met_Gala_in_2019_2.png?width=1200",
+  "note": "Kanye West at the Met Gala in 2019 2.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kanye_West_makes_an_appearance_at_the_Georgetown_Apple_Store_%2844831849284%29_%28cropped%29.jpg/1280px-Kanye_West_makes_an_appearance_at_the_Georgetown_Apple_Store_%2844831849284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kanye West makes an appearance at the Georgetown Apple Store (44831849284) (cropped).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Kanye_West_%40_MoMA_%28G%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Kanye West @ MoMA (G).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kanye_West_%40_MoMA_%28K%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Kanye West @ MoMA (K).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kanye_West_%40_MoMA_%28D%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Kanye West @ MoMA (D).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Kanye_West--_Saint_Pablo_Tour.jpg/1280px-Kanye_West--_Saint_Pablo_Tour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kanye West-- Saint Pablo Tour.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kanye_West_3.jpg/1280px-Kanye_West_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kanye West 3.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kanye_West_Saint_Pablo_Tour_SAP_Center_11_17_16_4.jpg/1280px-Kanye_West_Saint_Pablo_Tour_SAP_Center_11_17_16_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kanye West Saint Pablo Tour SAP Center 11 17 16 4.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kanye_West_%40_MoMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Kanye West @ MoMA.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kanye_West_4.jpg/1280px-Kanye_West_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kanye West 4.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kanye_West_%26_Jay-Z_Yankee_Stadium_2010.jpg/1280px-Kanye_West_%26_Jay-Z_Yankee_Stadium_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kanye West & Jay-Z Yankee Stadium 2010.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Kanye_West_%40_MoMA_%28J%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Kanye West @ MoMA (J).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jamie_Foxx_with_Kanye_West.jpg/1280px-Jamie_Foxx_with_Kanye_West.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Jamie Foxx with Kanye West.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/BrickCon_2018_%2844466960894%29.jpg/1280px-BrickCon_2018_%2844466960894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:BrickCon 2018 (44466960894).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Jesus_is_King_-_The_Forum%2C_LA_%2848951268196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Jesus is King - The Forum, LA (48951268196).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/John_Bianco_and_Steve_Stanulis%2C_creators_of_%2215_Days_With_Kanye%22%2C_win_Best_Documentary_award_at_New_York_City_International_Film_Festival_on_Jan._19th_2023._Photo_by%CB%90_Ithaka_Darin_Pappas.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:John Bianco and Steve Stanulis, creators of \"15 Days With Kanye\", win Best Documentary award at New York City International Film Festival on Jan. 19th 2023. Photo by\u02d0 Ithaka Darin Pappas.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kim_Kardashian_West_%26_Kanye_West_figure_at_Madame_Tussauds_London_%2830314025063%29.jpg/1280px-Kim_Kardashian_West_%26_Kanye_West_figure_at_Madame_Tussauds_London_%2830314025063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kim Kardashian West & Kanye West figure at Madame Tussauds London (30314025063).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/New_Slaves_projection.jpg/1280px-New_Slaves_projection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:New Slaves projection.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Portrait_de_Kanye_West.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Portrait de Kanye West.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ye_Season.jpg/1280px-Ye_Season.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Ye Season.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/YZY_GAP%2C_Chicago_banner.jpg/1280px-YZY_GAP%2C_Chicago_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:YZY GAP, Chicago banner.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%C2%A5%24_-_Listening_Experience_%28Korea%29.jpg/1280px-%C2%A5%24_-_Listening_Experience_%28Korea%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:\u00a5$ - Listening Experience (Korea).jpg",
+  "source": "commons"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/1280px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_%28cropped%29.jpg/500px-Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_(cropped).jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kanye_West_in_Portland.jpg/500px-Kanye_West_in_Portland.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_in_Portland.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kanye_West_in_the_Studio.jpg/1280px-Kanye_West_in_the_Studio.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_in_the_Studio.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kanye_West_SWU_Music_%26_Arts_Festival_2011_%28crop%29.jpg/330px-Kanye_West_SWU_Music_%26_Arts_Festival_2011_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_SWU_Music_&_Arts_Festival_2011_(crop).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Yeezus_tour.jpg/1280px-Yeezus_tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Yeezus_tour.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Saint_pablo_tour.jpg/1280px-Saint_pablo_tour.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Saint_pablo_tour.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kid_Cudi_%26_Kanye_West.jpg/500px-Kid_Cudi_%26_Kanye_West.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kid_Cudi_&_Kanye_West.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/YS_Bologna_2024.jpg/500px-YS_Bologna_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:YS_Bologna_2024.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2022_04_19_ind-den-lax_149z_%2852342564248%29.jpg/1280px-2022_04_19_ind-den-lax_149z_%2852342564248%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2022_04_19_ind-den-lax_149z_(52342564248).jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kanye_West_at_Revel_Ovation_Hall.jpg/1280px-Kanye_West_at_Revel_Ovation_Hall.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_at_Revel_Ovation_Hall.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kanye_West_North_Charleston_Rally%2C_July_2020.jpg/1280px-Kanye_West_North_Charleston_Rally%2C_July_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kanye_West_North_Charleston_Rally,_July_2020.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/1280px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_%28cropped%29.jpg/500px-Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_(cropped).jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kanye_West_in_Portland.jpg/500px-Kanye_West_in_Portland.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_in_Portland.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Kanye_West_at_the_O2_Arena_2007_6.jpg/1280px-Kanye_West_at_the_O2_Arena_2007_6.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_at_the_O2_Arena_2007_6.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kanye_West_in_the_Studio.jpg/1280px-Kanye_West_in_the_Studio.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_in_the_Studio.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kanye_West_Lollapalooza_Chile_2011_1.jpg/1280px-Kanye_West_Lollapalooza_Chile_2011_1.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_Lollapalooza_Chile_2011_1.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Yeezus_tour.jpg/1280px-Yeezus_tour.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Yeezus_tour.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kanye_West_Saint_Pablo_Tour_TD_Garden_2016_21.jpg/1280px-Kanye_West_Saint_Pablo_Tour_TD_Garden_2016_21.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_Saint_Pablo_Tour_TD_Garden_2016_21.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kanye_West_at_Revel_Ovation_Hall.jpg/1280px-Kanye_West_at_Revel_Ovation_Hall.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kanye_West_at_Revel_Ovation_Hall.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/1280px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kw_backup_vocal.jpg/500px-Kw_backup_vocal.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kw_backup_vocal.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jamie_Foxx_with_Kanye_West.jpg/1280px-Jamie_Foxx_with_Kanye_West.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Jamie_Foxx_with_Kanye_West.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kanye_West_2.jpg/500px-Kanye_West_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kanye_West_2.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kanyewestdec2008.jpg/500px-Kanyewestdec2008.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kanyewestdec2008.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kanye_West_in_the_Studio.jpg/1280px-Kanye_West_in_the_Studio.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kanye_West_in_the_Studio.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/West_performing.jpg/500px-West_performing.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:West_performing.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Donda_West.jpg/330px-Donda_West.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Donda_West.jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kanye_West_at_the_2009_Tribeca_Film_Festival.jpg/1280px-Kanye_West_at_the_2009_Tribeca_Film_Festival.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Kanye_West_at_the_2009_Tribeca_Film_Festival.jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_%28cropped%29.jpg/500px-Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Jay-Z_Kanye_Watch_the_Throne_Staples_Center_9_(cropped).jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kanyewestdec2008.jpg/500px-Kanyewestdec2008.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Kanyewestdec2008.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kanye_West_SWU_Music_%26_Arts_Festival_2011_%28crop%29.jpg/330px-Kanye_West_SWU_Music_%26_Arts_Festival_2011_%28crop%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Kanye_West_SWU_Music_&_Arts_Festival_2011_(crop).jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Yeezus_tour.jpg/1280px-Yeezus_tour.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Yeezus_tour.jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Saint_pablo_tour.jpg/1280px-Saint_pablo_tour.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Saint_pablo_tour.jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28cropped%29.jpg/1280px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kanye_West_at_the_2009_Tribeca_Film_Festival_(cropped).jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kanye_West_in_Portland.jpg/500px-Kanye_West_in_Portland.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kanye_West_in_Portland.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Donda_West.jpg/330px-Donda_West.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Donda_West.jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kanyewestdec2008.jpg/500px-Kanyewestdec2008.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kanyewestdec2008.jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Yeezus_tour.jpg/1280px-Yeezus_tour.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Yeezus_tour.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Saint_pablo_tour.jpg/1280px-Saint_pablo_tour.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Saint_pablo_tour.jpg",
+  "source": "wiki"
+ },
+ "66-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kanye_West_in_the_Studio.jpg/1280px-Kanye_West_in_the_Studio.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kanye_West_in_the_Studio.jpg",
+  "source": "wiki"
+ },
+ "67-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kanye_West_Yeezus_Tour_Staples_Center_1.jpg/500px-Kanye_West_Yeezus_Tour_Staples_Center_1.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kanye_West_Yeezus_Tour_Staples_Center_1.jpg",
+  "source": "wiki"
+ },
+ "68-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kanye_West_%40_MoMA_%28D%29.jpg/500px-Kanye_West_%40_MoMA_%28D%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kanye_West_@_MoMA_(D).jpg",
+  "source": "wiki"
+ },
+ "69-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kanye_West_Yeezus_Tour_Staples_Center_2.jpg/500px-Kanye_West_Yeezus_Tour_Staples_Center_2.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kanye_West_Yeezus_Tour_Staples_Center_2.jpg",
+  "source": "wiki"
+ },
+ "70-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/President_Donald_Trump_and_Kanye_West_2018-10-11.jpg/1280px-President_Donald_Trump_and_Kanye_West_2018-10-11.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:President_Donald_Trump_and_Kanye_West_2018-10-11.jpg",
+  "source": "wiki"
+ },
+ "71-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Jay-Z_Kanye_Watch_the_Throne_Staples_Center_13.jpg/500px-Jay-Z_Kanye_Watch_the_Throne_Staples_Center_13.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Jay-Z_Kanye_Watch_the_Throne_Staples_Center_13.jpg",
+  "source": "wiki"
+ },
+ "72-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kanye_West_in_the_Studio.jpg/1280px-Kanye_West_in_the_Studio.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_in_the_Studio.jpg",
+  "source": "wiki"
+ },
+ "73-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kanye_West_5.jpg/1280px-Kanye_West_5.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_5.jpg",
+  "source": "wiki"
+ },
+ "74-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Jay-Z_Kanye_WTT_Tour.jpg/500px-Jay-Z_Kanye_WTT_Tour.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Jay-Z_Kanye_WTT_Tour.jpg",
+  "source": "wiki"
+ },
+ "75-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yeezus_Tour_Verizon_Center_Kanye_West_-_Kanye_Omari_West_%2810989572935%29.jpg/1280px-Yeezus_Tour_Verizon_Center_Kanye_West_-_Kanye_Omari_West_%2810989572935%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Yeezus_Tour_Verizon_Center_Kanye_West_-_Kanye_Omari_West_(10989572935).jpg",
+  "source": "wiki"
+ },
+ "76-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/President_Donald_Trump_and_Kanye_West_2018-10-11_%28Cropped_2%29.jpg/1280px-President_Donald_Trump_and_Kanye_West_2018-10-11_%28Cropped_2%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:President_Donald_Trump_and_Kanye_West_2018-10-11_(Cropped_2).jpg",
+  "source": "wiki"
+ },
+ "77-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kanye_West_North_Charleston_Rally%2C_July_2020.jpg/1280px-Kanye_West_North_Charleston_Rally%2C_July_2020.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_North_Charleston_Rally,_July_2020.jpg",
+  "source": "wiki"
+ },
+ "78-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/YS_Bologna_2024.jpg/500px-YS_Bologna_2024.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:YS_Bologna_2024.jpg",
+  "source": "wiki"
+ },
+ "79-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kanye_West_Coachella_2006.jpg/500px-Kanye_West_Coachella_2006.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_Coachella_2006.jpg",
+  "source": "wiki"
+ },
+ "80-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kanye_West_Jacket.jpg/500px-Kanye_West_Jacket.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_Jacket.jpg",
+  "source": "wiki"
+ },
+ "81-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Yeezus_Tour_Verizon_Center_Kanye_West_-_Kanye_Omari_West_%2810989970006%29.jpg/1280px-Yeezus_Tour_Verizon_Center_Kanye_West_-_Kanye_Omari_West_%2810989970006%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Yeezus_Tour_Verizon_Center_Kanye_West_-_Kanye_Omari_West_(10989970006).jpg",
+  "source": "wiki"
+ },
+ "82-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kanye_West_2011.jpg/500px-Kanye_West_2011.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_2011.jpg",
+  "source": "wiki"
+ },
+ "83-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kanye_West_2010-10-21_001.tiff/lossless-page1-500px-Kanye_West_2010-10-21_001.tiff.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_2010-10-21_001.tiff",
+  "source": "wiki"
+ },
+ "84-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kanye_West_at_the_2009_Tribeca_Film_Festival.jpg/1280px-Kanye_West_at_the_2009_Tribeca_Film_Festival.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kanye_West_at_the_2009_Tribeca_Film_Festival.jpg",
+  "source": "wiki"
+ }
+}

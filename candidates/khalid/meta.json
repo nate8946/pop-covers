@@ -1,0 +1,77 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748f77c3eddc1869e9542b04bc",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/a9c6062352da6fd632c28a52a8c3edea/1000x1000-000000-80-0-0.jpg",
+  "note": "Khalid",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Khalid_World_Pride_DC_04.jpg/1280px-Khalid_World_Pride_DC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Khalid World Pride DC 04.jpg",
+  "source": "commons"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Khalid_World_Pride_DC_01.jpg/1280px-Khalid_World_Pride_DC_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Khalid World Pride DC 01.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Khalid_World_Pride_DC_02.jpg/1280px-Khalid_World_Pride_DC_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Khalid World Pride DC 02.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Khalid_World_Pride_DC_03.jpg/1280px-Khalid_World_Pride_DC_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Khalid World Pride DC 03.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Khalid_World_Pride_DC_03_%28cropped%29.jpg/960px-Khalid_World_Pride_DC_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Khalid World Pride DC 03 (cropped).jpg",
+  "source": "commons"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Khalid_World_Pride_DC_03_%28cropped%29.jpg/500px-Khalid_World_Pride_DC_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Khalid_World_Pride_DC_03_(cropped).jpg",
+  "source": "wiki"
+ },
+ "09-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Khalid-MTV_smiling.jpg/500px-Khalid-MTV_smiling.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Khalid-MTV_smiling.jpg",
+  "source": "wiki"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Khalid_seoul_2018.jpg/500px-Khalid_seoul_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Khalid_seoul_2018.jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Khalid_World_Pride_DC_03_%28cropped%29.jpg/500px-Khalid_World_Pride_DC_03_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Khalid_World_Pride_DC_03_(cropped).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Khalid-MTV_smiling.jpg/500px-Khalid-MTV_smiling.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Khalid-MTV_smiling.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Khalid_seoul_2018.jpg/500px-Khalid_seoul_2018.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Khalid_seoul_2018.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Khalid-MTV_smiling.jpg/500px-Khalid-MTV_smiling.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Khalid-MTV_smiling.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Khalid-MTV_smiling.jpg/500px-Khalid-MTV_smiling.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Khalid-MTV_smiling.jpg",
+  "source": "wiki"
+ }
+}

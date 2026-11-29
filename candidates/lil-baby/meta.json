@@ -1,0 +1,72 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174345f9be864ad543c7597936e",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/6065a31e166b08e9b03711d8d7a8efa3/1000x1000-000000-80-0-0.jpg",
+  "note": "Lil Baby",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lil_Baby_in_2020.png?width=1200",
+  "note": "Lil Baby in 2020.png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Lil_Baby_and_DaBaby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Lil Baby and DaBaby.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Lil_Baby_beim_HYPE_Festival_in_Oberhausen_%28August%2C_2019%29.jpg/1280px-Lil_Baby_beim_HYPE_Festival_in_Oberhausen_%28August%2C_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Lil Baby beim HYPE Festival in Oberhausen (August, 2019).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lil_Baby_girlfriend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Lil Baby girlfriend.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lil_baby_Metro_Metro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Lil baby Metro Metro.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Luh_Hot.jpg/1280px-Luh_Hot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Luh Hot.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Moderatorin_Steph_Esther_with_Lil_Baby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Moderatorin Steph Esther with Lil Baby.jpg",
+  "source": "commons"
+ },
+ "10-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Moderatorin_Steph_Esther_with_Lil_Baby_%28cropped%29.jpg/500px-Moderatorin_Steph_Esther_with_Lil_Baby_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Moderatorin_Steph_Esther_with_Lil_Baby_(cropped).jpg",
+  "source": "wiki"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Lil_Baby_beim_HYPE_Festival_in_Oberhausen_%28August%2C_2019%29.jpg/1280px-Lil_Baby_beim_HYPE_Festival_in_Oberhausen_%28August%2C_2019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Lil_Baby_beim_HYPE_Festival_in_Oberhausen_(August,_2019).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lil_Baby_-_Openair_Frauenfeld_2019_02.jpg/1280px-Lil_Baby_-_Openair_Frauenfeld_2019_02.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Lil_Baby_-_Openair_Frauenfeld_2019_02.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Lil_Baby_beim_HYPE_Festival_in_Oberhausen_%28August%2C_2019%29.jpg/1280px-Lil_Baby_beim_HYPE_Festival_in_Oberhausen_%28August%2C_2019%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Lil_Baby_beim_HYPE_Festival_in_Oberhausen_(August,_2019).jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lil_baby_Metro_Metro.jpg/500px-Lil_baby_Metro_Metro.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Lil_baby_Metro_Metro.jpg",
+  "source": "wiki"
+ }
+}

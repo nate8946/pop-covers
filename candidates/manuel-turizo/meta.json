@@ -1,0 +1,42 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741710c3b50dbb69b2aadb1089",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/d701770707a11f97965a1b1e8a8705a2/1000x1000-000000-80-0-0.jpg",
+  "note": "Manuel Turizo",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Turizo_%28Dec_2024%29.png?width=1200",
+  "note": "Manuel Turizo (Dec 2024).png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Manuel_Turizo_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Manuel Turizo in 2020.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/117_Casa_Pich_i_Pon%2C_pl._Catalunya_9_%28Barcelona%29%2C_en_obres_de_restauraci%C3%B3.jpg/1280px-117_Casa_Pich_i_Pon%2C_pl._Catalunya_9_%28Barcelona%29%2C_en_obres_de_restauraci%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:117 Casa Pich i Pon, pl. Catalunya 9 (Barcelona), en obres de restauraci\u00f3.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/119_Passeig_de_Llu%C3%ADs_Companys%2C_21_-_c._Trafalgar%2C_82_%28Barcelona%29%2C_publicitat_McDonald%27s.jpg/1280px-119_Passeig_de_Llu%C3%ADs_Companys%2C_21_-_c._Trafalgar%2C_82_%28Barcelona%29%2C_publicitat_McDonald%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:119 Passeig de Llu\u00eds Companys, 21 - c. Trafalgar, 82 (Barcelona), publicitat McDonald's.jpg",
+  "source": "commons"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Manuel_Turizo_%28cropped%29.jpg/500px-Manuel_Turizo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Manuel_Turizo_(cropped).jpg",
+  "source": "wiki"
+ },
+ "08-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Manuel_Turizo_in_2020.jpg/500px-Manuel_Turizo_in_2020.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Manuel_Turizo_in_2020.jpg",
+  "source": "wiki"
+ }
+}

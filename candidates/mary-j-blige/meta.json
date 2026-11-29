@@ -1,0 +1,257 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743d7888ba4d2bf67fe6b64a55",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/ac0e5c2a7fa62aa9d8aa87e3cd66fe3c/1000x1000-000000-80-0-0.jpg",
+  "note": "Mary J. Blige",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MaryJBligeJan10.jpg?width=1200",
+  "note": "MaryJBligeJan10.jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556854%29.jpg/1280px-Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige- Photo Eva Rinaldi (5421556854).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/JBligeliveSeptember2010_%28cropped%29.jpg/1280px-JBligeliveSeptember2010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:JBligeliveSeptember2010 (cropped).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mary_J._Blige_%26_Markus_Klinko.jpg/1280px-Mary_J._Blige_%26_Markus_Klinko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige & Markus Klinko.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mary_J._Blige_at_We_Are_One.jpg/1280px-Mary_J._Blige_at_We_Are_One.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige at We Are One.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556880%29.jpg/1280px-Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556880%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige- Photo Eva Rinaldi (5421556880).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mary_J._Blige_National_Mall2.jpg/1280px-Mary_J._Blige_National_Mall2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige National Mall2.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mary_J_Blige_%285414925551%29.jpg/1280px-Mary_J_Blige_%285414925551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige (5414925551).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Raggamuffin_Festival-_2011%2C_Mary_J_Blige_%285400769793%29.jpg/1280px-Raggamuffin_Festival-_2011%2C_Mary_J_Blige_%285400769793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Raggamuffin Festival- 2011, Mary J Blige (5400769793).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mary_J._Blige_performs_during_the_State_Dinner_for_President_Fran%C3%A7ois_Hollande_of_France%2C_2014.jpg/1280px-Mary_J._Blige_performs_during_the_State_Dinner_for_President_Fran%C3%A7ois_Hollande_of_France%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige performs during the State Dinner for President Fran\u00e7ois Hollande of France, 2014.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556866%29.jpg/1280px-Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige- Photo Eva Rinaldi (5421556866).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mary_J._Blige_%285400772981%29.jpg/1280px-Mary_J._Blige_%285400772981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige (5400772981).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/MJBLIVESEPTEMBER2010.jpg/1280px-MJBLIVESEPTEMBER2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:MJBLIVESEPTEMBER2010.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556886%29.jpg/1280px-Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige- Photo Eva Rinaldi (5421556886).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mary_J._Blige_in_2009.JPG/1280px-Mary_J._Blige_in_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige in 2009.JPG",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mary_j-blidge-mika.jpg/1280px-Mary_j-blidge-mika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary j-blidge-mika.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mary_J._Blige_National_Mall.jpg/1280px-Mary_J._Blige_National_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige National Mall.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/JimmyIovineMaryJBligeJan10.jpg/1280px-JimmyIovineMaryJBligeJan10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:JimmyIovineMaryJBligeJan10.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tiny_blurry_mary_j._blige_%283209152326%29.jpg/1280px-Tiny_blurry_mary_j._blige_%283209152326%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Tiny blurry mary j. blige (3209152326).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2012Derby_Mary_J._Blige.jpg/1280px-2012Derby_Mary_J._Blige.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2012Derby Mary J. Blige.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Mary_J_Blige_%283232285019%29.jpg/1280px-Mary_J_Blige_%283232285019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige (3232285019).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Mary_J._Blige_2012.jpg/1280px-Mary_J._Blige_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige 2012.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mary_J._Blige_on_stage.JPG/1280px-Mary_J._Blige_on_stage.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J. Blige on stage.JPG",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/MaryJBligeLive2010.jpg/1280px-MaryJBligeLive2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:MaryJBligeLive2010.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/JBligeliveSeptember2010.jpg/1280px-JBligeliveSeptember2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:JBligeliveSeptember2010.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Markus_Klinko_and_Mary_J._Blige_%28%5E31463%29_-_Flickr_-_mark_sebastian.jpg/1280px-Markus_Klinko_and_Mary_J._Blige_%28%5E31463%29_-_Flickr_-_mark_sebastian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Markus Klinko and Mary J. Blige (^31463) - Flickr - mark sebastian.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/MaryJBligeJan10.jpg/1280px-MaryJBligeJan10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:MaryJBligeJan10.jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mary_j-02-mika.jpg/1280px-Mary_j-02-mika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary j-02-mika.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Binderij_-_panoramio.jpg/1280px-Binderij_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Binderij - panoramio.jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mary_J_Blige%2C_Raggamuffin_%285414933453%29.jpg/1280px-Mary_J_Blige%2C_Raggamuffin_%285414933453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige, Raggamuffin (5414933453).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556868%29.jpg/1280px-Mary_J_Blige-_Photo_Eva_Rinaldi_%285421556868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Mary J Blige- Photo Eva Rinaldi (5421556868).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Oprah_and_Mary_J._Blige_%282808242705%29.jpg/1280px-Oprah_and_Mary_J._Blige_%282808242705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Oprah and Mary J. Blige (2808242705).jpg",
+  "source": "commons"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mary_J._Blige_1998.jpg/500px-Mary_J._Blige_1998.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mary_J._Blige_1998.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mary_j-02-mika.jpg/1280px-Mary_j-02-mika.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mary_j-02-mika.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mary_J._Blige_National_Mall.jpg/1280px-Mary_J._Blige_National_Mall.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mary_J._Blige_National_Mall.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mary_J._Blige_jul2007.jpg/500px-Mary_J._Blige_jul2007.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mary_J._Blige_jul2007.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/JBligeliveSeptember2010_%28cropped%29.jpg/1280px-JBligeliveSeptember2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:JBligeliveSeptember2010_(cropped).jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mary_J._Blige_performs_during_the_State_Dinner_for_President_Fran%C3%A7ois_Hollande_of_France%2C_2014.jpg/1280px-Mary_J._Blige_performs_during_the_State_Dinner_for_President_Fran%C3%A7ois_Hollande_of_France%2C_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mary_J._Blige_performs_during_the_State_Dinner_for_President_Fran\u00e7ois_Hollande_of_France,_2014.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mary_J._Blige_in_2009.JPG/1280px-Mary_J._Blige_in_2009.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Mary_J._Blige_in_2009.JPG",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2012Derby_Mary_J._Blige.jpg/1280px-2012Derby_Mary_J._Blige.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2012Derby_Mary_J._Blige.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/MaryJBligeJan10.jpg/1280px-MaryJBligeJan10.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:MaryJBligeJan10.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/MaryJBligeJan10.jpg/1280px-MaryJBligeJan10.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:MaryJBligeJan10.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mary_j-blidge-mika.jpg/1280px-Mary_j-blidge-mika.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Mary_j-blidge-mika.jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mary_j-02-mika.jpg/1280px-Mary_j-02-mika.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Mary_j-02-mika.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/MaryJBligeJan10.jpg/1280px-MaryJBligeJan10.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:MaryJBligeJan10.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mary_J._Blige_jul2007.jpg/500px-Mary_J._Blige_jul2007.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Mary_J._Blige_jul2007.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mary_j-02-mika.jpg/1280px-Mary_j-02-mika.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Mary_j-02-mika.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mary_J._Blige_2007_%282%29.jpg/500px-Mary_J._Blige_2007_%282%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Mary_J._Blige_2007_(2).jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/MaryJBligeJan10.jpg/1280px-MaryJBligeJan10.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:MaryJBligeJan10.jpg",
+  "source": "wiki"
+ }
+}

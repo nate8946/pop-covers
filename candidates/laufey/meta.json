@@ -1,0 +1,497 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c751deb23ed62e7cadfb669a",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/0eca5dd5f8ac336e55bf390da9ce13d0/1000x1000-000000-80-0-0.jpg",
+  "note": "Laufey",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laufey_Lin.jpg?width=1200",
+  "note": "Laufey Lin.jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_1_%28cropped%29.jpg?width=1200",
+  "note": "Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 1 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_34.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 34.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Laufey_and_Junia_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_7.jpg/1280px-Laufey_and_Junia_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey and Junia performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 7.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_31.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 31.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_2.jpg/1280px-Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Royal Albert Hall in London, United Kingdom on May 16th 2024 - 2.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_27.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 27.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_38.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 38.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_6.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 6.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_58.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 58.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_10.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 10.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_26.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 26.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_3.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 3.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_43.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 43.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_3.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 3.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_9.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 9.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_40.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 40.jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_22.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 22.jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_3.jpg/1280px-Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Royal Albert Hall in London, United Kingdom on May 16th 2024 - 3.jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_28.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 28.jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_29.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 29.jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_1.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 1.jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_1.jpg/1280px-Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the Montreux Jazz Festival in Montreux, Switzerland on July 11th 2023 - 1.jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 29.jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_7.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 7.jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_33.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 33.jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_1.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 1.jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_49.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 49.jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_32.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 32.jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Laufey_performing_at_Lollapalooza_in_Chicago_on_August_2nd_2024_-_2.jpg/1280px-Laufey_performing_at_Lollapalooza_in_Chicago_on_August_2nd_2024_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Lollapalooza in Chicago on August 2nd 2024 - 2.jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_44.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 44.jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_18.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 18.jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_15.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 15.jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_6.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 6.jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_11.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 11.jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_23.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 23.jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Laufey_and_Junia_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_8.jpg/1280px-Laufey_and_Junia_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey and Junia performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 8.jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_12.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 12.jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_24.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 24.jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_5.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 5.jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_4.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 4.jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_54.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 54.jpg",
+  "source": "commons"
+ },
+ "45-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_5.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 5.jpg",
+  "source": "commons"
+ },
+ "46-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_51.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 51.jpg",
+  "source": "commons"
+ },
+ "47-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Laufey_and_Junia_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_6.jpg/1280px-Laufey_and_Junia_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey and Junia performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 6.jpg",
+  "source": "commons"
+ },
+ "48-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_37.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 37.jpg",
+  "source": "commons"
+ },
+ "49-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_22.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 22.jpg",
+  "source": "commons"
+ },
+ "50-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_13.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 13.jpg",
+  "source": "commons"
+ },
+ "51-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_10.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 10.jpg",
+  "source": "commons"
+ },
+ "52-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_16.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 16.jpg",
+  "source": "commons"
+ },
+ "53-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_63.jpg/1280px-Laufey_performing_at_the_SM_Mall_of_Asia_Arena_in_Pasay%2C_Philippines_on_May_26th_2026_-_63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at the SM Mall of Asia Arena in Pasay, Philippines on May 26th 2026 - 63.jpg",
+  "source": "commons"
+ },
+ "54-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Laufey_Lin.jpg/1280px-Laufey_Lin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey Lin.jpg",
+  "source": "commons"
+ },
+ "55-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_1_%28cropped%29.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 1 (cropped).jpg",
+  "source": "commons"
+ },
+ "56-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_2.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 2.jpg",
+  "source": "commons"
+ },
+ "57-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_4.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 4.jpg",
+  "source": "commons"
+ },
+ "58-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_9.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at La Madeleine in Brussels, Belgium on February 21st 2024 - 9.jpg",
+  "source": "commons"
+ },
+ "59-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Laufey_performing_at_Lollapalooza_in_Chicago_on_August_2nd_2024.jpg/1280px-Laufey_performing_at_Lollapalooza_in_Chicago_on_August_2nd_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Lollapalooza in Chicago on August 2nd 2024.jpg",
+  "source": "commons"
+ },
+ "60-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Laufey performing at Royal Albert Hall in London, United Kingdom on May 16th 2024 - 1 (cropped).jpg",
+  "source": "commons"
+ },
+ "61-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_1.jpg/1280px-Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Royal Albert Hall in London, United Kingdom on May 16th 2024 - 1.jpg",
+  "source": "commons"
+ },
+ "62-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_4.jpg/1280px-Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Royal Albert Hall in London, United Kingdom on May 16th 2024 - 4.jpg",
+  "source": "commons"
+ },
+ "63-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_11.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 11.jpg",
+  "source": "commons"
+ },
+ "64-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_12.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 12.jpg",
+  "source": "commons"
+ },
+ "65-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_14.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 14.jpg",
+  "source": "commons"
+ },
+ "66-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_16.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 16.jpg",
+  "source": "commons"
+ },
+ "67-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_17.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 17.jpg",
+  "source": "commons"
+ },
+ "68-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_18.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 18.jpg",
+  "source": "commons"
+ },
+ "69-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_19.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 19.jpg",
+  "source": "commons"
+ },
+ "70-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_2.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 2.jpg",
+  "source": "commons"
+ },
+ "71-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_20.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 20.jpg",
+  "source": "commons"
+ },
+ "72-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_21.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 21.jpg",
+  "source": "commons"
+ },
+ "73-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_24.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 24.jpg",
+  "source": "commons"
+ },
+ "74-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_25.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 25.jpg",
+  "source": "commons"
+ },
+ "75-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_27.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 27.jpg",
+  "source": "commons"
+ },
+ "76-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_28.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 28.jpg",
+  "source": "commons"
+ },
+ "77-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_3.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 3.jpg",
+  "source": "commons"
+ },
+ "78-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_30.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 30.jpg",
+  "source": "commons"
+ },
+ "79-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_31.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 31.jpg",
+  "source": "commons"
+ },
+ "80-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_33.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 33.jpg",
+  "source": "commons"
+ },
+ "81-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_35.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Laufey performing at Wiener Stadthalle in Vienna, Austria on February 26th 2026 - 35.jpg",
+  "source": "commons"
+ },
+ "82-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Laufey_performing_at_Wiener_Stadthalle_in_Vienna,_Austria_on_February_26th_2026_-_29.jpg",
+  "source": "wiki"
+ },
+ "83-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Laufey_Lin.jpg/1280px-Laufey_Lin.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Laufey_Lin.jpg",
+  "source": "wiki"
+ },
+ "84-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_4_%28cropped%29.jpg/1280px-Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux,_Switzerland_on_July_11th_2023_-_4_(cropped).jpg",
+  "source": "wiki"
+ },
+ "85-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ella_Fitzgerald_1962.JPG/500px-Ella_Fitzgerald_1962.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ella_Fitzgerald_1962.JPG",
+  "source": "wiki"
+ },
+ "86-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chet_Baker_%281955_portrait%29.jpg/1280px-Chet_Baker_%281955_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Chet_Baker_(1955_portrait).jpg",
+  "source": "wiki"
+ },
+ "87-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_2.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Laufey_performing_at_La_Madeleine_in_Brussels,_Belgium_on_February_21st_2024_-_2.jpg",
+  "source": "wiki"
+ },
+ "88-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_2.jpg/1280px-Laufey_performing_at_Royal_Albert_Hall_in_London%2C_United_Kingdom_on_May_16th_2024_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Laufey_performing_at_Royal_Albert_Hall_in_London,_United_Kingdom_on_May_16th_2024_-_2.jpg",
+  "source": "wiki"
+ },
+ "89-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Laufey_Lin.jpg/1280px-Laufey_Lin.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Laufey_Lin.jpg",
+  "source": "wiki"
+ },
+ "90-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg/1280px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Laufey_performing_at_Wiener_Stadthalle_in_Vienna,_Austria_on_February_26th_2026_-_29.jpg",
+  "source": "wiki"
+ },
+ "91-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Laufey_Lin.jpg/1280px-Laufey_Lin.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Laufey_Lin.jpg",
+  "source": "wiki"
+ },
+ "92-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_4_%28cropped%29.jpg/1280px-Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_4_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux,_Switzerland_on_July_11th_2023_-_4_(cropped).jpg",
+  "source": "wiki"
+ },
+ "93-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_3.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_3.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Laufey_performing_at_La_Madeleine_in_Brussels,_Belgium_on_February_21st_2024_-_3.jpg",
+  "source": "wiki"
+ },
+ "94-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_5.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_5.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Laufey_performing_at_La_Madeleine_in_Brussels,_Belgium_on_February_21st_2024_-_5.jpg",
+  "source": "wiki"
+ },
+ "95-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Laufey_Lin.jpg/1280px-Laufey_Lin.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Laufey_Lin.jpg",
+  "source": "wiki"
+ },
+ "96-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_4_%28cropped%29.jpg/1280px-Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux%2C_Switzerland_on_July_11th_2023_-_4_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Laufey_performing_at_the_Montreux_Jazz_Festival_in_Montreux,_Switzerland_on_July_11th_2023_-_4_(cropped).jpg",
+  "source": "wiki"
+ },
+ "97-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_3.jpg/1280px-Laufey_performing_at_La_Madeleine_in_Brussels%2C_Belgium_on_February_21st_2024_-_3.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Laufey_performing_at_La_Madeleine_in_Brussels,_Belgium_on_February_21st_2024_-_3.jpg",
+  "source": "wiki"
+ },
+ "98-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Laufey_Lin.jpg/1280px-Laufey_Lin.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Laufey_Lin.jpg",
+  "source": "wiki"
+ },
+ "99-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Laufey_Lin.jpg/1280px-Laufey_Lin.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Laufey_Lin.jpg",
+  "source": "wiki"
+ }
+}

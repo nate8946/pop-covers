@@ -1,0 +1,37 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051740eb7019b6bb9ce078a9ac03b",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/aee2db9a69abb62ae05b644d0ea68055/1000x1000-000000-80-0-0.jpg",
+  "note": "Lil Uzi Vert",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lil_Uzi_Vert_%282018%29.png?width=1200",
+  "note": "Lil Uzi Vert (2018).png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/The_Daily_Express._%28San_Antonio%2C_Tex.%29%2C_Vol._44%2C_No._87%2C_Ed._1_Sunday%2C_March_28%2C_1909_-_DPLA_-_9a25977b03fdcf63a3087ea4edbce4dc_%28page_47%29.jpg/1280px-The_Daily_Express._%28San_Antonio%2C_Tex.%29%2C_Vol._44%2C_No._87%2C_Ed._1_Sunday%2C_March_28%2C_1909_-_DPLA_-_9a25977b03fdcf63a3087ea4edbce4dc_%28page_47%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:The Daily Express. (San Antonio, Tex.), Vol. 44, No. 87, Ed. 1 Sunday, March 28, 1909 - DPLA - 9a25977b03fdcf63a3087ea4edbce4dc (page 47).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Uzi_And_Yeat.jpg/1280px-Uzi_And_Yeat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Uzi And Yeat.jpg",
+  "source": "commons"
+ },
+ "06-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Uzi_And_Yeat.jpg/1280px-Uzi_And_Yeat.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Uzi_And_Yeat.jpg",
+  "source": "wiki"
+ },
+ "07-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Uzi_And_Yeat.jpg/1280px-Uzi_And_Yeat.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Uzi_And_Yeat.jpg",
+  "source": "wiki"
+ }
+}

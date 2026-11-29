@@ -1,0 +1,327 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e49a051508f6c1eeaecff664",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/65eb085ed3f6bcaa07ba0017acc04767/1000x1000-000000-80-0-0.jpg",
+  "note": "Madison Beer",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madison_Beer_%40_Kia_Forum_06_24_2026_%2855501275406%29_%28%28cropped_3x4%29.jpg?width=1200",
+  "note": "Madison Beer @ Kia Forum 06 24 2026 (55501275406) ((cropped 3x4).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839083701%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839083701%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839083701).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839343473%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839343473%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839343473).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838192842%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838192842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53838192842).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084766%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084766%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839084766).jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839342623%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839342623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839342623).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349632%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501349632) (cropped).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838191767%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838191767%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53838191767).jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434864%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839434864).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434064%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434064%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839434064).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349347%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501349347).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084906%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839084906).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Madison_Beer_2019_-2_by_Glenn_Francis.jpg/1280px-Madison_Beer_2019_-2_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer 2019 -2 by Glenn Francis.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349852%29_%28cropped%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349852%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501349852) (cropped).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524410%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524410%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839524410).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501348897%29_%28cropped%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501348897%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501348897) (cropped).jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838192122%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838192122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53838192122).jpg",
+  "source": "commons"
+ },
+ "20-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501179156%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501179156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501179156).jpg",
+  "source": "commons"
+ },
+ "21-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838191837%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838191837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53838191837).jpg",
+  "source": "commons"
+ },
+ "22-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839083636%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839083636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839083636).jpg",
+  "source": "commons"
+ },
+ "23-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434784%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839434784).jpg",
+  "source": "commons"
+ },
+ "24-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524060%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839524060).jpg",
+  "source": "commons"
+ },
+ "25-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839344013%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839344013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839344013).jpg",
+  "source": "commons"
+ },
+ "26-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501179156%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501179156) (cropped).jpg",
+  "source": "commons"
+ },
+ "27-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084946%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839084946).jpg",
+  "source": "commons"
+ },
+ "28-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349632%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349632%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501349632).jpg",
+  "source": "commons"
+ },
+ "29-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434859%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839434859).jpg",
+  "source": "commons"
+ },
+ "30-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524705%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839524705).jpg",
+  "source": "commons"
+ },
+ "31-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349852%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501349852).jpg",
+  "source": "commons"
+ },
+ "32-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524385%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839524385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839524385).jpg",
+  "source": "commons"
+ },
+ "33-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501348897%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501348897%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501348897).jpg",
+  "source": "commons"
+ },
+ "34-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Madison_Beer_%26_Justin_Herbert_-_2025_Commanders_at_Chargers.jpg/1280px-Madison_Beer_%26_Justin_Herbert_-_2025_Commanders_at_Chargers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer & Justin Herbert - 2025 Commanders at Chargers.jpg",
+  "source": "commons"
+ },
+ "35-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Madison_Beer_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Madison_Beer_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer 2019 by Glenn Francis (cropped).jpg",
+  "source": "commons"
+ },
+ "36-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434014%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839434014).jpg",
+  "source": "commons"
+ },
+ "37-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839342723%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839342723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839342723).jpg",
+  "source": "commons"
+ },
+ "38-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839085006%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839085006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839085006).jpg",
+  "source": "commons"
+ },
+ "39-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839343838%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839343838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839343838).jpg",
+  "source": "commons"
+ },
+ "40-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Madison_Beer_%26_Justin_Herbert_-_2025_Commanders_at_Chargers_%28cropped%29.jpg/1280px-Madison_Beer_%26_Justin_Herbert_-_2025_Commanders_at_Chargers_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer & Justin Herbert - 2025 Commanders at Chargers (cropped).jpg",
+  "source": "commons"
+ },
+ "41-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839525085%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839525085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839525085).jpg",
+  "source": "commons"
+ },
+ "42-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084896%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839084896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839084896).jpg",
+  "source": "commons"
+ },
+ "43-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838191892%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853838191892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53838191892).jpg",
+  "source": "commons"
+ },
+ "44-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839525415%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839525415%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839525415).jpg",
+  "source": "commons"
+ },
+ "45-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349347%29_%28cropped%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501349347%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501349347) (cropped).jpg",
+  "source": "commons"
+ },
+ "46-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839083796%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839083796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Greek Theatre L.A. 06 13 2024 (53839083796).jpg",
+  "source": "commons"
+ },
+ "47-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501179526%29.jpg/1280px-Madison_Beer_%40_Wango_Tango_06_01_2019_%2848501179526%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Madison Beer @ Wango Tango 06 01 2019 (48501179526).jpg",
+  "source": "commons"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Madison_Beer_%40_Kia_Forum_06_24_2026_%2855501275406%29_%28cropped%29.jpg/1280px-Madison_Beer_%40_Kia_Forum_06_24_2026_%2855501275406%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Madison_Beer_@_Kia_Forum_06_24_2026_(55501275406)_(cropped).jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Madison_Beer_in_2014.jpg/500px-Madison_Beer_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Madison_Beer_in_2014.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Madison_Beer_2019_by_Glenn_Francis.jpg/1280px-Madison_Beer_2019_by_Glenn_Francis.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Madison_Beer_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ariana_Grande_Eternal_Sunshine_Tour_performing_%28cropped%29.jpg/1280px-Ariana_Grande_Eternal_Sunshine_Tour_performing_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Ariana_Grande_Eternal_Sunshine_Tour_performing_(cropped).jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lana_Del_Rey_at_the_Echo_Awards_2013.jpg/1280px-Lana_Del_Rey_at_the_Echo_Awards_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Lana_Del_Rey_at_the_Echo_Awards_2013.jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Madison_Beer_%26_Justin_Herbert_-_2025_Commanders_at_Chargers_%28cropped%29.jpg/1280px-Madison_Beer_%26_Justin_Herbert_-_2025_Commanders_at_Chargers_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Madison_Beer_&_Justin_Herbert_-_2025_Commanders_at_Chargers_(cropped).jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Madison_Beer_%40_Kia_Forum_06_24_2026_%2855501275406%29_%28cropped_3x4%29.jpg/1280px-Madison_Beer_%40_Kia_Forum_06_24_2026_%2855501275406%29_%28cropped_3x4%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Madison_Beer_@_Kia_Forum_06_24_2026_(55501275406)_((cropped_3x4).jpg",
+  "source": "wiki"
+ },
+ "55-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Madison_Beer_in_2014.jpg/500px-Madison_Beer_in_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Madison_Beer_in_2014.jpg",
+  "source": "wiki"
+ },
+ "56-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Madison_Beer_VMA_2018.jpg/500px-Madison_Beer_VMA_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Madison_Beer_VMA_2018.jpg",
+  "source": "wiki"
+ },
+ "57-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Madison_Beer_2019_by_Glenn_Francis.jpg/1280px-Madison_Beer_2019_by_Glenn_Francis.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Madison_Beer_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "58-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434784%29.jpg/1280px-Madison_Beer_%40_Greek_Theatre_L.A._06_13_2024_%2853839434784%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Madison_Beer_@_Greek_Theatre_L.A._06_13_2024_(53839434784).jpg",
+  "source": "wiki"
+ },
+ "59-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Madison_Beer_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Madison_Beer_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Madison_Beer_2019_by_Glenn_Francis_(cropped).jpg",
+  "source": "wiki"
+ },
+ "60-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Madison_Beer_06_13_2024_Greek_Theatre_L.A._%2854012356213%29.jpg/1280px-Madison_Beer_06_13_2024_Greek_Theatre_L.A._%2854012356213%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Madison_Beer_06_13_2024_Greek_Theatre_L.A._(54012356213).jpg",
+  "source": "wiki"
+ },
+ "61-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Madison_Beer_in_2014.jpg/500px-Madison_Beer_in_2014.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Madison_Beer_in_2014.jpg",
+  "source": "wiki"
+ },
+ "62-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Madison_Beer_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Madison_Beer_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Madison_Beer_2019_by_Glenn_Francis_(cropped).jpg",
+  "source": "wiki"
+ },
+ "63-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Madison_Beer_%40_Kia_Forum_06_24_2026_%2855501275406%29_%28cropped_3x4%29.jpg/1280px-Madison_Beer_%40_Kia_Forum_06_24_2026_%2855501275406%29_%28cropped_3x4%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Madison_Beer_@_Kia_Forum_06_24_2026_(55501275406)_(cropped_3x4).jpg",
+  "source": "wiki"
+ },
+ "64-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Madison_Beer_in_2014.jpg/500px-Madison_Beer_in_2014.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Madison_Beer_in_2014.jpg",
+  "source": "wiki"
+ },
+ "65-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Madison_Beer_VMA_2018.jpg/500px-Madison_Beer_VMA_2018.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Madison_Beer_VMA_2018.jpg",
+  "source": "wiki"
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517439ba6dcd4355c03de0b50918",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/be0a7c550567f4af0ed202d7235b74d6/1000x1000-000000-80-0-0.jpg",
+  "note": "Kendrick Lamar",
+  "source": "deezer"
+ },
+ "03-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kendrick_Lamar%2C_Bonnaroo_2012_%287373615438%29.jpg/1280px-Kendrick_Lamar%2C_Bonnaroo_2012_%287373615438%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar, Bonnaroo 2012 (7373615438).jpg",
+  "source": "commons"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kendrick_Lamar_by_David_Hwang.jpg/1280px-Kendrick_Lamar_by_David_Hwang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar by David Hwang.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Kendrick_Lamar_F.I.B_2016_%28cropped%29.jpg/1280px-Kendrick_Lamar_F.I.B_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar F.I.B 2016 (cropped).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kendrick_Lamar%2C_Bonnaroo_2012_%281%29.jpg/1280px-Kendrick_Lamar%2C_Bonnaroo_2012_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar, Bonnaroo 2012 (1).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Kendrick_Lamar_3_F.I.B._2016.jpg/1280px-Kendrick_Lamar_3_F.I.B._2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar 3 F.I.B. 2016.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kendrick_Lamar%2C_Bonnaroo_2012-2.jpg/1280px-Kendrick_Lamar%2C_Bonnaroo_2012-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar, Bonnaroo 2012-2.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kendrick_Lamar_15_%288582302286%29.jpg/1280px-Kendrick_Lamar_15_%288582302286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar 15 (8582302286).jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kendrick_Lamar_F.I.B_2016.jpg/1280px-Kendrick_Lamar_F.I.B_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar F.I.B 2016.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kendrick_Lamar_16_%288582301790%29.jpg/1280px-Kendrick_Lamar_16_%288582301790%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar 16 (8582301790).jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kendrick_Lamar_The_DAMN._Tour_%40_TD_Garden_%28Boston%2C_MA%29_%2835968120711%29.jpg/1280px-Kendrick_Lamar_The_DAMN._Tour_%40_TD_Garden_%28Boston%2C_MA%29_%2835968120711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar The DAMN. Tour @ TD Garden (Boston, MA) (35968120711).jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kendrick-lamar-1360479601.jpg/1280px-Kendrick-lamar-1360479601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick-lamar-1360479601.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kendrick_Lamar_2013.jpg/1280px-Kendrick_Lamar_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar 2013.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/KendrickSZASPurs230725-86.jpg/1280px-KendrickSZASPurs230725-86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:KendrickSZASPurs230725-86.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/KendrickSZASPurs230725-20_-_54683275660_cropped.jpg/1280px-KendrickSZASPurs230725-20_-_54683275660_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:KendrickSZASPurs230725-20 - 54683275660 cropped.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kendrick_Lamar%2C_Bonnaroo_2012.jpg/1280px-Kendrick_Lamar%2C_Bonnaroo_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar, Bonnaroo 2012.jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Kendrick_Lamar_and_Dr._Dre.jpg/1280px-Kendrick_Lamar_and_Dr._Dre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar and Dr. Dre.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kendrick_Lamar%2C_Pitchfork_2012.jpg/1280px-Kendrick_Lamar%2C_Pitchfork_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kendrick Lamar, Pitchfork 2012.jpg",
+  "source": "commons"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg/500px-KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Centennial_High_School_Compton_Calif.jpg/500px-Centennial_High_School_Compton_Calif.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Centennial_High_School_Compton_Calif.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/KendrickLive.jpg/500px-KendrickLive.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KendrickLive.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kendrick_Lamar_Pitchfork_2012.jpg/1280px-Kendrick_Lamar_Pitchfork_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kendrick_Lamar_Pitchfork_2012.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kendrick_2015.jpg/500px-Kendrick_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kendrick_2015.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kendrick_Lamar_The_DAMN._Tour_%40_TD_Garden_%28Boston%2C_MA%29_%2836100904785%29_%28body_crop%29.jpg/500px-Kendrick_Lamar_The_DAMN._Tour_%40_TD_Garden_%28Boston%2C_MA%29_%2836100904785%29_%28body_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kendrick_Lamar_The_DAMN._Tour_@_TD_Garden_(Boston,_MA)_(36100904785)_(body_crop).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Kendrick_Lamar_in_North_Carolina_2.jpeg/1280px-Kendrick_Lamar_in_North_Carolina_2.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kendrick_Lamar_in_North_Carolina_2.jpeg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/KendrickSZASPurs230725-21_%28headshot%29.jpg/500px-KendrickSZASPurs230725-21_%28headshot%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:KendrickSZASPurs230725-21_(headshot).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2pac_edit_cropped_further.jpg/500px-2pac_edit_cropped_further.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:2pac_edit_cropped_further.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Martin_Scorsese_Berlinale_2010_%28cropped2%29.jpg/330px-Martin_Scorsese_Berlinale_2010_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Martin_Scorsese_Berlinale_2010_(cropped2).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Quentin_Tarantino_Django_2.jpg/500px-Quentin_Tarantino_Django_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Quentin_Tarantino_Django_2.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kendrick_Lamar_Obama_Janelle_Mon%C3%A1e_2016.jpg/500px-Kendrick_Lamar_Obama_Janelle_Mon%C3%A1e_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kendrick_Lamar_Obama_Janelle_Mon\u00e1e_2016.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kendrick_Lamar_3_F.I.B._2016_%28cropped_3%29.jpg/500px-Kendrick_Lamar_3_F.I.B._2016_%28cropped_3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Kendrick_Lamar_3_F.I.B._2016_(cropped_3).jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pulitzer2018-portraits-kendrick-lamar.jpg/500px-Pulitzer2018-portraits-kendrick-lamar.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Pulitzer2018-portraits-kendrick-lamar.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kendrick_Lamar_2011.jpg/500px-Kendrick_Lamar_2011.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kendrick_Lamar_2011.jpg",
+  "source": "wiki"
+ },
+ "35-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kendrick_Lamar_Pitchfork_2012.jpg/1280px-Kendrick_Lamar_Pitchfork_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kendrick_Lamar_Pitchfork_2012.jpg",
+  "source": "wiki"
+ },
+ "36-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kendrick-lamar-1360479601.jpg/1280px-Kendrick-lamar-1360479601.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kendrick-lamar-1360479601.jpg",
+  "source": "wiki"
+ },
+ "37-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kendrick_Lamar_Yeezus.jpg/1280px-Kendrick_Lamar_Yeezus.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kendrick_Lamar_Yeezus.jpg",
+  "source": "wiki"
+ },
+ "38-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kendrick_2015.jpg/500px-Kendrick_2015.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kendrick_2015.jpg",
+  "source": "wiki"
+ },
+ "39-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kendrick_Lamar_Obama_Janelle_Mon%C3%A1e_2016.jpg/500px-Kendrick_Lamar_Obama_Janelle_Mon%C3%A1e_2016.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Kendrick_Lamar_Obama_Janelle_Mon\u00e1e_2016.jpg",
+  "source": "wiki"
+ },
+ "40-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg/500px-KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg",
+  "source": "wiki"
+ },
+ "41-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kendrick_Lamar_Pitchfork_2012.jpg/1280px-Kendrick_Lamar_Pitchfork_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Kendrick_Lamar_Pitchfork_2012.jpg",
+  "source": "wiki"
+ },
+ "42-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Drake_and_Kendrick_Lamar_collage.jpg/1280px-Drake_and_Kendrick_Lamar_collage.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Drake_and_Kendrick_Lamar_collage.jpg",
+  "source": "wiki"
+ },
+ "43-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pulitzer2018-portraits-kendrick-lamar.jpg/500px-Pulitzer2018-portraits-kendrick-lamar.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Pulitzer2018-portraits-kendrick-lamar.jpg",
+  "source": "wiki"
+ },
+ "44-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/KendrickSZASPurs230725-20_-_54683275660_cropped.jpg/1280px-KendrickSZASPurs230725-20_-_54683275660_cropped.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:KendrickSZASPurs230725-20_-_54683275660_cropped.jpg",
+  "source": "wiki"
+ },
+ "45-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kendrick_Lamar_3_F.I.B._2016_%28cropped%29.jpg/500px-Kendrick_Lamar_3_F.I.B._2016_%28cropped%29.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Kendrick_Lamar_3_F.I.B._2016_(cropped).jpg",
+  "source": "wiki"
+ },
+ "46-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pulitzer2018-portraits-kendrick-lamar.jpg/500px-Pulitzer2018-portraits-kendrick-lamar.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Pulitzer2018-portraits-kendrick-lamar.jpg",
+  "source": "wiki"
+ },
+ "47-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/KendrickLive.jpg/500px-KendrickLive.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:KendrickLive.jpg",
+  "source": "wiki"
+ },
+ "48-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kendrick_Lamar_Pitchfork_2012.jpg/1280px-Kendrick_Lamar_Pitchfork_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kendrick_Lamar_Pitchfork_2012.jpg",
+  "source": "wiki"
+ },
+ "49-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kendrick-lamar-1360479601.jpg/1280px-Kendrick-lamar-1360479601.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kendrick-lamar-1360479601.jpg",
+  "source": "wiki"
+ },
+ "50-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kendrick_Lamar_Yeezus.jpg/1280px-Kendrick_Lamar_Yeezus.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kendrick_Lamar_Yeezus.jpg",
+  "source": "wiki"
+ },
+ "51-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kendrick_2015.jpg/500px-Kendrick_2015.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kendrick_2015.jpg",
+  "source": "wiki"
+ },
+ "52-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kendrick_Lamar_3_F.I.B._2016_%28cropped%29.jpg/500px-Kendrick_Lamar_3_F.I.B._2016_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kendrick_Lamar_3_F.I.B._2016_(cropped).jpg",
+  "source": "wiki"
+ },
+ "53-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Kendrick_Lamar-_The_DAMN._Tour_%40_TD_Garden_%28Boston%2C_MA%29_%2836059988466%29.jpg/1280px-Kendrick_Lamar-_The_DAMN._Tour_%40_TD_Garden_%28Boston%2C_MA%29_%2836059988466%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kendrick_Lamar-_The_DAMN._Tour_@_TD_Garden_(Boston,_MA)_(36059988466).jpg",
+  "source": "wiki"
+ },
+ "54-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kendrick_Lamar_%40_Grosse_Freiheit_36%2C_Hamburg_%289498448120%29_%28cropped%29.jpg/1280px-Kendrick_Lamar_%40_Grosse_Freiheit_36%2C_Hamburg_%289498448120%29_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Kendrick_Lamar_@_Grosse_Freiheit_36,_Hamburg_(9498448120)_(cropped).jpg",
+  "source": "wiki"
+ }
+}

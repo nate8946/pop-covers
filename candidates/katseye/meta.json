@@ -1,0 +1,152 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517404ba72b2749f90d62152ebec",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/e2f6fcd8426ab686041cbb527c79a492/1000x1000-000000-80-0-0.jpg",
+  "note": "Katseye",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-12-13_Katseye_Beautiful_Chaos_Tour_02_%28cropped%29.jpg?width=1200",
+  "note": "2025-12-13 Katseye Beautiful Chaos Tour 02 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Katseye_in_Seattle_-_KATSEYE_%2854975981191%29.jpg?width=1200",
+  "note": "Katseye in Seattle - KATSEYE (54975981191).jpg",
+  "source": "wikidata"
+ },
+ "05-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg?width=1200",
+  "note": "Katseye at Wango Tango 2025 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg/1280px-Katseye_at_Wango_Tango_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Katseye at Wango Tango 2025 (cropped).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%EC%BA%A3%EC%B8%A0%EC%95%84%EC%9D%B4%28KATSEYE%29_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8%2C_%EB%B6%84%EC%9C%84%EA%B8%B0%EB%A1%9C_%EC%98%AC%ED%82%AC.jpg/1280px-%EC%BA%A3%EC%B8%A0%EC%95%84%EC%9D%B4%28KATSEYE%29_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8%2C_%EB%B6%84%EC%9C%84%EA%B8%B0%EB%A1%9C_%EC%98%AC%ED%82%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:\ucea3\uce20\uc544\uc774(KATSEYE) \ubba4\uc9c1\ubc45\ud06c \ucd9c\uadfc\uae38, \ubd84\uc704\uae30\ub85c \uc62c\ud0ac.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg/1280px-Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gap & Old Navy Times Square NYC landscape.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2025-12-13_Katseye_Beautiful_Chaos_Tour_02.jpg/1280px-2025-12-13_Katseye_Beautiful_Chaos_Tour_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025-12-13 Katseye Beautiful Chaos Tour 02.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2025-12-13_Katseye_Beautiful_Chaos_Tour_02_%28cropped%29.jpg/1280px-2025-12-13_Katseye_Beautiful_Chaos_Tour_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:2025-12-13 Katseye Beautiful Chaos Tour 02 (cropped).jpg",
+  "source": "commons"
+ },
+ "11-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg/1280px-Katseye_at_Wango_Tango_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Katseye_at_Wango_Tango_2025_(cropped).jpg",
+  "source": "wiki"
+ },
+ "12-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%EC%BA%A3%EC%B8%A0%EC%95%84%EC%9D%B4%28KATSEYE%29_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8%2C_%EB%B6%84%EC%9C%84%EA%B8%B0%EB%A1%9C_%EC%98%AC%ED%82%AC.jpg/1280px-%EC%BA%A3%EC%B8%A0%EC%95%84%EC%9D%B4%28KATSEYE%29_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8%2C_%EB%B6%84%EC%9C%84%EA%B8%B0%EB%A1%9C_%EC%98%AC%ED%82%AC.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:\ucea3\uce20\uc544\uc774(KATSEYE)_\ubba4\uc9c1\ubc45\ud06c_\ucd9c\uadfc\uae38,_\ubd84\uc704\uae30\ub85c_\uc62c\ud0ac.jpg",
+  "source": "wiki"
+ },
+ "13-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg/1280px-Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Gap_&_Old_Navy_Times_Square_NYC_landscape.jpg",
+  "source": "wiki"
+ },
+ "14-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/220602_%EB%A5%B4%EC%84%B8%EB%9D%BC%ED%95%8C_%EB%8C%80%EB%A9%B4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%EC%B9%B4%EC%A6%88%ED%95%98%2C_%EA%B9%80%EC%B1%84%EC%9B%90%2C_%EC%82%AC%EC%BF%A0%EB%9D%BC%2C_%ED%97%88%EC%9C%A4%EC%A7%84%2C_%ED%99%8D%EC%9D%80%EC%B1%84_%EB%8B%A8%EC%B2%B4_%EC%BB%B7.jpg/1280px-220602_%EB%A5%B4%EC%84%B8%EB%9D%BC%ED%95%8C_%EB%8C%80%EB%A9%B4_%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C_%EC%B9%B4%EC%A6%88%ED%95%98%2C_%EA%B9%80%EC%B1%84%EC%9B%90%2C_%EC%82%AC%EC%BF%A0%EB%9D%BC%2C_%ED%97%88%EC%9C%A4%EC%A7%84%2C_%ED%99%8D%EC%9D%80%EC%B1%84_%EB%8B%A8%EC%B2%B4_%EC%BB%B7.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:220602_\ub974\uc138\ub77c\ud54c_\ub300\uba74_\ud32c\uc0ac\uc778\ud68c_\uce74\uc988\ud558,_\uae40\ucc44\uc6d0,_\uc0ac\ucfe0\ub77c,_\ud5c8\uc724\uc9c4,_\ud64d\uc740\ucc44_\ub2e8\uccb4_\ucef7.jpg",
+  "source": "wiki"
+ },
+ "15-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Shakira_-_Live_Paris_-_2010_%2820%29.jpg/1280px-Shakira_-_Live_Paris_-_2010_%2820%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Shakira_-_Live_Paris_-_2010_(20).jpg",
+  "source": "wiki"
+ },
+ "16-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/ThePussycatDolls.jpg/500px-ThePussycatDolls.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:ThePussycatDolls.jpg",
+  "source": "wiki"
+ },
+ "17-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg/1280px-Katseye_at_Wango_Tango_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Katseye_at_Wango_Tango_2025_(cropped).jpg",
+  "source": "wiki"
+ },
+ "18-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg/1280px-Katseye_at_Wango_Tango_2025_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Katseye_at_Wango_Tango_2025_(cropped).jpg",
+  "source": "wiki"
+ },
+ "19-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%EC%BA%A3%EC%B8%A0%EC%95%84%EC%9D%B4%28KATSEYE%29_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8%2C_%EB%B6%84%EC%9C%84%EA%B8%B0%EB%A1%9C_%EC%98%AC%ED%82%AC.jpg/1280px-%EC%BA%A3%EC%B8%A0%EC%95%84%EC%9D%B4%28KATSEYE%29_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8%2C_%EB%B6%84%EC%9C%84%EA%B8%B0%EB%A1%9C_%EC%98%AC%ED%82%AC.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:\ucea3\uce20\uc544\uc774(KATSEYE)_\ubba4\uc9c1\ubc45\ud06c_\ucd9c\uadfc\uae38,_\ubd84\uc704\uae30\ub85c_\uc62c\ud0ac.jpg",
+  "source": "wiki"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Katseye_at_Wango_Tango_2025.jpg/1280px-Katseye_at_Wango_Tango_2025.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Katseye_at_Wango_Tango_2025.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Katseye_in_Seattle.jpg/1280px-Katseye_in_Seattle.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Katseye_in_Seattle.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sophia_Katseye.jpg/330px-Sophia_Katseye.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Sophia_Katseye.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Manon_240913.jpg/330px-Manon_240913.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Manon_240913.jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg/1280px-Katseye_at_Wango_Tango_2025_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Katseye_at_Wango_Tango_2025_(cropped).jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Manon_Bannerman_2025_%28cropped%29.jpeg/500px-Manon_Bannerman_2025_%28cropped%29.jpeg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Manon_Bannerman_2025_(cropped).jpeg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Katseye_in_Seattle_-_KATSEYE_%2854975981191%29_%28cropped%292.jpg/500px-Katseye_in_Seattle_-_KATSEYE_%2854975981191%29_%28cropped%292.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Katseye_in_Seattle_-_KATSEYE_(54975981191)_(cropped)2.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Katseye_Daniela_in_Seattle_%28cropped%29.jpg/500px-Katseye_Daniela_in_Seattle_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Katseye_Daniela_in_Seattle_(cropped).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Katseye_Lara_in_Seattle_%28cropped%29.jpg/500px-Katseye_Lara_in_Seattle_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Katseye_Lara_in_Seattle_(cropped).jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Katseye_Megan_in_Seattle_%28cropped%29.jpg/500px-Katseye_Megan_in_Seattle_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Katseye_Megan_in_Seattle_(cropped).jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Katseye_Yoonchae_in_Seattle_%28cropped%29.jpg/500px-Katseye_Yoonchae_in_Seattle_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Katseye_Yoonchae_in_Seattle_(cropped).jpg",
+  "source": "wiki"
+ }
+}

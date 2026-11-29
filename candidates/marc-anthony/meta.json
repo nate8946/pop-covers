@@ -1,0 +1,172 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d5c8cd0d841b6998fde26a99",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/a22d6cb3ae9fa28a0491116caec37500/1000x1000-000000-80-0-0.jpg",
+  "note": "Marc Anthony",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interview_with_Marc_Anthony_%28cropped%29.png?width=1200",
+  "note": "Interview with Marc Anthony (cropped).png",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Eventos_CDMX_2016_Marc_Anthony%2C_Carlos_Vives_y_Rub%C3%A9n_Blades_%2831498923875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Eventos CDMX 2016 Marc Anthony, Carlos Vives y Rub\u00e9n Blades (31498923875).jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/J._Lo_and_Marc_Anthony_%283221116077%29.jpg/1280px-J._Lo_and_Marc_Anthony_%283221116077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:J. Lo and Marc Anthony (3221116077).jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/J._Lo_and_Marc_Anthony_%283221968402%29.jpg/1280px-J._Lo_and_Marc_Anthony_%283221968402%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:J. Lo and Marc Anthony (3221968402).jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Kostas_Martakis%2C_Jennifer_Lopez_%26_Marc_Anthony%2C_2008.jpg/1280px-Kostas_Martakis%2C_Jennifer_Lopez_%26_Marc_Anthony%2C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Kostas Martakis, Jennifer Lopez & Marc Anthony, 2008.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Lo_Nuestro_Awards_-JLo_%26_Marc.jpg/1280px-Lo_Nuestro_Awards_-JLo_%26_Marc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Lo Nuestro Awards -JLo & Marc.jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Marc_Anthony_-_World_Economic_Forum_on_Latin_America_2010.jpg/1280px-Marc_Anthony_-_World_Economic_Forum_on_Latin_America_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony - World Economic Forum on Latin America 2010.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Marc_Anthony_2010.jpg/1280px-Marc_Anthony_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony 2010.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Marc_Anthony_en_Noche_Inaugural_Festival_Verano_Iquique_2011.jpg/1280px-Marc_Anthony_en_Noche_Inaugural_Festival_Verano_Iquique_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony en Noche Inaugural Festival Verano Iquique 2011.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Marc_Anthony_Juntos1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Marc Anthony Juntos1.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Marc_Anthony%2C_2010.jpg/1280px-Marc_Anthony%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony, 2010.jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Marc_Anthony%2C_Emilio_Azc%C3%A1rraga_Jean%2C_Mark_Edward_Johnson_and_Guillermo_Romo_-_World_Economic_Forum_on_Latin_America_2010.jpg/1280px-Marc_Anthony%2C_Emilio_Azc%C3%A1rraga_Jean%2C_Mark_Edward_Johnson_and_Guillermo_Romo_-_World_Economic_Forum_on_Latin_America_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony, Emilio Azc\u00e1rraga Jean, Mark Edward Johnson and Guillermo Romo - World Economic Forum on Latin America 2010.jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Marc_Anthony%2C_Henry_Cardenas%2C_Meera_Gandhi.jpg/1280px-Marc_Anthony%2C_Henry_Cardenas%2C_Meera_Gandhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony, Henry Cardenas, Meera Gandhi.jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Marc_Anthony%2C_Jennifer_Lopez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Marc Anthony, Jennifer Lopez.jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Marc_Anthony..jpg/1280px-Marc_Anthony..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony..jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Marc_Anthony.jpg/1280px-Marc_Anthony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Marc Anthony.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nautica_Triathlon_Malibu_-_2008.jpg/1280px-Nautica_Triathlon_Malibu_-_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Nautica Triathlon Malibu - 2008.jpg",
+  "source": "commons"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Marc_Anthony_Juntos1.jpg/500px-Marc_Anthony_Juntos1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Marc_Anthony_Juntos1.jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dakota_Fanning_and_Marc_Anthony%2C_on_the_set_of_Man_on_Fire_in_April_2003.jpg/330px-Dakota_Fanning_and_Marc_Anthony%2C_on_the_set_of_Man_on_Fire_in_April_2003.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Dakota_Fanning_and_Marc_Anthony,_on_the_set_of_Man_on_Fire_in_April_2003.jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Marc_Anthony%2C_Jennifer_Lopez.jpg/500px-Marc_Anthony%2C_Jennifer_Lopez.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Marc_Anthony,_Jennifer_Lopez.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Marc_Anthony..jpg/1280px-Marc_Anthony..jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Marc_Anthony..jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Marc_Anthony_2009_White_House.jpg/500px-Marc_Anthony_2009_White_House.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Marc_Anthony_2009_White_House.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Marc_Anthony..jpg/1280px-Marc_Anthony..jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Marc_Anthony..jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Dayanara_Torres_2011.jpg/330px-Dayanara_Torres_2011.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Dayanara_Torres_2011.jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Marcanthonyportrait.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "note": "Archivo:Marcanthonyportrait.jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Jennifer_Lopez_2012.jpg/330px-Jennifer_Lopez_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Jennifer_Lopez_2012.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marc_Anthony_2%2C_2010.jpg/500px-Marc_Anthony_2%2C_2010.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Marc_Anthony_2,_2010.jpg",
+  "source": "wiki"
+ },
+ "30-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jennifer_Lopez_and_Marc_Anthony.jpg/500px-Jennifer_Lopez_and_Marc_Anthony.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Jennifer_Lopez_and_Marc_Anthony.jpg",
+  "source": "wiki"
+ },
+ "31-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Marc_Anthony_2009_White_House.jpg/500px-Marc_Anthony_2009_White_House.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Marc_Anthony_2009_White_House.jpg",
+  "source": "wiki"
+ },
+ "32-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marc_Anthony_2%2C_2010.jpg/500px-Marc_Anthony_2%2C_2010.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Marc_Anthony_2,_2010.jpg",
+  "source": "wiki"
+ },
+ "33-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Marc_Anthony_2009_White_House.jpg/500px-Marc_Anthony_2009_White_House.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Marc_Anthony_2009_White_House.jpg",
+  "source": "wiki"
+ },
+ "34-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Time_100_Jennifer_Lopez_and_Marc_Antony.jpg/500px-Time_100_Jennifer_Lopez_and_Marc_Antony.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Time_100_Jennifer_Lopez_and_Marc_Antony.jpg",
+  "source": "wiki"
+ }
+}

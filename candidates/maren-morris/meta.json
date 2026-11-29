@@ -1,0 +1,147 @@
+{
+ "01-spotify.jpg": {
+  "url": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517450d78514ff06d15be59fbbc3",
+  "note": "oembed",
+  "source": "spotify"
+ },
+ "02-deezer.jpg": {
+  "url": "https://cdn-images.dzcdn.net/images/artist/bf7ea8528075987ec917ad785c36d3cb/1000x1000-000000-80-0-0.jpg",
+  "note": "Maren Morris",
+  "source": "deezer"
+ },
+ "03-wikidata.jpg": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg?width=1200",
+  "note": "Maren Morris at the 2024 Toronto International Film Festival 2 (cropped).jpg",
+  "source": "wikidata"
+ },
+ "04-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Maren_Morris_performing_at_America_250_Block_Party_at_Los_Angeles_Memorial_Coliseum.jpg/1280px-Maren_Morris_performing_at_America_250_Block_Party_at_Los_Angeles_Memorial_Coliseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris performing at America 250 Block Party at Los Angeles Memorial Coliseum.jpg",
+  "source": "commons"
+ },
+ "05-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791419.jpg/1280px-Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791419.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris performs on NBC\u2019s Today Show with attendees of International Naval Review 250 in New York, July 3, 2026 9791419.jpg",
+  "source": "commons"
+ },
+ "06-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2.jpg/1280px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris at the 2024 Toronto International Film Festival 2.jpg",
+  "source": "commons"
+ },
+ "07-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791411.jpg/1280px-Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris performs on NBC\u2019s Today Show with attendees of International Naval Review 250 in New York, July 3, 2026 9791411.jpg",
+  "source": "commons"
+ },
+ "08-commons.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "note": "File:Maren Morris at the 2024 Toronto International Film Festival (cropped).jpg",
+  "source": "commons"
+ },
+ "09-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791415.jpg/1280px-Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris performs on NBC\u2019s Today Show with attendees of International Naval Review 250 in New York, July 3, 2026 9791415.jpg",
+  "source": "commons"
+ },
+ "10-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Maren_Morris_at_the_2024_Toronto_International_Film_Festival.jpg/1280px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris at the 2024 Toronto International Film Festival.jpg",
+  "source": "commons"
+ },
+ "11-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791413.jpg/1280px-Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791413.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris performs on NBC\u2019s Today Show with attendees of International Naval Review 250 in New York, July 3, 2026 9791413.jpg",
+  "source": "commons"
+ },
+ "12-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791406.jpg/1280px-Maren_Morris_performs_on_NBC%E2%80%99s_Today_Show_with_attendees_of_International_Naval_Review_250_in_New_York%2C_July_3%2C_2026_9791406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris performs on NBC\u2019s Today Show with attendees of International Naval Review 250 in New York, July 3, 2026 9791406.jpg",
+  "source": "commons"
+ },
+ "13-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg/1280px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris at the 2024 Toronto International Film Festival 2 (cropped).jpg",
+  "source": "commons"
+ },
+ "14-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gershwin_Prize_2024_%2853600957842%29.jpg/1280px-Gershwin_Prize_2024_%2853600957842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize 2024 (53600957842).jpg",
+  "source": "commons"
+ },
+ "15-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gershwin_Prize_2024_%2853600957862%29.jpg/1280px-Gershwin_Prize_2024_%2853600957862%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize 2024 (53600957862).jpg",
+  "source": "commons"
+ },
+ "16-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gershwin_Prize_2024_%2853602170779%29.jpg/1280px-Gershwin_Prize_2024_%2853602170779%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Gershwin Prize 2024 (53602170779).jpg",
+  "source": "commons"
+ },
+ "17-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Maren_Morris_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Maren_Morris_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris 2019 by Glenn Francis (cropped).jpg",
+  "source": "commons"
+ },
+ "18-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Maren_Morris_2019_by_Glenn_Francis.jpg/1280px-Maren_Morris_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris 2019 by Glenn Francis.jpg",
+  "source": "commons"
+ },
+ "19-commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Maren_Morris_Gershwin_Prize_2024_%28cropped%29.jpg/1280px-Maren_Morris_Gershwin_Prize_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "note": "File:Maren Morris Gershwin Prize 2024 (cropped).jpg",
+  "source": "commons"
+ },
+ "20-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/500px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Maren_Morris_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+  "source": "wiki"
+ },
+ "21-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Zedd_2014_Divergent_Premiere_%28cropped%29.jpg/1280px-Zedd_2014_Divergent_Premiere_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Zedd_2014_Divergent_Premiere_(cropped).jpg",
+  "source": "wiki"
+ },
+ "22-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Maren_Morris_2019_by_Glenn_Francis.jpg/1280px-Maren_Morris_2019_by_Glenn_Francis.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Maren_Morris_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "23-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Maren_Morris_Gershwin_Prize_2024_%28cropped%29.jpg/1280px-Maren_Morris_Gershwin_Prize_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:Maren_Morris_Gershwin_Prize_2024_(cropped).jpg",
+  "source": "wiki"
+ },
+ "24-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/RyanHurd_WikipediaImage.jpg/1280px-RyanHurd_WikipediaImage.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "File:RyanHurd_WikipediaImage.jpg",
+  "source": "wiki"
+ },
+ "25-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg/1280px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Archivo:Maren_Morris_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg",
+  "source": "wiki"
+ },
+ "26-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/500px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Ficheiro:Maren_Morris_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+  "source": "wiki"
+ },
+ "27-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/500px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=ko.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "\ud30c\uc77c:Maren_Morris_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+  "source": "wiki"
+ },
+ "28-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Maren_Morris_2019_by_Glenn_Francis.jpg/1280px-Maren_Morris_2019_by_Glenn_Francis.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Datei:Maren_Morris_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ },
+ "29-wiki.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Maren_Morris_2019_by_Glenn_Francis.jpg/1280px-Maren_Morris_2019_by_Glenn_Francis.jpg?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "note": "Fichier:Maren_Morris_2019_by_Glenn_Francis.jpg",
+  "source": "wiki"
+ }
+}
