@@ -1,0 +1,2356 @@
+{{Short description|none}}
+{{Use mdy dates|date=August 2011}}
+{{Infobox awards list
+| name = [[Janet Jackson]]
+| image = JanetJacksonUnbreak 1792 (22850172070) (cropped).jpg
+| image_size = 220px
+| alt = 
+| caption = Jackson performing in Honolulu, Hawaii during the Unbreakable Tour, 2015
+| wins = 231<!--ONLY THE ONES LISTED AS "{{won}}" ON THIS PAGE-->
+| nominations = 469
+| customs = 
+{{Infobox musician awards/customs|[[American Music Awards]]|13|34}}
+{{Infobox musician awards/customs|[[Billboard Music Awards]]|11|20}}
+{{Infobox musician awards/customs|[[BRIT Awards]]|0|4}}
+{{Infobox musician awards/customs|[[Golden Globe Awards]]|0|1}}
+{{Infobox musician awards/customs|[[Grammy Awards]]|5|21}}
+{{Infobox musician awards/customs|[[MTV Video Music Awards]]|5|39}}
+{{Infobox musician awards/customs|[[MTV Europe Music Awards|MTV Europe Awards]]|2|4}}
+{{Infobox musician awards/customs|[[Soul Train Music Awards]]|11|22}}
+}}
+
+[[Janet Jackson]] is an American singer, songwriter and actress who has received many accolades in a career that has spanned over fifty years. Jackson received her first nominations from a major [[award ceremony]] in 1987 when she received two [[Grammy Award]] nominations, including the Grammy for [[Grammy Award for Album of the Year|Album of the Year]] for her album, ''[[Control (Janet Jackson album)|Control]]''. Three years later, in 1990, Jackson became the first woman to be nominated for the Grammy Award for [[Grammy Award for Producer of the Year, Non-Classical|Producer of the Year, Non-Classical]] for the album, ''[[Janet Jackson's Rhythm Nation 1814]]''. That same year, she won her first Grammy for [[Grammy Award for Best Music Video|Best Music Video]] for the concept short film ''[[Rhythm Nation 1814 (film)|Rhythm Nation 1814]]''. Jackson would go on to win five competitive Grammy Awards between 1990 and 2002 and remains the only artist to be nominated in the [[Grammy Award for Best Female Pop Vocal Performance|pop]], [[Grammy Award for Best Female R&B Vocal Performance|R&B]], [[Grammy Award for Best Female Rock Vocal Performance|rock]], [[Grammy Award for Best Rap Performance by a Duo or Group|rap]] and [[Grammy Award for Best Dance/Electronic Recording|dance]] categories. In 2026, Jackson was inducted into its [[Grammy Hall of Fame]] after her 1989 recording, ''Janet Jackson's Rhythm Nation 1814'', was picked for inclusion in that year's class. 
+
+Jackson has also received accolades for writing music, including the [[Academy Award]] nomination for [[Academy Award for Best Original Song|Best Original Song]] for the 1993 ballad, "[[Again (Janet Jackson song)|Again]]", from the film, ''[[Poetic Justice]]''. In addition, Jackson is the recipient of thirteen [[American Music Awards]], eleven [[Billboard Music Awards|''Billboard'' Music Awards]], eleven [[Soul Train Music Awards]] and five [[MTV Video Music Awards]], including the [[Michael Jackson Video Vanguard Award|MTV Video Vanguard Award]] in 1990. 
+
+Jackson has received several honors and inductions, including the American Music Award of Merit, MTV Icon Award, the ''Billboard'' Icon Award, the [[World Music Awards]] Legend Award, the [[National Recording Registry]] (for the album, ''Janet Jackson's Rhythm Nation 1814'' album), the Grammy Hall of Fame and the [[Rock and Roll Hall of Fame]]. In addition, she's won several awards and nominations for her film and philanthropic work, receiving the  [[AIDS Project Los Angeles|APLA]]'s Commitment to Life Award, [[amfAR]]'s Award of Courage and [[GLAAD]]'s Vanguard Award for the lattermost work.
+
+{{Compact TOC|left=yes|k=|y=|num=yes|name=no|allowtoc=yes}}
+{{sticky header}}
+{{clear}}
+
+==Awards and nominations==
+{| class="wikitable sortable plainrowheaders sticky-header"
+! scope="col" | Award/organization{{efn|[[Record chart|Charts]] are not included, unless they are explicitly described as "awards" or specific trophies are given.}}
+! scope="col" | Year
+! scope="col" | Nominee/work
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" | {{Abbr|Ref.|Reference(s)}}
+|-
+| [[Academy Awards]]
+| [[66th Academy Awards|1994]]
+| "[[Again (Janet Jackson song)|Again]]"
+| [[Academy Award for Best Original Song#1990s|Best Original Song]]
+| {{nom}}
+| align="center" | <ref name="Poetic">{{cite web|url=https://www.imdb.com/title/tt0107840/Awards?ref_=tt_ql_4|title=Poetic Justice - Awards - IMDb|work=[[IMDb]]|access-date=August 30, 2014}}</ref>
+|-
+| [[A&M Records]]
+| 1990
+| Janet Jackson
+| Quintuple International Platinum Award
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://books.google.com/books?id=0KFnjqV3F0AC&pg=PA9|title=Talking All that Jazz|publisher=Fields, Danny|work=[[Spin (magazine)|Spin]]|date=June 1990|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="3" | [[Ebony (magazine)|American Black Achievement Awards]]
+| 1988
+| ''[[Control (Janet Jackson album)|Control]]''
+| rowspan="3" | Music Award 
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://books.google.com/books?id=n8wDAAAAMBAJ&pg=PA138|title=Complete list of ABAA recipients and nominees|work=[[Ebony (magazine)|Ebony]]|date=January 1988|access-date=August 30, 2014}}</ref>
+|-
+| 1991
+| ''[[Rhythm Nation 1814]]''
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://books.google.com/books?id=2swDAAAAMBAJ&pg=PA126|title=Complete list of ABAA recipients and nominees|work=[[Ebony (magazine)|Ebony]]|date=January 1991|access-date=August 30, 2014}}</ref>
+|-
+| 1993
+| ''[[janet.]]''
+| {{nom}}
+| align="center" | <ref>{{cite web|url=https://books.google.com/books?id=1HhtOI8Lw7EC&pg=PA132|title=Complete list of ABAA recipients and nominees|work=[[Ebony (magazine)|Ebony]]|date=May 1994|access-date=August 30, 2014}}</ref>
+|-
+| American Choreography Awards
+| 2000
+| ''Janet: The Velvet Rope''
+| Best Television/Variety Special
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.americanchoreographyAwards.com/nominees/nominees.htm |title=American Choreography Awards 2000 - Nominees |work=American Choreography Awards |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20001018034956/http://www.americanchoreographyawards.com/nominees/nominees.htm |archive-date=October 18, 2000 }}</ref>
+|-
+| American Cinema Awards
+| 1988
+| Janet Jackson
+| Performer of the Year (Video/Recording Field)
+| {{won}}
+| align="center" | <ref>{{cite news|title=Stellar Trio|work=[[The Telegraph (Alton)|The Telegraph]]|date=February 2, 1988}}</ref>
+|-
+| rowspan="33" | [[American Music Awards]]
+| rowspan="9" | [[American Music Awards of 1987|1987]]
+|rowspan="4"| Janet Jackson
+| [[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+| {{nom}}
+|align="center" rowspan="9" | <ref>{{cite web|url=http://www.rockonthenet.com/archive/1987/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| [[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+| {{nom}}
+|-
+| Favorite Pop/Rock Female Video Artist
+| {{nom}}
+|-
+| Favorite Soul/R&B Female Video Artist
+| {{won}}
+|-
+|rowspan="2"| ''[[Control (Janet Jackson album)|Control]]''
+| [[American Music Award for Favorite Pop/Rock Album|Favorite Pop/Rock Album]]
+| {{nom}}
+|-
+| [[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]]
+| {{nom}}
+|-
+| "[[Nasty (Janet Jackson song)|Nasty]]"
+| Favorite Soul/R&B Single
+| {{won}}
+|-
+|rowspan="2"| "[[When I Think of You]]"
+| Favorite Pop/Rock Video
+| {{nom}}
+|-
+| Favorite Soul/R&B Video
+| {{nom}}
+|-
+|rowspan="3"| [[American Music Awards of 1988|1988]]
+|rowspan="2"| Janet Jackson
+|Favorite Pop/Rock Female Artist
+|{{nom}}
+|align="center" rowspan="2"| <ref>{{cite web|url=http://www.rockonthenet.com/archive/1988/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| Favorite Soul/R&B Female Artist
+| {{nom}}
+|-
+|rowspan="1"| "[[When I Think of You]]"
+| Favorite Pop/Rock/Soul/R&B Video
+| {{won}}
+| align="center" |<ref>{{cite web|url=https://www.theamas.com/winners-database/?winnerKeyword=janet+jackson&winnerYear=&winnerCategor|title=Winners Database|work=AMAs}}</ref><ref>{{YouTube|id=8_A6OxomkQ0|Janet Jackson Wins Pop/Rock and Soul/R&B Music Video Award - 1988 AMA}}</ref>
+|-
+|rowspan="3"| [[American Music Awards of 1990|1990]]
+| Janet Jackson
+| Favorite Dance Artist
+| {{nom}}
+|align="center" rowspan="3"| <ref>{{cite web|url=http://www.rockonthenet.com/archive/1990/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="2"| "[[Miss You Much]]"
+| Favorite Soul/R&B Single
+| {{won}}
+|-
+| Favorite Dance Single
+| {{won}}
+|-
+|rowspan="5"| [[American Music Awards of 1991|1991]]
+|rowspan="3"| Janet Jackson
+| Favorite Pop/Rock Female Artist
+| {{won}}
+|align="center" rowspan="5"| <ref>{{cite web|url=http://www.rockonthenet.com/archive/1991/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| Favorite Soul/R&B Female Artist
+| {{won}}
+|-
+| Favorite Dance Artist
+| {{won}}
+|-
+| rowspan="2"| ''[[Rhythm Nation 1814]]''
+| Favorite Pop/Rock Album
+| {{nom}}
+|-
+| Favorite Soul/R&B Album
+| {{nom}}
+|-
+|rowspan="5"| [[American Music Awards of 1994|1994]]
+|rowspan="2"| Janet Jackson
+| Favorite Pop/Rock Female Artist
+| {{nom}}
+|align="center" rowspan="5"|<ref>{{cite web|url=http://www.rockonthenet.com/archive/1994/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| Favorite Soul/R&B Female Artist
+| {{nom}}
+|-
+|rowspan="2"| ''[[Janet (album)|janet.]]''
+| Favorite Pop/Rock Album
+| {{nom}}
+|-
+| Favorite Soul/R&B Album
+| {{nom}}
+|-
+| "[[That's the Way Love Goes (Janet Jackson song)|That's The Way Love Goes]]"
+| Favorite Soul/R&B Single
+| {{nom}}
+|-
+|rowspan="2"| [[American Music Awards of 1995|1995]]
+|rowspan="5"| Janet Jackson
+| Favorite Pop/Rock Female Artist
+| {{nom}}
+|align="center" rowspan="2"| <ref>{{cite web|url=http://www.rockonthenet.com/archive/1995/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| Favorite Soul/R&B Female Artist
+| {{nom}}
+|-
+| [[American Music Awards of 1999|1999]]
+| Favorite Soul/R&B Female Artist
+| {{won}}
+|align="center" | <ref>{{cite web|url=http://www.rockonthenet.com/archive/1999/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+|rowspan="3"| [[American Music Awards of 2002|2002]]
+| Favorite Pop/Rock Female Artist
+| {{won}}
+|align="center" rowspan="3"| <ref>{{cite web|url=http://www.rockonthenet.com/archive/2002/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| Internet Artist of the Year
+| {{nom}}
+|-
+| rowspan="1" | ''[[All for You (Janet Jackson album)|All for You]]''
+| Favorite R&B/Soul Album
+| {{nom}}
+|-
+| [[American Music Awards of 2004|2004]] 
+| rowspan="2"|Janet Jackson
+| Favorite Soul/R&B Female Artist
+| {{nom}}
+|align="center" | <ref>{{cite web|url=http://www.rockonthenet.com/archive/2004/amas.htm|title=29th American Music Awards|work=Rockonthenet.com|access-date=August 30, 2014}}</ref>
+|-
+| [[American Music Awards of 2016|2016]] 
+| Favorite Soul/R&B Female Artist
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.theamas.com/2016/10/the-2016-american-music-awards-nominations-announced|title=The 2016 American Music Awards Nominations Announced|work=theamas.com|access-date=October 10, 2016|archive-date=July 22, 2019|archive-url=https://web.archive.org/web/20190722031942/https://www.theamas.com/2016/10/the-2016-american-music-awards-nominations-announced/|url-status=dead}}</ref>
+|-
+| rowspan="5" | AMOA Jukebox Awards
+| 1986
+| "[[What Have You Done For Me Lately]]"
+| Soul Record of the Year
+| {{won}}
+|-
+| 1987
+| "[[Control (Janet Jackson song)|Control]]"
+| Soul Record of the Year
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1987/CB-1987-11-14.pdf#page=10|title=Jukebox Award Winners Named|magazine=[[Cash Box (magazine)|Cash Box]]|page=10|access-date=June 18, 2023|date=November 14, 1987}}</ref>
+|-
+|rowspan="3"| 1990
+| "[[Escapade (song)|Escapade]]"
+| R&B Record of the Year
+| {{nom}}
+| align="center" rowspan="3"| <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/90s/1990/CB-1990-08-18.pdf#page=29|title=AMOA 1990 Nominees — New Categories Announced|magazine=[[Cash Box (magazine)|Cash Box]]|page=29|access-date=June 18, 2023|date=August 18, 1990}}</ref>
+|-
+| ''[[Rhythm Nation 1814]]''
+| Pop CD of the Year
+| {{nom}}
+|-
+| ''[[Rhythm Nation 1814]]''
+| R&B CD of the Year
+| {{nom}}
+|-
+| AOL Television Awards
+| 2001
+| [[All for You Tour]]
+| Best Concert
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.thefreelibrary.com/America+Online+Announces+Winners+of+First+Annual+%27AOL+Television...-a078034400|title=America Online Announces Winners of First Annual 'AOL Television Awards'|work=[[Business Wire]]|access-date=August 30, 2014|archive-date=October 6, 2016|archive-url=https://web.archive.org/web/20161006144505/https://www.thefreelibrary.com/America+Online+Announces+Winners+of+First+Annual+%27AOL+Television...-a078034400|url-status=dead}}</ref>
+|-
+| rowspan="3" | [[BET Awards]]
+| rowspan="2" | 2001
+| Janet Jackson
+| Best Female Artist
+| {{nom}}
+| rowspan="2" align="center" | <ref>{{cite magazine|title=Destiny's Child Tops BET Award Nominations|magazine=[[Billboard (magazine)|Billboard]]|date=May 15, 2001}}</ref>
+|-
+| "All for You"
+| Video of the Year
+| {{nom}}
+|-
+| 2004
+| Janet Jackson
+| Best Female Artist
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://ew.com/article/2004/05/13/outkast-beyonce-lead-bet-awards-nominees/|title=Kodak Moments|magazine=[[Entertainment Weekly]]|access-date=August 30, 2014|first=Gary|last=Susman|date=May 13, 2004|archive-date=November 29, 2014|archive-url=https://web.archive.org/web/20141129015205/http://www.ew.com/ew/article/0,,637283,00.html|url-status=live}}</ref>
+|-
+| BET J Virtual Awards
+| 2008
+| Janet Jackson
+| Female Artist of the Year
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://singersroom.com/content/2008-11-06/Erykah-Badu-Alicia-Keys-Lead-1st-Ever-BET-J-Virtual-Award-Nominees/|title=News: Erykah Badu, Alicia Keys Lead '1st Ever' BET J Virtual Award Nominees|work=Singer's Room|date=November 6, 2008|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="8" | [[Billboard Year-End|''Billboard'' Number One Awards]]
+| 1983
+| rowspan="8" | Janet Jackson
+| Top Black Albums Artists - Female
+| {{won}}
+| align="center" | <ref>{{Cite web | url=https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1983/BB-1983-12-24.pdf | title=Billboard - Top Black Albums Artists - Female | page=70 | date=1983-12-24}}</ref><ref>{{Cite web|url=http://www.rockonthenet.com/archive/1983/bbyearend.htm|title=Rock On The Net: 1983 Billboard Year-End Chart-Toppers|website=www.rockonthenet.com}}</ref>
+|-
+| rowspan="6" | 1986
+| Top Pop Singles Artist
+| {{won}}
+| align="center" rowspan="6" |  <ref>{{cite magazine|url=https://books.google.com/books?id=tiQEAAAAMBAJ|title=Billboard - Google Books|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=December 27, 1986}}</ref><ref>{{Cite magazine|url=https://www.billboard.com/music/pop/janet-jackson-50-accomplishments-birthday-7370513/|title=50 Incredible Things Janet Jackson Achieved Before Her 50th Birthday|magazine=[[Billboard (magazine)|Billboard]]|date=May 16, 2016}}</ref>
+|-
+| Top Pop Singles Artist - Female
+| {{won}}
+|-
+| Top Dance Club Play Artist
+| {{won}}
+|-
+| Top Dance Sales Artist
+| {{won}}
+|-
+| Top Black Artist
+| {{won}}
+|-
+| Top Black Singles Artist
+| {{won}}
+|-
+| 1987
+| Top Black Singles Artist - Female
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=JCgEAAAAMBAJ&pg=RA1-PA17|title=Billboard - Google Books|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=December 26, 1987}}</ref>
+|-
+| rowspan="17" | [[Billboard Music Awards]]
+|rowspan="10"| 1990
+|rowspan="8"| Janet Jackson
+| Top Pop Artist of the Year
+| {{nom}}
+|align="center" rowspan="10"| <ref>{{cite news|url=https://www.latimes.com/archives/la-xpm-1990-11-27-ca-5646-story.html|title=Janet Jackson Sweeps Music Awards : Pop: The singer wins eight Billboard prizes, matching Michael's 1984 Grammy performance.|work=[[Los Angeles Times]]|access-date=August 30, 2014|date=November 27, 1990}}</ref>
+|-
+| Top Hot 100 Singles Artist of the Year
+| {{won}}
+|-
+| Top Dance Artist
+| {{won}}
+|-
+| Top Dance Club Play Artist of the Year
+| {{nom}}
+|-
+| Top Hot Dance Singles Artist of the Year
+| {{won}}
+|-
+| Top Selling R&B Albums Artist of the Year
+| {{won}}
+|-
+| Top R&B Artist of the Year
+| {{won}}
+|-
+| Top R&B Singles Artist of the Year
+| {{won}}
+|-
+|rowspan="2"| ''[[Rhythm Nation 1814]]''
+| Best Pop Album
+| {{won}}
+|-
+| Best R&B Album
+| {{won}}
+|-
+|rowspan="4"| 1998
+|rowspan="3"| Janet Jackson
+| Top Hot 100 Singles Artist, Female
+| {{nom}}
+|align="center" rowspan="4"| <ref>{{cite magazine|url=https://books.google.com/books?id=Mw0EAAAAMBAJ|title=Billboard - Google Books|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=26 December 1998 – 2 January 1999}}</ref>
+|-
+| Top Dance/Club Artist of the Year
+| {{nom}}
+|-
+| Top R&B Female Artist of the Year
+| {{nom}}
+|-
+| "[[I Get Lonely]]"
+| Top Hot R&B Airplay Single
+| {{nom}}
+|-
+|rowspan="2"| 2001
+| "All for You"
+| Top Hot 100 Single of the Year
+| {{nom}}
+|align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=UBIEAAAAMBAJ&pg=PA28|title=Billboard Music Video Conference 1999|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=December 8, 2001}}</ref>
+|-
+| Janet Jackson
+| Top Female R&B/Hip-Hop Artist of the Year
+| {{nom}}
+|
+|-
+| 2020
+| Janet Jackson
+| Top R&B Tour
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://www.billboard.com/articles/bbma/9453361/2020-billboard-music-awards-nominations-list|title=Post Malone Leads 2020 Billboard Music Awards Nominations With 16: Full List|magazine=[[Billboard (magazine)|Billboard]]|access-date=September 24, 2020}}</ref>
+|-
+| rowspan="9" | Billboard/Tanqueray Sterling Music Video Awards
+| rowspan="5" | 1990
+| rowspan="2" | Janet Jackson
+| Best Female Artist (Black/Rap)
+| {{won}}
+| align="center" rowspan="5" | <ref name="oocities.org">{{Cite web| url=http://www.oocities.org/sunsetstrip/venue/6129/awards.html | title=Awards and Achievements | access-date=December 25, 2018 | archive-date=July 24, 2014 | archive-url=https://web.archive.org/web/20140724104925/http://www.oocities.org/sunsetstrip/venue/6129/awards.html | url-status=dead}}</ref>
+|-
+| Best Female Artist (Dance)
+| {{won}}
+|-
+| "[[Rhythm Nation]]"
+| Director's Award (Black/Rap)
+| {{won}}
+|-
+| "[[Alright (Janet Jackson song)|Alright]]"
+| Director's Award (Dance)
+| {{won}}
+|-
+| "[[Rhythm Nation]]"
+| Billboard/Tanqueray Sterling Music Video Award for Artistic Achievement
+| {{won}}
+|-
+|rowspan="2"| 1991
+|rowspan="2"| "[[Love Will Never Do (Without You)]]"
+| Best Female Artist (Pop/Rock)
+| {{nom}}
+|align="center" rowspan="2"| <ref>{{cite magazine|url=https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1991/BB-1991-10-19.pdf#page=62|title=Billboard Music Video Awards Nominees Announced|magazine=[[Billboard (magazine)|Billboard]]|page=64|access-date=March 8, 2024|date=October 19, 1991}}</ref>
+|-
+| Best Director (Pop/Rock)
+| {{nom}}
+|-
+| 1994
+| "[[If (Janet Jackson song)|If]]"
+| Dance Clip of The Year
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://www.billboard.com/music/pop/janet-jackson-50-accomplishments-birthday-7370513/|title=50 Incredible Things Janet Jackson Achieved Before Her 50th Birthday|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 25, 2018}}</ref>
+<ref>{{cite magazine|url=https://books.google.com/books?id=ZggEAAAAMBAJ|title=Music Video - Green Day Shows Maximum Vision With 'Longview' Clip|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 25, 2018|date=November 19, 1994}}</ref>
+|-
+| 1995
+| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| Best Pop/Rock Clip of The Year
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=NA0EAAAAMBAJ&q=janet+jackson+scream&pg=PA92|title=Music Video - All Eyes Of The Industry On Billboard Music Video Conference And Awards|magazine=[[Billboard (magazine)|Billboard]]|date=December 2, 1995|access-date=December 25, 2018}}</ref><ref name="oocities.org"/>
+|-
+|rowspan="2" | Black Gold Awards
+| 1984
+| Janet Jackson
+| Hottest Female Newcomer
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://news.google.com/newspapers?nid=1696&dat=19840301&id=9O4aAAAAIBAJ&pg=4264,525918|title=Jackson wins again|work=[[Daily News (New York)|Daily News]]|access-date=August 30, 2014}}</ref>
+|-
+| 1987
+| "[[When I Think of You]]"
+| Outstanding Music Video
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://news.google.com/newspapers?nid=1876&dat=19870221&id=caUeAAAAIBAJ&pg=3585,881959|title=Singers Claim Gold Award|work=[[The Herald Journal]]|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="4" | Black Reel Awards
+| 2001
+| "[[Doesn't Really Matter]]"
+| [[Black Reel Award for Best Original or Adapted Song|Best Song]]
+| {{nom}}
+| align="center" | <ref>{{cite web|url=https://www.imdb.com/title/tt0144528/awards|title=Nutty Professor II: The Klumps - Awards - IMDb|work=[[IMDb]]|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="2" | 2011
+| rowspan="2" | ''[[For Colored Girls]]''
+| [[Black Reel Award for Best Supporting Actress|Outstanding Supporting Actress]]
+|{{nom}}
+|align="center" rowspan="2"| <ref>{{cite web|url=https://www.imdb.com/title/tt1405500/awards?ref_=tt_ql_4|title=For Colored Girls - Awards - IMDb|work=[[IMDb]]|access-date=August 30, 2014}}</ref>
+|-
+| [[Black Reel Award for Best Ensemble|Outstanding Ensemble]]
+| {{won}}
+|-
+| 2022
+| [[Janet Jackson (TV series)|''JANET JACKSON.'']]
+| Outstanding Documentary
+| {{nom}}
+| align="center" | <ref>{{cite web |url=https://deadline.com/2022/06/6th-annual-black-reel-television-awards-1235047279/| title=6th Annual Black Reel Television Awards Nominations Announced| date=June 16, 2022| publisher=[[Deadline Hollywood|Deadline]]|access-date=June 20, 2022}}</ref>
+|-
+| [[Black Girls Rock!]]
+| 2018
+| Janet Jackson 
+| Rock Star Award
+| {{won}}
+| align="center" | <ref>{{cite magazine |url=https://www.vanityfair.com/style/2018/08/janet-jackson-black-girls-rock-awards |title=Janet Jackson Leads the Pack of Stars at the Black Girls Rock! Awards |last=Harwood |first=Erika |date=August 27, 2018 |magazine=[[Vanity Fair (magazine)|Vanity Fair]] |access-date=August 28, 2018 |quote= On hand to receive the rock-star award, Jackson wore a black and navy blue floral-embellished gown by Christian Siriano.}}</ref>
+|-
+| rowspan="6" | Blockbuster Entertainment Awards
+| 1995
+| rowspan="4" | Janet Jackson
+| Favorite Female Artist
+| {{won}}
+|
+|-
+| 1996
+| Favorite Pop Female 
+| {{won}}
+|
+|-
+| 1998
+| Favorite R&B Female
+| {{won}}
+| align="center" | <ref>{{cite web|url = http://www.prnewswire.com/news-releases/julia-roberts-and-will-smith-each-take-two-trophies-at-fourth-annual-blockbuster-entertainment-awardsr-77062637.html|date=March 10, 1998|title=Julia Roberts and Will Smith Each Take Two Trophies at Fourth Annual Blockbuster Entertainment Awards|publisher=[[Blockbuster Entertainment]]|via = [[PR Newswire]]|archive-url= https://web.archive.org/web/20150620224920/https://www.prnewswire.com/news-releases/julia-roberts-and-will-smith-each-take-two-trophies-at-fourth-annual-blockbuster-entertainment-awardsr-77062637.html|archive-date=June 20, 2015|url-status=dead|access-date=August 21, 2023}}</ref>
+|-
+| 1999
+| Favorite Female Artist
+| {{won}}
+|
+|-
+|rowspan="2"| 2001
+| ''[[The Nutty Professor II: The Klumps]]''
+| Favorite Actress – Comedy
+| {{nom}}
+| align="center" | <ref>{{cite magazine|last=Bonin|first=Liane|url=https://ew.com/article/2001/04/11/ricky-martin-and-creed-will-perform-blockbuster-awards/|date=April 11, 2001|title=Ricky Martin and Creed will perform at the Blockbuster Awards|magazine=[[Entertainment Weekly]]|accessdate=August 20, 2023|archive-url=https://web.archive.org/web/20230820000943/https://ew.com/article/2001/04/11/ricky-martin-and-creed-will-perform-blockbuster-awards/|url-status=live|archive-date=August 20, 2023}}</ref>
+|-
+| "[[Doesn't Really Matter]]"
+| Favorite Song from a Movie
+| {{nom}}
+| align="center" | <ref>{{cite web|last=Schumacher-Rasmussen|first=Eric|url=https://www.mtv.com/news/205njg/destinys-child-lead-blockbuster-nominees|date=January 29, 2001|title=
+Destiny's Child Lead Blockbuster Nominees|access-date=August 20, 2023|work=[[MTV News]]|archive-url=https://web.archive.org/web/20220812154142/https://www.mtv.com/news/205njg/destinys-child-lead-blockbuster-nominees|url-status=dead|archive-date=August 12, 2022}}</ref>
+|-
+|rowspan="23" | BMI Pop Awards
+|1988
+| "[[Let's Wait Awhile]]"
+|rowspan="23" | Most Played Songs
+| {{won}}
+| align="center" rowspan="21" | <ref>{{cite web|url=https://repertoire.bmi.com/Catalog.aspx?detail=artistid&keyid=5697&subid=0&page=5&fromrow=101&torow=125 |title=repertoire.bmi.com |access-date=August 28, 2018 }}</ref><ref>{{cite web|url=https://repertoire.bmi.com/Catalog.aspx?detail=artistid&page=1&fromrow=1&torow=25&keyid=5697&subid=0|title=BMI - Repertoire Search|work=[[Broadcast Music Inc.]]|access-date=August 30, 2014}}</ref>
+|-
+|rowspan="3"| 1990
+| "[[Alright (Janet Jackson song)|Alright]]"
+| {{won}}
+|-
+| "[[Escapade (song)|Escapade]]"
+| {{won}}
+|-
+| "[[Rhythm Nation]]"
+| {{won}}
+|-
+|rowspan="2"| 1991
+| "[[Black Cat (song)|Black Cat]]"
+| {{won}}
+|-
+| "[[Come Back to Me (Janet Jackson song)|Come Back to Me]]"
+| {{won}}
+|-
+| 1992
+| "[[State of the World (song)|State of the World]]"
+| {{won}}
+|-
+| 1993
+| "[[That's the Way Love Goes (Janet Jackson song)|That's the Way Love Goes]]"
+| {{won}}
+|-
+|rowspan="5"| 1994
+| "[[Again (Janet Jackson song)|Again]]"
+| {{won}}
+|-
+| "[[Any Time, Any Place]]"
+| {{won}}
+|-
+| "[[If (Janet Jackson song)|If]]"
+| {{won}}
+|-
+| "[[Because of Love]]"
+| {{won}}
+|-
+| "[[You Want This]]"
+| {{won}}
+|-
+|rowspan="2"| 1995
+| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| {{won}}
+|-
+| "[[Runaway (Janet Jackson song)|Runaway]]"
+| {{won}}
+|-
+|rowspan="2"| 1999
+| "[[Together Again (Janet Jackson song)|Together Again]]"
+| {{won}}
+|-
+| "[[I Get Lonely]]"
+| {{won}}
+|-
+|rowspan="3"| 2002
+|"[[All for You (Janet Jackson song)|All for You]]"
+| {{won}}
+|-
+| "[[Doesn't Really Matter]]"
+| {{won}}
+|-
+| "[[Someone to Call My Lover]]"
+| {{won}}
+|-
+| 2004
+| "[[All Nite (Don't Stop)]]"
+| {{won}}
+|-
+| 2008
+| "[[Bust It Baby Pt. 2]]"
+| {{won}}
+|align="center" | <ref>{{cite web |url=https://repertoire.bmi.com/DetailView.aspx?detail=titleid&keyid=9627693&ShowNbr=0&ShowSeqNbr=0&blnWriter=True&blnPublisher=True&blnArtist=True |archive-url=https://web.archive.org/web/20190306111316/https://repertoire.bmi.com/DetailView.aspx?detail=titleid&keyid=9627693&ShowNbr=0&ShowSeqNbr=0&blnWriter=True&blnPublisher=True&blnArtist=True |url-status=dead |archive-date=March 6, 2019 |title=Bust It Baby Part 2 |author=<!--Not stated--> |publisher=BMI |access-date=March 4, 2019 }}</ref>
+|-
+| 2013
+| "[[Poetic Justice (song)|Poetic Justice]]"
+| {{won}}
+|align="center" | <ref>{{cite web |url=https://repertoire.bmi.com/DetailView.aspx?detail=titleid&keyid=15021462&ShowNbr=0&ShowSeqNbr=0&blnWriter=True&blnPublisher=True&blnArtist=True&blnAltTitles=True |archive-url=https://web.archive.org/web/20181228130956/https://repertoire.bmi.com/DetailView.aspx?detail=titleid&keyid=15021462&ShowNbr=0&ShowSeqNbr=0&blnWriter=True&blnPublisher=True&blnArtist=True&blnAltTitles=True |url-status=dead |archive-date=December 28, 2018 |title=Poetic Justice |author=<!--Not stated--> |publisher=BMI |access-date=December 28, 2018 }}</ref>
+|-
+|rowspan="2" | BMI R&B/Hip-Hop Awards
+| 2001
+| "[[Doesn't Really Matter]]"
+| Most Performed Songs
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=fhEEAAAAMBAJ&pg=PA38 |title=BMI Announces Winners of 2001 Urban Awards|magazine=[[Billboard (magazine)|Billboard]]|page=38 |date=October 20, 2001|access-date=November 26, 2023}}</ref>
+|-
+| 2002
+| "[[All for You (Janet Jackson song)|All for You]]"
+| Song of the Year
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=BgwEAAAAMBAJ&pg=PA25|title=Six Tie For BMI Songwriter Award|last=Whitmire |first=Margo |magazine=[[Billboard (magazine)|Billboard]]|page=25 |date=August 17, 2002|access-date=November 26, 2023}}</ref>
+|-
+| BMI Film & Television Awards
+| 2001
+| "Doesn't Really Matter"
+| Most Performed Song from a Film
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=jhMEAAAAMBAJ&pg=PA10 |title=Walden Wins BMI Prize|last=Pesselnick|first=Jill|magazine=[[Billboard (magazine)|Billboard]]|page=10 |date=May 26, 2001|access-date=November 26, 2023}}</ref>
+|-
+| rowspan="5" | [[Bravo Otto Awards]]
+| 1990
+| rowspan="5" | Janet Jackson
+| rowspan="5" | Female Singer
+| {{won|place=3|Bronze}}
+| align="center" rowspan="5" | <ref>{{cite web|url=http://www1.bravo.de/online/render.php?render=026695 |archive-url=https://archive.today/20071109113652/http://www1.bravo.de/online/render.php?render=026695 |url-status=dead |archive-date=November 9, 2007 |title=BRAVO.de |access-date=August 30, 2014 }}</ref>
+|-
+| 1993
+| {{won|place=1|Gold}}
+|-
+| 1994
+| {{won|place=2|Silver}}
+|-
+| 1995
+| {{won|place=1|Gold}}
+|-
+| 1997
+| {{won|place=3|Bronze}}
+|-
+| rowspan="4" | [[Brit Awards]]
+| 1990
+| "Miss You Much"
+| [[1990 Brit Awards#Best Video|Best Music Video]]
+| {{nom}}
+|align="center" rowspan=4| <ref>{{cite web|url=http://www.brits.co.uk/artist/janet-jackson|title=Janet Jackson|work=[[Brit Awards]]|access-date=August 30, 2014|archive-url=https://web.archive.org/web/20140707162316/http://www.brits.co.uk/artist/janet-jackson|archive-date=July 7, 2014|url-status=dead|df=mdy-all}}</ref>
+|-
+| 1991
+| rowspan="3" | Janet Jackson
+| rowspan="3" | Best International Female Artist
+| {{nom}}
+|-
+| 1994
+| {{nom}}
+|-
+| 1998
+| {{nom}} 
+|-
+| British LGBT Awards
+| 2020
+| Janet Jackson
+| Celebrity Ally
+| {{nom}}
+| align="center" | <ref>{{cite web | url=https://www.britishlgbtawards.com/top-10-celebrity-allies-2020/ | title=Deutsche Bank Top 10 Celebrity Allies 2019 | date=February 11, 2020 }}</ref>
+|-
+| CableACE Awards
+| 1995
+| ''Janet: World Tour Special''
+| Best Variety Special or Series
+| {{nom}}
+| align="center" | <ref>{{cite web|url=https://www.imdb.com/title/tt2328564/Awards|title=Janet: World Tour Special - Awards|work=[[IMDb]]|access-date=August 30, 2014}}</ref> 
+|-
+| Capital Gold Awards
+| 2003
+| Janet Jackson
+| New Legend Award
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.capitalgold.com/Article.asp?id=10687 |title=CapitalGold |work=[[Capital Gold]] |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20030806192422/http://www.capitalgold.com/Article.asp?id=10687 |archive-date=August 6, 2003 }}</ref><ref>{{cite web|url=http://www.westlife.com/it/news/global/2003/07/29/westlife_legends|title=Westlife: legends?|work=Westlife.com|access-date=August 30, 2014|archive-url=https://web.archive.org/web/20141129023325/http://www.westlife.com/it/news/global/2003/07/29/westlife_legends|archive-date=November 29, 2014|url-status=dead|df=mdy-all}}</ref>
+|-
+| rowspan="17" | [[Cashbox (magazine)|Cash Box Year-End Awards]]
+|rowspan="8"| 1986
+|rowspan="5"| Janet Jackson
+| Top Black/Contemporary Female Artist: Pop Singles
+| {{won}}
+|align="center" rowspan="8"|<ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1986/CB-1986-12-27.pdf#page=5|title=Year End Polls - 1986|magazine=[[Cash Box (magazine)|Cash Box]]|access-date=June 22, 2023|date=December 27, 1986}}</ref>
+|-
+| Top Female Artist: Black/Contemporary Albums
+| {{won}}
+|-
+| Top Female Artist: Black/Contemporary Singles
+| {{won}}
+|-
+| Top Female Vocalist: Music Video
+| {{won}}
+|-
+| Top Female Vocalist: 12-inch Singles
+| {{won}}
+|-
+| ''[[Control (Janet Jackson album)|Control]]''
+| Top Black/Contemporary Album
+| {{won}}
+|-
+| "[[Nasty (Janet Jackson song)|Nasty]]"
+| Top Black/Contemporary Single
+| {{won}}
+|-
+| "[[When I Think Of You]]"
+| Top Music Video
+| {{won}}
+|-
+| 1989
+| "[[Miss You Much]]"
+| Top Black/Contemporary Single
+| {{won}}
+|align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1989/CB-1989-12-30.pdf#page=10|title=Cash Box Awards|magazine=[[Cash Box (magazine)|Cash Box]]|page=11|access-date=June 22, 2023|date=December 30, 1989}}</ref>
+|-
+|rowspan="5"| 1990
+|rowspan="5"| Janet Jackson
+| Top Female Artist: Pop Singles
+| {{won}}
+|align="center" rowspan="5"|<ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/90s/1990/CB-1990-12-29.pdf#page=8|title=Cash Box Awards|magazine=[[Cash Box (magazine)|Cash Box]]|pages=8–10|access-date=June 22, 2023|date=December 29, 1990}}</ref>
+|-
+| Top Black/Contemporary Female Artist: Pop Singles
+| {{won}}
+|-
+| Top Adult Contemporary Female Artist: Pop Singles
+| {{won}}
+|-
+| Top Female Artist: Black/Contemporary Albums
+| {{won}}
+|-
+| Top Female Artist: Black/Contemporary Singles
+| {{won}}
+|-
+| 1993
+| Janet Jackson
+| Top Female Artist: Pop Albums
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/90s/1993/CB-1993-12-31.pdf#page=15|title=Awards: Pop Albums|magazine=[[Cash Box (magazine)|Cash Box]]|page=15|access-date=June 22, 2023|date=December 31, 1993}}</ref>
+|-
+|rowspan="2"| 1994
+|Janet Jackson
+| Top Female Artist: Urban Singles
+| {{won}}
+|align="center" rowspan="2"|<ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/90s/1994/CB-1994-12-31.pdf#page=18|title=Cash Box Year-End Awards: Urban Singles|magazine=[[Cash Box (magazine)|Cash Box]]|page=18|access-date=June 22, 2023|date=December 31, 1994}}</ref>
+|-
+| "[[Any Time, Any Place]]"
+| Top Urban Single
+| {{won}}
+|-
+| Channel V Awards <small>(Australia)</small>
+| 1998
+| Janet Jackson
+| Best International Female Artist
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.sundaytimes.lk/981213/mirror5.html |title='Channel V' music kept fans swinging |work=Sunday Times Mirror |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140101081919/http://www.sundaytimes.lk/981213/mirror5.html |archive-date=January 1, 2014 }}</ref>
+|-
+| Clio Awards
+| 1996
+| "Scream
+| Best Music Video
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.thefreelibrary.com/NEWS+LITE+%3A+GRIER%3A+O.J.+CONFESSION+ONLY+RELIGIOUS.-a083961637|title=And the Clio goes to . . . a European Levi's ad|work=[[The Daily News (New York)|Daily News]]|access-date=August 30, 2014|archive-date=October 6, 2016|archive-url=https://web.archive.org/web/20161006125247/https://www.thefreelibrary.com/NEWS+LITE+%3A+GRIER%3A+O.J.+CONFESSION+ONLY+RELIGIOUS.-a083961637|url-status=dead}}</ref>
+|-
+| Dance Gallery Awards
+| 1987
+| Janet Jackson
+| Special Honors Award
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://books.google.com/books?id=lLEDAAAAMBAJ&pg=PA15|title=Janet Jackson's New Look At Big Bash For Celebs|work=[[Jet (magazine)|Jet]]|date=August 17, 1987|access-date=August 30, 2014}}</ref>
+|-
+| Dance Music Awards
+| 1990
+| Janet Jackson
+| Best Dance Artist
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Billboard/90s/1990/BB-1990-02-10.pdf#page=27|title=2nd Annual Dance Awards Moved To April|magazine=[[Billboard (magazine)|Billboard]]|page=27|author=Flick, Larry|date=February 10, 1990|access-date=June 18, 2023}}</ref>
+|-
+| Diamond Awards Festival <small>(Belgium)</small>
+| 1989
+| "Miss You Much"
+| Diamond Award
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.youtube.com/watch?v=_ItNiFqmWA8 |archive-url=https://ghostarchive.org/varchive/youtube/20211221/_ItNiFqmWA8 |archive-date=2021-12-21 |url-status=live|title=Janet Jackson Miss you Much, Diamond Pop Awards, Belgium 1989|work=N68jackson|date=January 6, 2018 |access-date=February 7, 2019}}{{cbignore}}</ref>
+|-
+| DMC World DJ Championships
+| 1987
+| Janet Jackson
+| Best Female Vocalist
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.youtube.com/watch?v=cZwWtwGbOQA |archive-url=https://ghostarchive.org/varchive/youtube/20211221/cZwWtwGbOQA |archive-date=2021-12-21 |url-status=live|title=DMC World DJ Championships 1987 - The Stanton DMC World DJ Awards|work=[[DMC World DJ Championships]]|date=May 2015 |access-date=December 26, 2018}}{{cbignore}}</ref>
+|-
+| rowspan="2" | [[Echo Prize]]
+| 1996
+| Janet Jackson
+| rowspan="2" | Best International Rock/Pop Female Artist
+| {{nom}}
+| align="center" | <ref>{{cite web |title=Nominees and winners ECHO [Search] |url=https://echopop-archiv.de/nominierte-und-gewinner/ |publisher=[[Echo Music Prize]] |access-date=August 12, 2023|language=de |format=To access, enter the search parameter "Janet Jackson"}}</ref>
+|-
+| 1999 
+| ''[[The Velvet Rope]]''
+| {{nom}}
+| align="center" | <ref>{{cite web |title=Nominees and winners ECHO [Search] |url=https://echopop-archiv.de/nominierte-und-gewinner/ |publisher=[[Echo Music Prize]] |access-date=August 12, 2023|language=de|format=To access, enter the search parameter "Janet Jackson"}}</ref>
+|- 
+| Edison Awards
+| 1987
+| ''Control''
+| Album of the Year
+| {{won}}
+| align="center" | <ref>{{Cite AV media notes |title=Design of a Decade 1986-1996 |title-link=Design of a DecadeL 1986-1996 |others=[[Janet Jackson]] |year=1995 |first=Janet |last=Jackson |page=17 |type=booklet |publisher=[[A&M Records]] }}</ref>
+|-
+| [[Essence (magazine)|Essence Awards]]
+| 2002
+| Janet Jackson
+| Reader's Choice for Entertainer of the Year Award
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://www.billboard.com/articles/news/76085/billboard-bits-essence-Awards-johnny-cash-the-vines|title=Billboard Bits: Essence Awards, Johnny Cash, The Vines|magazine=[[Billboard (magazine)|Essence]]|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="3" | ''FHM''
+| 2003
+| rowspan="3"| Janet Jackson
+| rowspan="3"| World's Sexiest Woman
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.thefreelibrary.com/FHM+Readers+Name+Britney+Spears+World%27s+Sexiest+Woman%3B+Pop+Diva+Tops...-a0114645695|title=Pop Diva Tops FHM's 100 Sexiest Women in the World 2004.|publisher=[[Business Wire]]|access-date=August 30, 2014|archive-date=October 7, 2016|archive-url=https://web.archive.org/web/20161007101151/https://www.thefreelibrary.com/FHM+Readers+Name+Britney+Spears+World%27s+Sexiest+Woman%3b+Pop+Diva+Tops...-a0114645695|url-status=dead}}</ref>
+|- 
+| 2004
+| {{nom}}
+| align="center" | <ref>{{cite news|url=http://popdirt.com/fhms-100-sexiest-women-in-the-world-2003/16746/|title=FHM's 100 Sexiest Women In The World 2003|newspaper=[[USA Today]]|access-date=August 30, 2014|archive-date=August 21, 2023|archive-url=https://web.archive.org/web/20230821020346/http://popdirt.com/fhms-100-sexiest-women-in-the-world-2003/16746/|url-status=usurped}}</ref>
+|-
+| 2005
+| {{nom}}
+| align="center" | <ref>{{cite news|url=http://usatoday30.usatoday.com/life/people/2005-03-23-fhm-sexiest-women_x.htm|title=Jolie sizzles atop 'FHM' sexiest list|newspaper=[[USA Today]]|access-date=August 30, 2014|first1=César G.|last1=Soriano|date=March 24, 2005}}</ref>
+|-
+| GAFFA Awards
+| 1997
+| Janet Jackson
+| Best Foreign Female Act
+| {{nom}}
+| align="center" | <ref>{{Cite news|url=https://gaffa.dk/nyhed/8752|title=GAFFA-prisen 1991-2006 – se vinderne|access-date=September 2, 2019|work=GAFFA|location=Denmark|language=da|archive-date=March 22, 2012|archive-url=https://web.archive.org/web/20120322005055/https://gaffa.dk/nyhed/8752|url-status=dead}}</ref>
+|-
+| [[GLAAD Media Award]]s
+| 1998
+| ''The Velvet Rope''
+| Outstanding Music
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.eonline.com/news/36285/cher-headlines-9th-annual-glaad-Awards|title=Cher Headlines 9th Annual GLAAD Awards|date=April 20, 1998 |publisher=[[E! Online]]|access-date=August 30, 2014}}</ref>
+|-
+| [[Golden Globe Awards]]
+| 1993
+| "Again"
+| [[Golden Globe Award for Best Original Song#1990s|Best Original Song – Motion Picture]]
+| {{nom}}
+| align="center" | <ref name="Poetic"/>
+|-
+| rowspan="26" | [[Grammy Award]]s
+| rowspan="3" | [[29th Grammy Awards|1987]]
+|rowspan="2"| ''[[Control (Janet Jackson album)|Control]]''
+| [[Grammy Award for Album of the Year|Album of the Year]]
+| {{nom}}
+|align="center" rowspan="26"| <ref>{{cite web|url=https://www.grammy.com/artists/janet-jackson/13590|title=Janet Jackson Grammys|access-date=November 25, 2018}}</ref>
+|-
+| [[Grammy Award for Best Female R&B Vocal Performance|Best R&B Vocal Performance, Female]]
+| {{nom}}
+|-
+| "[[What Have You Done For Me Lately]]"
+| [[Grammy Award for Best R&B Song|Best Rhythm and Blues Song]]
+| {{nom}}
+|-
+| [[30th Grammy Awards|1988]]
+| Control—The Videos, Part II
+| [[Grammy Award for Best Concept Music Video|Concept Music Video]]
+| {{nom}}
+|-
+|rowspan="4"| [[32nd Grammy Awards|1990]]
+| Janet Jackson
+| [[Grammy Award for Producer of the Year, Non-Classical|Producer of the Year, Non-Classical]]
+| {{nom}}
+|-
+|rowspan="2"| ''[[Rhythm Nation 1814]]''
+| [[Grammy Award for Best Instrumental Arrangement Accompanying Vocalist(s)|Best Instrumental Arrangement Accompanying Vocalist]]
+| {{nom}}
+|- 
+| [[Grammy Award for Best Music Film|Best Music Video, Long Form]]
+| {{Won}}
+|-
+| "[[Miss You Much]]"
+| Best R&B Vocal Performance, Female
+| {{nom}}
+|-
+|rowspan="3"| [[33rd Grammy Awards|1991]]
+|rowspan="2"| "[[Alright (Janet Jackson song)|Alright]]"
+| Best R&B Vocal Performance, Female
+| {{nom}}
+|-
+| Best Rhythm and Blues Song
+| {{nom}}
+|-
+| "[[Black Cat (song)|Black Cat]]"
+| [[Grammy Award for Best Female Rock Vocal Performance|Best Rock Vocal Performance, Female]]
+| {{nom}}
+|-
+| [[35th Grammy Awards|1993]]
+| "[[The Best Things in Life Are Free (Luther Vandross and Janet Jackson song)|The Best Things In Life Are Free]]"
+| [[Grammy Award for Best R&B Performance by a Duo or Group with Vocals|Best R&B Performance by a Duo or Group with Vocal]]
+| {{nom}}
+|-
+|rowspan="2"| [[36th Grammy Awards|1994]]
+|rowspan="2"| "[[That's the Way Love Goes (Janet Jackson song)|That's the Way Love Goes]]"
+| Best R&B Vocal Performance, Female
+| {{nom}}
+|-
+| Best Rhythm and Blues Song
+| {{Won}}
+|-
+|rowspan="3"| [[38th Grammy Awards|1996]]
+| ''[[HIStory: Past, Present and Future, Book I]]'' <small>(as co-producer)</small>
+| Album of the Year
+| {{nom}}
+|-
+|rowspan="2"| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| [[Grammy Award for Best Pop Collaboration with Vocals|Best Pop Collaboration with Vocals]]
+| {{nom}}
+|-
+| [[Grammy Award for Best Music Video|Best Music Video, Short Form]]
+| {{Won}}
+|-
+| [[40th Grammy Awards|1998]]
+| "[[Got 'til It's Gone]]"
+| Best Short Form Music Video
+| {{won}}
+|-
+| [[41st Grammy Awards|1999]]
+| "[[I Get Lonely]]"
+| Best Female R&B Vocal Performance
+| {{nom}}
+|-
+| [[42nd Grammy Awards|2000]]
+| "[[What's It Gonna Be?!]]"
+| [[Grammy Award for Best Rap Performance by a Duo or Group|Best Rap Performance by a Duo or Group]]
+| {{nom}}
+|-
+|rowspan="3"| [[44th Grammy Awards|2002]]
+| ''[[All for You (Janet Jackson album)|All For You]]''
+| [[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]
+| {{nom}}
+|-
+| "[[All for You (Janet Jackson song)|All For You]]"
+| [[Grammy Award for Best Dance Recording|Best Dance Recording]]
+| {{Won}}
+|-
+| "[[Someone to Call My Lover]]"
+| [[Grammy Award for Best Female Pop Vocal Performance|Best Female Pop Vocal Performance]]
+| {{nom}}
+|-
+|rowspan="2"| [[47th Grammy Awards|2005]]
+| ''[[Damita Jo (album)|Damita Jo]]''
+| [[Grammy Award for Best Contemporary R&B Album|Best Contemporary R&B Album]]
+| {{nom}}
+|-
+| "[[I Want You (Janet Jackson song)|I Want You]]"
+| Best Female R&B Vocal Performance
+| {{nom}}
+|-
+| [[49th Grammy Awards|2007]]
+| ''[[20 Y.O.]]''
+| Best Contemporary R&B Album
+| {{nom}}
+|-
+| rowspan="2" | [[Record Mirror (magazine)|Hammy Awards]]
+| rowspan="2" | 1986
+| rowspan="2" | Janet Jackson
+| Disco Artist of the Year
+| {{won}}
+| align="center" rowspan="2" | <ref>{{cite magazine|url=https://www.worldradiohistory.com/UK/Record-Mirror/80s/86/Record-Mirror-1986-12-27.pdf#page=42|title=The Hammy Awards|magazine=[[Record Mirror (magazine)|Record Mirror]]|page=43|access-date=October 7, 2023|date=December 27, 1986}}</ref>
+|-
+| Disco Album Artists of the Year
+| {{won}}
+|-
+| Harlem Fashion Row Style Awards
+| 2022
+| Janet Jackson
+| Icon of the Year
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.etonline.com/janet-jackson-is-a-style-icon-at-harlems-fashion-row-style-awards-see-her-look-190373 |title=Janet Jackson Is a Style Icon at Harlem's Fashion Row Style Awards -- See Her Look |last=Pierre |first=Mekishana |date=September 7, 2022 |publisher=[[Entertainment Tonight]] |access-date=September 9, 2022}}</ref>
+|-
+| Hit Awards <small>(Hong Kong)</small>
+| 1993
+| Janet Jackson
+| Top Female Artist
+| {{nom}}
+| align="center" | <ref>{{cite web|url=https://www.scmp.com/article/42080/pop-war-hotting|title=Pop 'war' hotting up|url-access=subscription|date=August 28, 1993|work=[[South China Morning Post]]|access-date=June 18, 2023|archive-url=https://archive.today/20230321042512/https://www.scmp.com/article/42080/pop-war-hotting|archive-date=March 21, 2023}}</ref>
+|-
+| rowspan="3" | Hit Awards <small>(Norway)</small>
+| 1998
+| Janet Jackson
+| International Female Artist of the Year
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/UK/Music-and-Media/90s/1998/MM-1998-09-12.pdf#page=4|title= Lind, Babel Fish Garner Hitawards|magazine=[[Music & Media]]|page=6|issue=37|volume=15|access-date=October 22, 2023|date=September 12, 1998}}</ref>
+|-
+|rowspan="2"| 2001
+| "[[All for You (Janet Jackson song)|All for You]]"
+| Hit of the Year
+| {{nom}}
+|align="center" rowspan="2"| <ref>{{cite web|url=https://www.aftenbladet.no/kultur/i/o9390/listepop-nominasjoner|title=Listepop-nominasjoner|language=no|date=July 17, 2001|work=[[Stavanger Aftenblad]]|access-date=October 22, 2023}}</ref>
+|-
+| Janet Jackson
+| International Female Artist of the Year
+| {{nom}}
+|-
+| HX Awards
+| 2008
+| "[[Feedback (Janet Jackson song)|Feedback]]"
+| Best Song of the Year
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.surveymonkey.com/s.aspx?sm=uwnwgfmQ1JCWOGy7Ak3IPA_3d_3d |title=2008 HX Award Nominees Ballot |work=[[HX Magazine]] |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20080605225809/http://www.surveymonkey.com/s.aspx?sm=uwnwgfmQ1JCWOGy7Ak3IPA_3d_3d |archive-date=June 5, 2008 }}</ref>
+|-
+|rowspan="11" | [[Winter Music Conference|International Dance Music Awards]]
+|rowspan="2"| 1994
+| "[[That's the Way Love Goes (Janet Jackson song)|That's the Way Love Goes]]"
+| Best R&B 12"
+| {{won}}
+|align="center" rowspan="2"| <ref>{{cite magazine|url=https://worldradiohistory.com/UK/Music-and-Media/90s/1994/MM-1994-03-26.pdf|title=Short Grooves|magazine=Music & Media|page=11|issue=13|volume=11|access-date=June 17, 2023|date=March 26, 1994}}</ref>
+|-
+| "[[If (Janet Jackson song)|If]]"
+| Best Dance Video
+| {{won}}
+|-
+| 1995
+| Janet Jackson
+| Outstanding Achievement in Dance Music 
+| {{won}}
+| align="center" | <ref>{{cite news|title=Accomplishments|work=Today's Woman Magazine}}</ref>
+|-
+| 2000
+| "[[Doesn't Really Matter]]"
+| Best Dance Video 
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.clubplanet.com/Articles/173/International-Dance-Music-Awards|title=International Dance Music Awards|work=Club Planet|access-date=August 30, 2014}}</ref>
+|-
+| 2002
+| "[[All for You (Janet Jackson song)|All for You]]"
+| Best Dance Video 
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2002|title=International Dance Music Awards|access-date=August 30, 2014|archive-date=April 16, 2016|archive-url=https://web.archive.org/web/20160416095759/http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2002|url-status=dead}}</ref>
+|-
+|rowspan="2"| 2005
+| Janet Jackson
+| Best Dance Artist, Solo
+| {{nom}}
+| align="center" rowspan="2"| <ref name="IDM05">{{cite web|url=http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2005|title=International Dance Music Awards|access-date=August 30, 2014|archive-url=https://web.archive.org/web/20160416085847/http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2005|archive-date=April 16, 2016|url-status=dead}}</ref>
+|-
+| "[[All Nite (Don't Stop)]]"
+| Best Dance Video
+| {{nom}}
+|-
+|rowspan="3"| 2009
+|rowspan="3"| "[[Feedback (Janet Jackson song)|Feedback]]"
+| Best Pop/Dance Track
+| {{nom}}
+| align="center" rowspan="3"| <ref>{{cite web|url=http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2009|title=International Dance Music Awards|access-date=August 30, 2014|archive-url=https://web.archive.org/web/20160308114612/http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2009|archive-date=March 8, 2016|url-status=dead}}</ref>
+|-
+| Best House/Garage Track
+| {{nom}}
+|-
+| Best Urban Dance Track
+| {{nom}}
+|-
+| 2010
+| "[[Make Me (Janet Jackson song)|Make Me]]"
+| Best Urban Dance Track 
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2010|title=International Dance Music Awards|access-date=August 30, 2014|archive-url=https://web.archive.org/web/20180902012059/http://www.wintermusicconference.com/events/idmas/index.php?wmcyear=2010|archive-date=September 2, 2018|url-status=dead}}</ref>
+|-
+| rowspan="2" | [[Japan Gold Disc Award]]s
+| 2001 
+| "[[Doesn't Really Matter]]"
+| Top Selling Song of the Year – Foreign Music
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.riaj.or.jp/e/data/gdisc/2001.html|title=Recording Industry Award of Japan - Related Data|work=[[RIAJ]]|access-date=August 30, 2014}}</ref>
+|-
+| 2002
+| ''[[All for You (Janet Jackson album)|All for You]]''
+| Top Selling International Pop Album of the Year
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.riaj.or.jp/e/data/gdisc/2002.html|title=Recording Industry Award of Japan - Related Data|work=[[RIAJ]]|access-date=August 30, 2014}}</ref>
+|-
+|rowspan="2" | Japan Radio Popular Disks Awards
+|rowspan="2" | 2001
+| "All for You"
+| Record of the Year
+| {{won}}
+|align="center" rowspan="2"| <ref>{{cite web|url=http://www.mi2n.com/print.php3?id=30374|title=Queen Of Pop Janet Jackson Tops Japanese Award Show And Has Top Selling Foreign Album Of 2001|work=Music Industry News Network|access-date=August 30, 2014|archive-date=November 29, 2014|archive-url=https://web.archive.org/web/20141129021325/http://www.mi2n.com/print.php3?id=30374|url-status=dead}}</ref>
+|-
+| Janet Jackson
+| Best Female Vocalist
+| {{won}}
+|-
+|rowspan="6"| [[Soul Train|Lady of Soul Awards]]
+|rowspan="2"|1995
+| "[[You Want This]]"
+| Best Music Video of the Year
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{cite web|url=https://books.google.com/books?id=zAsEAAAAMBAJ&pg=PA22|title=Billboard|access-date=August 30, 2014|date=July 22, 1995}}</ref>
+|-
+| "[[Any Time, Any Place]]"/"And On and On"
+| Best Song of the Year
+| {{nom}}
+|-
+|rowspan="3"| 1998
+|rowspan="2"| "[[I Get Lonely]]"
+| Best R&B Single, Solo
+| {{nom}}
+| align="center" rowspan="3"|<ref>{{cite magazine|url=https://books.google.com/books?id=EwoEAAAAMBAJ&pg=PA19 |title=Billboard - Google Books|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=August 15, 1998}}</ref>
+|-
+| Best R&B Music Video
+| {{nom}}
+|-
+| ''[[The Velvet Rope]]''
+| Best R&B Album of the Year
+| {{nom}}
+|-
+| 2001
+| "[[All for You (Janet Jackson song)|All for You]]"
+| Best R&B Single, Solo 
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.mtv.com/news/1445504/jill-scott-alicia-keys-sunshine-anderson-score-lady-of-soul-nominations/|archive-url=https://web.archive.org/web/20141205140928/http://www.mtv.com/news/1445504/jill-scott-alicia-keys-sunshine-anderson-score-lady-of-soul-nominations/|url-status=dead|archive-date=December 5, 2014|title=Lady Of Soul Nominations|publisher=[[MTV News]]|access-date=August 30, 2014}}</ref>
+|-
+| MOBO Awards
+| 2006
+| Janet Jackson
+| Best International Female Artist
+| {{nom}}
+| align="center" | <ref>{{cite news|url=https://www.independent.co.uk/arts-entertainment/music/news/ms-dynamites-younger-brother-explodes-on-to-mobo-Awards-shortlist-412078.html|title=Ms Dynamite's younger brother explodes on to Mobo Awards shortlist |work=[[The Independent]]|access-date=August 30, 2014|location=London|first=Louise|last=Jury|date=August 16, 2006}}</ref>
+|-
+|rowspan="7" | [[MTV Europe Music Awards]]
+| 1995
+| Janet Jackson
+| [[MTV Europe Music Award for Best Female#1990s|Best Female]]
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=rA4EAAAAMBAJ&pg=PA102|title=November Awards Abound: Billboard Bid, MTV Europe|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=October 28, 1995}}</ref>
+|-
+| 1997
+| Janet Jackson
+| [[1997 MTV Europe Music Awards#Best Female|Best Female]]
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.digitalspy.com/british-tv/news/a1398/in-depth-mtv-europe-music-Awards.html|title=In-depth: MTV Europe Music Awards|work=[[Digital Spy]]|access-date=August 30, 2014|date=November 11, 2000}}</ref>
+|-
+| 1998
+| Janet Jackson
+| [[1998 MTV Europe Music Awards#Best Female|Best Female]]
+| {{nom}}
+| align="center" | <ref>{{cite news|url=https://news.bbc.co.uk/1/hi/entertainment/184529.stm|title=All Saints top MTV nominations|work=[[BBC UK]]|access-date=August 30, 2014|date=October 1, 1998|archive-url=https://web.archive.org/web/20141129023030/http://news.bbc.co.uk/2/hi/entertainment/184529.stm|url-status=live|archive-date=November 29, 2014}}</ref>
+|-
+|rowspan="2"| 2000
+|rowspan="2"| Janet Jackson
+| [[2000 MTV Europe Music Awards#Best Female|Best Female]]
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{cite news|url=https://news.bbc.co.uk/2/hi/entertainment/1026791.stm|publisher=[[BBC News]]|title=MTV Europe Music Awards: The winners|date=November 16, 2000|access-date=August 12, 2023|archive-url=https://web.archive.org/web/20160803233344/http://news.bbc.co.uk/2/hi/entertainment/1026791.stm|url-status=live|archive-date=August 3, 2016}}</ref>
+|-
+| [[2000 MTV Europe Music Awards#Best R.26B|Best R&B]]
+| {{nom}}
+|-
+|rowspan="2"| 2001
+|rowspan="2"| Janet Jackson
+| [[2001 MTV Europe Music Awards#Best Female|Best Female]]
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{cite web|title=MTV Europe 2001: The Winners|publisher=[[BBC News]]|url=https://news.bbc.co.uk/1/hi/entertainment/1646149.stm|access-date=August 12, 2023|date=November 8, 2001|archive-url=https://web.archive.org/web/20230812085348/http://news.bbc.co.uk/1/hi/entertainment/1646149.stm|url-status=live|archive-date=August 12, 2023}}</ref>
+|-
+| [[2001 MTV Europe Music Awards#Best R.26B|Best R&B]]
+| {{nom}}
+|-
+|rowspan="2" | MTV Japan Video Music Awards 
+|rowspan="2"| 2002
+|rowspan="2"| "[[All for You (Janet Jackson song)|All for You]]"
+| [[MTV Video Music Award Japan for Video of the Year#2000s|Best Video of the Year]]
+| {{nom}}
+|align="center" rowspan="2"| <ref>{{cite web |url=http://www.mtvjapan.com/music/event/vmaj04/pop_list02.html|title=MTV Video Music Awards Japan '02 Nominees|website=[[MTV Japan]]|access-date=August 12, 2023 |url-status=dead |archive-url=https://web.archive.org/web/20040619032347/http://www.mtvjapan.com/music/event/vmaj04/pop_list02.html |archive-date=June 19, 2004}}</ref>
+|-
+| [[MTV Video Music Award Japan for Best Female Video#2000s|Best Female Video]]
+| {{nom}}
+|-
+|rowspan="3" | MTV Movie Awards
+|rowspan="2"| 1994
+| ''[[Poetic Justice (film)|Poetic Justice]]''
+| [[MTV Movie Award for Best Performance#1994|Best Female Performance]]
+| {{won}}
+|align="center" rowspan="2"| <ref>{{cite news |url=https://www.baltimoresun.com/1994/06/07/menace-jackson-are-mtv-favorites/ |title='Menace,' Jackson are MTV favorites |last=Pollack |first=Marc |date=June 7, 1994 |newspaper=[[The Baltimore Sun]] |access-date=November 25, 2018 |quote=Ms. Jackson was awarded the prize for best female performance as well as for most desirable female. |archive-date=November 25, 2018 |archive-url=https://web.archive.org/web/20181125162419/http://articles.baltimoresun.com/1994-06-07/features/1994158044_1_award-mtv-jackson |url-status=live }}</ref>
+|-
+| Janet Jackson
+| [[1994 MTV Movie Awards#Most Desirable Female|Most Desirable Female]] 
+| {{won}}
+|-
+| 2022
+| [[Janet Jackson (TV series)|''JANET JACKSON.'']]
+| Best Music Documentary
+| {{nom}}
+| align="center" | <ref>{{cite web |url=https://www.mtv.com/news/3186494/movie-tv-awards-nominations-2022/|archive-url=https://web.archive.org/web/20220511161034/http://www.mtv.com/news/3186494/movie-tv-awards-nominations-2022/|url-status=dead|archive-date=May 11, 2022| title=HERE ARE YOUR 2022 MTV MOVIE & TV AWARDS NOMINATIONS: SEE THE FULL LIST| publisher=[[MTV]]|access-date=May 13, 2022}}</ref>
+|-
+|rowspan="38"| [[MTV Video Music Awards]]
+|rowspan="4"| [[1987 MTV Video Music Awards|1987]]
+|rowspan="3"|"[[Nasty (Janet Jackson song)|Nasty]]"
+| Best Female Video
+| {{nom}}
+| align="center" rowspan="4"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1987/|title=1987 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1987 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20120105014041/http://www.mtv.com/ontv/vma/1987/|archive-date=January 5, 2012|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| Best Overall Performance in a Video
+| {{nom}}
+|-
+| Best Choreography in a Video <small>(Awarded to [[Paula Abdul]])</small>
+| {{won}}
+|-
+| "[[When I Think of You]]"
+| Best Choreography in a Video <small>(Credited to Paula Abdul and [[Michael Kidd]])</small>
+| {{nom}}
+|-
+|rowspan="2"| [[1988 MTV Video Music Awards|1988]]
+|rowspan="2"|"[[The Pleasure Principle (song)|The Pleasure Principle]]"
+| Best Female Video
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1988/|title=1988 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1988 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20120105005419/http://www.mtv.com/ontv/vma/1988/|archive-date=January 5, 2012|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| Best Choreography in a Video <small>(Awarded to [[Barry Lather]])</small>
+| {{won}}
+|-
+|rowspan="2"| [[1990 MTV Video Music Awards|1990]]
+|rowspan="2"| "[[Rhythm Nation]]"
+| Best Choreography in a Video <small>(Shared with Anthony Thomas)</small>
+| {{won}}
+| align="center" rowspan="2"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1990/|title=1990 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1990 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20120105020433/http://www.mtv.com/ontv/vma/1990/|archive-date=January 5, 2012|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| Best Dance Video
+| {{nom}}
+|-
+|rowspan="3"| [[1991 MTV Video Music Awards|1991]]
+|rowspan="3"| "[[Love Will Never Do (Without You)]]"
+| Best Female Video
+| {{won}}
+| align="center" rowspan="3"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1991/|title=1991 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1991 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20120105014616/http://www.mtv.com/ontv/vma/1991/|archive-date=January 5, 2012|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| Best Choreography in a Video <small>(Shared with [[Tina Landon]] and [[Herb Ritts]])</small>
+| {{nom}}
+|-
+| Best Art Direction in a Video <small>(Credited to Pierluca De Carlo)</small>
+| {{nom}}
+|-
+|rowspan="3"| [[1993 MTV Video Music Awards|1993]]
+|rowspan="3"|"[[That's the Way Love Goes (Janet Jackson song)|That's the Way Love Goes]]"
+| Best Female Video
+| {{nom}}
+| align="center" rowspan="3"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1993/|title=1993 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1993 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20120105013940/http://www.mtv.com/ontv/vma/1993/|archive-date=January 5, 2012|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| Best Choreography in a Video <small>(Credited to Tina Landon)</small>
+| {{nom}}
+|-
+| Best Dance Video
+| {{nom}}
+|-
+|rowspan="3"| [[1994 MTV Video Music Awards|1994]]
+|rowspan="3"| "[[If (Janet Jackson song)|If]]"
+| Best Female Video
+| {{won}}
+| align="center" rowspan="3"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1994/|title=1994 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1994 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20120105005406/http://www.mtv.com/ontv/vma/1994/|archive-date=January 5, 2012|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| Best Choreography in a Video <small>(Credited to Tina Landon)</small>
+| {{nom}}
+|-
+| Best Dance Video
+| {{nom}}
+|-
+|rowspan="11"| [[1995 MTV Video Music Awards|1995]]
+|rowspan="11"| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| Video of the Year
+| {{nom}}
+| align="center" rowspan="11"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1995/|title=1995 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1995 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20100109090056/http://www.mtv.com/ontv/vma/1995/|archive-date=January 9, 2010|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref><ref>{{cite web|url=https://books.google.com/books?id=oDkDAAAAMBAJ&pg=PA23|title=Jet - Google Books|work=[[Jet (magazine)|Jet]]|access-date=August 30, 2014|publisher=Johnson Publishing Company|date=September 25, 1995}}</ref>
+|-
+| Best Dance Video
+| {{won}}
+|-
+| Best Choreography in a Video <small>(Awarded to Tina Landon, [[LaVelle Smith Jr.]], [[Travis Payne]] and [[Sean Cheesman]])</small>
+| {{won}} 
+|-
+| Best Art Direction in a Video <small>(Awarded to Tom Foden)</small>
+| {{won}}
+|-
+| Viewer's Choice
+| {{nom}}
+|-
+| Best R&B Video
+| {{nom}}
+|-
+| Breakthrough Video
+| {{nom}}
+|-
+| Best Direction in a Video <small>(Credited to [[Mark Romanek]])</small>
+| {{nom}}
+|-
+| Best Special Effects in a Video <small>(Credited to Kevin Tod Haug, Alexander Frisch, Ashley Clemens, Richard 'Dr.' Baily, Jay Johnson and P. Scott Makela)</small>
+| {{nom}}
+|-
+| Best Editing in a Video <small>(Credited to Robert Duffy)</small>
+| {{nom}}
+|-
+| Best Cinematography in a Video <small>(Credited to Harris Savides)</small>
+| {{nom}}
+|-
+| [[1996 MTV Video Music Awards|1996]]
+| "[[Runaway (Janet Jackson song)|Runaway]]"
+| Best Choreography in a Video <small>(Credited to Tina Landon)</small>
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1996/|title=1996 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1996 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20100207231413/http://www.mtv.com/ontv/vma/1996/|archive-date=February 7, 2010|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| [[1998 MTV Video Music Awards|1998]]
+| "[[Together Again (Janet Jackson song)|Together Again]]"
+| Best Dance Video 
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1998/|title=1998 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1998 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20100207231649/http://www.mtv.com/ontv/vma/1998/|archive-date=February 7, 2010|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+|rowspan="4"| [[1999 MTV Video Music Awards|1999]]
+|rowspan="4"| "[[What's It Gonna Be?]]"
+| Best Hip-Hop Video
+| {{nom}}
+| align="center" rowspan="4"| <ref>{{cite magazine|url=https://books.google.com/books?id=Fj0DAAAAMBAJ&pg=PA58|date=August 23, 1999|title=Will Smith, TLC, Lauryn Hill And Busta Rhymes Lead MTV Nominations|magazine=[[Jet (magazine)|Jet]]|volume=96|number=12|page=58|access-date=August 30, 2014|publisher=Johnson Publishing Company}}</ref>
+|-
+| Best Direction in a Video <small>(Credited to Hype Williams and Busta Rhymes)</small>
+| {{nom}}
+|-
+| Best Art Direction in a Video <small>(Credited to Regan Jackson)</small>
+| {{nom}}
+|-
+| Best Special Effects in a Video <small>(Credited to Fred Raimondi)</small>
+| {{nom}}
+|-
+|rowspan="4"| [[2001 MTV Video Music Awards|2001]]
+|rowspan="4"|"[[All for You (Janet Jackson song)|All for You]]"
+| Video of the Year
+| {{nom}}
+| align="center" rowspan="4"| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/2001/|title=2001 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 2001 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20140312115126/http://www.mtv.com/ontv/vma/2001/|archive-date=March 12, 2014|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| Best Female Video
+| {{nom}}
+|-
+| Best Dance Video
+| {{nom}}
+|-
+| Best Choreography in a Video <small>(Credited to Shawnette Heard, Marty Kudelka and Roger Lee)</small>
+| {{nom}}
+|-
+| [[Music & Media]]
+| 1986
+| Janet Jackson
+| Female Artist Of The Year - Singles
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.worldradiohistory.com/UK/Music-and-Media/80s/1986/M&M-1986-12-27.pdf|title=Janet Jackson She's In CONTROL|work=[[Music & Media]]|access-date=April 26, 2019}}</ref>
+|-
+| [[Music Week]]
+| 1986
+|''[[Control (Janet Jackson album)|Control]]''
+| Top Dance and Disco Album
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/UK/Music-Week/1987/Music-Week-1987-02-28.pdf#page=26|title=Awards 86|magazine=[[Music Week]]|page=26|access-date=June 18, 2023|date=February 28, 1987}}</ref>
+|-
+| rowspan="2" | [[iHeartRadio MMVAs|MuchMusic Video Awards]]
+| 1995
+| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| Best International Video
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/CANADA/RPM/90s/1995/RPM-1995-09-11.pdf#page=9|title=Nominees announced for '95 MuchMusic Video Awards|magazine=[[RPM (magazine)|RPM]]|page=9|access-date=June 23, 2023|date=September 11, 1995}}</ref>
+|-
+| 1999
+| "[[What's It Gonna Be?!]]"
+| Best International Video
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/CANADA/RPM/90s/1999/RPM-1999-09-20.pdf#page=9|title=Nominees announced for '99 MuchMusic Video Awards|magazine=[[RPM (magazine)|RPM]]|page=9|access-date=June 23, 2023|date=September 20, 1999}}</ref>
+|-
+|rowspan="12" | MVPA Awards
+| 1994
+| "[[If (Janet Jackson song)|If]]"
+| Best Choreography <small>(Awarded to [[Tina Landon]])</small>
+| {{won}} 
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Billboard/90s/1994/BB-1994-12-17-N.pdf#page=32|title=Satellite Films Honored For 'Closer'|magazine=[[Billboard (magazine)|Billboard]]|page=30|access-date=June 22, 2023|date=December 17, 1994}}</ref>
+|-
+|rowspan="3"| 1998
+|rowspan="3"| "[[Got 'Til It's Gone]]"
+| Video of the Year
+| {{nom}} 
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Billboard/90s/1998/BB-1998-04-04.pdf#page=70|title=Ladies Dominate VH1 Honors; MTV Adds Benson To VP Post|magazine=[[Billboard (magazine)|Billboard]]|page=74|access-date=June 22, 2023|date=April 4, 1998}}</ref>
+|-
+| Pop Video of the Year
+| {{nom}} 
+| align="center" rowspan="2"| <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Billboard/90s/1998/BB-1998-03-28.pdf#page=65|title=From Apple To Spice, The MVPA '97 Video Nominees|magazine=[[Billboard (magazine)|Billboard]]|page=65|access-date=June 22, 2023|date=March 28, 1998}}</ref>
+|-
+| Best Art Direction
+| {{nom}} 
+|-
+|rowspan="2"| 2001
+|rowspan="2"| "[[Doesn't Really Matter]]"
+| Soundtrack Video of the Year
+| {{nom}} 
+| align="center" rowspan="2"| <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-03-31.pdf#page=79|title=MVPA Award Nominations|magazine=[[Billboard (magazine)|Billboard]]|page=81|access-date=June 22, 2023|date=March 31, 2001}}</ref>
+|-
+| Best Special Effects In A Music Video
+| {{nom}} 
+|-
+|rowspan="5"| 2002
+| "[[All for You (Janet Jackson song)|All For You]]"
+| Best Choreography
+| {{nom}} 
+| align="center" rowspan="4"|<ref>{{cite web|url=http://www.prnewswire.com/news-releases/the-music-video-production-association-announces-this-years-nominees-for-the-11th-annual-mvpa-awards-76781877.html|title=The Music Video Production Association Announces This Year's Nominees For the 11th Annual MVPA Awards|date=April 4, 2002|archiveurl=https://web.archive.org/web/20131213205000/https://www.prnewswire.com/news-releases/the-music-video-production-association-announces-this-years-nominees-for-the-11th-annual-mvpa-awards-76781877.html|archivedate=December 13, 2013|url-status=dead|access-date=November 23, 2023|publisher=[[PR Newswire]]}}</ref>
+|-
+|rowspan="2"| "[[Someone To Call My Lover]]"
+| Best R&B Video
+| {{nom}} 
+|-
+| Best Hair
+| {{nom}} 
+|-
+|rowspan="2"| "[[Son of a Gun (I Betcha Think This Song Is About You)]]"
+| Best Cinematography
+| {{nom}} 
+|-
+| Best Make-Up
+| {{won}} 
+| align="center" | <ref>{{cite web|url=http://www.mvpa.com/2002_winners.htm|title=11th Annual MVPA Awards Winner's List|publisher=[[MVPA Awards]]|archiveurl=https://web.archive.org/web/20020601150228/http://www.mvpa.com/2002_winners.htm|archivedate=June 1, 2002|url-status=dead|access-date=November 23, 2023}}</ref>
+|-
+| 2005
+| "[[All Nite (Don't Stop)]]"
+| Director of the Year
+| {{won}}
+| align="center" | <ref>{{cite web |url=http://www.mvdbase.com/awards.php?award=MVPA&ed=2005 |title=14th Annual MVPA Awards |author=<!--Not stated--> |date=May 12, 2005 |publisher=MVDBase |access-date=February 2, 2019 |archive-url=https://web.archive.org/web/20120919154322/http://www.mvdbase.com/awards.php?award=MVPA&ed=2005 |archive-date=September 19, 2012 |url-status=dead }}</ref><ref>{{cite web |url=https://www.creativeplanetnetwork.com/news-features/2005-mvpa-award-winners-415157 |title=2005 MVPA Award Winners |author=<!--Not stated--> |date=February 14, 2012 |publisher=Creative Planet |access-date=February 2, 2019}}</ref>
+|-
+| rowspan="22" | [[NAACP Image Award]]s
+| 1986
+| Janet Jackson
+| Outstanding Female Artist
+| {{nom}}
+| align="center" | <ref>{{Cite news|url=https://apnews.com/d0f7888e4df956353a6b68c90847fd48|title='Cosby,' 'Color Purple' Most-Nominated for NAACP Image Awards|website=[[Associated Press]]}}</ref>
+|-
+| 1990
+| Janet Jackson
+| Greater Hartford - Musical and Civil Rights Efforts Award
+| {{won|place=|Honoree}}
+| align="center" | <ref name="Janet Jackson Awards">{{cite web |url=https://www.imdb.com/name/nm0001390/awards |title=Janet Jackson Awards |website=IMDb |access-date=November 25, 2018}}</ref>
+|-
+| 1992
+| Janet Jackson
+| [[NAACP Image Award – Chairman's Award|Chairman's Award]]
+| {{won|place=|Honoree}}
+| align="center" | <ref>{{cite web|url=http://www.deseretnews.com/article/195835/NAACP-HONORS-JANET-JACKSON-FOR-CONTRIBUTIONS-TO-CHARITY.html|archive-url=https://web.archive.org/web/20150626163402/http://www.deseretnews.com/article/195835/NAACP-HONORS-JANET-JACKSON-FOR-CONTRIBUTIONS-TO-CHARITY.html|url-status=dead|archive-date=June 26, 2015|title=NAACP Honors Janet Jackson for Contributions To Charity|work=[[Deseret News]]|access-date=August 30, 2014|date=November 26, 1991}}</ref>
+|-
+| rowspan="2" | 1994
+| Janet Jackson
+| Outstanding Female Artist
+| {{nom}}
+| align="center" | <ref>{{cite web| url-status = live| archive-url = https://ghostarchive.org/varchive/youtube/20211205/de8rslpQcLY| archive-date = 2021-12-05| url = https://www.youtube.com/watch?v=de8rslpQcLY| title = Nippy wins Outstanding Female Artist Award | website=[[YouTube]]| date = August 9, 2018}}{{cbignore}}</ref>
+|-
+| ''[[Poetic Justice (film)|Poetic Justice]]''
+| [[NAACP Image Award for Outstanding Actress in a Motion Picture#1990s|Outstanding Lead Actress in a Motion Picture]]
+| {{nom}}
+| align="center" | <ref name="Poetic"/>
+|-
+|rowspan="2"| 1996
+| "[[Runaway (Janet Jackson song)|Runaway]]"
+|rowspan="2"| Outstanding Music Video 
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{Cite web|url=https://books.google.com/books?id=TFkEAAAAMBAJ&dq=naacp+image+awards&pg=PA18|title = The Crisis}}</ref>
+|-
+| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| {{nom}}
+|-
+|rowspan="2"| 1999
+|rowspan="2"| ''Janet: The Velvet Rope''
+| [[NAACP Image Award for Outstanding Variety – Series or Special|Outstanding Variety Series/Special]]
+| {{nom}}
+| align="center" rowspan="2" | <ref name="Emmy">{{cite web|url=https://www.imdb.com/title/tt0208234/awards|title=Janet: The Velvet Rope|work=[[IMDb]]|access-date=August 30, 2014}}</ref>
+|-
+| Outstanding Performance in a Variety Series/Special 
+| {{nom}}
+|-
+| 2000
+| "[[Doesn't Really Matter]]"
+| [[NAACP Image Award for Outstanding Music Video|Outstanding Music Video]]
+| {{nom}}
+| align="center" | <ref name="Janet Jackson Awards"/>
+|-
+|rowspan="2"| 2002
+| Janet Jackson
+| [[NAACP Image Award for Outstanding Female Artist|Outstanding Female Artist]]
+| {{nom}}
+|align="center" rowspan="2"| <ref name="Image">{{cite web|url=http://www.naacpimageawards.org/nomineeslist.html |title=Press Conference List of Nominees |work=[[Image Awards]] |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20011207195105/http://www.naacpimageawards.org/nomineeslist.html |archive-date=December 7, 2001 }}</ref>
+|-
+| "[[All for You (Janet Jackson song)|All for You]]"
+| Outstanding Music Video
+| {{nom}}
+|-
+| 2005
+| Janet Jackson
+| Outstanding Female Artist 
+| {{nom}}
+| align="center" | <ref>{{cite news|url=https://variety.com/2005/film/news/ray-usher-lead-image-noms-1117916631/|title='Ray,' Usher lead Image noms|work=[[Variety (magazine)|Variety]]|access-date=August 30, 2014|first=Jenn|last=Thompson|date=January 20, 2005}}</ref>
+|-
+| 2008
+| ''[[Why Did I Get Married?]]''
+| [[NAACP Image Award for Outstanding Supporting Actress in a Motion Picture#Winners and nominees|Outstanding Supporting Actress in a Motion Picture]]
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.imdb.com/title/tt0906108/Awards|title=Why Did I Get Married? - Awards - IMDb|work=[[IMDb]]|access-date=August 30, 2014}}</ref>
+|-
+| 2011 
+| ''[[Why Did I Get Married Too?]]''
+| Outstanding Actress in a Motion Picture 
+| {{nom}}
+| align="center" | <ref>{{cite web|url=https://www.imdb.com/title/tt1391137/Awards|title=Why Did I Get Married Too? - Awards - IMDb|work=[[IMDb]]|access-date=August 30, 2014}}</ref>
+|-
+|rowspan="6" | 2016
+| Janet Jackson 
+| Outstanding Female Artist
+| {{nom}}
+|align="center" rowspan="6"| <ref>{{Cite web|url=https://variety.com/2016/film/news/naacp-awards-winners-list-image-creed-queen-latifah-1201698809/|title = 'Straight Outta Compton,' 'Empire,' Michael B. Jordan Top NAACP Image Awards|date = February 6, 2016}}</ref>
+|-
+|rowspan="3"| "[[No Sleeep]]"
+| [[NAACP Image Award for Outstanding Duo or Group|Outstanding Duo or Group]]
+| {{nom}}
+|-
+| Outstanding Music Video
+| {{nom}}
+|-
+|rowspan="2"| Outstanding Song
+| {{nom}}
+|-
+| "[[Unbreakable (Janet Jackson song)|Unbreakable]]"
+| {{nom}}
+|-
+| ''[[Unbreakable (Janet Jackson album)|Unbreakable]]''
+| [[NAACP Image Award for Outstanding Album|Outstanding Album]]
+| {{nom}}
+|-
+| 2019
+| Janet Jackson
+| [[NAACP Image Award for Outstanding Female Artist|Outstanding Female Artist]]
+| {{nom}}
+| align="center" | <ref>{{cite magazine |url=https://variety.com/2019/film/news/black-panther-naacp-image-awards-nominations-1203138544/ |title='Black Panther' Leads NAACP Image Awards Nominations |last=McNary |first=Dave |date=February 13, 2019 |magazine=[[Variety (magazine)|Variety]] |access-date=February 13, 2019 }}</ref>
+|-
+| Nancy Susan Reynolds Award
+| 1990
+| "[[Let's Wait Awhile]]"
+| Outstanding Portrayals of Sexual Issues - Music Videos
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.sun-sentinel.com/news/fl-xpm-1990-11-19-9002260534-story.html|title=SHOWS WIN AWARDS FOR HANDLING OF SEX ISSUES|work=[[Los Angeles Daily News]]|date=November 19, 1990 |access-date=March 4, 2019}}</ref>
+<ref name="Angelfire">{{Cite web | url=https://www.angelfire.com/pop2/janetjackson1/achievements.html |title = Janet Jackson-Kharyzma's tribute-Achievements}}</ref>
+|-
+|rowspan="9" | [[National Association of Recording Merchandisers|NARM Awards]]
+|rowspan="3"| 1987
+|rowspan="3"| ''[[Control (Janet Jackson album)|Control]]''
+| Best-Selling Album
+| {{nom}}
+| align="center" rowspan="3"| <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1987/CB-1987-02-14.pdf|title=NARM Announces Best Seller Nominees|magazine=[[Cash Box (magazine)|Cash Box]]|page=30|access-date=June 17, 2023|date=February 14, 1987}}</ref>
+|-
+| Best-Selling Album, Female
+| {{nom}}
+|-
+| Best-Selling Black Album, Female
+| {{nom}}
+|-
+| 1990
+|rowspan="3"| ''[[Rhythm Nation 1814]]''
+| Best-Selling Black Album, Female
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Billboard/90s/1990/BB-1990-03-31.pdf#page=58|title=New Kids Top NARM's Best-Seller List|magazine=[[Billboard (magazine)|Billboard]]|page=60|access-date=June 22, 2023|date=March 31, 1990}}</ref>
+|-
+|rowspan="2"| 1991
+| Best-Selling Album, Female
+| {{won}}
+| align="center" rowspan="2"|<ref>{{cite magazine|url=https://worldradiohistory.com/Archive-All-Music/Billboard/90s/1991/BB-1991-04-13.pdf#page=60|title=Best Seller Awards: Jackson, Madonna Take 2|magazine=[[Billboard (magazine)|Billboard]]|page=46|access-date=June 22, 2023|date=April 13, 1991}}</ref>
+|-
+| Best-Selling Black Album, Female
+| {{won}}
+|-
+|rowspan="3"| 1994
+|rowspan="3"| ''[[janet.]]''
+| Best-Selling Recording of the Year
+| {{won}}
+| align="center" rowspan="3"| <ref>{{cite magazine|url=https://books.google.com/books?id=QQgEAAAAMBAJ&pg=RA1-PA47|title=Jackson, Pearl Jam Honored As Best Sellers|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=April 9, 1994}}</ref>
+|-
+| Best-Selling Pop Recording
+| {{won}}
+|-
+| Best-Selling R&B Recording
+| {{won}}
+|-
+| National Association of Black Owned Broadcasters Awards
+| 2002
+| Janet Jackson
+| Entertainer of the Year
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.bmi.com/news/entry/233086|title=NABOB Honors Janet Jackson and Bo Diddley at Annual Awards Dinner|work=BMI.com|access-date=August 30, 2014|date=March 10, 2002}}</ref>
+|-
+| rowspan="8" | [[Nickelodeon Kids' Choice Awards]]
+| 1990
+| Janet Jackson
+| Favorite Female Musician/Group
+| {{nom}}
+| align="center" | <ref>{{cite web| url-status = live| archive-url = https://ghostarchive.org/varchive/youtube/20211205/IpM7HSxxRgA| archive-date = 2021-12-05| url = https://www.youtube.com/watch?v=IpM7HSxxRgA| title = Kids Choice Awards in Music Commercial 1990 | website=[[YouTube]]| date = October 17, 2014}}{{cbignore}}</ref>
+|-
+| 1991
+| Janet Jackson
+| Favorite Female Musician/Group
+| {{nom}}
+| align="center" | <ref>{{cite news|url=https://www.newspapers.com/clip/51933161/do-you-know-what-your-child-is-watching/|title=Do you know what your child is watching?|newspaper=[[Quad-City Times]]|last=Lorenzen|first=Ron|page=3B|via=[[Ancestry.com#Newspapers.com|Newspapers.com]]|date=April 8, 1991|access-date=August 18, 2021}}</ref>
+|-
+|rowspan="2"| 1994
+| Janet Jackson
+| Favorite Singer
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{cite magazine|url=https://books.google.com/books?id=RggEAAAAMBAJ&pg=PA50|title=Kid's Choice|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=April 30, 1994}}</ref>
+|-
+| "[[Again (Janet Jackson song)|Again]]"
+| Favorite Song
+| {{nom}}
+|-
+| 1995
+| Janet Jackson
+| Favorite Singer 
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://news.google.com/newspapers?nid=1290&dat=19950607&id=dSNUAAAAIBAJ&pg=4082,3529735|title=O'Donnell, Carrey are kids' meow|work=The News|access-date=August 30, 2014}}</ref>
+|-
+| 2001 
+| ''[[The Nutty Professor II: The Klumps]]''
+| [[2001 Kids' Choice Awards#Favorite Movie Actress|Favorite Movie Actress]]
+| {{nom}}
+| align="center" | <ref name="Nutty">{{cite web|url=https://www.imdb.com/title/tt0144528/Awards|title=Nutty Professor II: The Klumps - IMDb|work=[[IMDb]]|access-date=August 30, 2014}}</ref>
+|-
+|rowspan="2"| 2002
+|rowspan="2"| Janet Jackson
+| [[2002 Kids' Choice Awards#Wannabe Award|"Wannabe" Role Model Award]]
+| {{won}}
+| align="center" rowspan="2"| <ref>{{cite web|url=http://www.kidzworld.com/article/2046-nickelodeon-2002-kids-choice-Awards|title=Nickelodeon: 2002 Kids' Choice Awards|work=KidzWorld.com|access-date=August 30, 2014}}</ref>
+|-
+| [[2002 Kids' Choice Awards#Favorite Female Singer|Favorite Female Singer]]
+| {{nom}}
+|-
+| rowspan="4"| Nielsen BDS Awards
+| rowspan="2"| 2002
+| "[[All for You (Janet Jackson song)|All for You]]"
+| 300,000 Spins Award
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=_AsEAAAAMBAJ&q=bdscertified+janet+jackson&pg=PA2|title=BDS Certified Spin Awards |magazine=Billboard |access-date=March 4, 2019 |date=July 20, 2002 }}</ref>
+|-
+| "[[Someone to Call My Lover]]"
+| 200,000 Spins Award
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=Qg8EAAAAMBAJ&q=spin |title=BDS Certified Spin Awards |magazine=Billboard |access-date=January 12, 2019 |date=May 25, 2002 }}</ref>
+|-
+| 2004
+| "[[Luv Me, Luv Me]]"
+| 200,000 Spins Award
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=1hAEAAAAMBAJ&q=bdscertified+janet&pg=PT1|title=BDS Certified Spin Awards |magazine=Billboard |access-date=March 4, 2019 |date=May 15, 2004 }}</ref>
+|-
+| 2006
+| "[[Call on Me (Janet Jackson song)|Call on Me (feat. Nelly)]]"
+| 50,000 Spins Award
+| {{won}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=xg0EAAAAMBAJ&q=bdscertified+janet+jackson&pg=PA81|title=BDS Certified Spin Awards |magazine=Billboard |date=September 23, 2006 |access-date=March 4, 2019 }}</ref>
+|-
+| [[NRJ Awards]]
+| 2001
+| "[[Doesn't Really Matter]]"
+| Best Song from a Movie
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.janet-world.com/news/december2000.shtml |archive-url=https://web.archive.org/web/20010522025559/http://www.janet-world.com/news/december2000.shtml |url-status=dead |archive-date=May 22, 2001 |title=NRJ Radio Awards |work=JanetWorld |access-date=August 30, 2014 }}</ref>
+|-
+| [[Pandora Radio]]
+| 2018
+| Janet Jackson
+| Billionaire Award
+| {{won}}
+| align="center" | <ref>{{cite web |url=https://www.instagram.com/p/BjqCQuxh8Uy/  |archive-url=https://ghostarchive.org/iarchive/s/instagram/BjqCQuxh8Uy |archive-date=2021-12-24 |url-access=limited|title=@pandora honors Janet |author=<!--Not stated-->|date=June 5, 2018 |publisher=[[Pandora Radio]] |access-date=January 19, 2019 |quote=For Black Music Month we are celebrating some iconic artists who have over a billion spins on Pandora. Who better to kick us off than @janetjackson.}}{{cbignore}}</ref><ref>{{cite web |url=https://thatgrapejuice.net/2018/06/janet-jackson-receives-pandora-plaque-honoring-over-1-billion-streams/ |title=Janet Jackson Receives Pandora Plaque Honoring Over 1 Billion Streams |author=Sam |date=June 6, 2018 |publisher=That Grape Juice |access-date=January 19, 2019 }}</ref>
+|-
+| rowspan="3"| [[People's Choice Awards]]
+| 1990
+| Janet Jackson
+| Favorite Female Musical Performer 
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://search.peopleschoice.com/v/26948477/debbie-gibson-and-edward-james-olmos-also-present-the-nominees-for-the-16th-annual-favorite-female-musical-performer-people-s-choice-Award.htm|title=Nominees for the 16th Annual "Favorite Female Musical Performer" People's Choice Award|work=Peopleschoice.com|access-date=August 30, 2014|archive-url=https://web.archive.org/web/20141129020414/http://search.peopleschoice.com/v/26948477/debbie-gibson-and-edward-james-olmos-also-present-the-nominees-for-the-16th-annual-favorite-female-musical-performer-people-s-choice-award.htm|archive-date=November 29, 2014|url-status=dead|df=mdy-all}}</ref>
+|-
+| 2001
+| ''[[The Nutty Professor II: The Klumps]]''
+| Favorite Comedy Motion Picture 
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.janet-world.com/news/december2000.shtml |archive-url=https://web.archive.org/web/20010522025559/http://www.janet-world.com/news/december2000.shtml |url-status=dead |archive-date=May 22, 2001 |title=People's choice Award! |work=Janet World |access-date=August 30, 2014 }}</ref>
+|-
+| 2016
+| Janet Jackson
+| [[42nd People's Choice Awards#Music|Favorite R&B Artist]]
+| {{nom}}
+| align="center" | <ref>{{cite web|title=List: Who won People's Choice Awards? |url=https://www.usatoday.com/story/life/people/2016/01/06/peoples-choice-awards-winners/78391812/ |website=[[USA Today]] |date=January 6, 2016 |archive-url=https://web.archive.org/web/20160108044754/http://www.usatoday.com/story/life/people/2016/01/06/peoples-choice-awards-winners/78391812/ |archive-date=January 8, 2016 |url-status=live |df=mdy }}</ref>
+|-
+| ''[[People (magazine)|People]]''
+| 2001
+| "All for You"
+| Best Song
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://people.com/people/article/0,,20136102,00.html |archive-url=https://web.archive.org/web/20160304050344/https://people.com/people/article/0,,20136102,00.html |url-status=dead |archive-date=March 4, 2016 |title=Best of Song |work=[[People Magazine]] |access-date=February 7, 2019 }}</ref>
+|-
+| Perfect 10 (Singapore)
+| 1993
+| Janet Jackson
+| Best Pop Female
+| {{won}}
+| align="center" | <ref>{{cite news|url=https://eresources.nlb.gov.sg/newspapers/Digitised/Article/straitstimes19931210-1.2.68.6.4|newspaper=[[The Straits Times]]|title=
+Perfectly fun and rewarding|author=Keshvani, Nazir|publisher=NewspaperSG|access-date=June 22, 2023|date=December 10, 1993}}</ref>
+|-
+| rowspan="4" | [[Pollstar|Pollstar Awards]]
+| 1990
+| [[Rhythm Nation World Tour 1990|Rhythm Nation World Tour]]
+| Most Creative Stage Production
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=http://www.pollstarpro.com/PCIA-Static/awards1990.htm|title=Pollstar Awards Archive 1990|magazine=[[Pollstar]]|archive-url=https://web.archive.org/web/20120415125702/http://www.pollstarpro.com/PCIA-Static/awards1990.htm|access-date=October 7, 2023|archive-date=April 15, 2012}}</ref>
+|-
+| 1998
+| [[The Velvet Rope Tour]]
+| Most Creative Stage Production
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=http://www.pollstarpro.com/PCIA-Static/awards1998.htm|title=Pollstar Awards Archive 1998|magazine=[[Pollstar]]|archive-url=https://web.archive.org/web/20120415125716/http://www.pollstarpro.com/PCIA-Static/awards1998.htm|access-date=October 7, 2023|archive-date=April 15, 2012}}</ref>
+|-
+| 2001
+| [[All for You Tour]]
+| Most Creative Stage Production
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=http://www.pollstarpro.com/PCIA-Static/awards2001.htm|title=Pollstar Awards Archive 2001|magazine=[[Pollstar]]|archive-url=https://web.archive.org/web/20120415125517/http://www.pollstarpro.com/PCIA-Static/awards2001.htm|access-date=October 7, 2023|archive-date=April 15, 2012}}</ref>
+|-
+| 2025
+| [[Janet Jackson: Together Again]]
+| R&B Tour of the Year
+| {{nom}}
+| align="center" | <ref>{{cite web|url=https://www.billboard.com/pro/pollstar-awards-2025-nominations-taylor-swift-zach-bryan/|title=Taylor Swift, Olivia Rodrigo, Coldplay & More Nominated for 2025 Pollstar Awards |last=Grein |first=Paul |date=November 8, 2024 |magazine=[[Billboard (magazine)|Billboard]]|archive-url=https://web.archive.org/web/20241110162750/https://www.billboard.com/pro/pollstar-awards-2025-nominations-taylor-swift-zach-bryan/|access-date=November 10, 2024|archive-date=November 10, 2024}}</ref>
+|-
+| Silver Horn Film & TV Awards
+| 2022
+| [[Janet Jackson (TV series)|JANET JACKSON.]]
+| Best Documentary (Film or TV)
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.silverhornawards.com/|title=2022 Silver Horn Film & TV Award Winners|publisher=Silver Horn Film & TV Awards|access-date=May 13, 2022|archive-date=March 14, 2022|archive-url=https://web.archive.org/web/20220314090740/https://www.silverhornawards.com/|url-status=usurped}}</ref>
+|-
+|rowspan="19"| [[Soul Train Music Awards]]
+|rowspan="2"| 1987
+| ''[[Control (Janet Jackson album)|Control]]''
+| [[1987 Soul Train Music Awards#Album of the Year - Female|Album of the Year, Female]]
+| {{won}}
+| align="center" rowspan="2"| <ref>{{cite news|last=Harrington|first=Richard|url=https://www.washingtonpost.com/archive/lifestyle/1987/03/24/classy-soul-train-awards/0b541594-bb47-4ee1-8b1c-eeec78bf572f/|newspaper=[[The Washington Post]]|title=Classy Soul Train Awards|date=March 24, 1987|accessdate=August 19, 2023|archive-url=https://web.archive.org/web/20190502173807/https://www.washingtonpost.com/archive/lifestyle/1987/03/24/classy-soul-train-awards/0b541594-bb47-4ee1-8b1c-eeec78bf572f/|url-status=live|archive-date=May 2, 2019}}</ref>
+|-
+| "[[What Have You Done for Me Lately]]"
+| [[1987 Soul Train Music Awards#Best Music Video|Music Video of the Year]]
+| {{won}}
+|-
+|rowspan="2"| 1988
+| "[[The Pleasure Principle (song)|The Pleasure Principle]]"
+| [[Soul Train Music Award for Best R&B/Soul Single – Female|Best Single, Female]]
+| {{nom}}
+| align="center" | <ref>{{cite news|url=https://news.google.com/newspapers?id=WHwlAAAAIBAJ&pg=1824,1006825&dq=1988+soul+train+awards+nominees&hl=en|title=Showtime: 'Soul Train Music Awards' to Honor Gladys Knight and the Pips with trophy|newspaper=[[The Washington Afro American]] |date=March 29, 1988|accessdate=August 19, 2023|page=6C}}</ref>
+|-
+| "[[Control (Janet Jackson song)|Control]]"
+| [[1988 Soul Train Music Awards#Best Music Video|Music Video of the Year]]
+| {{won}}
+| align="center" | <ref>{{cite news|url=https://news.google.com/newspapers?id=WHwlAAAAIBAJ&pg=4413,1111334&dq=1988+soul+train+music+awards&hl=en|title=Showtime: Jackson is top winner at Soul Train Awards |newspaper=[[The Washington Afro American]]|date=April 5, 1988|accessdate=August 19, 2023|page=6C|archive-url=https://web.archive.org/web/20230819223853/https://news.google.com/newspapers?id=WHwlAAAAIBAJ&pg=4413,1111334&dq=1988+soul+train+music+awards&hl=en|url-status=live|archive-date=August 19, 2023}}</ref>
+|-
+|rowspan="3"| 1990
+| ''[[Rhythm Nation 1814]]''
+| [[1990 Soul Train Music Awards#Best R.26B.2FUrban Contemporary Album.2C Female|Album of the Year, Female]]
+| {{won}}
+| align="center" rowspan="3"| <ref>{{cite news|last=Hunt|first=Dennis|url=https://www.latimes.com/archives/la-xpm-1990-03-16-ca-190-story.html|newspaper=[[Los Angeles Times]]|title=The Award That Soul Train Didn't Bestow|date=March 16, 1990|accessdate=August 19, 2023|archive-url=https://web.archive.org/web/20230819225338/https://www.latimes.com/archives/la-xpm-1990-03-16-ca-190-story.html|url-status=live|archive-date=August 19, 2023}}</ref>
+|-
+| "[[Miss You Much]]"
+| [[1990 Soul Train Music Awards#Best R.26B.2FUrban Contemporary Single.2C Female|Single of the Year, Female]]
+| {{won}}
+|-
+| "[[Rhythm Nation]]"
+| [[1990 Soul Train Music Awards#Best Music Video|Music Video of the Year]]
+| {{won}}
+|-
+|rowspan="2"| 1991
+|rowspan="2"| "[[Alright (Janet Jackson song)|Alright]]"
+| [[1991 Soul Train Music Awards#Best Music Video|Music Video of the Year]]
+| {{won}}
+| align="center" rowspan="2"| <ref>{{cite web|url=https://www.upi.com/Archives/1991/01/23/Soul-Train-Music-Awards-nominees/5841664606800/|work=[[United Press International|UPI]]|title=Soul Train Music Awards nominees|date=January 23, 1991|accessdate=August 19, 2023|archive-url=https://archive.today/20230819230613/https://www.upi.com/Archives/1991/01/23/Soul-Train-Music-Awards-nominees/5841664606800/|url-status=live|archive-date=August 19, 2023}}</ref>
+|-
+| [[Soul Train Music Award for Best R&B/Soul Single – Female|Best Single, Female]]
+| {{nom}}
+|-
+| 1992
+| Janet Jackson
+| [[1992 Soul Train Music Awards#Sammy Davis Jr. Award for Entertainer of the Year|Sammy Davis, Jr. Entertainer of the Year Award]]
+| {{won|place=|Honoree}}
+| align="center" | <ref>{{cite news|last=Hunt|first=Dennis|url=https://www.latimes.com/archives/la-xpm-1992-03-12-ca-5266-story.html |newspaper=[[Los Angeles Times]]|title=Year of the Newcomer at Soul Train : * Pop music: Color Me Badd, Jodeci and Lisa Fischer sweep key awards during the sixth annual R&B;/soul awards competition.|date=March 12, 1992|accessdate=August 19, 2023|archive-url=https://web.archive.org/web/20190407203327/https://www.latimes.com/archives/la-xpm-1992-03-12-ca-5266-story.html|url-status=live|archive-date=April 7, 2019}}</ref>
+|-
+|rowspan="4"| 1994
+| "[[If (Janet Jackson song)|If]]"
+| [[1994 Soul Train Music Awards#Best Music Video|Music Video of the Year]]
+| {{won}}
+| align="center" rowspan="4"| <ref>Sources for Nominations/Winners
+*The Nominations: {{cite magazine|url=https://books.google.com/books?id=KQgEAAAAMBAJ&pg=PA20|title=Janet, Toni Lead Soul Train Nominees|magazine=[[Billboard (magazine)|Billboard]]|date=February 19, 1994|access-date=August 30, 2014|volume=106|number=8|page=20}}
+*The Winners: {{cite news|author=Los Angeles Times Staff|url=https://www.latimes.com/archives/la-xpm-1994-03-16-me-34714-story.html|date=March 16, 1994|title=Braxton Wins Top Soul Train Awards|newspaper=[[Los Angeles Times]]|access-date=August 19, 2023|archive-url=https://web.archive.org/web/20230819234046/https://www.latimes.com/archives/la-xpm-1994-03-16-me-34714-story.html|url-status=live|archive-date=August 19, 2023}}</ref>
+|-
+| ''[[janet.]]''
+| [[1994 Soul Train Music Awards#R.26B Album of the Year.2C Female|Album of the Year, Female]]
+| {{nom}}
+|-
+| "[[That's the Way Love Goes (Janet Jackson song)|That's the Way Love Goes]]"
+| [[1994 Soul Train Music Awards#Best R.26B Single.2C Female|Single of the Year, Female]]
+| {{nom}}
+|-
+| "That's the Way Love Goes"
+| [[1994 Soul Train Music Awards#R.26B.2FSoul Song of the Year|Song of the Year]]
+| {{nom}}
+|-
+| 1995
+| "[[Any Time, Any Place]]"
+| [[Soul Train Music Award for Best R&B/Soul Single – Female|Best Single, Female]]
+| {{nom}}
+| align="center" | <ref>{{cite magazine|last=Reynolds|first=J. R.|url=https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-02-18.pdf#page=20|title=Boyz II Men Are Top Soul Train Nominees|magazine=[[Billboard (magazine)|Billboard]]|page=20|date=February 18, 1995|access-date=December 3, 2023}}</ref>
+|-
+| 1998
+| ''[[The Velvet Rope]]''
+| [[1998 Soul Train Music Awards#Best R.26B.2FSoul Album - Female|Album of the Year, Female]]
+| {{nom}}
+| align="center" | <ref>{{cite magazine|last=Samuels|first=Anita M.|url=https://books.google.com/books?id=5A0EAAAAMBAJ&pg=PA18|title=Puff Daddy Picks Up 5 Nods For Soul Train Music Awards|magazine=[[Billboard (magazine)|Billboard]]|date=February 14, 1998|access-date=August 30, 2014|volume=110|number=7|page=18}}</ref>
+|-
+| 2000
+| "[[What's It Gonna Be?!]]"
+| [[2000 Soul Train Music Awards#The Michael Jackson Award for Best R.26B.2FSoul or Rap Music Video|Music Video of the Year]]
+| {{won}}
+| align="center" | <ref>{{cite web|author=CBS News Staff|url=https://www.cbsnews.com/news/tlc-wins-2-at-soul-train-awards/|work=[[CBS News]]|title=TLC Wins 2 At Soul Train Awards|date=March 5, 2000|accessdate=August 19, 2023|archive-url=https://web.archive.org/web/20230819232007/https://www.cbsnews.com/news/tlc-wins-2-at-soul-train-awards/|url-status=live|archive-date=August 19, 2023}}</ref>
+|-
+| 2015
+| Janet Jackson
+| [[2015 Soul Train Music Awards#Best R.26B.2FSoul Female Artist|Best R&B/Soul Female Artist]]
+| {{nom}}
+| align="center" | <ref>{{Cite web |url=http://www.philly.com/philly/blogs/entertainment/celebrities_gossip/20151016_WENN_Mark_Ronson_s_Uptown_Funk_leads_Soul_Train_Awards.html |title=Mark Ronson's Uptown Funk leads Soul Train Awards |access-date=October 16, 2015 |archive-date=October 17, 2015 |archive-url=https://web.archive.org/web/20151017233442/http://www.philly.com/philly/blogs/entertainment/celebrities_gossip/20151016_WENN_Mark_Ronson_s_Uptown_Funk_leads_Soul_Train_Awards.html |url-status=dead }}</ref>
+|-
+| 2018
+| "[[Made for Now]]"
+| [[2018 Soul Train Music Awards|Best Dance Performance]]
+| {{nom}}
+| align="center" | <ref>{{cite web |url=https://www.ebony.com/entertainment/soul-train-awards-2018-the-complete-winners-list/ |title=Soul Train Awards 2018: The Complete Winners List |last=Bennett |first=Jessica |date=November 26, 2018 |publisher=[[Ebony (Magazine)|Ebony]] |access-date=December 27, 2018}}</ref>
+|-
+|rowspan="2" | [[The Source (magazine)|The Source Music Awards]]
+| 1999
+| "[[What's It Gonna Be?!]]"
+| Music Video of the Year
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.mtv.com/news/516748/dmx-lauryn-hill-outkast-big-winners-at-source-Awards/|archive-url=https://web.archive.org/web/20141206195022/http://www.mtv.com/news/516748/dmx-lauryn-hill-outkast-big-winners-at-source-awards/|url-status=dead|archive-date=December 6, 2014|title=DMX, Lauryn Hill, OutKast Big Winners At Source Awards|work=[[MTV News]]|access-date=August 30, 2014}}</ref>
+|-
+| 2004
+| Janet Jackson
+| Female Artist of the Year 
+| {{nom}}
+| align="center" | <ref>{{cite news|url=http://usatoday30.usatoday.com/life/music/news/2004-09-09-source-list-noms_x.htm|title=List of nominees for 2004 Source Awards|agency=[[Associated Press]]|access-date=August 30, 2014|date=September 9, 2004}}</ref>
+|-
+| Surround Music Awards
+| 2003
+| ''[[Janet: Live in Hawaii]]''
+| Best Concert Video
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=Tw8EAAAAMBAJ&pg=PA12|title=2003 Surround Music Award Nominees|magazine=[[Billboard (magazine)|Billboard]]|date=December 6, 2003|access-date=October 16, 2023}}</ref>
+|-
+| [[TEC Awards]]
+| 2002
+| [[All for You Tour]]
+| Outstanding Creative Achievement, Tour Production
+| {{nom}}
+| align="center" | <ref>{{cite web|url=https://www.mixonline.com/recording/18th-annual-technical-excellence-creativity-awards-nominees-372643 |title=18th Annual Technical Excellence & Creativity Awards Nominees |work=MixOnline.com |access-date=August 30, 2014 |url-status=live |archive-url=https://web.archive.org/web/20150623172228/http://www.mixonline.com/news/profiles/18th-annual-technical-excellence-creativity-Awards-nominees/372643 |archive-date=June 23, 2015 }}</ref>
+|-
+|rowspan="4"| Teen Choice Awards
+|rowspan="3"| 2001
+| Janet Jackson
+| [[Teen Choice Award for Choice Music – Female Artist#2000s|Choice Female Artist]]
+| {{nom}}
+| align="center" rowspan="3"|{{citation needed|date=October 2022}}
+|-
+| "[[All for You (Janet Jackson song)|All for You]]"
+| [[Teen Choice Award for Choice Music – Single#2000s|Choice Single]]{{citation needed|date=March 2016}}
+| {{nom}}
+|-
+| ''[[All for You (Janet Jackson album)|All for You]]''
+| [[2001 Teen Choice Awards#Music|Choice Album]]
+| {{nom}}
+|-
+| 2002
+| Janet Jackson
+| [[Teen Choice Award for Choice Music – Female Artist#2000s|Choice Female Artist]]
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://www.billboard.com/articles/news/75549/j-lo-britney-top-teen-choice-noms|title=J. Lo, Britney Top Teen Choice Noms|magazine=[[Billboard (magazine)|Billboard]]|date=June 3, 2002|access-date=August 30, 2014}}</ref>
+|-
+| Telly Awards
+| 2005
+| "History: Pass it On" Campaign
+| Silver Telly Award in Education category
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.d-word.com/people/LG|title=The D-Word|publisher=D-Word.com|access-date=August 30, 2014}}</ref><br /><ref>{{cite web|url=http://www.tellyAwards.com/winners/list/?l=B&event=6&category=1&Award=S |title=26th Annual Telly Awards |publisher=TellyAwards.com |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20061112030154/http://www.tellyawards.com/winners/list/?l=B&event=6&category=1&Award=S |archive-date=November 12, 2006 }}</ref>
+|-
+| rowspan="3" | TMF Awards (Netherlands)
+| 1998
+| Janet Jackson
+| Best International Female Singer
+| {{won}}
+| align="center" | <ref>{{cite web|url=https://www.youtube.com/watch?v=g3ZPmnUElUY|title=JANET JACKSON "I GET LONELY" RARE TMF AWARDS LIVE THE NETHERLANDS 1998|publisher=Weglarz TV|access-date=March 4, 2019}}{{cbignore}}{{Dead YouTube link|date=February 2022}}</ref>
+|-
+| 1999
+| Janet Jackson
+| Best International Female Singer{{citation needed|date=March 2016}}
+| {{won}}
+|
+|-
+| 2001
+| Janet Jackson
+| Best International Female Singer
+| {{nom}}
+|-
+| [[TV Land Award]]s
+| 2006
+| Cast of ''[[Good Times]]''
+| Impact Award
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://qctimes.com/lifestyles/leisure/tv-legends-turn-out-for-Awards/article_09d3fe45-dc07-52c3-afcf-7db35606ddf4.html|title=TV legends turn out for Awards|work=QCTimes.com|date=March 21, 2006 |access-date=August 30, 2014}}</ref>
+|-
+| TVZ Video Awards
+| 1995
+| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| International Video of the Year
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.michaeljackson.com/us/node/981099|title=Brazilian TVZ Video Associations|publisher=MichaelJackson.com|access-date=August 30, 2014|archive-url=https://web.archive.org/web/20141111224743/http://www.michaeljackson.com/us/node/981099|archive-date=November 11, 2014|url-status=dead|df=mdy-all}}</ref>
+|-
+|rowspan="2" | Urban Teen Music Awards
+|rowspan="2"| 1987
+| "[[Nasty (Janet Jackson song)|Nasty]]"
+| Best Club Single
+| {{won}}
+| align="center" rowspan="2" | <ref name="digital.library.cornell.edu">{{cite web | url=https://digital.library.cornell.edu/catalog/ss:16057829 | archive-url=https://web.archive.org/web/20190819032432/https://digital.library.cornell.edu/catalog/ss:16057829 | url-status=dead | archive-date=August 19, 2019 | title=Cornell University Library Digital Collections }}</ref>
+|-
+| Janet Jackson
+| Best Female Club Vocal
+| {{won}}
+|-
+| VHI Big in '04 Awards
+| 2004
+| Janet Jackson
+| Big Banned Award
+| {{nom}}
+| align="center" | <ref>{{cite press release|url=http://www.prnewswire.com/news-releases/newlywed-nick-lachey-to-host-vh1-big-in-04-75485782.html|title=Nick Lachey to Host 'VH1 Big in '04'|publisher=PRNewsWire|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="3" | VH1/Vogue Fashion Awards
+| 1998
+| "[[Got 'til It's Gone]]"
+| Most Stylish Music Video
+| {{won}}
+| align="center" | <ref>{{Cite web|url=https://www.cbsnews.com/news/passion-for-fashion-on-vh1/|title = Passion for Fashion on VH1|website = [[CBS News]]| date=October 26, 1998 }}</ref>
+|-
+| rowspan="2"| 2000
+| "[[Doesn't Really Matter]]"
+| Most Stylish Music Video
+| {{won}}
+| align="center" | <ref>{{cite web|url=http://www.vh1.com/insidevh1/events/fashion2000/stylish.jhtml |title=Most Stylish Video |publisher=VH1.com |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20001018034311/http://www.vh1.com/insidevh1/events/fashion2000/stylish.jhtml |archive-date=October 18, 2000 }}</ref>
+|-
+| Janet Jackson
+| Most Fashionable Female Artist
+| {{nom}}
+| align="center" | <ref>{{cite web|url=http://www.aparchive.com/metadata/ENTERTAINMENT-DAILY-ENT1-VH1-VOGUE-FASHION-AwardS/4a380a720b01bd40e42ec8c029de9b85?query=liv+tyler&current=3&orderBy=Relevance&hits=3&referrer=search&search=%2Fsearch%3Fquery%3Dliv%2520tyler%26allFilters%3DStella%2520McCartney%3APeople%2CGisele%2520Bundchen%3APeople&allFilters=Stella+McCartney%3APeople%2CGisele+Bundchen%3APeople&productType=IncludedProducts&page=1&b=de9b85|title=Entertainment Daily: ENT1- VH1/Vogue Fashion Awards|publisher=[[Associated Press]]|access-date=August 30, 2014}}</ref>
+|-
+| VH1 Video Music Awards
+| 1998
+| "[[I Get Lonely]]"
+| Sexiest Music Video of the Year 
+| {{nom}}
+| align="center" | <ref>{{cite magazine|url=https://books.google.com/books?id=bw4EAAAAMBAJ&pg=PA90|title=Viewer's to rule VH1 for a week; Denver's music link turns ten|magazine=[[Billboard (magazine)|Billboard]]|date=June 6, 1998|access-date=August 30, 2014}}</ref>
+|-
+|rowspan="4" | VH1 My Music Awards
+|rowspan="2"| 2000
+|rowspan="2"| Janet Jackson
+| Double Threat (Musician-Actors)
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{cite web|author=VH1 Staff|date=November 30, 2000|url=http://www.vh1.com/artists/news/1437140/11302000/aguilera_christina.jhtml|title=Fans Call the Shots at the My VH1 Music Awards|publisher=[[VH1]]|access-date=August 12, 2023|url-status=dead|archive-url=https://web.archive.org/web/20031223184935/http://www.vh1.com/artists/news/1437140/11302000/aguilera_christina.jhtml|archive-date=December 23, 2003}}</ref>
+|-
+| Woman of the Year
+| {{nom}}
+|-
+|rowspan="2"| 2001
+|rowspan="2"| Janet Jackson
+| My Favorite Female
+| {{nom}}
+| align="center" rowspan="2"| <ref>{{cite web|url=http://www.mtv.com/news/1450497/u2-dave-matthews-lead-my-vh1-music-Awards-nominees/|archive-url=https://web.archive.org/web/20141205140924/http://www.mtv.com/news/1450497/u2-dave-matthews-lead-my-vh1-music-awards-nominees/|url-status=dead|archive-date=December 5, 2014|title=U2, Dave Matthews Lead My VH1 Music Awards Nominees|publisher=[[MTV News]]|access-date=August 30, 2014}}</ref>
+|-
+| Hottest Live Show: [[All for You Tour]]
+| {{nom}}
+|-
+| World Music Video Awards
+| 1987
+| Janet Jackson
+| World's Top Music Video
+| {{nom}}
+| align="center" | <ref>{{cite news|url=https://news.google.com/newspapers?nid=2245&dat=19870112&id=FZszAAAAIBAJ&pg=7370,1103466|title=Lodi News-Sentinel|newspaper=[[Lodi News-Sentinel]]|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="5" | ZAZ Awards
+| rowspan="5"| 2001
+|rowspan="2"| Janet Jackson
+| Artist of the Year
+| {{nom}}
+| align="center" rowspan="5"| <ref>{{cite web|date=July 28, 2001|title=Janet, Shaggy, Destiny's Child Lead ZAZ Award Nominations!|url=http://www.mi2n.com/print.php3?id=25529|website=Music Industry News Network|accessdate=August 20, 2023|archive-url=https://web.archive.org/web/20141129021323/http://www.mi2n.com/print.php3?id=25529|url-status=dead|archive-date=November 29, 2014}}</ref>
+|-
+| Female of the Year
+| {{nom}}
+|-
+| ''[[All for You (Janet Jackson album)|All for You]]''
+| Album of the Year
+| {{nom}}
+|-
+|rowspan="2"| "[[All for You (Janet Jackson song)|All for You]]"
+| Song of the Year
+| {{nom}}
+|-
+| Video of the Year
+| {{nom}}
+|}
+
+==Other accolades==
+===Induction honors===
+{| class="wikitable plainrowheaders sortable"
+! scope="col" | Organization
+! scope="col" | Year
+! scope="col" | Honor
+! scope="col" | Work
+! scope="col" | Result
+! scope="col" class="unsortable" | {{Abbr|Ref|References}}
+
+|-
+! scope="row" | [[Grammy Hall of Fame]]
+| 2026
+| [[List of Grammy Hall of Fame Award recipients (Q–Z)|Grammy Hall of Fame]]
+| ''[[Janet Jackson's Rhythm Nation 1814|Rhythm Nation 1814]]''
+| {{won|place=gold|Inducted}}
+| <ref>{{cite web |url=https://www.forbes.com/sites/cathyolson/2026/05/09/janet-jackson-calls-for-peace-the-world-over-during-rare-appearance-at-2026-grammy-hall-of-fame/ |title=Janet Jackson Makes Rare Appearance At 2026 Grammy Hall of Fame |work=[[Forbes]] |last=Olson |first=Cathy |date=May 9, 2026 |access-date=June 27, 2026}}</ref>
+|-
+! scope="row" | [[Hollywood Walk of Fame]]
+| 1990
+| [[List of stars on the Hollywood Walk of Fame|Hollywood Walk of Fame Star]]
+| {{n/a}}
+| {{won|place=gold|Inducted}}
+| <ref>{{cite news |url=http://projects.latimes.com/hollywood/star-walk/janet-jackson/ |title=Janet Jackson - Hollywood Star Walk |last=Villareal |first=Yvonne |date=June 23, 2010 |newspaper=[[LA Times]] |access-date=April 4, 2019}}</ref>
+|-
+! scope="row" | [[MOBO Awards]]
+| 2004
+| MOBO Icon Hall of Fame
+| {{n/a}}
+| {{won|place=gold|Inducted}}
+| <ref>{{cite web|url=http://www.mobo.com/history/2004|title=2004 MOBO Awards|work=Mobo.com|access-date=August 30, 2014}}</ref>
+|-
+! scope="row" | [[National Recording Registry]]
+| 2020
+| National Recording Registry
+| ''[[Janet Jackson's Rhythm Nation 1814|Rhythm Nation 1814]]''
+| {{won|place=gold|Inducted}}
+| <ref>{{cite web|url=https://www.loc.gov/item/prn-21-015|title=National Recording Registry Adds 'Rhythm Nation' Among 25 New Selections|work=[[Library of Congress]]|access-date=May 6, 2025|date=March 23, 2021}}</ref>
+|-
+! scope="row" | [[Nickelodeon Kids' Choice Awards]]
+| 1996
+| Kids' Choice Hall of Fame
+| {{n/a}}
+| {{won|place=gold|Inducted}}
+|
+|-
+! scope="row" | [[Rock and Roll Hall of Fame]]
+| 2019
+| [[List of Rock and Roll Hall of Fame inductees|Rock and Roll Hall of Fame]]
+| {{n/a}}
+| {{won|place=gold|Inducted}}
+| <ref>{{cite web |url=https://www.cnn.com/2018/12/13/entertainment/rock-hall-fame-2019/index.html |title=Rock & Roll Hall of Fame 2019 class announced |last=France |first=Lisa |date=December 13, 2018 |publisher=[[CNN]] |access-date=December 13, 2018 |quote=Janet Jackson isn't just in control; she's now set to be inducted into the Rock & Roll Hall of Fame.}}</ref>
+|}
+
+===Lifetime honors===
+{| class="wikitable sortable plainrowheaders"
+|+Name of the honor, year the honor was awarded, category and type of honor
+|-
+! scope="col" | Honor
+! scope="col" | Year{{efn|name=Years|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Category
+! scope="col" | Type
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+| rowspan="2" | [[American Music Awards]]
+| [[American Music Awards of 2001|2001]]
+| Award of Merit
+| {{won|place=|Honoree}}
+| 
+|-
+| 2025
+| [[American Music Awards Icon Award|Icon Award]]
+| {{won|place=|Honoree}}
+|
+|-
+| [[BET Awards]]
+| 2015
+| [[BET Awards 2015#Honorees|Ultimate Icon: Music Dance Visual Award]]
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=https://www.bet.com/article/9ja4xj/janet-jackson-to-receive-inaugural-ultimate-icon-award|archive-url=https://web.archive.org/web/20250522090522/https://www.bet.com/article/9ja4xj/janet-jackson-to-receive-inaugural-ultimate-icon-award|url-status=dead|archive-date=May 22, 2025|title=Janet Jackson to Receive Inaugural Ultimate Icon Award |work=BET.com|access-date=August 30, 2014}}</ref>
+|-
+| rowspan="3" | [[Billboard Music Awards|''Billboard'' Music Awards]]
+| 1995
+| Artist Achievement Award
+| {{won|place=|Honoree}}
+| <ref name="ReferenceA">{{cite magazine|url=https://books.google.com/books?id=ZggEAAAAMBAJ|title=Billboard - Google Books|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=November 19, 1994}}</ref>
+|-
+| 2001
+| Artistic Achievement Award
+| {{won|place=|Honoree}}
+| <ref>{{cite magazine|url=https://books.google.com/books?id=UBIEAAAAMBAJ&pg=PA28|title=Billboard Music Video Conference 1999|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 30, 2014|date=December 8, 2001}}</ref>
+|-
+| 2018
+| Icon Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=https://www.nbcnews.com/think/opinion/janet-jackson-s-billboard-music-icon-award-career-affirming-moment-ncna876211|title=Janet Jackson's Billboard Music Icon Award is a career-affirming moment for an underrated superstar|work=NBC News|access-date=May 21, 2018}}</ref>
+|-
+| BMI R&B/Hip-Hop Award
+| 2018
+| Icon Award
+| {{won|place=|Honoree}}
+| <ref>{{cite magazine|url=https://www.billboard.com/articles/news/8473142/bmi-rb-hip-hop-awards-janet-jackson-icon-award-2018 |title=Janet Jackson Honored With Icon Award at 2018 BMI R&B/Hip-Hop Awards|last=Bowenbank |first=Starr |magazine=[[Billboard (magazine)|Billboard]] |date=August 31, 2018 }}</ref>
+|-
+| [[Soul Train|Lady of Soul Awards]]
+| 1997
+| Lena Horne Award for Outstanding Career Achievement
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.eonline.com/news/35125/janet-jackson-comes-out-of-hiding-for-rope-party|title=Janet Jackson Comes Out of Hiding for "Rope" Party|publisher=[[E! Online]]|access-date=August 30, 2014|date=September 5, 1997}}</ref>
+|-
+| [[Recording Academy|Los Angeles Chapter of the Recording Academy]]
+| 2002
+| Governor's Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.bmi.com/news/entry/20020701naras_la_la_chapter_membership_Awards |title=LA Chapter Membership Awards |work=BMI.com |access-date=August 30, 2014|date=June 30, 2002 }}</ref>
+|-
+| Mnet Asian Music Awards
+| 2018
+| Inspiration Award
+| {{won|place=|Honoree}}
+| <ref>{{cite magazine |url=https://www.billboard.com/music/music-news/bts-meet-janet-jackson-mnet-asian-music-awards-8490333/ |title=Janet Jackson Congratulates BTS Backstage at the Mnet Asian Music Awards |last=Bajgrowicz |first=Brooke |date=December 14, 2018 |magazine=[[Billboard (magazine)|Billboard]] |access-date=December 14, 2018 |quote=BTS welcomed Jackson to the stage at the third and final show of the 2018 MAMAs, where she received the worldwide inspiration award.}}</ref>
+|-
+| [[MTV Europe Music Awards]]
+| 2018
+| Global Icon Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.mtvema.com/news/bua5fg/janet-jackson-global-icon|title=Janet Jackson Is This Year's Global Icon Award Winner!|work=[[MTV EMA]]|access-date=October 17, 2018|archive-url=https://web.archive.org/web/20181017203101/http://www.mtvema.com/news/bua5fg/janet-jackson-global-icon|archive-date=October 17, 2018|url-status=dead}}</ref>
+|-
+| MTV Icon
+| 2001
+| Icon Award
+| {{won|place=|Honoree}}
+| <ref>{{cite magazine|url=https://www.billboard.com/articles/news/80773/mtv-to-honor-janet-jackson|title=MTV To Honor Janet Jackson|magazine=[[Billboard (magazine)|Billboard]]|date=January 10, 2001|access-date=August 30, 2014}}</ref>
+|-
+| MTV Japan Video Music Awards
+| 2002
+| Inspiration Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.mtv.com/news/1488113/for-the-record-quick-news-on-outkast-paula-abdul-janet-jackson-lamb-of-god-lil-kim-jack-johnson-more/|archive-url=https://web.archive.org/web/20141205140920/http://www.mtv.com/news/1488113/for-the-record-quick-news-on-outkast-paula-abdul-janet-jackson-lamb-of-god-lil-kim-jack-johnson-more/|url-status=dead|archive-date=December 5, 2014|title=For the Record|work=[[MTV News]]|access-date=August 30, 2014}}</ref>
+|-
+| [[MTV Video Music Awards]]
+| [[1990 MTV Video Music Awards|1990]]
+| [[Video Vanguard Award]]
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.mtv.com/ontv/vma/1990/|title=1990 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 1990 MTV VMAs|website=[[MTV]]|publisher=|archive-url=https://web.archive.org/web/20120105020433/http://www.mtv.com/ontv/vma/1990/|archive-date=January 5, 2012|accessdate=August 12, 2023|quote=click on the winners tab for the list of winners/nominees.}}</ref>
+|-
+| NewNowNext Awards
+| 2008
+| Always Next, Forever Now Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.logotv.com/video/misc/239257/newnownext-Awards-part-13-of-15.jhtml|title=NewNowNext Awards - Part 13 of 15|publisher=[[Logo TV]]|access-date=August 30, 2014}}</ref>
+|-
+| [[Out (magazine)|Out]]
+| 2017
+| Music Icon Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=https://www.out.com/popnography/2017/11/10/janet-jackson-honored-2017-music-icon-award-out100-gala|title=Janet Jackson Honored With the 2017 Music Icon Award at the OUT100 Gala|work=[[Out (magazine)|Out]]|date=November 10, 2017|access-date=January 20, 2019}}</ref>
+|-
+| [[Radio Disney Music Awards]]
+| 2018
+| Impact Award 
+| {{won|place=|Honoree}}
+| <ref>{{cite magazine |url=https://www.billboard.com/articles/news/8462379/janet-jackson-impact-award-2018-radio-disney-music-awards |title=Janet Jackson Accepts First-Ever Impact Award at 2018 Radio Disney Music Awards |last=Aniftos |first=Rania |date=June 23, 2018 |magazine=[[Billboard (magazine)|Billboard]] |access-date=June 24, 2018 |quote=At the 2018 Radio Disney Music Awards, pop icon Janet Jackson received the first-ever Impact Award, which recognizes an artist as one of the most influential and transformative forces in pop music.}}</ref> 
+|-
+| [[Radio Music Awards]]
+| 2004
+| Legend Award
+| {{won|place=|Honoree}}
+| <ref>{{cite news|url=http://www.cbsnews.com/news/ashlee-live-from-las-vegas/|title=Ashlee: Live From Las Vegas!|work=[[CBS News]]|access-date=August 30, 2014|date=October 25, 2004}}</ref>
+|-
+| [[Soul Train Music Awards]]
+| 2004
+| [[2004 Soul Train Music Awards#Quincy Jones Award for Outstanding Career Achievements-Female|Quincy Jones Award for Outstanding Career Achievements]]
+| {{won|place=|Honoree}}
+| <ref>{{cite news |url=http://www.chinadaily.com.cn/english/doc/2004-03/22/content_316871.htm |title= 	Janet Jackson hails Her fortitude at awards show |author=<!--Not stated--> |date=March 22, 2004 |newspaper=China Daily |access-date=December 27, 2018 |quote=The R&B singer, whose "wardrobe malfunction" at the Super Bowl last month, sent shockwaves through the nation, paid tribute to her special qualities on Saturday when she received a career achievement honor at the Soul Train Music Awards.}}</ref>
+|-
+| [[The Carnival: Choreographer's Ball]]
+| 2019
+| Lifetime Achievement Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=https://www.youtube.com/watch?v=ikDTS0oweXw |archive-url=https://ghostarchive.org/varchive/youtube/20211221/ikDTS0oweXw |archive-date=2021-12-21 |url-status=live|title=Janet Jackson Lifetime Achievement Award Speech Jan 2019 Choreographer's Carnival|work=[[The Carnival: Choreographer's Ball]]|date=February 2, 2019 |access-date=February 3, 2019}}{{cbignore}}</ref>
+|-
+| TMF Awards
+| 2001
+| Lifetime Achievement Award
+| {{won|place=|Honoree}}
+| <ref>{{cite magazine|url=https://books.google.com/books?id=oxMEAAAAMBAJ&pg=RA1-PA62|title=TMF Awards increase viewers in Netherlands|magazine=[[Billboard (magazine)|Billboard]]|date=April 28, 2001|access-date=August 30, 2014}}</ref>
+|-
+| [[World Music Awards]]
+| 1999
+| Legend Award
+| {{won|place=|Honoree}}
+| <ref>{{cite magazine|url=https://books.google.com/books?id=ig0EAAAAMBAJ&pg=PA52|title=Smith Leads A More Polished WMAs|magazine=[[Billboard (magazine)|Billboard]]|date=May 22, 1999|access-date=August 30, 2014}}</ref>
+|}
+
+===Philanthropy honors===
+{| class="wikitable sortable plainrowheaders"
+|+Name of the honor, year the honor was awarded, category and type of honor
+|-
+! scope="col" | Honor
+! scope="col" | Year{{efn|name=Years|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Category
+! scope="col" | Type
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+| A Place Called Home
+| 2003
+| Angel of the Year
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.apch.org/what%27s_new.htm |title=APCH |work=A Place Called Home |access-date=August 30, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20030919024520/http://www.apch.org/what%27s_new.htm |archive-date=September 19, 2003 }}</ref>
+|-
+| [[AIDS Project Los Angeles]]
+| 1999
+| Commitment to Life
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://janet-jackson.com/bio.html |title=Janet-Jackson.com Bio |work=Janet-Jackson.com |access-date=August 25, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20030421143417/http://janet-jackson.com/bio.html |archive-date=April 21, 2003 }}</ref>
+|-
+| AmfAR Cinema Against AIDS
+| 2013
+| Award of Courage
+| {{won|place=|Honoree}}
+| <ref>{{cite news|url=https://variety.com/2013/music/features/amfar-1200484249/|title=Janet Jackson's AmfAR Advocacy Goes Beyond Galas|work=[[Variety (magazine)|Variety]]|access-date=August 30, 2014|first=Michelle|last=Salemi|date=May 23, 2013}}</ref>
+|-
+| Behind the Bench Awards
+| 2004
+| Touching a Life Award
+| {{won|place=|Honoree}}
+| <ref>{{cite news|url=https://www.chron.com/entertainment/article/Janet-Jackson-gets-humanitarian-award-1497038.php|title=Janet Jackson gets humanitarian award|newspaper=[[Houston Chronicle]] |date=February 14, 2004|access-date=January 31, 2019}}</ref>
+|-
+| [[Congress of Racial Equality|C.O.R.E.]]
+| 1995
+| Dr. Martin Luther King Jr. Award for Outstanding Achievement
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=https://books.google.com/books?id=Oz0DAAAAMBAJ&pg=PA38|title=Top Honor|work=[[Jet (magazine)|Jet]]|date=February 6, 1995|access-date=August 30, 2014}}</ref>
+|-
+| [[Essence (magazine)|Essence]]
+| 1995
+| Humanitarian Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://connection.ebscohost.com/c/articles/9504244614/1995-essence-Awards|archive-url=https://web.archive.org/web/20141129032833/http://connection.ebscohost.com/c/articles/9504244614/1995-essence-awards|url-status=dead|archive-date=November 29, 2014|title=The 1995 Essence Awards|work=[[Essence (magazine)|Essence]]|access-date=August 30, 2014}}</ref>
+|-
+| [[GLAAD Media Award]]s
+| 2008
+| Vanguard Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.digitalspy.com/celebrity/news/a94814/jackson-receives-glaad-vanguard-Award.html|title=Jackson receives GLAAD Vanguard Award|work=[[Digital Spy]]|date=April 28, 2008|access-date=August 30, 2014}}</ref>
+|-
+| Greater Harlem Chamber of Commerce
+| 2018 
+| Proclamation Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web |url=https://theknockturnal.com/janet-jackson-receives-special-awards-during-harlem-week/ |title=Janet Jackson Receives Special Awards During Harlem Week |last=Lundy |first=Kadeem |date=August 19, 2018 |publisher=The Knockturnal |access-date=December 26, 2018 |quote=Janet took the stage to receive a proclamation award from the Greater Harlem Chamber of Commerce presented by Senator Brian Benjamin as well as an honor from the MTA.}}</ref>
+|-
+| [[Human Rights Campaign]]
+| 2005
+| Humanitarian Award
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.lasplash.com/publish/Los_Angeles_Charities_188/Janet_Jackson_Honored_by_Human_Rights_Campaign.php|title=Janet Jackson Honored by Human Rights Campaign|work=Splash Magazine|access-date=August 30, 2014}}</ref>
+|-
+| Lisa Lopes Foundation
+| 2008
+| Humanitarian of the Year
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=http://www.looktothestars.org/news/915-janet-jackson-receives-humanitarian-honor|title=Janet Jackson Receives Humanitarian Honor|publisher=Looktothestars.org|access-date=August 30, 2014|date=June 18, 2008}}</ref>
+|-
+| One Hundred Black Men Awards
+| 2004
+| One Hundred Black Men Award
+| {{won|place=|Honoree}}
+| <ref>{{cite news|url=https://archive.nytimes.com/query.nytimes.com/gst/fullpage-9F06E2D8163FF937A25752C1A9629C8B63.html|title=EVENING HOURS; Vibrant Voices|work=[[New York Times]]|access-date=August 30, 2014|first=Bill|last=Cunningham|date=November 14, 2004}}</ref>
+|-
+| [[Spelman College|Spelman College Sisters Award]]
+| 1997
+| Outstanding Humanitarian Effort
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=https://books.google.com/books?id=juQ9zgR5N74C&q=Spelman+College+Sisters+Award+1997+janet+jackson&pg=PA156|title=Janet in a profoundly personal interview, superstar talks about facing her demons, fighting her fears and healing a lifetime of hurt|work=[[Ebony (magazine)|Ebony]]|date=December 1997|publisher=Johnson Publishing Company|access-date=March 4, 2019}}</ref><ref name="Angelfire"/>
+|-
+| Starlight Foundation 
+| 1991
+| Humanitarian of the Year
+| {{won|place=|Honoree}}
+| <ref>{{cite web|url=https://books.google.com/books?id=6LoDAAAAMBAJ&pg=PA22|title=Honor Janet Jackson As 'Humanitarian' At Starlight Foundation|work=[[Jet (magazine)|Jet]]|date=April 8, 1991|publisher=Johnson Publishing Company|access-date=August 30, 2014}}</ref>
+|}
+
+===''Guinness World Records''===
+Janet Jackson claimed seven entries in the ''[[Guinness World Records]]'', maintaining six of the records.
+
+{| class="wikitable" style="font-size:90%;"
+|+Key
+| style="background-color:#CCF6FF" |{{dagger|alt=Indicates a record that was eventually broken}}<!-- Do not remove the dagger; this is a requirement per Wikipedia's guidelines on color. -->
+| Indicates a former world-record holder
+|}
+{| class="wikitable sortable plainrowheaders"
+|+Year the record was awarded, title of the record, and the record holder
+! scope="col"| Year
+! scope="col"| Record
+! scope="col" | Record holder
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+
+|-
+| style="text-align:center;"|1991
+| style="background-color:#CCF6FF"| {{dagger}} Largest Recording Contract
+| Janet Jackson{{efn|In March 1991, Jackson signed a deal with [[Virgin Records]] for $32 million.}}
+| <ref>{{cite news|title=Guinness Book of Records, 1992|publisher=McFarlan, Donald; McWhirter, Norris|work=Bantam Books|isbn=0851123783|date=October 1991|url-access=registration|url=https://archive.org/details/guinnessbookofre0000unse}}</ref>
+
+|-
+| style="text-align:center;"|1996
+| Most Expensive Short Film
+| "[[Scream (Michael Jackson and Janet Jackson song)|Scream]]"
+| <ref>{{cite magazine |url=https://www.nme.com/blogs/nme-blogs/whats-the-most-expensive-music-video-of-all-time-16154 |title=What's The Most Expensive Music Video Of All Time? |last=Perry |first=Kevin |date=August 5, 2015 |magazine=NME |access-date=November 25, 2018 }}</ref>
+
+|-
+| rowspan="3" style="text-align:center"|1999
+| Top-Selling Dance Album of the Decade (Female)
+| ''[[Janet (album)|Janet.]]''
+| <ref name="gr99">{{cite news|title=Guinness Book of Records, 1999|publisher=Kynaston, Nic|work=Guinness World Records Limited|isbn=0851120709|pages=235, 234, 228|date=October 1998}}</ref>
+|-
+| Most Successful US Dance Single
+| "[[That's the Way Love Goes (Janet Jackson song)|That's the Way Love Goes]]"
+| <ref name="gr99"/>
+|-
+| Most Successful Siblings in Music History
+| Janet and [[Michael Jackson]]
+| <ref name="gr99"/>
+
+|-
+| style="text-align:center;"|2001
+| Most Expensive Special Effects in a Music Video 
+| "[[What's It Gonna Be?!]]"
+| <ref>{{cite news|title=Guinness Book of Records, 1999|publisher=Young, M.|work=Guinness World Records Limited|isbn=0851121241|date=September 2001|url-access=registration|url=https://archive.org/details/guinnessworldrec00guin_1}}</ref>
+
+|-
+| style="text-align:center;"|2007
+| Largest Fine Ever Imposed on Broadcaster
+| [[Super Bowl XXXVIII halftime show controversy|Super Bowl 2004 halftime show incident]]
+| <ref>{{cite web|url=https://www.cbc.ca/news/entertainment/star-studded-2007-edition-of-guinness-world-records-released-1.572138 |title=Star-studded 2007 edition of Guinness World Records released |work=[[CBC News]] |access-date=August 30, 2014 |url-status=live |archive-url=https://web.archive.org/web/20121108122510/http://www.cbc.ca/m/touch/arts/story/2006/09/29/guinness-record-book.html |archive-date=November 8, 2012 }}</ref><br /><ref>{{cite news|url=http://www.nzherald.co.nz/lifestyle/news/article.cfm?c_id=6&objectid=10403717|title=Madonna and Janet Jackson records topple Britney|work=[[New Zealand Herald]]|access-date=August 30, 2014|date=September 30, 2006}}</ref>
+|}
+
+== References ==
+{{reflist}}
+
+== Notes ==
+{{notelist}}
+
+== External links ==
+*[https://www.imdb.com/name/nm0001390/awards Janet Jackson: Awards] on the [[Internet Movie Database]]
+
+{{Janet Jackson}}
+
+[[Category:Janet Jackson|Awards]]
+[[Category:Lists of awards received by American musician|Jackson, Janet]]

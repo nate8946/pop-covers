@@ -1,0 +1,820 @@
+{{Short description|None}}
+{{Use American English|date=January 2025}}
+{{Use mdy dates|date=January 2025}}
+{{Infobox awards list
+| name = [[Sabrina Carpenter]]
+| image = Sabrina Carpenter - O2 Arena 2025 - 080 (cropped).jpg
+| image_size = 
+| alt = 
+| caption = Carpenter at the [[Primavera Sound 2025|2025 Primavera Sound]]
+| nocollapse = 
+| wins = 48
+| nominations = 149
+| awards = {{Custom award|[[American Music Awards]]|3|13}}
+{{Custom award|[[Billboard Music Awards]]|0|9}}
+{{Custom award|[[Brit Awards]]|1|4}}
+{{Custom award|[[Grammy Awards]]|2|12}}
+{{Custom award|[[iHeartRadio Music Awards]]|3|20}}
+{{Custom award|[[Primetime Emmy Awards]]|1|1}}
+{{Custom award|[[MTV Video Music Awards]]|6|25}}
+{{Custom award|[[MTV Europe Music Awards]]|1|6}}
+}}
+
+The American singer, songwriter, and actress [[Sabrina Carpenter]] has won a total of 48 industry awards from 149 nominations throughout her career. She has received various accolades and awards and is a recipient of two [[Grammy Awards]], an [[Primetime Emmy Awards|Emmy Award]], three [[American Music Awards]], three [[iHeartRadio Music Awards]], and six [[MTV Video Music Awards]], as well as nominations for [[Billboard Music Awards]], and [[Teen Choice Awards]].
+
+She was included in the 2024 [[Time 100|''Time'' 100]] Next list, which recognizes rising stars across industries.<ref>{{Cite news |last=VanHoose |first=Benjamin |date=2024-09-25 |title=Sabrina Carpenter Makes TIME100 Next List and Receives Sweet Note from Christina Aguilera (Exclusive) |url=https://people.com/sabrina-carpenter-makes-time100-next-list-and-receives-sweet-note-from-christina-aguilera-exclusive-8721626 |access-date=28 September 2025 |work=People}}</ref>
+
+Carpenter began her career as a child actress and rose to prominence with her role as [[Maya Hart]] in the Disney Channel series ''[[Girl Meets World]]'' (2014–2017). For her performance, she received nominations at the Teen Choice Awards and Kids’ Choice Awards while also being recognized for her vocal work on the show’s soundtrack. She later starred in the [[Disney Channel]] original movie ''[[Adventures in Babysitting (2016 film)|Adventures in Babysitting]]'' (2016), which earned her additional fan-voted award nominations.
+
+Carpenter achieved her mainstream music breakthrough with the release of her fifth studio album ''[[Emails I Can't Send]]'' (2022), which produced the viral single "[[Nonsense (song)|Nonsense]]." The song won [[TikTok]] Bop of the Year at the [[2024 iHeartRadio Music Awards]]. In 2024, her single "[[Espresso (song)|Espresso]]" became an international hit, earning her nominations at the Billboard Music Awards and the MTV Video Music Awards, with the latter for the Best Song of the Summer and Best New Artist categories.
+
+As an actress, she served as the guest star in the [[Disney+]] variety sketch special ''[[The Muppet Show (2026 TV special)|The Muppet Show]]'' (2026) as well as an executive producer for which she won a [[Primetime Emmy Award for Outstanding Variety Special (Pre-Recorded)]].<ref>{{cite web|url= https://www.televisionacademy.com/awards/nominees-winners/2026/outstanding-variety-special-pre-recorded|title= Outstanding Variety Special (Pre-Recorded) 2026 - Primetime Emmy Awards|website= Television Academy|accessdate= July 8, 2026}}</ref>
+
+== Awards and nominations ==
+{| id="toc" class="toc" summary="Class"
+|-
+| style="text-align:center;"|[[#No|0–9]]{{·}}[[#A|A]]{{·}}[[#B|B]]{{·}}[[#C|C]]{{·}}[[#D|D]]{{·}}[[#E|E]]{{·}}[[#F|F]]{{·}}[[#G|G]]{{·}}[[#H|H]]{{·}}[[#I|I]]{{·}}[[#J|J]]{{·}}[[#L|L]]{{·}}[[#M|M]]{{·}}[[#N|N]]{{·}}[[#O|O]]{{·}}[[#P|P]]{{·}}[[#Q|Q]]{{·}}[[#R|R]]{{·}}[[#S|S]]{{·}}[[#T|T]]{{·}}[[#U|U]]{{·}}[[#W|W]]{{·}}[[#Y|Y]]
+|}
+{| class="wikitable sortable plainrowheaders"
+|-
+! scope="col" | Award
+! scope="col" | Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Category
+! scope="col" | Nominee(s) / Work(s)
+! scope="col" | Result
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! rowspan="13" scope="row"|[[American Music Awards]]
+| rowspan="6", align=center |[[American Music Awards of 2025|2025]]
+| [[American Music Award for Artist of the Year|Artist of the Year]]
+| rowspan="2" |Herself
+| {{nom}}
+| rowspan="6" style="text-align:center;"|<ref>{{Cite magazine |last=Grein |first=Paul |date=April 23, 2025 |title=Kendrick Lamar Leads 2025 American Music Awards Nominations: Full List |url=https://www.billboard.com/music/awards/2025-american-music-awards-nominations-list-1235953368/ |access-date=April 23, 2025 |magazine=Billboard}}</ref>
+|-
+| [[American Music Award for Favorite Pop/Rock Female Artist|Favorite Female Pop Artist]]
+| {{nom}}
+|-
+| Album of the Year
+| rowspan="2"|''[[Short n' Sweet]]''
+| {{nom}}
+|-
+| [[American Music Award for Favorite Pop/Rock Album|Favorite Pop Album]]
+| {{nom}}
+|-
+| [[American Music Award for Single of the Year|Song of the Year]]
+| rowspan="2" |"[[Espresso (song)|Espresso]]"
+| {{nom}}
+|-
+| [[American Music Award for Favorite Pop/Rock Song|Favorite Pop Song]]
+| {{nom}}
+|-
+| rowspan="7", align=center |[[American Music Awards of 2026|2026]]
+| [[American Music Award for Artist of the Year|Artist of the Year]]
+| rowspan="2" |Herself
+| {{nom}}
+| rowspan="7" style="text-align:center;"|<ref>{{cite news|last1=Mulroy|first1=Clare|last2=McClellan|first2=Jennifer|title=American Music Awards complete winners list|url=https://www.usatoday.com/story/entertainment/music/2026/05/25/american-music-awards-winners-list/90203331007/|newspaper=[[USA Today]]|access-date=May 26, 2026|date=May 25, 2026}}</ref>
+|-
+| [[American Music Award for Favorite Pop/Rock Female Artist|Best Female Pop Artist]]
+| {{won}}
+|-
+| Album of the Year
+| rowspan="2"|''[[Man's Best Friend (Sabrina Carpenter album)|Man's Best Friend]]''
+| {{won}}
+|-
+| [[American Music Award for Favorite Pop/Rock Album|Best Pop Album]]
+| {{won}}
+|-
+| [[American Music Award for Song of the Year|Song of the Year]]
+| rowspan="3" |"[[Manchild (Sabrina Carpenter song)|Manchild]]"
+| {{nom}}
+|-
+| [[American Music Award for Favorite Music Video|Best Music Video]]
+| {{nom}}
+|-
+| [[American Music Award for Favorite Pop/Rock Song|Best Pop Song]]
+| {{nom}}
+|-
+! rowspan="1" scope="row"|[[APRA Awards (Australia)|APRA Music Awards]]
+| align=center| [[APRA Music Awards of 2025|2025]]
+| Most Performed International Work
+| "[[Espresso (song)|Espresso]]"
+| {{nom}}
+|style="text-align:center;"|<ref name="APRA25 noms">{{cite web|url=https://www.noise11.com/news/2025-apra-music-awards-nominees-include-kevin-parker-king-stingray-missy-higgins-tones-and-i-and-troye-sivan-20250402|title=2025 APRA Music Awards Nominees Include Kevin Parker, King Stingray, Missy Higgins, Tones And I, and Troye Sivan |website=noise11|date= April 2, 2025|access-date=April 3, 2025}}</ref>
+|-
+! rowspan="2" scope="row"|[[ARIA Music Awards]]
+| align=center| [[2025 ARIA Music Awards|2025]]
+| [[ARIA Award for Best International Artist|Best International Artist]]
+| rowspan="2" | Herself
+| {{nom}}
+|style="text-align:center;"|<ref>{{cite web |url=https://www.abc.net.au/news/2025-09-25/aria-award-nominations-2025-aria-nominees-full-list/105815074 |title=ARIA Award nominations 2025: Ninajirachi, Dom Dolla, Amyl & The Sniffers lead the pack |publisher=Australian Broadcasting Corporation (ABC) |access-date=September 26, 2025}}</ref>
+|-
+| style="text-align: center;" |[[2026 ARIA Music Awards|2026]]
+| Most Popular International Artist
+|{{pending}}
+| align="center" |<ref>{{cite web | title=ARIA Awards 2026 Nominees | website=ARIA | url=https://www.aria.com.au/awards/nominees | access-date=24 September 2026|archive-date=24 September 2026 |archive-url=https://web.archive.org/web/20260924145122/https://www.aria.com.au/awards/nominees}}</ref>
+|-
+!scope="row"| [[Asian Pop Music Awards]]
+| align=center| 2025
+| Global Artist Award
+| Herself
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|last=Benjamin|first=Jeff|url=https://www.forbes.com/sites/jeffbenjamin/2025/12/02/asian-pop-music-awards-2025-jennie-g-dragon-lay-zhang-jackson-wang-lead-nominees/|title=Asian Pop Music Awards 2025: Jennie, G-Dragon, Lay Zhang, Jackson Wang Lead Nominees|website=[[Forbes]]|date=December 2, 2025|access-date=December 4, 2025}}</ref>
+|-
+!scope="row"| [[Berlin Music Video Awards]]
+| align=center| 2026
+| Best Director 
+| "Tears"
+| {{Nominated}}
+| style="text-align: center;" |<ref>{{Cite web |title=Berlin Music Video Awards |url=https://www.berlinmva.com/ |access-date=2026-06-22 |website=Berlin Music Video Awards |language=en-US}}</ref>
+|-
+! rowspan="9" scope="row" |[[Billboard Music Awards|''Billboard'' Music Awards]]
+| rowspan="9", align=center |[[2024 Billboard Music Awards|2024]]
+| [[Billboard Music Award for Top Artist|Top Artist]]
+| rowspan="9" |"[[Espresso (song)|Espresso]]"
+| {{nom}}
+| rowspan="9" style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=November 25, 2024 |title=Zach Bryan, Taylor Swift, Morgan Wallen & Sabrina Carpenter Are Top 2024 Billboard Music Awards Finalists: Full List |url=https://www.billboard.com/music/awards/2024-billboard-music-awards-finalists-full-list-1235837820/ |access-date=November 25, 2024 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=November 25, 2024 |archive-url=https://web.archive.org/web/20241125211831/https://www.billboard.com/music/awards/2024-billboard-music-awards-finalists-full-list-1235837820/ |url-status=live }}</ref>
+|-
+| [[Billboard Music Award for Top Female Artist|Top Female Artist]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Hot 100 Artist|Top Hot 100 Artist]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Streaming Songs Artist|Top Streaming Songs Artist]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Radio Songs Artist|Top Radio Songs Artist]]
+| {{nom}}
+|-
+| Top ''Billboard'' Global 200 Artist
+| {{nom}}
+|-
+| Top ''Billboard'' Global (Excl. U.S.) Artist
+| {{nom}}
+|-
+| Top ''Billboard'' Global 200 Song
+| {{nom}}
+|-
+| Top ''Billboard'' Global (Excl. U.S.) Song
+| {{nom}}
+|-
+! rowspan="12" scope="row" | [[Broadcast Music, Inc.#Awards|BMI Pop Awards]]
+| rowspan="2", align=center | 2024
+| rowspan="5" | Most-Performed Songs of the Year
+| "[[Cupid (Fifty Fifty song)|Cupid]]" (Twin version)
+| {{won}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web|title=2024 BMI Pop Awards|url=https://www.bmi.com/award-shows/pop-2024/|access-date=June 5, 2024|publisher=[[Broadcast Music, Inc.]]|archive-date=September 1, 2024|archive-url=https://web.archive.org/web/20240901085604/https://www.bmi.com/award-shows/pop-2024/|url-status=live}}</ref>
+|-
+| "[[Nonsense (song)|Nonsense]]"
+| {{won}}
+|-
+| rowspan="3", align=center | 2025
+| "Espresso"
+| {{won}}
+| rowspan="3" style="text-align:center;"|<ref>{{Cite web|title=2025 BMI Pop Awards|url=https://www.bmi.com/award-shows/pop-2025/|access-date=May 20, 2024|publisher=[[Broadcast Music, Inc.]]|archive-date=May 15, 2025|archive-url=https://web.archive.org/web/20250515022158/https://www.bmi.com/award-shows/pop-2025/|url-status=live}}</ref>
+|-
+| "[[Feather (song)|Feather]]"
+| {{won}}
+|-
+| "[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]"
+| {{won}}
+|-
+| rowspan="7", align=center |2026
+| Songwriter of the Year
+| Herself
+| {{won}}
+| rowspan="7" style="text-align:center;"|<ref>{{cite web|url=https://awards.bmi.com/show/pop-2026|title=2026 BMI Pop Music Awards|publisher=Broadcast Music, Inc.|date=May 13, 2026|access-date=May 22, 2026|url-status=live|archive-url=https://web.archive.org/web/20260513234613/https://awards.bmi.com/show/pop-2026|archive-date=May 13, 2026}}</ref>
+|-
+| rowspan="6" |Most-Performed Songs of the Year
+| "[[Bed Chem]]"
+| {{won}}
+|-
+| "[[Busy Woman]]"
+| {{won}}
+|-
+| "[[Good Graces]]"
+| {{won}}
+|-
+| "[[Juno (song)|Juno]]"
+| {{won}}
+|-
+| "[[Manchild (Sabrina Carpenter song)|Manchild]]"
+| {{won}}
+|-
+| "[[Taste (Sabrina Carpenter song)|Taste]]"
+| {{won}}
+|-
+! rowspan="2" scope="row"|[[BreakTudo Awards]]
+| rowspan="2" | 2026
+| Global Artist
+| Herself
+| {{pending}}
+| rowspan="2" style="text-align:center;"|<ref>{{cite web |title=BreakTudo Awards 2026: Veja a lista completa de indicados | website=BreakTudo Awards | date=September 16, 2026 | url=https://www.breaktudoawards.com/breaktudo-awards-2026-veja-a-lista-completa-de-indicados/ | language=pt | access-date=September 21, 2026|archive-date=September 21, 2026 |archive-url=https://web.archive.org/web/20260921233831/https://www.breaktudoawards.com/breaktudo-awards-2026-veja-a-lista-completa-de-indicados/ }}</ref>
+|-
+| International Collaboration of the Year
+| "[[Bring Your Love]]" {{small|(with [[Madonna]])}}
+| {{pending}}
+|-
+! rowspan="5" scope="row"| [[Brit Awards]]
+| rowspan="3", align=center | [[Brit Awards 2025|2025]]
+| [[Brit Award for International Artist|International Artist of the Year]]
+| Herself
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web|last=Rufo|first=Yasmin|date=January 23, 2025|title=List of nominations in full for Brit Awards 2025|url=https://www.bbc.com/news/articles/cj482r7pqlgo|access-date=January 23, 2025|publisher=[[BBC]]|archive-date=January 23, 2025|archive-url=https://web.archive.org/web/20250123205422/https://www.bbc.com/news/articles/cj482r7pqlgo|url-status=live}}</ref>
+|-
+| [[Brit Award for International Song|International Song of the Year]]
+| "[[Espresso (song)|Espresso]]"
+| {{nom}}
+|-
+| [[Brit Award for Global Success|Global Success Award]]
+| Herself
+| {{won}}
+|  style="text-align:center;"|<ref>{{cite magazine|url=https://www.billboard.com/music/awards/sabrina-carpenter-brit-awards-performer-global-success-prize-1235897263/|title=Sabrina Carpenter Joins the BRIT Awards Lineup as a Performer and Honoree|magazine=[[Billboard (magazine)|Billboard]]|first=Thomas|last=Smith|date=February 10, 2025|access-date=10 February 2025|archive-date=February 11, 2025|archive-url=https://web.archive.org/web/20250211145504/https://www.billboard.com/music/awards/sabrina-carpenter-brit-awards-performer-global-success-prize-1235897263/|url-status=live}}</ref>
+|-
+| rowspan="2", align=center | [[Brit Awards 2026|2026]]
+| International Artist of the Year
+| Herself
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web |title=BRITs 2026 Nominees Announced! |url=https://www.brits.co.uk/news/2026/brits-2026-nominees-announced/ |access-date=2026-01-28 |website=www.brits.co.uk |language=en}}</ref>
+|-
+| International Song of the Year
+| "[[Manchild (Sabrina Carpenter song)|Manchild]]"
+| {{nom}}
+|-
+! scope="row"| [[Danish Music Awards]]
+| align=center| 2024
+| International Hit of the Year
+| "[[Espresso (song)|Espresso]]"
+| {{won}}
+| style="text-align:center;"|<ref>{{cite magazine |last=Svith |first=Sara Sofie |date=November 29, 2024 |title=Her er vinderne af Danish Music Awards 2024 |trans-title=Here Are the Winners of the Danish Music Awards 2024 |language=da |url=https://gaffa.dk/nyheder-fra-gaffa/2024/december/her-er-vinderne-af-danish-music-awards-2024/ |magazine=[[Gaffa (magazine)|Gaffa]] |access-date=November 29, 2024}}</ref>
+|-
+! scope="row"| [[FiFi Awards|FiFi Awards (United States)]]
+| align=center| 2024
+| Fragrance of the Year – Popular
+| rowspan="2" | "Sweet Tooth"	
+| {{sho|Finalist}}
+| style="text-align:center;"|<ref name="fragranceaward1">{{cite web|last=Lobad|first=Noor|date=April 4, 2023|url=https://wwd.com/beauty-industry-news/beauty-features/fragrance-foundation-reveals-2023-award-finalists-1235603402/|title=The Fragrance Foundation Reveals 2023 Award Finalists|website=[[Women's Wear Daily]]|access-date=November 30, 2024|url-access=limited|archive-date=April 5, 2023|archive-url=https://web.archive.org/web/20230405070506/https://wwd.com/beauty-industry-news/beauty-features/fragrance-foundation-reveals-2023-award-finalists-1235603402/|url-status=live}}</ref>
+|-
+! scope="row" |[[FiFi Awards|FiFi Awards (United Kingdom)]]
+| align=center| 2025
+| Newcomer
+| {{won}}
+| style="text-align: center;" |<ref>{{Cite web |title=TFF AWARDS - The Fragrance Foundation UK |url=https://www.fragrancefoundation.org.uk/tff-awards |access-date=June 18, 2025 |website=The Fragrance Foundation UK {{!}} The Artistry of Fragrance |language=en-GB}}</ref>
+|-
+! scope="row" | [[Filipino Music Awards]]
+| align=center| [[2025 in music|2025]]
+| People's Choice Awards: International Artist
+| Herself
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |title=Vote FMA International Artist – People's Choice Awards |url=https://filipinomusicawards.com/peoples-choice-awards/vote-fma-international-artist/ |publisher=Filipino Music Awards |date=August 29, 2025 |access-date=September 25, 2025}}</ref>
+|-
+! rowspan="12" scope="row"|[[Grammy Awards]]
+| rowspan="6", align=center | [[67th Annual Grammy Awards|2025]]
+| [[Grammy Award for Record of the Year|Record of the Year]]
+| rowspan="2"|"[[Espresso (song)|Espresso]]"
+| {{nom}}
+| rowspan="6" style="text-align:center;"|<ref name="grammys67">{{cite magazine|last=Atkinson|first=Katie|date=February 2, 2025|title=Here's the 2025 Grammy Awards Winners List|url=https://www.billboard.com/music/awards/grammys-2025-winners-complete-list-1235889365/|magazine=[[Billboard (magazine)|Billboard]]|access-date=February 14, 2025|archive-date=February 3, 2025|archive-url=https://web.archive.org/web/20250203043510/https://www.billboard.com/music/awards/grammys-2025-winners-complete-list-1235889365/|url-status=live}}</ref>
+|-
+| [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+| {{won}}
+|-
+| [[Grammy Award for Album of the Year|Album of the Year]]
+| rowspan="2"|''[[Short n' Sweet]]''
+| {{nom}}
+|-
+| [[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]
+| {{won}}
+|-
+| [[Grammy Award for Song of the Year|Song of the Year]]
+| "[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]"
+| {{nom}}
+|-
+| [[Grammy Award for Best New Artist|Best New Artist]]
+| Herself
+| {{nom}}
+|-
+| rowspan="6", align=center | [[68th Annual Grammy Awards|2026]]
+| Record of the Year
+| rowspan="4"|"[[Manchild (Sabrina Carpenter song)|Manchild]]"
+| {{nom}}
+| align="center" rowspan="6" |<ref name="g22">{{cite web|url= https://www.grammy.com/news/2026-grammys-nominations-album-of-the-year |title= 2026 GRAMMYS: See The Full Nominations List |publisher=[[The Recording Academy]]|access-date=November 7, 2025}}</ref>
+|-
+| Song of the Year
+| {{nom}}
+|-
+| Best Pop Solo Performance
+| {{nom}}
+|-
+| [[Grammy Award for Best Music Video|Best Music Video]]
+| {{nom}}
+|-
+| Album of the Year
+| rowspan="2"|''[[Man's Best Friend (Sabrina Carpenter album)|Man's Best Friend]]''
+| {{nom}}
+|-
+| Best Pop Vocal Album
+| {{nom}}
+|-
+! rowspan="19" scope="row" |[[Hollywood Music Video Awards]]
+| rowspan="12", align=center | 2025
+| Music Video of the Year
+| rowspan="7"| "[[Taste (Sabrina Carpenter song)|Taste]]"
+| {{won}}
+| rowspan="12" style="text-align:center;"|<ref>{{cite web|url=https://www.hollywoodmusicvideoawards.com/winners2025|title=Hollywood Music Video Awards 2025 Winners|publisher=Hollywood Music Video Awards|access-date=December 23, 2025|archive-url=https://web.archive.org/web/20251222203331/https://www.hollywoodmusicvideoawards.com/winners2025|archive-date=December 22, 2025}}</ref><br><ref>{{cite web|url=https://www.hollywoodmusicvideoawards.com/winners-grandhonors|title=Hollywood Music Video Awards Past Winners: Grand Honors|publisher=Hollywood Music Video Awards|access-date=December 23, 2025|archive-url=https://web.archive.org/web/20251222203932/https://www.hollywoodmusicvideoawards.com/winners-grandhonors|archive-date=December 22, 2025}}</ref><br><ref>{{cite web|url=https://www.hollywoodmusicvideoawards.com/winners-cinestyle|title=Hollywood Music Video Awards Past Winners: Cinema Style|publisher=Hollywood Music Video Awards|access-date=December 23, 2025|archive-url=https://web.archive.org/web/20251222204107/https://www.hollywoodmusicvideoawards.com/winners-cinestyle|archive-date=December 22, 2025}}</ref>
+|-
+| Best Acting
+| {{won}}
+|-
+| Best Comedy
+| {{won}}
+|-
+| Best Hair & Makeup
+| {{nom}}
+|-
+| Best Casting
+| {{nom}}
+|-
+| Best Action & Stunts
+| {{nom}}
+|-
+| Best Marketability
+| {{nom}}
+|-
+| Best Editing
+| rowspan="2"| "[[Espresso (song)|Espresso]]"
+| {{won}}
+|-
+| Best Color Grading
+| {{nom}}
+|-
+| Best Pop
+| rowspan="3"| "[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]"
+| {{won}}
+|-
+| Best Styling
+| {{nom}}
+|-
+| Best Narrative
+| {{nom}}
+|-
+| rowspan="7", align=center|2026
+| Best Pop
+| rowspan="7" |"[[Tears (Sabrina Carpenter song)|Tears]]"
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.hollywoodmusicvideoawards.com/winners2026|title=HMVAs 2026 Winners|publisher=Hollywood Music Video Awards|access-date=May 22, 2026|archive-url=https://web.archive.org/web/20260330034220/https://www.hollywoodmusicvideoawards.com/winners2026|archive-date=March 30, 2026}}</ref>
+|-
+| Best SciFi/Thriller/Horror
+| {{nom}}
+| rowspan="6" style="text-align: center;" |<ref>{{cite web|url=https://www.hollywoodmusicvideoawards.com/nomineeslist|title=HMVAs 2026 Nominations|publisher=Hollywood Music Video Awards|access-date=February 21, 2026|archive-url=https://web.archive.org/web/20260221145557/https://www.hollywoodmusicvideoawards.com/nomineeslist|archive-date=February 21, 2026}}</ref>
+|-
+| Best Online Virality
+| {{nom}}
+|-
+| Best Production Design
+| {{nom}}
+|-
+| Best Editing
+| {{nom}}
+|-
+| Best Choreography
+| {{nom}}
+|-
+| Music Video of the Year
+| {{nom}}
+|-
+! rowspan="20" scope="row" |[[iHeartRadio Music Awards]]
+| align=center| [[2019 iHeartRadio Music Awards|2019]]
+| Cutest Musician's Pet
+| Goodwin{{Efn|Her pet dog}}
+| {{nom}}
+|style="text-align:center;"|<ref>{{Cite web |last=Darus |first=Alex |date=March 15, 2019 |title=Halsey, 5SOS Among iHeartRadio Music Awards Winners |url=https://www.altpress.com/iheartradio-music-awards-winners-2019/ |access-date=November 30, 2024 |website=[[Alternative Press (magazine)|Alternative Press]] |archive-date=November 29, 2022 |archive-url=https://web.archive.org/web/20221129054447/https://www.altpress.com/iheartradio-music-awards-winners-2019/ |url-status=live }}</ref>
+|-
+| rowspan="2", align=center | [[2024 iHeartRadio Music Awards|2024]]
+| Favorite Tour Style
+| [[Short n' Sweet Tour]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref name="iheartradio2024">{{cite magazine|first=Katie|last=Atkinson|title=iHeartRadio Music Awards 2024: Lista completa de ganadores|trans-title=iHeartRadio Music Awards 2024: Full List of Winners|url=https://www.billboard.com/espanol/musica/iheartradio-music-awards-2024-lista-completa-ganadores-1235647109/|magazine=[[Billboard Español]]|date=April 2, 2024|access-date=November 30, 2024|lang=es|archive-date=October 7, 2024|archive-url=https://web.archive.org/web/20241007201555/https://www.billboard.com/espanol/musica/iheartradio-music-awards-2024-lista-completa-ganadores-1235647109/|url-status=live}}</ref>
+|-
+| Best Lyrics
+| "[[Nonsense (song)|Nonsense]]"
+| {{nom}}
+|-
+| rowspan="9", align=center | [[2025 iHeartRadio Music Awards|2025]]
+| [[iHeartRadio Music Award for Artist of the Year|Artist of the Year]]
+| rowspan="2" | Herself
+| {{nom}}
+| style="text-align:center;" rowspan="9" |<ref>{{Cite web|last=Fields|first=Taylor|date=January 22, 2025|title=2025 iHeartRadio Music Awards: See The Full List Of Nominees|url=https://news.iheart.com/featured/iheartradio-music-awards/content/2025-01-21-2025-iheartradio-music-awards-see-the-full-list-of-nominees/|access-date=January 22, 2025|publisher=[[iHeartRadio]]|archive-date=February 4, 2025|archive-url=https://web.archive.org/web/20250204185358/https://news.iheart.com/featured/iheartradio-music-awards/content/2025-01-21-2025-iheartradio-music-awards-see-the-full-list-of-nominees/|url-status=live}}</ref>
+|-
+| Pop Artist of the Year
+| {{won}}
+|-
+| Favorite Tour Style
+| [[Short n' Sweet Tour]]
+| {{nom}}
+|-
+| Song of the Year
+| rowspan="4" |"[[Espresso (song)|Espresso]]"
+| {{nom}}
+|-
+| Pop Song of the Year
+| {{won}}
+|-
+| Best Lyrics
+| {{nom}}
+|-
+| rowspan="2" | Best Music Video
+| {{nom}}
+|-
+| "[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]"
+| {{nom}}
+|-
+| Favorite Tour Tradition
+| "[[Juno (song)|Juno]]" position
+| {{nom}}
+|-
+| rowspan="8", align=center |[[2026 iHeartRadio Music Awards|2026]]
+| Song of the Year
+| rowspan="4" |"[[Manchild (Sabrina Carpenter song)|Manchild]]"
+| {{nom}}
+| style="text-align:center;" rowspan="8" |<ref>{{cite web|last=Fisher|first=Kelly|date=March 27, 2026|title=2026 iHeartRadio Music Awards: See The Complete List Of Winners Revealed|url=https://www.iheart.com/content/2026-03-25-2026-iheartradio-music-awards-see-the-complete-list-of-winners-revealed/|publisher=[[iHeartRadio]]|access-date=May 22, 2026|archive-url=https://web.archive.org/web/20260327065057/https://www.iheart.com/content/2026-03-25-2026-iheartradio-music-awards-see-the-complete-list-of-winners-revealed/|archive-date=March 27, 2026|url-status=live}}</ref>
+|-
+| Pop Song of the Year
+| {{nom}}
+|-
+| Best Lyrics
+| {{nom}}
+|-
+| Best Music Video
+| {{nom}}
+|-
+| Artist of the Year
+| rowspan="2" |Herself
+| {{nom}}
+|-
+| Pop Artist of the Year
+| {{won}}
+|-
+| Favorite Tour Style
+| [[Short n' Sweet Tour]]
+| {{nom}}
+|-
+| Favorite Tour Tradition
+| Celebrity "[[Juno (song)|Juno]]" Arrest
+| {{nom}}
+|-
+! rowspan="3" scope="row"|[[Los 40 Music Awards]]
+| rowspan="2", align=center |[[Los 40 Music Awards 2024|2024]]
+| [[Premios 40 Principales for Best International Song|Best International Song]]
+| "[[Espresso (song)|Espresso]]"
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite magazine|first=Franchesca|last=Guim|title=Rauw Alejandro y Myke Towers son los máximos ganadores en Los40 Music Awards|trans-title=Rauw Alejandro and Myke Towers Are the Biggest Winners at Los40 Music Awards|url=https://www.billboard.com/espanol/musica/rauw-alejandro-myke-towers-maximos-ganadores-los40-music-awards-1235824640/|magazine=[[Billboard Español]]|date=November 8, 2024|access-date=February 14, 2025|lang=es|archive-date=November 12, 2024|archive-url=https://web.archive.org/web/20241112204318/https://www.billboard.com/espanol/musica/rauw-alejandro-myke-towers-maximos-ganadores-los40-music-awards-1235824640/|url-status=live}}</ref>
+|- 
+| rowspan="2" | [[Premios 40 Principales for Best International Artist|Best International Artist]]
+| rowspan="7" | Herself
+| {{nom}}
+|- 
+| align=center| [[Los 40 Music Awards 2025|2025]]
+| {{nom}}
+|style="text-align:center;"|<ref>{{cite web|url=https://los40.com/video/2025/10/16/lista-completa-con-los-nominados-de-la-categoria-internacional-de-los40-music-awards-santander-2025/|title=Lista completa con los nominados de la categoría Internacional de LOS40 Music Awards Santander 2025|trans-title=Complete list with the International category nominees of the LOS40 Music Awards Santander 2025|first=Adriano|last=Moreno|access-date=December 22, 2025|date=October 16, 2025|publisher=[[Los 40]]|language=es}}</ref>
+|-
+! rowspan="6" scope="row"|[[MTV Europe Music Awards]]
+| align=center| [[2023 MTV Europe Music Awards|2023]]
+| rowspan="2" | [[MTV Europe Music Award for Biggest Fans|Biggest Fans]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite magazine |last=Kaufman |first=Gil |date=October 4, 2023 |title=Taylor Swift, Olivia Rodrigo and SZA Lead 2023 MTV EMAs Nominations: See List |url=https://www.billboard.com/music/awards/2023-mtv-emas-nominations-list-1235432723/ |access-date=February 5, 2024 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=October 9, 2023 |archive-url=https://web.archive.org/web/20231009150344/https://www.billboard.com/music/awards/2023-mtv-emas-nominations-list-1235432723/ |url-status=live }}</ref>
+|-
+| rowspan="5", align=center | [[2024 MTV Europe Music Awards|2024]]
+| {{nom}}
+| style="text-align:center;" rowspan="5" |<ref name="Official Charts-2024">{{Cite magazine |last=Saunders |first=Angel |date=November 10, 2024 |title=MTV EMAs 2024: See the Complete Winners List! |url=https://people.com/mtv-emas-2024-complete-winners-list-8741964 |access-date=November 28, 2024 |magazine=[[People (magazine)|People]] |archive-date=November 11, 2024 |archive-url=https://archive.today/20241111045823/https://people.com/mtv-emas-2024-complete-winners-list-8741964 |url-status=live }}</ref>
+|-
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| rowspan="3" | "[[Espresso (song)|Espresso]]"
+| {{won}}
+|-
+! rowspan="25" scope="row"|[[MTV Video Music Awards]]
+| rowspan="7", align=center | [[2024 MTV Video Music Awards|2024]]
+| [[MTV Video Music Award for Song of the Year|Song of the Year]]
+| {{won}}
+| style="text-align:center;" rowspan="7" |<ref name="vmas2024">{{Cite magazine |last=Atkinson |first=Kaite |date=September 11, 2024 |title=Here's the Full List of 2024 MTV VMAs Winners |url=https://www.billboard.com/music/awards/2024-vmas-winners-list-1235772883/ |url-status=live |archive-url=https://web.archive.org/web/20240912004313/https://www.billboard.com/music/awards/2024-vmas-winners-list-1235772883/ |archive-date=September 12, 2024 |access-date=November 30, 2024 |magazine=[[Billboard (magazine)|Billboard]] }}</ref>
+|- 
+| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Direction|Best Direction]]
+| rowspan="3" | "[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]"
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Artist of the Year|Artist of the Year]]
+| rowspan="3" | Herself
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Pop Video|Best Pop]]
+| {{nom}}
+|-
+| rowspan="9", align=center | [[2025 MTV Video Music Awards|2025]]
+| Best Pop Artist
+| {{won}}
+| style="text-align:center" rowspan="9" |<ref>{{cite magazine|last=McIntyre|first=Hugh|title=Lady Gaga Leads 2025 MTV VMAs Nominations: See The Full List|url=https://www.forbes.com/sites/hughmcintyre/2025/08/05/lady-gaga-leads-2025-mtv-vmas-nominations-see-the-full-list/|magazine=[[Forbes (magazine)|Forbes]]|date=August 5, 2025|access-date=August 5, 2025|archive-url=https://archive.today/20250805154116/https://www.forbes.com/sites/hughmcintyre/2025/08/05/lady-gaga-leads-2025-mtv-vmas-nominations-see-the-full-list/|archive-date=August 5, 2025|url-status=live}}</ref>
+|-
+| [[MTV Video Music Award for Best Album|Best Album]]
+| ''[[Short n' Sweet]]''
+| {{won}}
+|-
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| rowspan="7" | "[[Manchild (Sabrina Carpenter song)|Manchild]]"
+| {{nom}}
+|-
+| Best Pop
+| {{nom}}
+|-
+| Best Direction
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Cinematography|Best Cinematography]]
+| {{nom}}
+|-
+| Best Editing
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Visual Effects|Best Visual Effects]]
+| {{won}}
+|-
+| Song of Summer
+| {{nom}}
+|-
+| rowspan="9", align=center | [[2026 MTV Video Music Awards|2026]]
+| Artist of the Year
+|Herself
+| {{nom}}
+| rowspan="9" align=center | <ref>{{cite web |last1=Grein |first1=Paul |title=Madonna Leads 2026 MTV VMA Nominations: Full List |url=https://www.billboard.com/lists/2026-mtv-vma-nominations-list-madonna-video-music-awards/ |website=Billboard |access-date=20 August 2026 |date=18 August 2026}}</ref><ref>{{Cite web |last=Atkinson |first=Katie |date=2026-09-27 |title=Here Are All the 2026 MTV VMAs Winners: Full List |url=https://www.billboard.com/lists/vmas-winners-list-2026/ |access-date=2026-09-27 |website=Billboard |language=en-US}}</ref>
+|-
+| Best Album
+| [[Man's Best Friend (album)|Man's Best Friend]]
+| {{nom}}
+|-
+| Video of the Year
+| "[[Tears (Sabrina Carpenter song)|Tears]]"
+| {{nom}}
+|-
+| Song of the Year
+| rowspan="2" | "[[Bring Your Love]]" {{small|(with [[Madonna]])}}
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Collaboration|Best Collaboration]]
+| {{won}}
+|-
+| Best Pop
+| rowspan="4" | "[[House Tour]]"
+| {{nom}}
+|-
+| Best Direction
+| {{nom}}
+|-
+| Best Editing
+| {{won}}
+|-
+| Song of Summer
+| {{nom}}
+|-
+!scope="row"|[[MTV Video Music Awards Japan]]
+| align=center | 2026
+| [[MTV Video Music Award Japan for Best Collaboration|Best Collaboration Video (International)]]
+| "[[Bring Your Love]]" {{small|(with [[Madonna]])}}
+| {{won}}
+| style="text-align:center"|<ref>{{Cite web|title=MTV VMAJ WINNERS|url=https://www.mtvjapan.com/event/vmaj/2026/winner/|access-date=September 8, 2026|website=[[MTV Video Music Awards Japan]]|archive-date=September 8, 2026|archive-url=https://web.archive.org/web/20260908111117/https://www.mtvjapan.com/event/vmaj/2026/winner/|url-status=live}}</ref>
+|-
+! rowspan="3" scope="row"|[[Music Awards Japan]]
+| rowspan="3", align=center | [[2026 Music Awards Japan|2026]]
+| Best International Pop Song in Japan
+| rowspan="2" | "[[Manchild (Sabrina Carpenter song)|Manchild]]"
+| {{nom}}
+| style="text-align:center" rowspan="3" |<ref>{{Cite web |title=2026 Music Awards Japan Nominees |url=https://www.musicawardsjapan.com/nominees/ |archive-url=https://web.archive.org/web/20260430203530/https://www.musicawardsjapan.com/nominees/ |archive-date=April 30, 2026 |access-date=May 3, 2026 |publisher=Music Awards Japan}}</ref>
+|-
+| rowspan="2" | Best of Listeners' Choice: International Song
+| {{nom}}
+|-
+| "[[Tears (Sabrina Carpenter song)|Tears]]"
+| {{nom}}
+|-
+! scope="row"|[[Myx Music Awards]]
+| align=center| [[Myx Music Awards 2024|2024]]
+| [[Myx Music Award for Favorite International Video|Global Video of the Year]]
+| "[[Espresso (song)|Espresso]]"
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite magazine |last=Saenz |first=Rome |date=November 22, 2024 |title=Here Are the Winners of the MYX Music Awards 2024 – BINI, SB19, Maki and More |url=https://billboardphilippines.com/music/news/here-are-the-winners-of-the-myx-music-awards-2024-bini-sb19-maki-and-more/ |access-date=November 29, 2024 |magazine=[[Billboard Philippines]] |archive-date=November 27, 2024 |archive-url=https://web.archive.org/web/20241127080807/https://billboardphilippines.com/music/news/here-are-the-winners-of-the-myx-music-awards-2024-bini-sb19-maki-and-more/ |url-status=live }}</ref>
+|-
+! rowspan="11" scope="row"|[[Nickelodeon Kids' Choice Awards]]
+| rowspan="2", align=center | [[2024 Kids' Choice Awards|2024]]
+| Favorite Ticket of the Year
+| [[Emails I Can't Send Tour]]
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref name="kidschoice2024">{{Cite magazine |last=Verbalaitis |first=Vic |date=July 14, 2024 |title=Nickelodeon Kids' Choice Awards 2024: See the Complete List of Winners |url=https://people.com/nickelodeon-kids-choice-awards-2024-winners-list-8677583 |url-status=live |archive-url=https://web.archive.org/web/20240823161419/https://people.com/nickelodeon-kids-choice-awards-2024-winners-list-8677583 |archive-date=August 23, 2024 |access-date=November 30, 2024 |magazine=[[People (magazine)|People]]}}</ref>
+|-
+| Favorite Viral Song
+| "[[Espresso (song)|Espresso]]"
+| {{won}}
+|-
+| rowspan="4", align=center | [[2025 Kids' Choice Awards|2025]]
+| Favorite Female Breakout Artist
+| Herself
+| {{won}}
+| rowspan="4" style="text-align:center;"|<ref>{{cite web|url=https://deadline.com/2025/05/kids-choice-awards-nominations-ariana-grande-lady-gaga-1236398184/|title=Ariana Grande, Lady Gaga, Kendrick Lamar & Selena Gomez Lead 2025 Nickelodeon Kids' Choice Awards Nominees; Tyla To Host|work=[[Deadline Hollywood]]|author=Denise Petski|date=May 15, 2025|access-date=May 15, 2025}}</ref>
+|-
+| [[Kids' Choice Award for Favorite Song|Favorite Song]]
+| "[[Taste (Sabrina Carpenter song)|Taste]]"
+| {{won}}
+|-
+| Favorite Album
+| ''[[Short n' Sweet]]''
+| {{won}}
+|-
+| rowspan="3"| Favorite Music Collaboration
+| "[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]" <small>(with [[Dolly Parton]])</small>
+| {{nom}}
+|-
+| rowspan="5", align=center | [[2026 Kids' Choice Awards|2026]]
+| "Bring Your Love" {{small|(with [[Madonna]])}}
+| {{pending}}
+| rowspan="5" style="text-align:center;"|<ref>{{Cite news |last=Grein |first=Paul |date=2026-10-08 |title=Cue the Slime: Taylor Swift, Ariana Grande & Sabrina Carpenter Lead 2026 Kids’ Choice Awards Nominations (Full List) |url=https://www.billboard.com/lists/kids-choice-awards-2026-nominations-list |access-date=2026-10-08 |work=[[Billboard (magazine)|Billboard]] |publisher=[[Penske Media Corporation]] |issn=0006-2510 |oclc=732913734}}</ref>
+|-
+| "[[The Life of a Showgirl (song)|The Life of a Showgirl]]" {{small|(with [[Taylor Swift]])}}
+| {{pending}}
+|-
+| Favorite Song
+| "Manchild"
+| {{pending}}
+|-
+| Favorite Album
+| ''Man's Best Friend''
+| {{pending}}
+|-
+| Favorite Female Artist
+| Herself
+| {{pending}}
+|-
+! rowspan="2" scope="row" | [[NRJ Music Award]]
+| align=center| 2024
+| International Hit of the Year
+| "[[Espresso (song)|Espresso]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite news |url=https://www.huffingtonpost.fr/divertissement/article/nrj-music-awards-2024-tous-les-vainqueurs-n-ont-pas-recu-leur-prix-pendant-l-emission-de-tf1_241685.html |title=Nrj Music Awards 2024: Tous les Vainqueurs N'ont Pas Reçu Leur Prix pendant L'émission de Tf1 |trans-title=NRJ Music Awards 2024: Not All Winners Received Their Prize During the TF1 Show | work=[[HuffPost]] |last=Boudet |first=Alexandre |date=November 2, 2024 |language=fr}}</ref>
+|-
+| align=center| 2025
+| International Female Artist of the Year
+|rowspan=2 |  Herself
+| {{nom}}
+| style="text-align: center|<ref>{{cite web | last1=Électorales | first1=Elle Suit Toutes Les Soirées | last2=Roland-Garros. | first2=sauf pendant | title=NRJ Music Awards 2025 : David Guetta et Alex Warren en tête des nominations, carton plein pour la "Star Academy"... Découvrez la liste complète des nommés | website=Puremédias| date=September 22, 2025 | url=https://www.ozap.com/actu/nrj-music-awards-2025-david-guetta-et-alex-warren-en-tete-des-nominations-carton-plein-pour-la-star-academy-decouvrez-la-liste-complete-des-nommes/651717 | language=fr | access-date=September 23, 2025|archive-url=https://web.archive.org/web/20250923222014/https://www.ozap.com/actu/nrj-music-awards-2025-david-guetta-et-alex-warren-en-tete-des-nominations-carton-plein-pour-la-star-academy-decouvrez-la-liste-complete-des-nommes/651717|archive-date=September 23, 2025}}</ref>
+|-
+! rowspan="3" scope="row"|[[Pollstar Awards]]
+| style="text-align: center| 2025
+| New Headliner of the Year
+| {{nom}}
+| style="text-align: center | <ref>{{cite web |last1=Staff |first1=Pollstar |title=Nominations Announced For 36th Annual Pollstar Awards, Voting Open Now - Pollstar News |url=https://news.pollstar.com/2024/11/08/nominations-announced-for-36th-annual-pollstar-awards-voting-open-now/ |website=Pollstar |access-date=23 August 2026 |date=8 November 2024}}</ref>
+|-
+| rowspan=2 style="text-align: center | 2026
+| Major Tour of the Year
+| rowspan=2 | [[Short n' Sweet Tour]]
+| {{nom}}
+| rowspan=2 style="text-align: center | <ref>{{cite web |last1=Staff |first1=Pollstar |title=Nominations Announced For 37th Annual Pollstar Awards - Pollstar News |url=https://news.pollstar.com/2026/01/07/nominations-announced-for-37th-annual-pollstar-awards/ |website=Pollstar |access-date=23 August 2026 |date=7 January 2026}}</ref>
+|-
+| Pop Tour of the Year
+| {{nom}}
+|-
+! rowspan="1" scope="row" | [[Primetime Emmy Awards]]
+| align=center| [[78th Primetime Creative Arts Emmy Awards|2026]]
+| [[Primetime Emmy Award for Outstanding Variety Special (Pre-Recorded)|Outstanding Variety Special (Pre-Recorded)]]
+| ''[[The Muppet Show (2026 TV special)|The Muppet Show]]''
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web |url=https://www.televisionacademy.com/bios/sabrina-carpenter |title=Sabrina Carpenter |publisher=[[Academy of Television Arts & Sciences]] |date=July 8, 2026 |access-date=July 8, 2026}}</ref>
+|-
+! rowspan="4" scope="row"|[[Radio Disney Music Awards]]
+| align=center| [[2015 Radio Disney Music Awards|2015]]
+| [[Radio Disney Music Award for Best Crush Song|Best Crush Song]]
+| "Can't Blame a Girl for Trying"
+| {{won}}
+| style="text-align:center;" |<ref>{{cite magazine|date=April 25, 2015|url=https://www.billboard.com/articles/news/6546042/2015-radio-disney-music-awards-see-the-winners-list|title=2015 Radio Disney Music Awards: See the Winners List!|magazine=[[Billboard (magazine)|Billboard]]|access-date=April 26, 2015|archive-date=June 30, 2015|archive-url=https://web.archive.org/web/20150630051318/http://www.billboard.com/articles/news/6546042/2015-radio-disney-music-awards-see-the-winners-list|url-status=live}}</ref>
+|-
+| align=center| [[2016 Radio Disney Music Awards|2016]]
+| [[Radio Disney Music Award for Best Anthem|Best Anthem]]
+| "[[Eyes Wide Open (Sabrina Carpenter song)|Eyes Wide Open]]"
+| {{won}}
+| style="text-align:center;" |<ref>{{cite magazine|last=Iasimone|first=Ashley|date=May 1, 2016|url=https://www.billboard.com/articles/news/7350382/2016-radio-disney-music-awards-winners|title=2016 Radio Disney Music Awards: See the Full List of Winners|magazine=[[Billboard (magazine)|Billboard]]|access-date=May 3, 2016|archive-date=May 3, 2016|archive-url=https://web.archive.org/web/20160503105827/https://www.billboard.com/articles/news/7350382/2016-radio-disney-music-awards-winners|url-status=live}}</ref>
+|-
+| align=center| [[2017 Radio Disney Music Awards|2017]]
+| rowspan="2" | Best Crush Song	
+| "[[On Purpose (song)|On Purpose]]"
+| {{nom}}
+| style="text-align:center;" |<ref name="OPRDA1">{{Cite web |date=April 30, 2017 |title=Britney Spears Honored with Top Award at 2017 Radio Disney Music Award |url=https://abcnews.go.com/Entertainment/britney-spears-honored-top-award-2017-radio-disney/story?id=47115730 |access-date=November 30, 2024 |publisher=[[ABC News (United States)|ABC News]] |archive-date=May 1, 2017 |archive-url=https://web.archive.org/web/20170501145218/https://abcnews.go.com/Entertainment/britney-spears-honored-top-award-2017-radio-disney/story?id=47115730 |url-status=live }}</ref>
+|-
+| align=center| [[2018 Radio Disney Music Awards|2018]]
+| "[[Why (Sabrina Carpenter song)|Why"]]
+| {{nom}}
+| style="text-align:center;" |<ref name="whyaward1">{{cite web|last=Cohen|first=Jess|date=June 24, 2018|url=https://www.eonline.com/news/946545/radio-disney-music-awards-2018-winners-the-complete-list|title=Radio Disney Music Awards 2018 Winners: The Complete List|website=[[E! Online]]|access-date=November 30, 2024|archive-date=April 2, 2019|archive-url=https://web.archive.org/web/20190402180127/https://www.eonline.com/news/946545/radio-disney-music-awards-2018-winners-the-complete-list|url-status=live}}</ref>
+|-
+! scope="row"| [[Savannah College of Art and Design|SCAD Savannah Film Festival]]
+| align=center| 2019
+| Best Performance
+| Herself
+| {{won}}
+| style="text-align:center;" |<ref>{{cite press release|url=https://www.universalmusic.ca/press-releases/sabrina-carpenter-signs-to-island-records-following-the-release-of-explosive-new-hit-single-skin/|title=Sabrina Carpenter Signs to Island Records Following the Release of Explosive New Hit Single 'Skin'|agency=[[Universal Music Canada]]|date=January 26, 2021|access-date=November 30, 2024|archive-date=October 3, 2024|archive-url=https://web.archive.org/web/20241003184819/https://www.universalmusic.ca/press-releases/sabrina-carpenter-signs-to-island-records-following-the-release-of-explosive-new-hit-single-skin/|url-status=live}}</ref>
+|-
+! rowspan="5" scope="row"| [[UK Music Video Awards]]
+| rowspan="4", align=center |[[2025 UK Music Video Awards|2025]]
+| Best Pop Video – International
+| rowspan="4" |"Manchild"
+| {{won}}
+| style="text-align: center;" rowspan="4"|<ref>{{cite web|url=https://www.music-news.com/news/Underground/184577/UK-Music-Video-Awards-2025-nominations-announced-awards-ceremony|title=UK Music Video Awards 2025 nominations announced awards ceremony|website=Music News|date=September 30, 2025|accessdate=September 30, 2025}}</ref>
+|-
+| Best Performance in a Video
+| {{nom}}
+|-
+| Best Production Design in a Video
+| {{nom}}
+|-
+| Best Cinematography in a Video	
+| {{nom}}
+|-
+| align=center| 2026
+| Best Pop Video – International
+| "Tears"
+| {{pending}}
+| style="text-align: center;" |<ref>{{cite web | title=UK Music Video Awards 2026 Nominations Revealed | publisher=LBB Online | date=October 1, 2026 | url=https://lbbonline.com/news/uk-music-video-awards-2026-nominations-revealed | access-date=October 1, 2026|archive-url=https://web.archive.org/web/20261001192228/https://lbbonline.com/news/uk-music-video-awards-2026-nominations-revealed |archive-date=October 1, 2026}}</ref>
+|-
+! rowspan="2" scope="row" | [[Variety Hitmakers Awards|''Variety'' Hitmakers Awards]]
+| align=center| 2023
+| Rising Star Award
+| rowspan="2" | Herself
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite magazine |last1=Horowitz |first1=Steven J.  |last2=Wu  |first2=Valerie  |date=December 2, 2023 |title=Sabrina Carpenter Talks Getting into the 'Mindset of a Slow Rise': 'I Am the Tortoise' |url=https://variety.com/2023/music/news/sabrina-carpenter-hitmakers-speech-1235815391/ |url-status=live |archive-url=https://web.archive.org/web/20231207181044/https://variety.com/2023/music/news/sabrina-carpenter-hitmakers-speech-1235815391/amp/ |archive-date=December 7, 2023 |access-date=December 7, 2023 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| align=center| 2025
+| Hitmaker of the Year
+| {{won}}
+| style="text-align: center;" |<ref>{{Cite magazine |last1=Aswad |first1=Jem |date=October 9, 2025 |title=Sabrina Carpenter Named Variety's 2025 Hitmaker of the Year |url=https://variety.com/2025/music/news/sabrina-carpenter-variety-2025-hitmaker-of-the-year-1236544249/ |access-date=May 22, 2026 |magazine=Variety}}</ref>
+|-
+! rowspan="2" scope="row" | [[Webby Awards]]
+| align=center| 2025
+| Best Individual Performance – Video & Film
+| "[[What a Girl Wants (Christina Aguilera song)#Covers and legacy|What a Girl Wants]]"<br /><small>(with [[Christina Aguilera]])</small>
+| {{nom}}
+| style="text-align:center;" |<ref name="webby">{{cite web |title=29th Annual Webby Awards: Performance & Craft – Best Individual Performance |url=https://vote.webbyawards.com/PublicVoting#/2025/video-film/performance-craft/best-individual-performance |archive-url=https://archive.today/20250403111619/https://vote.webbyawards.com/PublicVoting%23/2025/video-film/performance-craft/best-individual-performance |archive-date=April 3, 2025 |access-date=April 3, 2025 |publisher=[[Webby Awards]]. [[International Academy of Digital Arts and Sciences]]}}</ref>
+|-
+| align=center| 2026
+| Music Video – Video & Film (People's Voice)
+| Tears
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://winners.webbyawards.com/2026/video-film/general-video-film/music-video/375264/sabrina-carpenter-tears|title=2026 Webby Awards: Sabrina Carpenter "Tears"|publisher=Webby Awards|access-date=May 22, 2026}}</ref>
+|}
+
+== Other accolades ==
+
+=== World records ===
+{| class="wikitable plainrowheaders sortable"
+|+List of world records achieved by Sabrina Carpenter
+!Publication
+!Year
+!World record
+!{{Abbr|R. status|Record status}}
+! class="unsortable" |{{Abbr|Ref.|Reference}}
+|-
+! rowspan="3" |''[[Guinness World Records]]''
+| rowspan="2" style="text-align:center;"|2024
+|First female artist to occupy the Top 3 of the UK Official Singles Chart simultaneously
+| {{won|Record}}
+| style="text-align: center;" |
+|-
+| Most Weeks at No.1 on the UK's Singles Chart in a Calendar Year (Female)
+| {{won|Record}}
+| style="text-align:center;" |<ref>{{Cite web |date=October 31, 2024 |title=Most weeks at No.1 on the UK's singles chart in a calendar year (female) |url=https://www.guinnessworldrecords.com/world-records/774916-most-weeks-at-no-1-on-the-uks-singles-chart-in-a-calendar-year-female |website=Guinness World Records}}</ref>
+|-
+| style="text-align:center;"|2025
+|First international artist to win the Global Success award at the BRIT Awards
+| {{won|Record}}
+| style="text-align: center;" |
+|}
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Sabrina Carpenter}}
+
+[[Category:Lists of awards received by American musician|Carpenter, Sabrina]]
+[[Category:Sabrina Carpenter|Awards]]

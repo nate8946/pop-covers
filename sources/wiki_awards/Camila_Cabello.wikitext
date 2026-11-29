@@ -1,0 +1,1543 @@
+{{Short description|none}}
+{{Use American English|date=November 2021}}
+{{Use mdy dates|date=November 2020}}
+{| class="infobox" style="width:22em; text-align:left; font-size:90%; vertical-align:middle; background:#eef;"
+|+ <span style="font-size: 9pt">List of awards and nominations<br>received by Camila Cabello</span>
+|- style="background:white;"
+{{!}} colspan="3" style="text-align:center;" {{!}} [[File:Camila Cabello VMA 2018.jpg|220px]]<br>Cabello as Artist of the Year at [[2018 MTV Video Music Awards|VMA 2018]] 
+|-
+| colspan="3" |
+{| class="collapsible collapsed" style="width:100%;"
+! colspan="3" style="background:#d9e8ff; text-align:center;"| Awards and nominations
+|- style="background:#d9e8ff; text-align:center;"
+!style="vertical-align: middle; text-align:center;"| Award
+| style="background:#cec; font-size:8pt; width:60px; text-align:center;"| '''Wins'''
+| style="background:#ecc; font-size:8pt; width:60px; text-align:center;"| '''Nominations'''
+|-
+|[[American Music Awards]]
+| {{won|5}}
+| {{nominated|6}}
+|-
+|[[ARIA Music Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|ARIA Charts Awards
+| {{won|2}}
+| {{nominated|2}}
+|-
+|''Asia Pop 40'' Awards
+| {{won|2}}
+| {{nominated|2}}
+|-
+|[[BBC Radio 1 Teen Awards]]
+| {{won|0}} 
+| {{nominated|2}}
+|-
+|Beano Awards
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[Billboard Music Awards|''Billboard'' Music Awards]]
+| {{won|2}}
+| {{nominated|7}}
+|-
+|[[Billboard Touring Awards|''Billboard'' Live Music Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[Billboard Women in Music|''Billboard'' Women in Music]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[BMI Awards|BMI Pop Awards]]
+| {{won|9}}
+| {{nominated|9}}
+|-
+|[[BMI Awards|BMI London Awards]]
+| {{won|5}}
+| {{nominated|5}}
+|-
+|[[Bravo Otto]]
+| {{won|2}}
+| {{nominated|3}}
+|-
+|[[BRIT Awards]]
+| {{won|0}}
+| {{nominated|2}}
+|-
+|[[Echo Awards]]
+| {{won|0}}
+| {{nominated|2}}
+|-
+|[[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards]]
+| {{won|0}}
+| {{nominated|2}}
+|-
+|[[Gaon Chart Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[Global Awards]]
+| {{won|2}}
+| {{nominated|5}}
+|-
+|[[Grammy Awards]]
+| {{won|0}}
+| {{nominated|4}}
+|-
+|[[Guinness World Records]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|Hispanic Federation Gala
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[iHeartRadio Much Music Video Awards]]
+| {{won|5}}
+| {{nominated|11}}
+|-
+|[[iHeartRadio Music Awards]]
+| {{won|5}}
+| {{nominated|19}}
+|-
+|[[iHeartRadio]] Titanium Award
+| {{won|3}}
+| {{nominated|3}}
+|-
+|[[Juno Awards]]
+| {{won|1}}
+| {{nominated|2}}
+|-
+|[[Latin American Music Awards]]
+| {{won|1}}
+| {{nominated|2}}
+|-
+|[[Latin Grammy Awards]]
+| {{won|2}}
+| {{nominated|4}}
+|-
+|[[LOS40 Music Awards]]
+| {{won|1}}
+| {{nominated|10}}
+|-
+|[[MAD Video Music Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[MBC Plus X Genie Music Awards]]
+| {{won|0}}
+| {{nominated|1}}
+|-
+|[[Melon Music Awards]]
+| {{won|1}}
+| {{nominated|5}}
+|-
+|[[MTV Europe Music Awards]]
+| {{won|7}}
+| {{nominated|16}}
+|-
+|[[MTV Millennial Awards]]
+| {{won|2}}
+| {{nominated|3}}
+|-
+|[[MTV Millennial Awards Brazil]]
+| {{won|1}}
+| {{nominated|3}}
+|-
+|[[MTV Video Music Awards]]
+| {{won|7}}
+| {{nominated|18}}
+|-
+|[[MTV Video Music Awards Japan]]
+| {{won|1}}
+| {{nominated|3}}
+|-
+|[[MTV|MTV Video Play Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[Nickelodeon Kids' Choice Awards]]
+| {{won|4}}
+| {{nominated|6}}
+|-
+|[[Nickelodeon Kids' Choice Awards|Nickelodeon Kids’ Choice Awards Abu Dhabi]]
+| {{won|0}}
+| {{nominated|1}}
+|-
+|[[Meus Prêmios Nick]]
+| {{won|2}}
+| {{nominated|6}}
+|-
+|[[Nickelodeon Argentina Kids' Choice Awards]]
+| {{won|2}}
+| {{nominated|3}}
+|-
+|[[Nickelodeon Colombia Kids' Choice Awards]]
+| {{won|2}}
+| {{nominated|2}}
+|-
+|[[Nickelodeon Mexico Kids' Choice Awards]]
+| {{won|1}}
+| {{nominated|6}}
+|-
+|[[NRJ Music Awards]]
+| {{won|3}}
+| {{nominated|10}}
+|-
+|[[Official Charts Company]]
+| {{won|2}}
+| {{nominated|2}}
+|-
+|[[People's Choice Awards]]
+| {{won|2}}
+| {{nominated|10}}
+|-
+|[[Prêmio Jovem Brasileiro]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[Premios Juventud]]
+| {{won|2}}
+| {{nominated|6}}
+|-
+|[[Radio Disney Music Awards]]
+| {{won|9}}
+| {{nominated|10}}
+|-
+|[[Top Ten Chinese Gold Songs Award#International Pop Poll Awards|RTHK International Pop Poll Awards]]
+| {{won|3}}
+| {{nominated|5}}
+|-
+|[[Save the Children|Save the Children Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[Shorty Awards]]
+| {{won|1}}
+| {{nominated|2}}
+|-
+|[[Spotify|Spotify Awards]]
+| {{won|0}}
+| {{nominated|2}}
+|-
+|[[Streamy Awards]]
+| {{won|0}}
+| {{nominated|1}}
+|-
+|[[Swiss Music Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[Teen Choice Awards]]
+| {{won|14}}
+| {{nominated|32}}
+|-
+|[[Telehit Awards]]
+| {{won|1}}
+| {{nominated|6}}
+|-
+|[[The Cybersmile Foundation#Awards|The Cybersmile Foundation Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[LiveOne|The Lockdown Awards]]
+| {{won|1}}
+| {{nominated|3}}
+|-
+|[[Variety (magazine)|''Variety'' Power of Women Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|[[WDM Radio Awards]]
+| {{won|1}}
+| {{nominated|1}}
+|-
+|YouTube Creator Awards
+| {{won|3}}
+| {{nominated|3}}
+|-
+|}
+|- style="background:#d9e8ff;"
+| colspan="3" style="text-align:center;" | '''Totals'''
+|-
+| {{won|Wins}}
+| colspan="2" width=50 {{won|129}}
+|-<!-- Per Template:Infobox_musician_awards#Nominations and WP:INFOBOXPURPOSE, DO NOT include wins in total nominations in infobox – only nominations shown in results (pink) -->
+| {{nominated|Nominations}}
+| colspan="2" width=50 {{nom|275}}
+|-
+| {{pending|Pending}}
+| colspan="8" width=50 {{pending|0}}
+|}
+
+Cuban-born Mexican-American singer [[Camila Cabello]] has received multiple nominations and won more than 136 awards including as a member of American [[girl group]] [[Fifth Harmony]]. This includes wins for six [[American Music Awards]], two [[Billboard Music Awards|''Billboard'' Music Awards]], two [[Latin Grammy Awards]], seven [[MTV Video Music Awards]] and nominations for two [[Brit Awards]] and four [[Grammy Awards]].
+
+Her debut album ''[[Camila (album)|Camila]]'' was released in 2018 and debuted at No.1 on the US [[Billboard 200|''Billboard'' 200]] Chart.<ref>{{cite magazine|url=https://www.billboard.com/pro/camila-cabello-billboard-200-chart-albums-no-1/|title=Camila Cabello Debuts at No. 1 on Billboard 200 Albums Chart|magazine=[[Billboard (magazine)|Billboard]]|last=Caulfield|first=Keith|date=January 21, 2018|access-date=January 21, 2018}}</ref> The album spawned a No.1 single "[[Havana (Camila Cabello song)|Havana]]" and a top 10 single "[[Never Be the Same (Camila Cabello song)|Never Be the Same]]" on [[Billboard Hot 100|''Billboard'' Hot 100]].<ref name=Hot100>{{cite magazine|url=https://www.billboard.com/artist/camila-cabello/chart-history/hsi/|title=Camila Cabello Chart History {{!}} Billboard Hot 100|magazine=[[Billboard (magazine)|Billboard]]|accessdate=April 9, 2019}}</ref> In August, she was presented Artist of the Year at the [[2018 MTV Video Music Awards]], and won a [[MTV Video Music Award for Video of the Year]]<ref name=VMA/> for "Havana", the video directed by [[Dave Meyers (director)|Dave Meyers]]. In October, she won [[American Music Award for New Artist of the Year|New Artist of the Year]] at the [[American Music Awards of 2018|46th Annual American Music Awards]], plus [[American Music Award for Collaboration of the Year|Collaboration of the Year]], [[American Music Award for Video of the Year|Video of the Year]] and [[American Music Award for Favorite Pop/Rock Song|Favorite Pop/Rock Song]].<ref name=AMA/> In November, she was presented International Breakthrough of the Year at the [[NRJ Music Award]]s.<ref name=NRJ/> The same year, she has also won a [[Billboard Music Award|''Billboard'' Music Award]],<ref name=BBMA/> four [[American Music Award]]s,<ref name=AMA/> five [[MTV Europe Music Award]]s,<ref name=EMA/> two [[MTV Video Music Award]]s,<ref name=VMA/> an [[NRJ Music Award]]<ref name=NRJ/> two [[iHeartRadio Music Awards|iHeartRadio Music Award]]s,<ref name=iHeart/> and three [[iHeartRadio Much Music Video Awards]].<ref name=MMVA/>
+
+In December 2018, Cabello was nominated for two awards at the [[61st Annual Grammy Awards]],<ref name=GRAMMYs/> including [[Best Pop Vocal Album]] for ''Camila'', and [[Best Pop Solo Performance]] for the live version of "Havana", becoming her first two nominations. Cabello was also nominated for [[Brit Award for International Female Solo Artist|International Female Solo Artist]] at the [[2019 Brit Awards]].<ref name=BRITs/>
+
+Cabello alongside [[Shawn Mendes]] took home two VMAs at the [[2019 MTV Video Music Awards]] for their single "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]" including Best Collaboration and Best Cinematography.<ref name="2019VMA"/>
+
+In September 2019, Cabello was nominated for three awards at the [[20th Annual Latin Grammy Awards|20th Annual Latin Grammys]] for "[[Mi Persona Favorita]]", her collaboration with [[Alejandro Sanz]].<ref name="variety.com">{{Cite web|url=https://variety.com/2019/music/news/latin-grammy-nominations-full-list-1203347006/|title=Rosalia, Alejandro Sanz Lead Latin Grammy Awards Nominations in Landmark Year|last1=Balzano|first1=Cata|date=2019-09-24|website=Variety|language=en|access-date=2019-10-13}}</ref> In late November, she won Record of the Year and Best Pop Song.<ref name="variety.com"/>
+
+== Awards and nominations ==
+{{Compact TOC|center=yes|name=no|c=|d=|e=|f=|k=|o=|q=|u=|x=|z=|allowtoc=yes}}
+{| class="wikitable sortable plainrowheaders" style="width: 100%;"
+|+
+|-
+! scope="col" | Award
+! scope="col" | Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Recipient(s) and nominee(s)
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! scope="row" rowspan=6| [[American Music Awards]] {{Anchor|A}}
+| rowspan=5| [[American Music Awards of 2018|2018]]
+| rowspan="2"| [[Camila Cabello]]
+| [[American Music Award for New Artist of the Year|New Artist of the Year]]
+| {{won}}
+| style="text-align:center;" rowspan="5"|<ref name=AMA>{{Cite news |url=https://www.hollywoodreporter.com/lists/ama-nominations-2018-list-full-1142123 |title=American Music Awards: Drake, Cardi B Lead 2018 Nominations |last=Lewis |first=Hilary |date=September 12, 2018 |work=[[The Hollywood Reporter]] |accessdate=September 13, 2018}}</ref>
+|-
+| [[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+| {{nom}}
+|-
+| rowspan="3"|"[[Havana (Camila Cabello song)|Havana]]"
+| [[American Music Award for Collaboration of the Year|Collaboration of the Year]]
+| {{won}}
+|-
+| [[American Music Award for Video of the Year|Video of the Year]]
+| {{won}}
+|-
+| [[American Music Award for Favorite Pop/Rock Song|Favorite Pop/Rock Song]]
+| {{won}}
+|-
+| [[American Music Awards of 2019|2019]]
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| [[American Music Award for Collaboration of the Year|Collaboration of the Year]]
+| {{Won}}
+|
+|-
+! scope="row" rowspan=1| [[ARIA Music Awards]]
+| [[ARIA Music Awards|2018]]
+| Camila Cabello
+| Best International Artist
+| {{won}}
+| {{center|<ref>{{cite news | url = https://www.heraldsun.com.au/entertainment/awards/aria-awards-2018-all-the-winners-performances-from-aussie-musics-big-night/news-story/3906a2f27c017810f3f132054c889eb7 | title = ARIA Awards 2018: All the winners, performances from Aussie music's big night | last = McCabe | first = Kathy | work = [[The Herald Sun]] | date = 28 November 2018 | accessdate = 30 November 2018 }}</ref>}}
+|-
+! scope="row" rowspan=2| [[ARIA Charts]]
+| 2017
+| "[[Havana (Camila Cabello song)|Havana]]"
+| rowspan="2"|ARIA #1 Single Chart award
+| {{Won}}
+| 
+|-
+| 2019
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| {{Won}}
+| 
+|-
+! scope="row" rowspan=2| Asia Pop 40 Awards
+| rowspan=2|2019
+| Camila Cabello
+| Artist of the Year
+| {{won}}
+| rowspan=2| {{center|<ref name="AsiaPop40">{{cite news | url = https://www.thephuketnews.com/asia-pop-40-announces-asia-no-1-song-no-1-group-and-no-1-artist-for-2018-70239.php | title = Asia Pop 40 announces Asia's No. 1 song, No. 1 group and No. 1 artist for 2018 | author = ''The Phuket News'' Staff | work = [[The Phuket News]] | date = February 1, 2019 | accessdate = 1 February 2019 }}</ref>}}
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Song of the Year
+| {{won}}
+|-
+! scope="row" rowspan=2| [[BBC Radio 1|BBC Radio 1 Teen Awards]] {{Anchor|B}}
+| 2018
+| Camila Cabello
+| Best International Solo Artist
+| {{nom}}
+| align="center"|<ref>{{cite web |title=BBC Radio 1 Teen Awards - Best International Solo Artist |url=https://www.bbc.co.uk/programmes/articles/4H3lggzD3WS73tPh5dR1LzP/best-international-solo-artist |website=BBC |url-status=live |archive-url=https://web.archive.org/web/20180810142209/http://www.bbc.co.uk/programmes/articles/4H3lggzD3WS73tPh5dR1LzP/best-international-solo-artist |archive-date=August 10, 2018}}</ref>
+|-
+| 2019
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Best Single
+| {{nom}}
+| align="center"|<ref>{{cite web |title=BBC Radio 1 Teen Awards - Best Single|url=https://www.bbc.co.uk/programmes/articles/lzqyqnDSDMbNYx0t0dLYZR/best-single|website=BBC|accessdate=January 11, 2020}}</ref>
+|-
+! scope="row" rowspan=1| Beano Awards
+| 2019
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Best Song
+| {{won}}
+| rowspan="1" align="center"| <ref>{{Cite web|title=Beano Power Awards - Meet the Winners!|url=https://www.beano.com/posts/beano-power-awards-meet-the-winners|work=Beano|accessdate=February 8, 2020}}</ref>
+|-
+! scope="row" rowspan=1| [[Billboard Latin Women in Music|''Billboard Latin'' Women in Music]]
+| 2024
+| Camila Cabello
+| [[Billboard Latin Women in Music#Global Impact Award|Global Impact Award]]
+| {{won}}
+| style="text-align:center;"| <ref>{{cite magazine |last1=Ratner-Arias |first1=Sigal |title=Camila Cabello & Kali Uchis to Be Honored at Billboard Latin Women in Music 2024 |url=https://www.billboard.com/music/latin/camila-cabello-kali-uchis-billboard-latin-women-in-music-2024-1235690858/ |access-date=4 June 2024 |magazine=Billboard |publisher=Penske Media Corporation |date=23 May 2024}}</ref>
+|-
+! scope="row" rowspan=7| [[Billboard Music Awards|''Billboard'' Music Awards]]
+| [[2017 Billboard Music Awards|2017]]
+| "[[Bad Things (Machine Gun Kelly and Camila Cabello song)|Bad Things]]"
+| Top Rap Collaboration
+| {{nom}}
+| style="text-align:center;"|<ref name=TRC>{{cite magazine |url=https://www.billboard.com/articles/news/bbma/7752631/billboard-music-awards-2017-nominations-full-list |title=Drake, The Chainsmokers Lead Nominees for the 2017 ''Billboard'' Music Awards |author=''Billboard'' Staff|magazine=[[Billboard (magazine)|Billboard]] |date=April 10, 2017 |accessdate=April 10, 2017}}</ref>
+|-
+| rowspan="4"| [[2018 Billboard Music Awards|2018]]
+| rowspan="3"| Camila Cabello
+| [[Billboard Music Award for Top New Artist|Top New Artist]]
+| {{nom}}
+| style="text-align:center;" rowspan="4"|<ref name=BBMA>{{cite magazine|url=https://www.billboard.com/articles/news/bbma/8456842/billboard-music-awards-2018-winners-list-bbmas|title=Here Are All the Winners From the 2018 Billboard Music Awards|magazine=[[Billboard (magazine)|Billboard]]|date=May 20, 2018|accessdate=May 20, 2018}}</ref>
+|-
+| [[Billboard Music Award for Chart Achievement|Chart Achievement]]
+| {{won}}
+|-
+| [[Billboard Music Award for Top Female Artist|Top Female Artist]]
+| {{nom}}
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| rowspan="2"| [[Billboard Music Award for Top Collaboration|Top Collaboration]]
+| {{nom}}
+|-
+| rowspan="2"| [[2020 Billboard Music Awards|2020]]
+| rowspan="2"| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite magazine|date=2020-09-22|title=Post Malone Leads 2020 Billboard Music Awards Nominations With 16: Full List|url=http://www.billboard.com/articles/bbma/9453361/2020-billboard-music-awards-nominations-list|access-date=2020-09-22|magazine=Billboard}}</ref>
+|-
+| [[Billboard Music Award for Top Hot 100 Song|Top Hot 100 Song]]
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[Billboard Touring Awards|''Billboard'' Live Music Awards]]
+| 2019
+| [[Verizon Wireless|Verizon Up]] x Shawn Mendes x Camilla Cabello Customer Loyalty Promotion
+| Concert and Marketing Promotions Award
+| {{won}}
+| align="center"|<ref>
+{{cite magazine|url=https://www.billboard.com/articles/events/billboard-live-music-summit/8542860/pink-legend-live-tour-year-award-live-music-summit|title= P!nk Accepts Legend of Live and Tour of the Year Award at Billboard Live Music Summit|last=Eggertsen|first=Chris |date=November 6, 2019|magazine=[[Billboard (magazine)|Billboard]] |access-date=March 7, 2020}}</ref>
+|-
+! scope="row" rowspan=1| [[Billboard Women in Music|''Billboard'' Women in Music]]
+| 2017
+| Camila Cabello
+| Breakthrough Artist
+| {{won}}
+| style="text-align:center;"|<ref name=WIM>{{Cite magazine |url=https://www.billboard.com/articles/events/women-in-music/8054000/camila-cabello-billboard-women-in-music-breakthrough-artist-interview |title=''Billboard'' Women in Music 'Breakthrough Artist' Camila Cabello on Female Solidarity and Solo Success |last=Weiner |first=Natalie |date=November 30, 2017 |magazine=[[Billboard (magazine)|Billboard]] |access-date=November 30, 2017}}</ref>
+|-
+! scope="row" rowspan=10| [[BMI Awards]]
+| rowspan="2"| 2018
+| "[[Bad Things (Machine Gun Kelly and Camila Cabello song)|Bad Things]]"
+| rowspan="10"| Award Winning Songs{{efn|name=Writer|Awards and nominations Cabello has received as songwriter.}}
+| {{won}}
+| rowspan="2"| {{center|<ref>{{Cite web|title= Mark Ronson Receives the BMI Champion Award at the 66th BMI Pop Awards|url = https://www.bmi.com/news/entry/2018-bmi-pop-awards |work=BMI|date = May 8, 2018 |access-date= 2018-08-05}}</ref>}}
+|-
+| "[[All in My Head (Flex)]]"
+| {{won}}
+|-
+| rowspan="2"| 2019
+| "[[Havana (Camila Cabello song)|Havana]]"
+| {{won}}
+| rowspan="2"| {{center|<ref>{{Cite web|title= Sting, Imagine Dragons and Martin Bandier Honored at BMI's 67th Annual Pop Awards|url = https://www.bmi.com/news/entry/2019-bmi-pop-awards |work=BMI|date = May 15, 2019 |access-date= 2019-05-15}}</ref>}}
+|-
+| "[[Never Be the Same (Camila Cabello song)|Never Be The Same]]"
+| {{won}}
+|-
+| rowspan="3"| 2020
+| "[[Beautiful (Bazzi and Camila Cabello song)|Beautiful]]"
+| {{won}}
+| rowspan="3"| {{center|<ref>{{Cite web|title= 2020 BMI Pop Awards!|url= https://www.bmi.com/award-shows/pop-2020/|work=Midiorama|access-date= 2016-10-11}}</ref>}}
+|-
+| "[[Consequences (song)|Consequences]]"
+| {{won}}
+|-
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| {{won}}
+|-
+| rowspan="2"| 2021
+| "[[My Oh My (Camila Cabello song)|My Oh My]]"
+| {{won}}
+| rowspan="2"| {{center|<ref>{{cite web|url=https://www.bmi.com/award-shows/pop-2021/|title=2021 BMI Pop Awards|publisher=Broadcast Music, Inc.|date=May 10, 2021|access-date=May 10, 2021|url-status=live|archive-url= https://web.archive.org/web/20210510143935/https://www.bmi.com/award-shows/pop-2021/|archive-date=May 10, 2021}}</ref>}}
+|-
+| "[[South of the Border (Ed Sheeran song)|South of Border]]" {{small|(with [[Ed Sheeran]] & [[Cardi B]])}}
+| {{won}}
+|-
+| 2023
+| "[[Bam Bam (Camila Cabello song)|Bam Bam]]" {{small|(with Ed Sheeran)}}
+| {{won}}
+| {{center|<ref>{{cite web|url=https://www.bmi.com/award-shows/pop-2023/|title=2023 BMI Pop Awards|publisher=Broadcast Music, Inc.|date=May 9, 2023|access-date=July 24, 2023}}</ref>}}
+|-
+! scope="row" rowspan=6| [[BMI Awards|BMI London Awards]]
+| rowspan="3"| 2019
+| rowspan="2"| "[[Never Be the Same (Camila Cabello song)|Never Be the Same]]"
+| Song of the Year
+| {{won}}
+| rowspan="3"| {{center|<ref>{{Cite web|title= Noel Gallagher and World's Top Songwriters Honored at 2019 BMI London Awards|url = https://www.bmi.com/news/entry/2019-bmi-london-awards |work=BMI|date = October 21, 2019 |access-date= 2019-10-21}}</ref>}}
+|-
+| rowspan="5"| Award Winning Songs{{efn|name=Writer}}
+| {{won}}
+|-
+| "[[Crying in the Club]]"
+| {{won}}
+|-
+| rowspan="2"| 2020
+| "[[Liar (Camila Cabello song)|Liar]]"
+| {{won}}
+| rowspan="2"| {{center|<ref>{{Cite web|title= BMI London Awards 2020|url= https://www.bmi.com/award-shows/london-2020/ |work=Midiorama|access-date= 2016-10-11}}</ref>}}
+|-
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| {{won}}
+|-
+| 2021
+| "[[South of the Border (Ed Sheeran song)|South of the Border]]"
+| {{won}}
+| {{center|<ref>{{Cite web|title= BMI London Awards 2021|url= https://www.bmi.com/award-shows/london-2021/ |work=Midiorama|access-date=2021-10-11}}</ref>}}
+|-
+! scope="row" rowspan=1| [[Bravo Otto]]
+| 2019
+| Camila Cabello
+| International Singer
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |title=BRAVO-Otto-Wahl 2019: Vote für deinen Star! |url=https://www.bravo.de/bravo-otto-wahl-2019-vote-fuer-deinen-star-382841.html|website=[[Bravo (magazine)|Bravo]]|date=October 23, 2019 |accessdate=October 31, 2019|language=de}}</ref>
+|-
+! scope="row" rowspan=9| [[BreakTudo Awards]]
+| rowspan="4"| 2018
+| Camila Cabello
+| International Female Artist
+| {{won}}
+| style="text-align:center;" rowspan="4"|<ref>{{cite web|url=https://www.breaktudoawards.com/breaktudo-awards-2018-winners-the-complet-list/|title=BreakTudo Awards 2018 Winners: The Complet List|website=BreakTudo Awards|date=January 30, 2019|accessdate=July 24, 2023}}</ref>
+|-
+| "[[Camila (album)|Camila]]"
+| Album of the Year
+| {{won}}
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Hit of the Year
+| {{won}}
+|-
+| [[Camila (album)#Tour|Never Be the Same Tour]]
+| Summer Tour
+| {{won}}
+|-
+| rowspan="3"| 2019
+| Camilizers
+| International Fandom
+| {{nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{cite web|url=https://www.breaktudoawards.com/breaktudo-awards-2019-lista-de-indicados/|title=BreakTudo Awards 2019 – Shortlist|website=BreakTudo Awards|date=August 22, 2019|accessdate=July 24, 2023}}</ref>
+|-
+| rowspan="2"| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| International Hit
+| {{nom}}
+|-
+| Video of the Year
+| {{nom}}
+|-
+| 2020
+| "[[Shameless (Camila Cabello song)|Shameless]]"
+| Hymn of the Year
+| {{nom}}
+| style="text-align:center;" rowspan="1"|<ref>{{cite web|url=https://www.breaktudo.com/saiba-quem-sao-os-indicados-do-breaktudo-awards-2020/|title=Find out who are the nominees for the BreakTudo Awards 2020|website=BreakTudo Awards|date=August 19, 2020|accessdate=July 24, 2023}}</ref>
+|-
+| 2022
+| "[[Bam Bam (Camila Cabello song)|Bam Bam]]"
+| International Hit
+| {{won}}
+| style="text-align:center;" rowspan="1"|<ref>{{cite web|url=https://www.breaktudoawards.com/breaktudo-awards-2022-vem-conhecer-os-indicados/|title=BreakTudo Awards 2022: Meet the nominees!|website=BreakTudo Awards|date=September 5, 2022|accessdate=July 24, 2023}}</ref>
+|-
+! scope="row" rowspan=2| [[BRIT Awards]]
+| [[2019 Brit Awards|2019]]
+| rowspan="2"| Camila Cabello
+| rowspan=2|[[Brit Award for International Female Solo Artist|International Female Solo Artist]]
+| {{nom}}
+| {{center|<ref name=BRITs>{{cite web |title=International Female Solo Nominees Announced |url=https://www.brits.co.uk/news/international-female-solo-nominees-announced |publisher=[[BRIT Awards]] |date=2019-01-12 |accessdate=12 January 2019}}</ref>}}
+|-
+| [[2020 Brit Awards|2020]]
+| {{nom}}
+| align="center"|<ref>{{cite news|last1=Beaumont-Thomas|first1=Ben|title=Brit award nominations 2020: Dave and Lewis Capaldi top pile, with women shut out|url=https://www.theguardian.com/music/2020/jan/11/brit-award-nominations-2020-dave-lewis-capaldi|work=[[The Guardian]]|date=January 11, 2020|accessdate=January 11, 2020}}</ref>
+|-
+! scope="row" rowspan=2| [[Capricho Awards de Gato Nacional|Capricho Awards]]
+| rowspan="2"| 2017
+| rowspan="2"| "[[Havana (Camila Cabello song)|Havana]]"
+| International Hit
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|url=https://capricho.abril.com.br/entretenimento/saiu-a-lista-de-vencedores-do-capricho-awards-2017/|title=The list of winners of CAPRICHO Awards 2017 is out!|website=Capricho Awards|date=April 11, 2018|accessdate=July 24, 2023}}</ref>
+|-
+| International Music Video
+| {{won}}
+|-
+! scope="row" rowspan=2| [[Echo Awards]]
+| rowspan=2| 2018
+| rowspan=2| Camila Cabello
+| Best International Newcomer
+| {{nom}}
+| style="text-align:center;" rowspan=2|<ref>{{Cite news |url=http://www.echopop.de/pop-nominierte-2018/ |title=Pop Nominierte 2018 |date=March 15, 2018 |work=Echo |archive-url=https://web.archive.org/web/20180310010330/http://www.echopop.de/pop-nominierte-2018/ |archive-date=March 10, 2018}}</ref>
+|-
+| Best International Artist
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Denmark)]] {{Anchor|G}}
+| 2019
+| Camila Cabello
+| Best Foreign New Act
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite news |url=https://gaffa.dk/nyhed/135917/gaffa-prisen-og-vinderne-er|title=GAFFA Prize - And the winners are ...|date=March 8, 2019 |work=GAFFA|location=Denmark|language=da}}</ref>
+|-
+! scope="row" rowspan=1| [[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Sweden)]]
+| 2019
+| Camila Cabello
+| Best Foreign New Act
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite news|url=https://gaffa.se/nyhet/134691/gaffa-priset-2019-haer-aer-artisterna-som-ligger-baest-till|title=GAFFA-priset 2019 – här är artisterna som ligger bäst till|work=GAFFA|access-date=September 3, 2019|location=Sweden|language=sv|archive-date=December 23, 2019|archive-url=https://web.archive.org/web/20191223163743/https://gaffa.se/nyhet/134691/gaffa-priset-2019-haer-aer-artisterna-som-ligger-baest-till|url-status=dead}}</ref>
+|-
+! scope="row" rowspan=1| [[Gaon Chart Music Awards]]
+| 2018
+| "[[Havana (Camila Cabello song)|Havana]]"
+| International Song of the Year
+| {{won}}
+| {{center|<ref>{{cite web |title=2019 8th Gaon Chart Music Awards winners |url=https://knetizen.com/topic/9256-2019-8th-gaon-chart-music-awards-winners/ |website=Knetizen}}</ref><br/><ref>{{cite web |title=8th Gaon Chart Music Awards nominees and categories |url=https://www.axs.com/8th-gaon-chart-music-awards-nominees-and-categories-135938 |website=AXS}}</ref>}}
+|-
+! scope="row" rowspan=5| [[Global Awards]]
+| rowspan=3| [[2018 Global Awards|2018]]
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Best Song
+| {{nom}}
+| style="text-align:center;" rowspan=3| <ref>{{Cite news |url=https://www.global.com/awards/categories |title=The Global Awards |publisher=[[Global Media & Entertainment|Global]] |url-status=dead|archive-url=https://web.archive.org/web/20171224155426/https://www.global.com/awards/categories|archive-date=December 24, 2017|access-date=December 23, 2017}}</ref>
+|-
+| rowspan=3| Camila Cabello
+| rowspan=1| Best Female
+| {{won}}
+|-
+| rowspan=1| Best Pop
+| {{nom}}
+|-
+| rowspan="2" align="center"| [[2020 Global Awards|2020]]
+| rowspan="1"| Best Female
+| {{won}}
+| align="center"|<ref>{{Cite web|title=The Global Awards 2020 with Vey.co.uk: Full winner's list|url=https://www.capitalxtra.com/global-awards/2020-winners-full-list/|website=Capital Xtra|accessdate=March 5, 2020}}</ref>
+|-
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Best Song of 2019
+| {{nom}}
+| align="center"| <ref>{{Cite web|title=Global Awards: Categories|url=https://global.com/awards/categories/|website=global.com|accessdate=January 7, 2020|archive-date=January 2, 2020|archive-url=https://web.archive.org/web/20200102162759/https://global.com/awards/categories/|url-status=dead}}</ref>
+|-
+! scope="row" rowspan=4| [[Grammy Awards]]
+| rowspan=2| [[61st Annual Grammy Awards|2019]]
+| "[[Havana (Camila Cabello song)|Havana (Live)]]"
+| [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+| {{nom}}
+| style="text-align:center;" rowspan="2" | <ref name=GRAMMYs>{{cite magazine |last1=Lynch |first1=Joe |title=Grammys 2019 Nominees: The Complete List |url=https://www.billboard.com/articles/news/grammys/8489045/2019-grammy-nominees-full-list |magazine=[[Billboard (magazine)|Billboard]] |accessdate=7 December 2018}}</ref><br/><ref>{{cite web |last1=Minsker |first1=Evan |title=Grammy Nominations 2019: See The Full List Here |url=https://pitchfork.com/news/grammy-nominations-2019-see-the-full-list-here/ |website=Pitchfork |date=December 7, 2018 |accessdate=7 December 2018}}</ref>
+|-
+| ''[[Camila (album)|Camila]]''
+| [[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]
+| {{nom}}
+|-
+| [[62nd Annual Grammy Awards|2020]]
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]" {{small|(with [[Shawn Mendes]])}}
+| rowspan=2|[[Grammy Award for Best Pop Duo/Group Performance|Best Pop Duo/Group Performance]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web |title=2020 GRAMMY Awards: Complete Nominees List |url=https://www.grammy.com/news/2020-grammy-awards-nominations-complete-winners-list|website=Grammy Awards |access-date=20 November 2019}}</ref>
+|-
+| [[65th Annual Grammy Awards|2023]]
+| "[[Bam Bam (Camila Cabello and Ed Sheeran song)|Bam Bam]]" {{small|(with [[Ed Sheeran]])}}
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web |title=2023 GRAMMY Awards: Complete Nominees List |url=https://www.grammy.com/news/2023-grammy-nominations-complete-winners-nominees-lists}}</ref>
+|-
+! scope="row" rowspan=1| [[Guinness World Records]]
+| 2020
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Most streamed track on Spotify by female artist
+| {{won}}
+| style="text-align:center;"|<ref>{{cite news |url=https://www.guinnessworldrecords.com/world-records/548517-most-streamed-track-on-spotify-female|title=Most streamed track on Spotify (female)|date=February 20, 2020|website=guinnessworldrecords.com|accessdate=February 20, 2020|language=en}}</ref>
+|-
+! scope="row" rowspan=1| Hispanic Federation Gala {{Anchor|H}}
+| 2022
+| Camila Cabello
+| Premio Orgullo
+| {{won}}
+|style="text-align:center;"|<ref>{{cite news |url=https://www.hola.com/us/celebrities/20220429332107/camila-cabello-receives-premio-orgullo-for-charitable-work/?viewas=amp|title=THE HISPANIC FEDERATION HONORS CAMILA CABELLO WITH THE PREMIO ORGULLO DURING THEIR NYC GALA|first=Shirley|last=Gomez|date=April 29, 2022|website=hola.com|accessdate=April 29, 2022|language=en}}</ref>
+|-
+! rowspan="1" scope="row" |[[Hits FM (Nepal)|Hits FM Music Awards]]
+| 2018
+| Camila Cabello
+| New Artist of the Year
+|{{won}}
+|style="text-align:center;"|<ref>{{Cite web|url=https://m.weibo.cn/status/G2vclfUSE?jumpfrom=weibocom|website=m.weibo.cn|title=#Hit FM Music Awards 2018#|date=February 10, 2018|accessdate=July 24, 2023}}</ref>
+|-
+! scope="row" rowspan=1| [[Hollywood Music in Media Awards]]
+| 2022
+| "Take Me Back Home" {{small|(with [[Hans Zimmer]])}}
+| Original Song/Score - Trailer
+| {{won}}
+| style="text-align:center;" rowspan="1"|<ref>{{cite web |url=https://www.hmmawards.com/2022-hmma-nominations/|title=2022 HMMA Nominations|publisher=[[Hollywood Music in Media Awards]]|date=November 3, 2022|accessdate=July 24, 2023}}</ref>
+|-
+! scope="row" | [[Hollywood Music Video Awards]]
+|style="text-align:center;" |2025
+| Best Short Form Visualizer
+|''[[C,XOXO]]''
+| {{won}}
+| style="text-align:center" | <ref>{{Cite web|title=Best Short Form Visualizer "C, XOXO" - Camila Cabello|url=https://www.hollywoodmusicvideoawards.com/winners2025?pgid=ma7o23ql-a942f7e2-b694-42b4-8c85-1e3733b1b977|publisher=Hollywood Music Video Awards|date=April 18, 2025|access-date=March 4, 2026}}</ref>
+|-
+! scope="row" rowspan=8| [[iHeartRadio Much Music Video Awards]] {{Anchor|i}}
+| rowspan="3"| [[2016 iHeartRadio Much Music Video Awards|2016]]
+| rowspan="3"| "[[I Know What You Did Last Summer (song)|I Know What You Did Last Summer]]"
+| Fan Fave Video
+| {{won}}
+| style="text-align:center;" rowspan="3" | <ref>{{cite web|title=Drake Wins Big At The 2016 MuchMusic Video Awards|url=https://www.forbes.com/sites/hughmcintyre/2016/06/20/drake-wins-big-at-the-2016-muchmusic-video-awards/#6880e30b470d|last=McIntyre|first=Hugh|work=Forbes|access-date=2017-03-14}}</ref>
+|-
+| Best Pop Video
+| {{won}}
+|-
+| Video of the Year
+| {{nom}}
+|-
+| [[2017 iHeartRadio Much Music Video Awards|2017]]
+| rowspan=4| Camila Cabello
+| Best New International Artist
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|title=iHeartRadio Much Music Video Awards 2017 Winners List!|url=http://etcanada.com/news/234392/iheartradio-much-music-video-awards-2017-winners-list/|archive-url=https://web.archive.org/web/20170621014523/http://etcanada.com/news/234392/iheartradio-much-music-video-awards-2017-winners-list/|url-status=dead|archive-date=June 21, 2017|website=ET Canada|date=June 18, 2017 |accessdate=18 June 2017}}</ref>
+|-
+| rowspan=4| [[2018 iHeartRadio Much Music Video Awards|2018]]
+| Best Pop Artist of Group
+| {{nom}}
+| style="text-align:center;" rowspan=4| <ref name=MMVA>{{Cite news |url=http://www.iheartradio.ca/news/shawn-mendes-leads-2018-iheartradio-mmvas-nominations-1.4703119 |title=Shawn Mendes Leads 2018 iHeartRadio MMVAs Nominations |last=Kennedy |first=John R. |date=August 1, 2018 |work=iHeartRadio |accessdate=August 1, 2018}}</ref>
+|-
+| Artist of the Year
+| {{nom}}
+|-
+| Fan Fave Artist
+| {{nom}}
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Fan Fave Single
+| {{nom}}
+|-
+! scope="row" rowspan=18| [[IHeartRadio Music Awards]]
+| [[2016 iHeartRadio Music Awards|2016]]
+| "[[Uptown Funk]]" <small>(featuring [[Jasmine V]], [[Jacob Whitesides]], and Mahogany Lox)</small>
+| Best Cover Song
+| {{won}}
+| style="text-align:center;"|<ref>{{cite magazine|url=https://www.billboard.com/articles/news/7318843/iheartradio-music-awards-2016-winners-list|title=iHeartRadio Music Awards 2016: See the Full Winners List|magazine=Billboard}}</ref>
+|-
+| [[2017 iHeartRadio Music Awards|2017]]
+| rowspan=5| Camila Cabello
+| Best Solo Breakout
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite magazine|url=https://www.billboard.com/music/pop/iheartradio-music-awards-2017-winners-list-7710210/|title=2017 iHeartRadio Music Awards: Complete Winners List|date=5 March 2017|magazine=[[Billboard (magazine)|Billboard]]|access-date=2017-03-14}}</ref>
+|-
+| rowspan=6| [[2018 iHeartRadio Music Awards|2018]]
+| Fangirls Award
+| {{won}}
+| style="text-align:center;"|<ref name=iHeart>{{Cite magazine |url=https://www.billboard.com/articles/news/8213787/chance-the-rapper-camila-cabello-bon-jovi-2018-iheartradio-music-awards |title=Chance the Rapper, Camila Cabello & Jon Bon Jovi to Receive Special Honors at 2018 iHeartRadio Music Awards |last=Maher |first=Natalie |date=February 21, 2018 |magazine=[[Billboard (magazine)|Billboard]] |access-date=February 22, 2018}}</ref>
+|-
+| Best New Pop Artist
+| {{nom}}
+| style="text-align:center;" rowspan=5| <ref>{{Cite magazine |url=https://www.billboard.com/articles/news/awards/8093669/iheartradio-music-awards-2018-nominees-full-list |title=Rihanna, Ed Sheeran & Bruno Mars Lead iHeartRadio Music Awards 2018 Nominees |last=Aniftos |first=Rania |date=January 10, 2018 |magazine=[[Billboard (magazine)|Billboard]] |access-date=January 10, 2018}}</ref>
+|-
+| Best Fan Army
+| {{nom}}
+|-
+| Best Solo Breakout
+| {{nom}}
+|-
+| "[[Say You Won't Let Go]]"
+| Best Cover Song
+| {{nom}}
+|-
+| "[[Havana (Camila Cabello song)|Havana (Remix)]]"
+| Best Remix
+| {{nom}}
+|-
+| rowspan=3| [[2019 iHeartRadio Music Awards|2019]]
+| Camila Cabello
+| Female Artist of the Year
+| {{nom}}
+| rowspan=3 style="text-align:center;"|<ref>{{Cite news |url=https://news.iheart.com/featured/iheartradio-music-awards/content/2019-01-09-2019-iheartradio-music-awards-see-the-full-list-of-nominees/|title=iHeartRadio Music Award Nominations 2019: Complete List |date=January 9, 2019 |publisher=[[iHeartRadio]] |access-date=January 9, 2019}}</ref>
+|-
+| Camilizers
+| Best Fan Army
+| {{nom}}
+|-
+| "[[Consequences (song)|Consequences]]"
+| Best Lyric
+| {{won}}
+|-
+| rowspan=6| [[2020 iHeartRadio Music Awards|2020]]
+| rowspan=4| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Song Of The Year
+| {{nom}}
+| rowspan=6 style="text-align:center;"|<ref>{{Cite news|url=https://www.iheart.com/content/2020-01-08-2020-iheartradio-music-awards-nominees-revealed-see-the-full-list/|title=2020 iHeartRadio Music Awards Nominees Revealed: See the Full List|date=January 8, 2020|publisher=[[iHeartRadio]]|access-date=January 11, 2020}}</ref>
+|-
+| Best Collaboration 
+| {{won}}
+|-
+| Best Music Video
+| {{nom}}
+|-
+| Best Lyrics
+| {{nom}}
+|-
+| Camilizers
+| Best Fan Army
+| {{nom}}
+|-
+| "[[Someone You Loved]]"
+| rowspan=2| Best Cover Song
+| {{nom}}
+|-
+| [[2022 iHeartRadio Music Awards|2022]]
+| "[[Good 4 U]]"
+| {{Won}}
+|-
+! scope="row" rowspan=3| [[iHeartRadio|iHeartRadio Titanium Award]]
+| rowspan=2| 2019
+| "[[Havana (Camila Cabello song)|Havana]]"
+| rowspan=3| 1 Billion Total Audience Spins on iHeartRadio Stations
+| {{won}}
+| rowspan=2 style="text-align:center;"|<ref>{{Cite magazine|url=https://www.rollingstone.com/music/music-news/cardi-b-post-malone-camila-cabello-iheartradio-titanium-award-816485/|title=Cardi B, Post Malone, Camila Cabello Receive iHeartRadio Titanium Award|first1=Althea|last1=Legaspi|magazine=[[Rolling Stone]]|date=April 2, 2019|access-date=May 5, 2019|archive-url=https://web.archive.org/web/20190404213036/https://www.rollingstone.com/music/music-news/cardi-b-post-malone-camila-cabello-iheartradio-titanium-award-816485/|archive-date=April 4, 2019|url-status=live}}</ref>
+|-
+| "[[Never Be the Same (Camila Cabello song)|Never Be the Same]]"
+| {{won}}
+|-
+| 2021
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| {{won}}
+| rowspan=1 style="text-align:center;"|<ref>{{Cite magazine|url=https://www.billboard.com/music/pop/ariana-grande-justin-bieber-the-weeknd-iheartradio-titanium-awards-billion-spins-9502016|title=Ariana Grande, Justin Bieber, The Weeknd & More Earn iHeartRadio Titanium Awards for 1 Billion Spins in 2020|first1=Rania|last1=Aniftos|magazine=[[Billboard (magazine)|Billboard]]|date=January 8, 2021}}</ref>
+|-
+! scope="row" rowspan=2| [[Juno Awards]] {{Anchor|J}}
+| [[Juno Awards of 2019|2019]]
+| ''[[Camila (album)|Camila]]''
+| [[Juno Award for International Album of the Year|International Album of the Year]]
+| {{nom}}
+| style="text-align:center;"| <ref>[https://www.cbc.ca/music/junos/news/shawn-mendes-and-the-weeknd-lead-the-2019-juno-nominations-1.4992669 "Shawn Mendes and the Weeknd lead the 2019 Juno nominations"]. [[CBC Music]], January 29, 2019.</ref>
+|-
+| [[Juno Awards of 2020|2020]]
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| [[Juno Award for Single of the Year|Single of the Year]]
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web |last1=Wallis|first1=Adam|title=2020 Juno Awards nominees announced, singer Alessia Cara to host ceremony|url=https://globalnews.ca/news/6473014/2020-juno-award-nominees-host-alessia-cara/|website=Global News|accessdate=January 29, 2020}}</ref><ref>{{cite magazine |last1=Warner|first1=Denise|title=Here Are All the Winners From the 2020 Juno Awards|url=https://www.billboard.com/articles/news/awards/9411348/juno-awards-2020-winners-list|magazine=Billboard|accessdate=June 30, 2020}}</ref>
+|-
+! rowspan="3" scope="row" | [[Latin American Music Awards]] {{Anchor|L}}
+| [[Latin American Music Awards of 2018|2018]]
+| rowspan="2"| Camila Cabello
+| Favorite Crossover Artist
+| {{won}}
+| style="text-align:center;"| <ref>{{cite magazine |last1=Cobo |first1=Leila |title=Latin American Music Awards 2018: Ozuna and J Balvin Lead Nominations |url=https://www.billboard.com/music/latin/latin-american-music-awards-ozuna-j-balvin-lead-nominations-8475719/ |magazine=[[Billboard (magazine)|Billboard]] |access-date=18 September 2018}}</ref>
+|-
+| [[Latin American Music Awards of 2022|2022]]
+| Social Artist of the Year
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite magazine |last1=Cobo |first1=Leila |title=Karol G Is Big Winner at Latin AMAs With 6 Awards, Followed by Bad Bunny: Full Winners List|url=https://www.billboard.com/music/latin/latin-amas-winners-list-1235062171/|magazine=[[Billboard (magazine)|Billboard]] |accessdate=21 April 2022}}</ref>
+|-
+|[[Latin American Music Awards of 2024|2024]]
+|"Ambulancia" <small>(with [[Camilo (singer)|Camilo]])</small>
+|Best Tropical Collaboration 
+| {{nom}}
+| style="text-align: center;" |<ref>{{Cite web |date=2024-04-26 |title=2024 Latin American Music Awards: See the full list of winners |url=https://www.today.com/popculture/awards/2024-latin-american-music-awards-rcna143992 |access-date=2025-10-30 |website=TODAY.com |language=en}}</ref>
+|-
+! rowspan="5" scope="row" | [[Latin Grammy Awards]]
+| [[18th Annual Latin Grammy Awards|2017]]
+| "[[Hey Ma (Pitbull and J Balvin song)|Hey Ma]]"
+| [[Latin Grammy Award for Best Urban Song|Best Urban Song]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite news |url=http://www.univision.com/especiales/latin-grammy/lista-completa-de-los-nominados-a-los-premios-latin-grammy-2017 |title=Lista completa de los nominados a los premios Latin GRAMMY 2017 |date=September 26, 2017 |work=Univision |access-date=November 10, 2017 |language=es}}</ref>
+|-
+| rowspan=3| [[20th Annual Latin Grammy Awards|2019]]
+| rowspan=3| "[[Mi Persona Favorita]]"
+<small>(with [[Alejandro Sanz]])</small>
+| [[Latin Grammy Award for Record of the Year|Record of the Year]]
+| {{win}}
+| style="text-align:center;" rowspan=3| <ref>{{Cite web|url=https://www.usatoday.com/story/entertainment/music/2019/09/24/camila-cabello-alejandro-sanz-top-2019-latin-grammy-nominations/2424014001/|title=Latin Grammys: Camila Cabello, Alejandro Sanz, Rosalía, Luis Fonsi score 2019 nominations|last=Ryan|first=Patrick|website=USA TODAY|language=en|access-date=2019-09-24}}</ref>
+|-
+| [[Latin Grammy Award for Song of the Year|Song of the Year]]
+| {{nom}}
+|-
+| [[20th Annual Latin Grammy Awards|Best Pop Song]]
+| {{win}}
+|-
+|[[24th Annual Latin Grammy Awards|2023]]
+|"Ambulancia" <small>(with [[Camilo (singer)|Camilo]])</small>
+|[[Latin Grammy Award for Best Tropical Song|Best Tropical Song]]
+|{{Nominated}}
+|
+|-
+! scope="row" rowspan=10| [[LOS40 Music Awards]]
+| [[LOS40 Music Awards 2017|2017]]
+| Camila Cabello
+| Lo+40 Best Artist Award
+| {{Won}}
+| style="text-align:center;"|<ref>{{Cite news |url=http://los40.com/los40/2017/11/11/videos/1510393157_162068.html |title=CAMILA CABELLO SE LLEVÓ A CASA EL LOS40 MUSIC AWARD A MEJOR ARTISTA LO+40 |date=November 11, 2017 |work=Los40 |access-date=November 12, 2017 |language=es}}</ref>
+|-
+| rowspan="2"|[[LOS40 Music Awards 2018|2018]]
+| ''[[Camila (album)|Camila]]''
+| International Album of the Year
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web |title=Los 40 Music Awards 2018 - Nominados |url=http://los40.com/especiales/los40-music-awards/2018/nominados/ |website=40 Prinicipales |accessdate=13 September 2018 |archive-url=https://web.archive.org/web/20180913222432/http://los40.com/especiales/los40-music-awards/2018/nominados/ |archive-date=13 September 2018 |language=es}}</ref>
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| International Song of the Year
+| {{nom}}
+|-
+| rowspan=2| [[LOS40 Music Awards 2019|2019]]
+| "[[Mi Persona Favorita]]"
+| [[Premios 40 Principales for Best Spanish Song|Best Spanish Song]]
+| {{nom}}
+| style="text-align:center;" rowspan=2|<ref>{{cite web |title=LOS40 Music Awards 2019: artistas nominados |url=https://los40.com/especiales/los40-music-awards/2019/nominados/ |website=LOS40 |language=es |accessdate=13 September 2019}}</ref>
+|-
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| [[Premios 40 Principales for Best International Song|Best International Song]]
+| {{nom}}
+|-
+| [[LOS40 Music Awards 2021|2021]]
+| "[[Don't Go Yet]]"
+| Best International Music Video
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web |title=LOS40 Music Awards 2021 - Nominados |url=https://los40.com/especiales/los40-music-awards/2021/nominados/ |website=LOS40 |access-date=6 October 2021 |language=Spanish |date=5 October 2021}}</ref>
+|-
+| rowspan=4|[[LOS40 Music Awards 2022|2022]]
+| Camila Cabello
+| Best International Act
+| {{nom}}
+| style="text-align:center;" rowspan=4| <ref>{{cite web |title=Nominados a LOS40 Music Awards 2022 |url=https://los40.com/especiales/los40-music-awards/2022/nominados/ |website=LOS40 |access-date=29 September 2022 |language=Spanish}}</ref>
+|-
+| ''[[Familia (Camila Cabello album)|Familia]]''
+| Best International Album
+| {{nom}}
+|-
+| rowspan=2| "[[Bam Bam (Camila Cabello song)|Bam Bam]]" {{small|(with [[Ed Sheeran]])}}
+| Best International Song
+| {{nom}}
+|-
+| Best International Collaboration
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[MAD Video Music Awards]] {{Anchor|M}}
+| 2018
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Mad Radio International Song of the Year
+| {{won}}
+| {{center|<ref>{{cite web |title=Mad Video Music Awards 2018! Οι μεγάλοι νικητές |url=http://nowradio.gr/mad-video-music-awards-2018-megali-nikites/ |date=July 3, 2018 |website=Now Radio |accessdate=July 3, 2018 |archive-date=September 1, 2018 |archive-url=https://web.archive.org/web/20180901102410/http://nowradio.gr/mad-video-music-awards-2018-megali-nikites/ |url-status=dead }}</ref>}}
+|-
+! scope="row" rowspan=1| [[MBC Plus X Genie Music Awards]]
+| 2018
+| Camila Cabello
+| Best International Artist
+| {{nom}}
+| {{center|<ref>{{cite web|title=MBC Plus X Genie Music Awards|date=October 2018 |url=https://www.soompi.com/article/1238753wpp/2018-mbc-plus-x-genie-music-awards-announces-nominees-voting-begins/|accessdate=November 6, 2018}}</ref>}}
+|-
+! scope="row" rowspan=4| [[Melon Music Awards]]
+| rowspan=3| 2018
+| "[[Camila (album)|Camila]]"
+| Best Album Award
+| {{nom}}
+| rowspan = 3|{{center|<ref>{{cite web|title=2018 Melon Music Awards|date=November 14, 2018 |url=https://www.soompi.com/article/1262811wpp/2018-melon-music-awards-announces-nominees-category-awards-voting-begins/|accessdate=November 14, 2018}}</ref>}}
+|-
+| rowspan=2| "[[Havana (Camila Cabello song)|Havana]]"
+| Best Song Award
+| {{nom}}
+|-
+| Best Pop Award
+| {{won}}
+|-
+| rowspan=1| 2019
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Best Pop Track
+| {{nom}}
+| rowspan = 1|{{center|<ref>{{cite web|title=2019 Melon Music Awards|date=November 14, 2019 |url=https://www.soompi.com/article/1365534wpp/melon-music-awards-2019-announces-nominees-for-category-awards-voting-begins|accessdate=November 15, 2019}}</ref>}}
+|-
+! scope="row" rowspan=11| [[MTV Europe Music Awards]]
+| [[2017 MTV Europe Music Awards|2017]]
+| Camila Cabello
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite magazine |url=https://www.billboard.com/articles/news/awards/8031341/mtv-ema-2017-winners-list |title=Here Are All the Winners From the 2017 MTV EMAs |date=November 12, 2017 |magazine=[[Billboard (magazine)|Billboard]] |access-date=November 12, 2017}}</ref>
+|-
+| rowspan="6"| [[2018 MTV Europe Music Awards|2018]]
+| rowspan="2"| "[[Havana (Camila Cabello song)|Havana]]"
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| {{Won}}
+| style="text-align:center;" rowspan="6"|<ref name=EMA>{{cite web|last1=Jiménez|first1=Álex|url=https://www.abc.es/play/television/noticias/abci-camila-cabello-arrasa-premios-2018-201811042215_noticia.html |title=Camila Cabello arrasa en los Premios MTV EMA 2018|trans-title=Camila Cabello sweeps the MTV EMA 2018 Awards|date=4 November 2018|newspaper=[[ABC (newspaper)|ABC]] |language=es|accessdate=4 November 2018}}</ref>
+|-
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| {{Won}}
+|-
+| rowspan="4"| Camila Cabello
+| [[MTV Europe Music Award for Best Act|Best Artist]]
+| {{won}}
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{Nominated}}
+|-
+| [[MTV Europe Music Award for Biggest Fans|Biggest Fans]]
+| {{Nominated}}
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{Won}}
+|-
+| rowspan="3"| [[2019 MTV Europe Music Awards|2019]]
+| rowspan="2"| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| {{nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite news |last=Roth|first=Madeline|url=http://www.mtv.com/news/3132380/2019-vma-nominations-taylor-swift-ariana-grande-billie-eilish-lil-nas-x/|archive-url=https://web.archive.org/web/20190723191129/http://www.mtv.com/news/3132380/2019-vma-nominations-taylor-swift-ariana-grande-billie-eilish-lil-nas-x/|url-status=dead|archive-date=July 23, 2019|title=Ariana, Taylor, Billie, and Lil Nas X Lead Your 2019 VMA Nominations|date=July 23, 2019|work=MTV News|accessdate=August 4, 2019}}</ref>
+|-
+| MTV Europe Music Award for Best Collaboration|Best Collaboration
+| {{nom}}
+|-
+| rowspan=2|Camila Cabello
+| rowspan=2|[[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+|-
+|[[2024 MTV Europe Music Awards|2024]]
+| {{nom}}
+|align="center"|<ref>{{cite news|url=https://people.com/mtv-emas-2024-complete-winners-list-8741964|title=MTV EMAs 2024: See the Complete Winners List!|magazine=Billboard|last=Saunders|first=Angel|date=November 10, 2024|accessdate=February 25, 2025}}</ref><br/><ref>{{cite web|url=https://www.officialcharts.com/chart-news/mtv-ema-nominees-2024-full/|title=MTV EMA 2024 nominees: Taylor Swift, Burna Boy, Ariana Grande and more|date=October 8, 2024|accessdate=February 25, 2025|publisher=[[Official Charts Company]]|first=Carl|last=Smith}}</ref>
+|-
+! scope="row" rowspan=3| [[MTV Millennial Awards]]
+| [[2017 MTV Millennial Awards|2017]]
+| rowspan="2"| Camila Cabello
+| rowspan="2"| Instagramer Global
+| {{Won}}
+| style="text-align:center;"|<ref>{{cite web|url=http://www.mtvla.com/mx/mtv-miaw/noticias/mtv-miaw-2017-todas-las-categorias-y-nominados|title=¡Todas las categorías y nominados!|date=24 April 2017|website=[[MTV (Latin America)|mtvla.com]] |language=es |accessdate=29 May 2017}}</ref>
+|-
+| rowspan="2"| 2018
+| {{Nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{cite web|title=Premios MTV Miaw 2018: todos los nominados|url=https://www.lanacion.com.ar/2126366-premios-mtv-miaw-2018-todos-los-nominados|website=La Nación|date=April 17, 2018|language=es|accessdate=17 April 2018|archive-date=January 3, 2019|archive-url=https://web.archive.org/web/20190103074743/https://www.lanacion.com.ar/2126366-premios-mtv-miaw-2018-todos-los-nominados|url-status=dead}}</ref>
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Hit Global
+| {{Won}}
+|-
+! scope="row" rowspan=3| [[MTV Millennial Awards Brazil]]
+| rowspan="3"| 2018
+| "[[Havana (Camila Cabello song)|Havana]]"
+| International Hit
+| {{won}}
+| style="text-align:center;" rowspan=3| <ref>{{cite web|url=https://entretenimento.uol.com.br/noticias/redacao/2018/05/24/conheca-todos-os-vencedores-do-mtv-miaw-que-sera-transmitido-nesta-quinta.htm|title=Conheça todos os vencedores do MTV Miaw que será transmitido nesta quinta|language=pt|last=Online|first=Universo|work=[[Universo Online]]|publisher=[[Grupo Folha]]|date=May 24, 2018|accessdate=June 5, 2018}}</ref>
+|-
+| Camila Cabello
+| Fandom of the Year
+| {{nom}}
+|-
+| Camila Cabello and [[Fifth Harmony]]
+| Shade of the Year
+| {{nom}}
+|-
+! scope="row" rowspan=16| [[MTV Video Music Awards]]
+| [[2017 MTV Video Music Awards|2017]]
+| "[[OMG (Camila Cabello song)|OMG]]"
+| [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{Nom}}
+| style="text-align:center;"|<ref>{{Cite news |url=http://www.mtv.com/news/3031736/vma-2017-song-of-summer-nominees/ |archive-url=https://web.archive.org/web/20170822211845/http://www.mtv.com/news/3031736/vma-2017-song-of-summer-nominees/ |url-status=dead |archive-date=August 22, 2017 |title=Demi, Camila, 5H, And More Will Battle it Out For The VMA Song of Summer Award |date=August 22, 2017 |work=MTV News |access-date=December 20, 2017}}</ref>
+|-
+| rowspan="5"| [[2018 MTV Video Music Awards|2018]]
+| rowspan="4"| "[[Havana (Camila Cabello song)|Havana]]"
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| {{Won}}
+| rowspan="5" style="text-align:center;"|<ref name=VMA>{{cite magazine |last1=Browning |first1=Justine |title=See the full list of winners from the MTV VMAs |url=https://ew.com/music/2018/08/20/mtv-vmas-2018-winners-list/ |magazine=[[Entertainment Weekly]] |language=en |date=August 20, 2018}}</ref>
+|-
+| Song of the Year
+| {{Nom}}
+|-
+| [[MTV Video Music Award for Best Pop Video|Best Pop Video]]
+| {{Nom}}
+|-
+| [[MTV Video Music Award for Best Choreography|Best Choreography]]
+| {{Nom}}
+|-
+| Camila Cabello
+| Artist of the Year
+| {{Won}}
+|-
+| rowspan="5"| [[2019 MTV Video Music Awards|2019]]
+| rowspan="5"| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| [[MTV Video Music Award for Best Collaboration|Best Collaboration]]
+| {{won}}
+| rowspan="5" style="text-align:center;" |<ref name="2019VMA">{{Cite web|last=Nordyke|first=Kimberly|url=https://www.hollywoodreporter.com/lists/mtv-vmas-2019-winners-list-updating-1229669/item/best-direction-1229724|title=MTV Video Music Awards: Taylor Swift, Jonas Brothers, Cardi B Among Winners|date=August 26, 2019 |work=The Hollywood Reporter |accessdate=August 26, 2019}}</ref>
+|-
+| Best Cinematography
+| {{won}}
+|-
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{Nom}}
+|-
+| [[MTV Video Music Award for Best Choreography|Best Choreography]]
+| {{Nom}}
+|-
+| Song of Summer
+| {{Nom}}
+|-
+| [[2020 MTV Video Music Awards|2020]]
+| "[[My Oh My (Camila Cabello song)|My Oh My]]"
+| Best Cinematography
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite news|url=https://variety.com/2020/music/news/mtv-vmas-nominations-2020-full-list-ariana-grande-lady-gaga-1234721191/|title=Ariana Grande, Lady Gaga, Billie Eilish and The Weeknd Lead MTV VMAs Nominations|first=Ellise|last=Shafer|date=July 30, 2020|accessdate=July 31, 2020|work=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| [[2021 MTV Video Music Awards|2021]]
+| "[[Don't Go Yet]]"
+| Song of Summer
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://lakesmedianetwork.com/ac/vote-for-the-mtv-vma-group-of-the-year-and-song-of-the-summer-starting-tomorrow/|title=Vote for the MTV VMA Group of the Year and Song of the Summer starting tomorrow|website=Lakes Media Network|date=September 3, 2021 |access-date=September 3, 2021}}</ref>
+|-
+| [[2022 MTV Video Music Awards|2022]]
+| "[[Bam Bam (Camila Cabello song)|Bam Bam]]"
+| Best Cinematography
+| {{nom}}
+|-
+| rowspan="2"| [[2024 MTV Video Music Awards|2024]]
+| Camila Cabello
+| [[MTV Video Music Award for Best Pop Video|Best Pop]]
+| {{nom}}
+|-
+| [[I Luv It (Camila Cabello song)|I Luv It]]
+| Best Trending Video
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[MTV|MTV Video Play Awards]]
+| 2019
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Top 20 Music Videos
+| {{won}}
+|-
+! scope="row" rowspan=1| [[Nickelodeon Kids' Choice Awards|Nickelodeon Kids’ Choice Awards Abu Dhabi]] {{Anchor|N}}
+| 2019
+| Camila Cabello
+| Favorite International Star
+| {{nominated}}
+| style="text-align:center;" | <ref>{{Cite news |url=https://www.thenationalnews.com/arts-culture/television/abu-dhabi-s-nickelodeon-kids-choice-awards-billie-eilish-zahra-lari-and-essa-al-marzoug-among-nominees-1.899572 |title=Abu Dhabi's Nickelodeon Kids' Choice Awards: Billie Eilish, Zahra Lari and Essa Al Marzoug among nominees |date=August 18, 2019|work=The National |access-date=September 21, 2019}}</ref>
+|-
+! scope="row" rowspan=4| [[Nickelodeon Kids' Choice Awards]]
+| [[2018 Kids' Choice Awards|2018]]
+| rowspan="2"| Camila Cabello
+| Favorite Breakout Artist
+| {{Won}}
+| style="text-align:center;" rowspan=1|<ref>{{cite web|title=Beyoncé, Dwayne Johnson, and Gal Gadot among 2018 Nickelodeon Kids' Choice Awards nominees|url=https://ew.com/tv/2018/02/26/beyonce-dwayne-johnson-and-gal-gadot-among-2018-kids-choice-awards-nominees/|website=EW|accessdate=26 February 2018}}</ref>
+|-
+| [[2019 Kids' Choice Awards|2019]]
+| Favorite Female Artist
+| {{Nom}}
+| style="text-align:center;" rowspan=1|<ref>{{cite web |url=https://www.hollywoodreporter.com/lists/kids-choice-awards-complete-list-winners-2019-1191274 |title=Kids' Choice Awards: Full List of Winners |last1=Nordyke |first1=Kimberly |last2=Forstadt |first2=Jillian |work=[[The Hollywood Reporter]] |date=March 23, 2019 |accessdate=March 24, 2019 |url-status=live |archive-url=https://web.archive.org/web/20190324032514/https://www.hollywoodreporter.com/lists/kids-choice-awards-complete-list-winners-2019-1191274 |archive-date=March 24, 2019 |df=mdy-all }}</ref>
+|-
+| [[2020 Kids' Choice Awards|2020]]
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]" 
+| Favorite Music Collaboration
+| {{Won}}
+| style="text-align:center;" rowspan=1|<ref>{{cite web |url=https://www.eonline.com/uk/news/1122866/chance-the-rapper-to-host-2020-nickelodeon-kids-choice-awards-see-the-complete-list-of-nominations|title=Chance the Rapper to Host 2020 Nickelodeon Kids' Choice Awards: See the Complete List of Nominations|last1=Boyle|first1=Kelli|work=E! News|date=February 13, 2020 |accessdate=February 13, 2020|df=mdy-all }}</ref><ref>{{cite magazine |url=https://www.billboard.com/articles/news/awards/9370466/kids-choice-awards-2020-winners-list|title=Complete List of Winners for 'Kids' Choice Awards 2020: Celebrate Together|last1=Grein|first1=Paul|magazine=Billboard|date=May 2, 2020 |accessdate=May 13, 2020|df=mdy-all}}</ref>
+|-
+| [[2022 Kids' Choice Awards|2022]]
+| Camila Cabello as Cinderella in ''[[Cinderella (2021 American film)|Cinderella]]''
+| Favorite Movie Actress
+| {{Nom}}
+| style="text-align:center;"| <ref>{{cite web|url=https://deadline.com/2022/03/kids-choice-awards-2022-nominations-hosts-miranda-cosgrove-rob-gronkowski-1234974061/|title=Kids' Choice Awards Nominations Set; Miranda Cosgrove & Rob Gronkowski To Host Show|work=[[Deadline Hollywood]]|first=Erik|last=Pedersen|date=March 9, 2022|access-date=March 9, 2022}}</ref>
+|-
+! scope="row" rowspan=5| [[Meus Prêmios Nick]]
+| rowspan="2"| 2017
+| "[[Hey Ma (Pitbull and J Balvin song)|Hey Ma]]"
+| Favorite Collaboration
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite news |url=http://www.dgabc.com.br/Noticia/2798092/confira-os-nomes-dos-grandes-vencedores-do-meus-premios-nick-2017 |title=Confira os nomes dos grandes vencedores do Meus Prêmios Nick 2017! |date=November 9, 2017 |work=Diario Do Grande ABC |access-date=December 20, 2017 |location=Brazil |language=pt}}</ref>
+|-
+| rowspan="2"| Camila Cabello
+| rowspan="2"| Favorite International Artist
+| {{nom}}
+|-
+| 2018
+| {{nom}}
+| style="text-align:center;" rowspan=1|<ref>{{cite web |last1=Zocchi |first1=Gabriela |title=Anitta e Maisa lideram a lista dos indicados aos Meus Prêmios Nick 2018 |url=https://capricho.abril.com.br/famosos/anitta-e-maisa-lideram-a-lista-dos-indicados-aos-meus-premios-nick-2018/ |website=Capricho |accessdate=13 September 2018 |archive-url=https://web.archive.org/web/20180828180442/https://capricho.abril.com.br/famosos/anitta-e-maisa-lideram-a-lista-dos-indicados-aos-meus-premios-nick-2018/ |archive-date=28 August 2018 |language=pt}}</ref>
+|-
+| 2019
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Favorite International Hit
+| {{nominated}}
+|style="text-align:center;"|<ref>{{cite web|url=https://trendybynick.uol.com.br/kca/meus-premios-nick-2019-a-segunda-fase-da-votacao-comecou/|title=Meus Prêmios Nick 2019: A segunda fase da votação começou!|date=September 3, 2019 |language=pt |work=trendybynick |accessdate=September 3, 2019}}</ref>
+|-
+| [[2020 Nickelodeon Meus Prêmios Nick|2020]]
+| Camila Cabello
+| Favorite International Artist
+| {{nom}}
+|style="text-align:center;"|<ref>{{cite web|url=https://www.trendybynick.com.br/gossip/saiu-confira-os-indicados-do-meus-premios-nick-2020/|title=Saiu! Confira os indicados do Meus Prêmios Nick 2020!|publisher=Trendy By Nick|accessdate=July 22, 2020|date=July 22, 2020|language=pt}}</ref>
+|-
+! scope="row" rowspan=3| [[Nickelodeon Argentina Kids' Choice Awards]]
+| rowspan="2"| [[2017 Kids' Choice Awards Argentina|2017]]
+| "[[Hey Ma (Pitbull and J Balvin song)|Hey Ma]]"
+| Favorite Collaboration
+| {{Won}}
+| style="text-align:center;" rowspan=2|<ref>{{Cite news |url=http://www.funcinema.com.ar/2017/10/se-entregaron-los-kids-choice-awards-argentina-2017/ |title=Se entregaron los Kids´ Choice Awards Argentina 2017 |date=October 20, 2017 |work=Funcinema |access-date=December 20, 2017 |location=Argentina |language=es}}</ref>
+|-
+| rowspan="2"| Camila Cabello
+| rowspan="2"| Favorite International Artist or Group
+| {{Won}}
+|-
+| 2018
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |title=Los looks y la lista de ganadores de los Kids' Choice Awards Argentina 2018 |url=https://www.infobae.com/teleshow/infoshow/2018/08/25/la-lista-de-ganadores-de-los-kids-choice-awards-argentina-2018/ |website=[[Infobae]] |date=August 26, 2018 |language=es |accessdate=18 September 2018}}</ref>
+|-
+! scope="row" rowspan=2| [[Nickelodeon Colombia Kids' Choice Awards]]
+| rowspan="2"| 2017
+| "[[Hey Ma (Pitbull and J Balvin song)|Hey Ma]]"
+| Favorite Collaboration
+| {{Won}}
+| style="text-align:center;" rowspan=2|<ref>{{Cite news |url=http://www.colombia.com/entretenimiento/television/noticias/sdi/163677/kids-choice-awards-colombia-2017-estos-fueron-los-ganadores |title=Kids Choice Awards Colombia 2017: Estos fueron los ganadores |date=October 2, 2017 |work=Colombia.com |access-date=December 20, 2017 |location=Colombia |language=es}}</ref>
+|-
+| Camila Cabello
+| Favorite International Artist or Group
+| {{Won}}
+|-
+! scope="row" rowspan=6| [[Nickelodeon Mexico Kids' Choice Awards]]
+| rowspan="2"| 2017
+| "[[Hey Ma (Pitbull and J Balvin song)|Hey Ma]]"
+| Favorite Collaboration
+| {{Nom}}
+| style="text-align:center;" rowspan=2|<ref>{{Cite news |url=https://www.publimetro.com.mx/mx/entretenimiento/2017/07/20/nominados-los-kids-choice-awards-mexico-2017.html |title=Nominados para los Kids' Choice Awards México 2017 |date=July 20, 2017 |work=Publimetro |access-date=December 20, 2017 |location=Mexico |language=es}}</ref>
+|-
+| rowspan="2"| Camila Cabello
+| rowspan="2"| Favorite International Artist or Group
+| {{Nom}}
+|-
+| rowspan="2"| 2018
+| {{Won}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web |title=Kids Choice Awards México 2018 - ARTISTA O GRUPO INTERNACIONAL FAVORITO |url=http://kidschoiceawardsmexico.mundonick.com/votar#cat=internacional_favorito |website=Mundo Nick |accessdate=19 July 2018 |archive-url=https://web.archive.org/web/20180719181449/http://kidschoiceawardsmexico.mundonick.com/votar?category=internacional_favorito&ajaxContainer=nominees |archive-date=19 July 2018|language=es}}</ref><br/><ref>{{cite web |title=Kids Choice Awards México 2018 - HIT FAVORITO |url=http://kidschoiceawardsmexico.mundonick.com/votar#cat=cancin_favorita_mx |website=Mundo Nick |accessdate=19 July 2018 |archive-url=https://web.archive.org/web/20180719181422/http://kidschoiceawardsmexico.mundonick.com/votar#cat=cancin_favorita_mx |archive-date=19 July 2018 |language=es}}</ref>
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Favorite Hit
+| {{Nom}}
+|-
+| rowspan="2"| 2022
+| Camila Cabello
+| Favorite Global Artist
+| {{Nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web |title=Vota para los KCA Mexico 2022 {{!}} Kids' Choice Awards México 2022 |url=https://www.kcamexico.com/vota/artista-global-favorito |access-date=2022-06-28 |website=www.kcamexico.com |language=en}}</ref>
+|-
+| [[Bam Bam (Camila Cabello song)|Bam Bam]]
+| International Hit of the Year
+| {{Nom}}
+|-
+! scope="row" rowspan=9| [[NRJ Music Awards]]
+| 2018
+| Camila Cabello
+| International Breakthrough of the Year
+| {{Won}}
+| rowspan="1" style="text-align:center;"|<ref name=NRJ>{{cite tweet|user=nrjhitmusiconly|author-link=NRJ|number=1061368611938406406|date=November 10, 2018|title=C'est votre révélation internationale de l'année aux #NMA !felicitaciones señorita @Camila_Cabello ¡|trans-title=This is your International Revelation of the Year to the #NMA! Congratulations Miss @Camila_Cabello!|language=fr}}</ref>
+|-
+| rowspan="3"| 2019
+| rowspan=2| Camila Cabello
+| International Female Artist of the Year
+| {{Nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{cite web|url=https://www.nrj.fr/music-awards/nommes |title=Nommés NRJ MUSIC AWARDS 2019 |publisher=[[NRJ Music Awards]] |language=fr |accessdate=November 9, 2019 }}</ref>
+|-
+| International Duo/Group of the Year
+| {{Nom}}
+|-
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]" {{small|(with [[Shawn Mendes]])}}
+| International Song of the Year
+| {{Win}}
+|-
+| 2021
+| rowspan=2| Camila Cabello
+| rowspan=2| International Female Artist of the Year
+| {{Nom}}
+| {{center|<ref>{{cite web|url=https://www.nrj.fr/music-awards/nommes |title=Nommés NRJ MUSIC AWARDS 2021 |publisher=[[NRJ Music Awards]] |language=fr |accessdate=October 11, 2021}}</ref>}}
+|-
+| rowspan=4| 2022
+| {{Nom}}
+| style="text-align:center;" rowspan="4" |<ref>{{Cite web|url=https://www.nrj.fr/music-awards/actualites/les-gagnants-et-resultats-par-categorie-1-71358195|title=NRJ Music Awards 2022 - Winners and results by category!|date=November 19, 2022}}</ref>
+|-
+| rowspan=2| "[[Bam Bam (Camila Cabello song)|Bam Bam]]"
+| International Song of the Year
+| {{Nom}}
+|-
+| International Collaboration of the Year
+| {{Won}}
+|-
+| "Mon Amour"
+| Francophone Clip
+| {{Nom}}
+|-
+! scope="row" rowspan=2| [[Official Charts Company]]
+| 2017
+| "[[Havana (Camila Cabello song)|Havana]]"
+| rowspan=2| Official Number 1 single award
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|last=Copsey|first=Rob|date=7 November 2017|title=Camila Cabello celebrates Havana reaching Number 1 on the Official Singles Chart: "I'm beyond over the moon"|url=https://www.officialcharts.com/chart-news/camila-cabello-celebrates-havana-reaching-number-1-on-the-official-singles-chart-im-beyond-over-the-moon__20947/|website=[[Official Charts]]|access-date=7 March 2021}}</ref>
+|-
+| 2019
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|last=Copsey|first=Rob|date=12 July 2019|title=Shawn Mendes and Camila Cabello's Senorita climbs to Number 1 on the Official Singles Chart: "We are so thankful and excited"|url=https://www.officialcharts.com/chart-news/shawn-mendes-and-camila-cabello-s-senorita-climbs-to-number-1-on-the-official-singles-chart-we-are-so-thankful-and-excited-__26848/|website=[[Official Charts]]|access-date=27 July 2020}}</ref>
+|-
+! scope="row" rowspan=8| [[People's Choice Awards]] {{Anchor|P}}
+| rowspan="3"| [[44th People's Choice Awards|2018]]
+| Camila Cabello
+| Female Artist of 2018
+| {{Nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{cite web |last1=Macke|first1=Johnni| url = https://www.eonline.com/shows/peoples_choice_awards/news/963752/2018-people-s-choice-awards-complete-list-of-nominations|title=2018 People's Choice Awards: Complete List of Nominations|publisher = E!|date=September 5, 2018 |accessdate= September 7, 2018}}</ref>
+|-
+| "[[Never Be the Same (Camila Cabello song)|Never Be the Same]]"
+| Music Video of 2018
+| {{Nom}}
+|-
+| ''[[Camila (album)|Camila]]''
+| Album of 2018
+| {{Nom}}
+|-
+| rowspan="3"| [[45th People's Choice Awards|2019]]
+| Camila Cabello
+| Female Artist of 2019
+| {{Nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web|url=https://www.eonline.com/shows/peoples_choice_awards/news/1068008/2019-people-s-choice-awards-complete-list-of-nominees|title=2019 People's Choice Awards: Complete List of Nominees|date=4 September 2019|website=E!|language=en-US|access-date=2019-09-04}}</ref>
+|-
+| rowspan=2| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Song of 2019
+| {{Win}}
+|-
+| Music Video of 2019
+| {{Nom}}
+|-
+| rowspan="2"| [[People's Choice Awards|2022]]
+| Camila Cabello
+| Female Artist of 2022
+| {{nom}}
+|-
+| "[[Bam Bam (Camila Cabello song)|Bam Bam]]"
+| Collaboration of the Year
+| {{nom}}
+|-
+! scope="row" rowspan=3| [[Premios Juventud]]
+| [[2016 Premios Juventud|2016]]
+| "[[I Know What You Did Last Summer (song)|I Know What You Did Last Summer]]"
+| Favorite Hit
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://www.univision.com/especiales/premios-juventud/premios-juventud-2016-lista-completa-de-ganadores|title=Premios Juventud 2016: Lista completa de ganadores|website=www.univision.com|access-date=2017-03-14}}</ref>
+|-
+| [[2017 Premios Juventud|2017]]
+| "[[Hey Ma (Pitbull and J Balvin song)|Hey Ma]]"
+| Best Song to Dance
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite news |url=http://www.univision.com/especiales/premios-juventud/esta-es-la-lista-de-nominados-a-premios-juventud-2017 |title=Esta es la lista de nominados a Premios Juventud 2017 |date=May 18, 2017 |work=Univision |access-date=May 20, 2017 |language=es}}</ref>
+|-
+| [[2023 Premios Juventud|2023]]
+| Camila Cabello
+| Agent of Change
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite magazine|url=https://www.billboard.com/music/latin/2023-premios-juventud-winners-list-1235375519/|title=2023 Premios Juventud Winners: Complete List|magazine=Billboard|date=July 21, 2023|accessdate=July 24, 2023|language=es}}</ref>
+|-
+! scope="row" rowspan=1| [[Prêmio Jovem Brasileiro]]
+| 2018
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Melhor Single
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news |url=http://woodsfm.com.br/noticias/confira-os-ganhadores-do-premio-jovem-brasileiro.html |title=CONFIRA OS GANHADORES DO PRÊMIO JOVEM BRASILEIRO, MAIOR PREMIAÇÃO JOVEM DO MUNDO! |date=October 8, 2018 |work=Telehit |access-date=October 8, 2018 |language=pt |archive-url=https://web.archive.org/web/20190218021208/http://woodsfm.com.br/noticias/confira-os-ganhadores-do-premio-jovem-brasileiro.html |archive-date=February 18, 2019 |url-status=dead }}</ref>
+|-
+! scope="row" rowspan=3| [[Radio Disney Music Awards]] {{Anchor|R}}
+| [[2017 Radio Disney Music Awards|2017]]
+| "[[Bad Things (Machine Gun Kelly and Camila Cabello song)|Bad Things]]"
+| Best Collaboration
+| {{Won}}
+| style="text-align:center;"|<ref name=MGK>{{Cite news |url=http://www.seventeen.com/celebrity/news/a46787/camila-cabello-won-her-first-award-since-leaving-fifth-harmony/ |title=Camila Cabello Won Her First Award Since Leaving Fifth Harmony |date=April 29, 2017 |work=[[Seventeen (American magazine)|Seventeen]] |access-date=December 20, 2017}}</ref>
+|-
+| rowspan="2"| [[2018 Radio Disney Music Awards|2018]]
+| Camila Cabello
+| [[Radio Disney Music Award for Breakout Artist|Breakout Artist of the Year]]
+| {{Won}}
+| style="text-align:center;" rowspan=2|<ref>{{Cite magazine|url=https://www.billboard.com/articles/news/8395812/radio-disney-music-awards-2018-nominees|title=Shawn Mendes & Meghan Trainor Lead Radio Disney Music Awards 2018 Nominations|magazine=[[Billboard (magazine)|Billboard]]|date=April 28, 2018}}</ref>
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| [[Radio Disney Music Award for Song of the Year|Song of the Year]]
+| {{Won}}
+|-
+! scope="row" rowspan=5| [[Top Ten Chinese Gold Songs Award#International Pop Poll Awards|RTHK International Pop Poll Awards]]
+| rowspan="2"| 2018
+| Camila Cabello
+| Top Female Artist (Bronze)
+| {{won}}
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Top 10 International Songs
+| {{won}}
+|-
+| 2020
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Top 10 International Songs
+| {{won}}
+| {{center|<ref>{{Cite web|title= 30th RTHK Pop Poll Awards|url= https://app4.rthk.hk/special/poppoll30/|work= RTHK|access-date= 2020-05-15|archive-date= April 16, 2019|archive-url= https://web.archive.org/web/20190416225904/https://app4.rthk.hk/special/poppoll30/|url-status= dead}}</ref>}}
+|-
+| rowspan="2"| 2022
+| Camila Cabello
+| Top Female Artist
+| {{nom}}
+| rowspan=2| {{center|<ref>{{cite web|title= 33rd RTHK Pop Poll Awards|url = https://app7.rthk.hk/special/poppoll33/ | work=RTHK|access-date = 2022-11-15}}</ref>}}
+|-
+| "[[Bam Bam (Camila Cabello song)|Bam Bam]]"
+| Top 10 International Songs
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[Save the Children]] {{Anchor|S}}
+| 2019
+| Camila Cabello
+| Voice Award
+| {{won}}
+| {{center|<ref>{{cite web|title=Camila Cabello and Robert Iger to be Honored at Save the Children Centennial Celebrations|url=https://www.savethechildren.org/us/about-us/media-and-news/2019-press-releases/honorees-at-save-the-children-centennial-celebrations|date=June 26, 2019|accessdate=November 26, 2019|publisher=Save The Children}}</ref>}}
+|-
+! rowspan="1" scope="row"|SEC Awards
+|2022
+| Camila Cabello
+| Best Actress (International)
+|{{won}}
+|<ref>{{Cite web |title=SEC Awards on Instagram: @Camila_Cabello foi a vencedora na categoria "Melhor Atriz em Filme Internacional" por Cinderela no #SECAwards 2022.|url=https://www.instagram.com/p/CfkGgOqP1RG/|date=July 3, 2022|accessdate=July 24, 2023|website=Instagram}}</ref>
+|-
+! scope="row" rowspan=2| [[Spotify|Spotify Awards]]
+| rowspan="2"| 2020
+| Camila Cabello
+| Most-Streamed Female Artist – For Users From 13 to 17 Years Old
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|url=https://www.nacionrex.com/musica/spotify-awards-200-nominados-categorias-finalistas-premios-20200219-0007.html|title=Conoce a todos los nominados a los Spotify Awards 2020|author=Reyes, Van|date=February 19, 2020|website=nacionrex.com|accessdate=February 22, 2020|language=es}}</ref>
+|-
+| "Mi Persona Favorita"
+| Monday's Song
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[Streamy Awards]]
+| 2015
+| "Uptown Funk" <small>(featuring [[Jasmine V]], [[Jacob Whitesides]], and Mahogany Lox)</small>
+| Cover Song
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|title=5th Annual Winners & Nominees|url=https://www.streamys.org/nominees-winners/5th-annual-nominees-winners/|website=Streamys|accessdate=June 6, 2017}}</ref>
+|-
+! scope="row" rowspan=1| [[Swiss Music Awards]]
+| 2019
+| Camila Cabello
+| Best Breaking Act International
+| {{won}}
+| {{center|<ref>{{cite web|title=Winners {{!}} Swiss Music Awards 2019|url=https://www.swissmusicawards.ch/de/winners/|date=February 16, 2019|accessdate=February 16, 2019|archive-date=February 18, 2019|archive-url=https://web.archive.org/web/20190218021259/https://www.swissmusicawards.ch/de/winners/|url-status=dead|publisher=Swiss Music Awards}}</ref>}}
+|-
+! scope="row" rowspan=11| [[Teen Choice Awards]] {{Anchor|T}}
+| [[2016 Teen Choice Awards|2016]]
+| "[[I Know What You Did Last Summer (song)|I Know What You Did Last Summer]]"
+| [[Teen Choice Award for Choice Music – Break-Up Song|Choice Music: Breakup Song]]
+| {{Nom}}
+| style="text-align:center;"|<ref>{{cite magazine|last=Goodman|first=Jessica|url=https://ew.com/article/2016/07/31/teen-choice-awards-2016-winners-list/|title=Teen Choice Awards 2016: Winners list|magazine=Entertainment Weekly|accessdate=March 12, 2017}}</ref>
+|-
+| rowspan=5| [[2017 Teen Choice Awards|2017]]
+| "[[Crying in the Club]]"
+| [[Teen Choice Award for Choice Music – Single|Choice Single: Female Artist]]
+| {{Won}}
+| style="text-align:center;" rowspan=5|<ref>{{cite web|last1=Ramos|first1=Dino-Ray|title=Teen Choice Awards 2017 Winners: 'Wonder Woman', 'Beauty And The Beast', 'Riverdale' Among Honorees|url=https://deadline.com/2017/08/teen-choice-awards-winners-2017-wonder-woman-beauty-and-the-beast-riverdale-fox-1202147975/|website=[[Deadline Hollywood]]|publisher=[[Penske Media Corporation|Penske Business Media, LLC]]|date=August 13, 2017|accessdate=August 14, 2017}}</ref>
+|-
+| "[[Know No Better (song)|Know No Better]]"
+| Choice Electronic/Dance Song
+| {{won}}
+|-
+| "[[Hey Ma (Pitbull and J Balvin song)|Hey Ma]]"
+| Choice Latin Song
+| {{Nom}}
+|-
+| rowspan=4| Camila Cabello
+| [[Teen Choice Award for Choice Summer Music Star: Female|Choice Summer Female Artist]]
+| {{Won}}
+|-
+| Choice Female Hottie
+| {{won}}
+|-
+| rowspan=3| [[2018 Teen Choice Awards|2018]]
+| [[Teen Choice Award for Choice Music – Female Artist|Choice Female Artist]]
+| {{won}}
+| rowspan=3 style="text-align:center;"| <ref>{{Cite magazine |url=https://ew.com/awards/2018/08/12/teen-choice-awards-winners-list/ |title=Teen Choice Awards 2018: See the full list of winners |last=Douglas |first=Esme |date=August 12, 2018 |magazine=Entertainment Weekly |accessdate=August 12, 2018 |archive-date=August 13, 2018 |archive-url=https://web.archive.org/web/20180813151232/https://ew.com/awards/2018/08/12/teen-choice-awards-winners-list/ |url-status=dead }}</ref>
+|-
+| [[Teen Choice Award for Choice Summer Music Star: Female|Choice Summer Female Artist]]
+| {{won}}
+|-
+| "[[Havana (Camila Cabello song)|Havana]]"
+| [[Teen Choice Award for Choice Music – Single|Choice Single: Female Artist]]
+| {{won}}
+|-
+| rowspan=2| [[2019 Teen Choice Awards|2019]]
+| "[[Find U Again (song)|Find U Again]]"
+| Teen Choice Award for Choice Electronic/Dance Song|Choice Electronic/Dance Song
+| {{nom}}
+| rowspan=2|{{center|<ref>{{Cite magazine|url=https://www.billboard.com/articles/news/awards/8527134/teen-choice-awards-2019-winners-list|title=Here Are All the Winners From the 2019 Teen Choice Awards|date=August 11, 2019|magazine=[[Billboard (magazine)|Billboard]]|accessdate=August 12, 2019|archive-url=https://web.archive.org/web/20190812042754/https://www.billboard.com/articles/news/awards/8527134/teen-choice-awards-2019-winners-list|archive-date=August 12, 2019|url-status=live}}</ref><ref>{{cite web|title=Teen Choice Awards 2019: The Complete Winners List |url=https://www.thewrap.com/teen-choice-awards-2019-winners-list-riverdale/ |work=[[TheWrap]] |date=August 14, 2019 |accessdate=August 14, 2019}}</ref>}}
+|-
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Teen Choice Award for Choice Summer Song |Choice Summer Song
+| {{won}}
+|-
+! scope="row" rowspan=4| [[Telehit Awards]]
+| 2017
+| Camila Cabello
+| Female Soloist of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite news |url=http://www.telehit.com/telehit/premios-telehit-2017/premios-telehit-2017-nominados-invitados/ |title=¡Conoce a los nominados e invitados de los Premios Telehit 2017! |date=October 5, 2017 |work=Telehit |access-date=December 20, 2017 |language=es}}</ref>
+|-
+| 2018
+| "[[Havana (Camila Cabello song)|Havana]]"
+| Song of the Year
+| {{nom}}
+| style="text-align:center;"|
+|-
+| rowspan="2"| 2019
+| rowspan="2"| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]"
+| Best Anglo Video
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|url=https://www.telehit.com/premios-telehit/premios-telehit-lista-ganadores-2019|title=¡Conoce a los ganadores de los Premios Telehit 2019!|last=Solís|first=Erik|date=November 14, 2019|work=Telehit|accessdate=November 15, 2019}}</ref>
+|-
+| Best Anglo Song
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[The Cybersmile Foundation]]
+| 2021
+| Camila Cabello
+| July's Cybersmiler of the Month Award
+| {{won}}
+| {{center|<ref>{{cite web|title=Camila Cabello Announced as July's Cybersmiler of the Month Award Winner|url=https://www.cybersmile.org/news/camila-cabello-announced-as-julys-cybersmiler-of-the-month-award-winner|date=August 10, 2021|accessdate=August 11, 2021|publisher=[[The Cybersmile Foundation]]}}</ref>}}
+|-
+! scope="row" rowspan=3| [[LiveOne|The Lockdown Awards]]
+| rowspan="3"| 2020
+| "[[What A Wonderful World]]"
+| Digital Chemistry: Favorite Duet
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{cite web|url=https://www.billboard.com/music/awards/lockdown-awards-winners-shawn-mendes-camila-cabello-bts-cardi-b-9498597/|title=Shawn Mendes & Camila Cabello, BTS, Cardi B Among Inaugural Lockdown Awards Winners|first=Paul|last=Grein|date=December 11, 2020|website=billboard.com|accessdate=December 11, 2020|language=en}}</ref>
+|-
+| rowspan="2"| "[[Beautiful Day]] ([[Finneas]] Remix)," Dear Class of 2020
+| Stronger Together: Favorite Group / All-Star Performance {{small|(with Finneas, [[Ben Platt]], [[Chris Martin]], [[Cynthia Erivo]], [[Khalid (American singer)|Khalid]], [[Leon Bridges]], [[Noah Cyrus]], [[Tove Lo]] & [[Ty Dolla $ign]])}}
+| {{nom}}
+|-
+| Zoom Tune: Zoom Performance {{small|(with Finneas, Ben Platt, Chris Martin, Cynthia Erivo, Khalid, Leon Bridges Noah Cyrus, Tove Lo, & Ty Dolla $ign)}}
+| {{nom}}
+|-
+! scope="row" rowspan=1| [[Variety (magazine)|''Variety'' Power of Women Awards]] {{Anchor|V}}
+| 2022
+| Camila Cabello
+| Power of Women
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite news |url=https://variety.com/2022/biz/news/variety-power-of-women-drew-barrymore-camila-cabello-kim-cattrall-queen-latifah-amanda-seyfried-venus-williams-1235232475/|title=Kim Cattrall, Camila Cabello, Venus Williams, Amanda Seyfried, Queen Latifah and Drew Barrymore to Be Honored at Variety's Power of Women Event|first=William|last=Earl|date=April 14, 2022|website=Variety.com|accessdate=April 14, 2022|language=en}}</ref>
+|-
+! scope="row" rowspan=1| [[WDM Radio Awards]] {{Anchor|W}}
+| 2018
+| "[[Know No Better (song)|Know No Better]]"
+| Best Trending Track
+| {{won}}
+| {{center|<ref>{{cite web|title=Lista de ganadores #WDMRadioAwards en #CDMX|url=http://los40.com.mx/los40/2018/03/21/wdm/1521665309_300505.html |date=March 22, 2018 |publisher=[[Los 40]] |accessdate=April 3, 2018}}</ref>}}
+|-
+! scope="row" rowspan=3| [[YouTube Creator Awards]] {{Anchor|Y}}
+| 2016
+| rowspan=3| Camila Cabello
+| Silver Creator Award
+| {{won}}
+| style="text-align:center;" rowspan=3|<ref>{{cite web|title=Camila Cabello – YouTube|url= https://youtube.com/c/camilacabello |via=[[YouTube]]|access-date=7 March 2021}}</ref>
+|-
+| 2017
+| Gold Creator Award
+| {{won}}
+|-
+| 2019
+| Diamond Creator Award
+| {{won}}
+|-
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist|30em}}
+
+{{Camila Cabello}}
+
+{{DEFAULTSORT:Awards and nominations received by Camila Cabello}}
+[[Category:Lists of awards received by Cuban musician|Cabello, Camila]]
+[[Category:Lists of awards received by American musician|Cabello, Camila]]
+[[Category:Camila Cabello]]

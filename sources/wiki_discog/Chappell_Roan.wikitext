@@ -1,0 +1,400 @@
+{{Short description|Discography of American singer and songwriter}}
+{{Infobox artist discography
+| Artist       = Chappell Roan
+| Image        = Chappell Roan on Popdust.png
+| Caption      = Roan in 2023
+| Studio       = 1
+| EP           = 1
+| Singles      = 16
+| Music videos = 11
+}}
+
+American singer and songwriter [[Chappell Roan]] has released one [[studio album]], one [[extended play]], sixteen [[single (music)|singles]], and eleven [[music video]]s.
+
+In 2017, Roan released her debut extended play, ''School Nights'' with [[Atlantic Records]] before being dropped by them in 2020. After signing with [[Amusement Records]], in partnership with [[Island Records]], Roan released her debut studio album, ''[[The Rise and Fall of a Midwest Princess]]'' (2023) which went on to become a [[sleeper hit]] following the success of her 2024 single "[[Good Luck, Babe!]]". The single marked Roan's first entry on the US [[Billboard Hot 100|''Billboard'' Hot 100]] peaking at number four, and topped the US [[Pop Airplay]] chart. That same year, her debut album peaked at number two on the US [[Billboard 200|''Billboard'' 200]], and topped the albums charts in [[Irish Albums Chart|Ireland]], [[New Zealand Albums Chart|New Zealand]], and the [[UK Albums Chart|United Kingdom]].{{NoteTag|As per the [[Official Charts Company]].<ref>{{Cite web |date=August 9, 2024|title=Chappell Roan celebrates first Official Number 1 album with The Rise and Fall of a Midwest Princess |url=https://www.officialcharts.com/chart-news/chappell-roan-rise-fall-midwest-princess-number-1-album/ |access-date=August 23, 2024 |website=Official Charts |language=en}}</ref>}} Other singles from the album, "[[Pink Pony Club]]" and "[[Hot to Go!]]", went on to peak at number four and 15 on the Hot 100 respectively. In 2025, Roan released the top-five Hot 100 singles "[[The Giver (song)|The Giver]]" and "[[The Subway (song)|The Subway]]".
+
+==Studio albums==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+ List of studio albums, with selected chart positions, sales figures and certifications 
+! scope="col" rowspan="2" | Title
+! scope="col" rowspan="2" | Album details
+! scope="col" colspan="10" | Peak chart positions
+! scope="col" rowspan="2" | Sales{{efn|group=upper-alpha|Pure sales and not [[album-equivalent units|equivalent units]] (streaming and song downloads)}}
+! scope="col" rowspan="2" | Certifications
+|-
+! scope="col" style="width:2.5em;font-size:90%;" | [[Billboard 200|US]]<br /><ref>{{Cite magazine |title=Chappell Roan Chart History (''Billboard'' 200) |url=https://www.billboard.com/artist/Chappell-Roan/chart-history/tlp/ |access-date=August 26, 2024 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=August 21, 2024 |archive-url=https://web.archive.org/web/20240821221736/https://www.billboard.com/artist/chappell-roan/chart-history/tlp/ |url-status=live }}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[ARIA Charts|AUS]]<br /><ref>{{Cite web |date=October 5, 2024 |title=ARIA Top 50 Albums Chart |url=https://www.aria.com.au/charts/albums-chart/2024-10-07 |access-date=October 5, 2024 |publisher=[[Australian Recording Industry Association]] |archive-date=October 4, 2024 |archive-url=https://web.archive.org/web/20241004140525/https://www.aria.com.au/charts/albums-chart/2024-10-07 |url-status=live }}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Canadian Albums Chart|CAN]]<br /><ref>{{Cite magazine |title=Chappell Roan Chart History (Canadian Albums) |url=https://www.billboard.com/artist/Chappell-Roan/chart-history/cna/ |access-date=August 26, 2024 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=August 23, 2024 |archive-url=https://web.archive.org/web/20240823170211/https://www.billboard.com/artist/chappell-roan/chart-history/cna/ |url-status=live }}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Irish Albums Chart|IRE]]<br /><ref name="IRE"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Dutch Album Top 100|NLD]]<br /><ref name="NLD" />
+! scope="col" style="width:2.5em;font-size:90%;" | [[VG-lista|NOR]]<br /><ref name="NOR">{{cite web|url=https://norwegiancharts.com/showinterpret.asp?interpret=Chappell+Roan|title=Discography Chappell Roan|website=norwegiancharts.com|accessdate=September 13, 2024|archive-date=September 13, 2024|archive-url=https://web.archive.org/web/20240913210202/https://norwegiancharts.com/showinterpret.asp?interpret=Chappell+Roan|url-status=live}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Official New Zealand Music Chart|NZ]]<br /><ref>{{Cite web |date=August 19, 2024 |title=NZ Top 40 Albums Chart |url=https://aotearoamusiccharts.co.nz/archive/albums/2024-09-13 |access-date=August 16, 2024 |publisher=[[Recorded Music NZ]] |archive-date=August 16, 2024 |archive-url=https://web.archive.org/web/20240816040840/https://nztop40.co.nz/chart/albums?chart=5851 |url-status=live }}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Sverigetopplistan|SWE]]<br /><ref name="SWE"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Swiss Hitparade|SWI]]<br /><ref name="SWI"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[UK Albums Chart|UK]]<br /><ref name="UK"/>
+|-
+! scope="row" | ''[[The Rise and Fall of a Midwest Princess]]''
+|
+* Released: September 22, 2023
+* Label: [[Island Records|Island]], [[Amusement Records|Amusement]]
+* Format: [[Compact disc|CD]], [[LP record|LP]], [[Cassette tape|cassette]], [[Music download|digital download]], [[Streaming media|streaming]]
+| 2 || 3 || 3 || 1 || 2 || 18 || 1 || 20 || 16 || 1
+|
+* US: 652,000<ref>Cumulative US album sales for ''The Rise and Fall of a Midwest Princess'' as of July 3, 2025:
+* {{cite magazine |author=Caulfield |first=Keith |date=January 15, 2025|title=Taylor Swift's 'Tortured Poets Department' Is Luminate's Top Album of 2024 in U.S.|url=https://www.billboard.com/pro/luminate-2024-year-end-music-report-taylor-swift-shaboozey-teddy-swims/|access-date=September 1, 2025 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=February 27, 2025|archive-url=https://archive.today/20250227060248/https://www.billboard.com/pro/luminate-2024-year-end-music-report-taylor-swift-shaboozey-teddy-swims/|url-status=live|url-access=subscription}}
+* {{cite magazine |author=Caulfield |first=Keith |date=July 16, 2025|title=Morgan Wallen's 'I'm the Problem,' Kendrick Lamar & SZA's 'Luther' Lead Luminate's 2025 Midyear Rankings|url=https://www.billboard.com/music/chart-beat/morgan-wallen-kendrick-lamar-luminate-2025-midyear-charts-1236022530/|access-date=September 1, 2025 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=July 16, 2025|archive-url=https://archive.today/20250716154307/https://www.billboard.com/music/chart-beat/morgan-wallen-kendrick-lamar-luminate-2025-midyear-charts-1236022530/|url-status=live}}</ref>
+|
+* [[Recording Industry Association of America|RIAA]]: 2× Platinum{{Certification Cite Ref|region=United States|artist=Chappell Roan|access-date=November 25, 2025|refname="RIAA"}}
+* [[Australian Recording Industry Association|ARIA]]: Gold<ref>{{cite certification|region=Australia|type=album|certyear=2025|access-date=March 13, 2025}}</ref>
+* [[British Phonographic Industry|BPI]]: 2× Platinum{{Certification Cite Ref|region=United Kingdom|artist=Chappell Roan|access-date=October 23, 2026|refname="BPI"}}
+* [[Music Canada|MC]]: Platinum{{Certification Cite Ref|region=Canada|artist=Chappell Roan|access-date=September 17, 2025|refname="MC"}}
+* [[Recorded Music NZ|RMNZ]]: 3× Platinum<ref name="RMNZ-albums">{{cite certification|region=New Zealand|artist=Chappell Roan|type=album|source=radioscope|access-date=June 5, 2026}}</ref>
+|}
+
+==Extended plays==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+! scope="col" | Title
+! scope="col" | EP details
+|-
+! scope="row" | ''School Nights''
+|
+* Released: September 22, 2017<ref>{{cite web |last1=Monteil |first1=Abby |title=A Timeline of Chappell Roan's Rapid Rise From YouTube Covers to Global Stardom |url=https://www.them.us/story/chappell-roan-career-timeline-youtube-covers-record-deal-vmas-snl-rise-to-fame |website=Them |date=3 October 2024}}</ref>
+* Label: [[Atlantic Records|Atlantic]]
+* Format: Digital download, streaming
+{{hidden|Track listing|
+#"Die Young"
+#"Good Hurt"
+#"Meantime"
+#"Sugar High"
+#"Bad for You"
+}}
+|}
+
+==Singles==
+===As lead artist===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+! scope="col" rowspan="2" | Title
+! scope="col" rowspan="2" | Year
+! scope="col" colspan="10" | Peak chart positions
+! scope="col" rowspan="2" | Certifications
+! scope="col" rowspan="2" | Album
+|-
+! scope="col" style="width:2.5em;font-size:90%;" | [[Billboard Hot 100|US]]<br /><ref name="Hot 100">{{Cite magazine |title=Chappell Roan Chart History (Hot 100) |url=https://www.billboard.com/artist/Chappell-Roan/chart-history/hsi/ |access-date=October 27, 2026 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[ARIA Charts|AUS]]<br /><ref name="AUS">Peaks in Australia:
+* All except noted: {{cite web|url=https://australian-charts.com/showinterpret.asp?interpret=Chappell+Roan|title=Discography Chappell Roan|website=australian-charts.com|access-date=September 23, 2025}}
+* "Casual": {{cite magazine|title=The ARIA Report: Week Commencing 19 August 2024|magazine=The ARIA Report|publisher=Australian Recording Industry Association|issue=1798|page=4|date=August 19, 2024}}
+* "Red Wine Supernova": {{cite magazine|title=The ARIA Report: Week Commencing 12 August 2024|magazine=The ARIA Report|publisher=Australian Recording Industry Association|issue=1797|page=4|date=August 12, 2024}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Canadian Hot 100|CAN]]<br /><ref name="CAN-Hot100">{{Cite magazine |title=Chappell Roan Chart History (Canadian Hot 100) |url=https://www.billboard.com/artist/Chappell-Roan/chart-history/can/ |access-date=October 27, 2026 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=August 21, 2024 |archive-url=https://web.archive.org/web/20240821224141/https://www.billboard.com/artist/chappell-roan/chart-history/can/ |url-status=live }}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Irish Singles Chart|IRE]]<br /><ref name="IRE">{{Cite web |title=Discography Chappell Roan |url=http://irish-charts.com/showinterpret.asp?interpret=Chappell+Roan |access-date=September 23, 2025 |website=irish-charts.com |archive-date=June 24, 2024 |archive-url=https://web.archive.org/web/20240624115529/http://www.irish-charts.com/showinterpret.asp?interpret=Chappell+Roan |url-status=dead }}
+* Peaks from 2026 onwards: {{Cite web |title=Chappell Roan songs and albums {{!}} full Official Chart history |url=https://www.officialcharts.com/artist/chappell-roan/ |access-date=October 24, 2026 |website=[[Official Charts]]}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Dutch Single Top 100|NLD]]<br /><ref name="NLD">{{cite web|url=https://dutchcharts.nl/showinterpret.asp?interpret=Chappell+Roan|title=Discografie Chappell Roan|website=dutchcharts.nl|language=nl|access-date=August 9, 2025|archive-date=July 9, 2024|archive-url=https://web.archive.org/web/20240709161038/https://dutchcharts.nl/showinterpret.asp?interpret=Chappell+Roan|url-status=live}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Official New Zealand Music Chart|NZ]]<br /><ref name="NZ">{{cite web|url=https://charts.nz/showinterpret.asp?interpret=Chappell+Roan|title=Discography Chappell Roan|website=charts.nz|access-date=September 23, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Sverigetopplistan|SWE]]<br /><ref name="SWE">{{cite web|url=http://swedishcharts.com/showinterpret.asp?interpret=Chappell+Roan|title=Discography Chappell Roan|publisher=Swedish Charts (Hung Medien)|access-date=September 23, 2025|language=sv|archive-date=July 27, 2024|archive-url=https://web.archive.org/web/20240727031822/https://swedishcharts.com/showinterpret.asp?interpret=Chappell+Roan|url-status=live}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Swiss Hitparade|SWI]]<br /><ref name="SWI">{{cite web|title=Discographie Chappell Roan|url=http://hitparade.ch/showinterpret.asp?interpret=Chappell+Roan|website=hitparade.ch|access-date=October 26, 2026|archive-date=August 26, 2024|archive-url=https://web.archive.org/web/20240826055609/https://hitparade.ch/showinterpret.asp?interpret=Chappell+Roan|url-status=live}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[UK Singles Chart|UK]]<br /><ref name="UK">{{Cite web |title=Chappell Roan songs and albums {{!}} full Official Chart history |url=https://www.officialcharts.com/artist/chappell-roan/ |url-status=live |archive-url=https://web.archive.org/web/20240406001456/https://www.officialcharts.com/artist/chappell-roan/ |archive-date=April 6, 2024 |access-date=October 24, 2026 |website=[[Official Charts Company]]}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Billboard Global 200|WW]]<br /><ref name="Global 200">{{Cite magazine |title=Chappell Roan Chart History (Global 200) |url=https://www.billboard.com/artist/Chappell-Roan/chart-history/glo/ |access-date=October 27, 2026 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+! scope="row" | "Turning To Wax"
+| 2013
+| — || — || — || — || — || — || — || — || — || —
+|
+| {{Non-album single}}
+|-
+! scope="row" | "Good Hurt"<ref name="Czemier 2017" />
+|2017
+| — || — || — || — || — || — || — || — || — || —
+|
+|''School Nights''
+|-
+!scope="row"|"Bitter"<ref>{{Cite web |last=Mosk |first=Mitch |date=February 1, 2018 |title=Premiere: Chappell Roan's Haunting Bitter Dwells in Darkness |url=https://atwoodmagazine.com/bitter-chappell-roan-premiere/ |url-status=live |archive-url=https://web.archive.org/web/20181102204600/http://atwoodmagazine.com/bitter-chappell-roan-premiere/ |archive-date=November 2, 2018 |access-date=April 17, 2024 |website=Atwood Magazine}}</ref>
+|rowspan="2"|2018
+| — || — || — || — || — || — || — || — || — || —
+|
+|rowspan="2" {{Non-album singles}}
+|-
+!scope="row"|"School Nights"<ref>{{Cite web |date=March 16, 2018 |title=Exclusive Premiere: Chappell Roan Releases 'School Nights' Live Acoustic Music Video |url=https://www.stagerightsecrets.com/exclusive-premiere-chappell-roan-releases-school-nights-live-acoustic-music-video/ |url-status=live |archive-url=https://web.archive.org/web/20240417072516/https://www.stagerightsecrets.com/exclusive-premiere-chappell-roan-releases-school-nights-live-acoustic-music-video/ |archive-date=April 17, 2024 |access-date=April 17, 2024 |website=Stage Right Secrets}}</ref>
+| — || — || — || — || — || — || — || — || — || —
+|
+|-
+!scope="row"|"[[Pink Pony Club]]"
+|rowspan="3"|2020
+| 4 || 2 || 2 || 2 || 71 || 11 || 58 || 57 || 1 || 16
+|
+* RIAA: 5× Platinum<ref name="RIAA"/>
+* ARIA: 4× Platinum<ref name="ARIA25s">{{cite certification|region=Australia|certyear=2025|type=single|access-date=November 13, 2025}}</ref>
+* BPI: 3× Platinum<ref name="BPI"/>
+* MC: Platinum<ref name="MC"/>
+* RMNZ: 3× Platinum<ref name="RMNZ-singles">{{cite certification|region=New Zealand|artist=Chappell Roan|type=single|source=radioscope|access-date=October 9, 2026}}</ref>
+|''The Rise and Fall of a Midwest Princess''
+|-
+!scope="row"|"Love Me Anyway"<ref>{{Cite web |date=May 1, 2020 |title=Premiere: Chappell Roan's "Love Me Anyway" |url=https://www.idolator.com/7910042/premiere-chappell-roans-love-me-anyway |url-status=dead |archive-url=https://web.archive.org/web/20240426011828/https://www.idolator.com/7910042/premiere-chappell-roans-love-me-anyway |archive-date=April 26, 2024 |access-date=April 17, 2024 |website=Idolator}}</ref>
+| — || — || — || — || — || — || — || — || — || —
+|
+|{{Non-album single}}
+|-
+!scope="row"|"California"<ref>{{Cite web |last=Gustafson |first=Alice |date=May 2020 |title=Chappell Roan: How an unforgettable Night at a Gay Club Led to a Pink Pony Club |url=https://headlinermagazine.net/chappell-roan-california-here-we-come.html |url-status=live |archive-url=https://web.archive.org/web/20240417072516/https://headlinermagazine.net/chappell-roan-california-here-we-come.html |archive-date=April 17, 2024 |access-date=April 17, 2024}}</ref><ref>{{Cite web |last=Breedon |first=Jakk |date=May 29, 2020 |title=Chappell Roan – California |url=https://aonetwothreefour.co/2020/05/29/chappell-roan-takes-us-on-an-emotional-journey-of-growth-in-california/ |url-status=live |archive-url=https://web.archive.org/web/20240417072516/https://aonetwothreefour.co/2020/05/29/chappell-roan-takes-us-on-an-emotional-journey-of-growth-in-california/ |archive-date=April 17, 2024 |access-date=April 17, 2024 |website=A One Two Three Four}}</ref>
+| — || — || — || — || — || — || — || — || — || —
+|
+| rowspan="8" |''The Rise and Fall of a Midwest Princess''
+|-
+!scope="row"|"[[Naked in Manhattan]]"
+|rowspan="4"|2022
+| —{{efn|group=upper-alpha|"Naked in Manhattan" did not enter the ''Billboard'' Hot 100, but peaked at number 16 on the [[Bubbling Under Hot 100]] chart.<ref name="Bubbling">{{cite magazine|url=https://www.billboard.com/artist/chappell-roan/chart-history/hbu/|title=Chappell Roan Chart History (Bubbling Under Hot 100)|magazine=[[Billboard (magazine)|Billboard]]|access-date=August 27, 2024|archive-date=August 27, 2024|archive-url=https://web.archive.org/web/20240827104949/https://www.billboard.com/artist/chappell-roan/chart-history/hbu/|url-status=live}}</ref>}} || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+* ARIA: Gold<ref name="ARIA25s"/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name="RMNZ-singles"/>
+|-
+!scope="row"|"[[My Kink Is Karma]]"
+| 81 || — || 98 || — || — || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA"/>
+* ARIA: Gold<ref name=ARIA25s/>
+* BPI: Gold<ref name="BPI"/>
+* MC: Gold<ref name="MC"/>
+* RMNZ: Gold<ref name="RMNZ-singles"/>
+|-
+!scope="row"|"[[Femininomenon]]"
+| 66 || — || 69 || — || — || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA"/>
+* ARIA: Gold<ref name=ARIA25s/>
+* BPI: Gold<ref name="BPI"/>
+* MC: Platinum<ref name="MC"/>
+* RMNZ: Platinum<ref name="RMNZ-singles"/>
+|-
+!scope="row"|"[[Casual (song)|Casual]]"
+| 59 || 83 || 64 || 37 || — || — || — || — || 44 || 124
+|
+* RIAA: 2× Platinum<ref name="RIAA"/>
+* ARIA: Platinum<ref name=ARIA25s/>
+* BPI: Platinum<ref name="BPI"/>
+* MC: Platinum<ref name="MC"/>
+* RMNZ: Platinum<ref name="RMNZ-singles"/>
+|-
+!scope="row"|"Kaleidoscope"<ref>{{Cite web |last=Kenna |first=Abby |date=April 3, 2023 |title=Chappell Roan Presents a Stirring "Kaleidoscope" of Budding Romance in New Single |url=https://www.onestowatch.com/en/blog/chappell-roan-kaleidoscope |url-status=live |archive-url=https://web.archive.org/web/20230929023628/https://www.onestowatch.com/en/blog/chappell-roan-kaleidoscope |archive-date=September 29, 2023 |access-date=April 17, 2024 |website=Ones to Watch}}</ref>
+| rowspan="3" |2023
+| — || — || — || — || — || — || — || — || — || —
+|
+|-
+!scope="row"|"[[Red Wine Supernova]]"
+| 41 || 63 || 47 || 27 || — || —{{efn|group=upper-alpha|"Red Wine Supernova" did not enter the [[Official New Zealand Music Chart|NZ Top 40 Singles Chart]], but peaked at number 32 on the NZ Hot Singles Chart.<ref name="NZ Hot July 1">{{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2024-06-28|title=NZ Hot Singles Chart|publisher=[[Recorded Music NZ]]|date=July 1, 2024|access-date=June 28, 2024|archive-date=June 28, 2024|archive-url=https://web.archive.org/web/20240628040236/https://nztop40.co.nz/chart/hotsingles?chart=5828|url-status=live}}</ref>}} || — || — || 31 || 72
+|
+* RIAA: 2× Platinum<ref name="RIAA"/>
+* ARIA: Platinum<ref name=ARIA25s/>
+* BPI: Platinum<ref name="BPI"/>
+* MC: Platinum<ref name="MC"/>
+* RMNZ: Platinum<ref name="RMNZ-singles"/>
+|-
+!scope="row"|"[[Hot to Go!]]"
+| 15 || — || 19 || 5 || — || 17 || — || — || 4 || 17
+|
+* RIAA: 4× Platinum<ref name="RIAA"/>
+* BPI: 2× Platinum<ref name="BPI"/>
+* MC: 2× Platinum<ref name="MC"/>
+* RMNZ: 2× Platinum<ref name="RMNZ-singles"/>
+|-
+!scope="row"|"[[Good Luck, Babe!]]"
+| 2024
+| 4 || 4 || 4 || 1 || 25 || 5 || 26 || 18 || 2 || 5
+|
+* RIAA: 6× Platinum<ref name="RIAA"/>
+* ARIA: 8× Platinum<ref name=ARIA26s>{{Cite certification|region=Australia|type=single|certyear=2026|access-date=3 March 2026}}</ref>
+* BPI: 4× Platinum<ref name="BPI"/>
+* MC: 4× Platinum<ref name="MC"/>
+* RMNZ: 5× Platinum<ref name="RMNZ-singles"/>
+| rowspan="3" {{TBA}}
+|-
+!scope="row"|"[[The Giver (song)|The Giver]]"
+| rowspan="2" | 2025
+| 5 || 14 || 10 || 5 || 67 || 14 || 52 || 96 || 2 || 10
+|
+* RIAA: Gold<ref name="RIAA"/>
+* BPI: Gold<ref name="BPI"/>
+* RMNZ: Gold<ref name="RMNZ-singles"/>
+|-
+! scope="row"|"[[The Subway (song)|The Subway]]"
+| 3 || 4 || 4 || 2 || 35 || 3 || 22 || 36 || 1 || 3
+|
+* RIAA: Gold<ref name="RIAA"/>
+* ARIA: Gold<ref name="ARIA25s"/>
+* BPI: Platinum<ref name="BPI"/>
+* MC: Gold<ref name="MC"/>
+* RMNZ: Platinum<ref name="RMNZ-singles"/>
+|-
+| colspan="14" style="font-size:90%"| "—" denotes a recording that did not chart in that territory.
+|}
+
+===As featured artist===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+! scope="col" rowspan="2" | Title
+! scope="col" rowspan="2" | Year
+! scope="col" colspan="6" | Peak chart positions
+! scope="col" rowspan="2" | Certifications
+! scope="col" rowspan="2" | Album
+|-
+! scope="col" style="width:2.5em;font-size:90%;" | [[Billboard Hot 100|US]]<br /><ref name="Hot 100"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Canadian Hot 100|CAN]]<br /><ref name="CAN-Hot100"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Irish Singles Chart|IRE]]<br /><ref name="IRE"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Swiss Hitparade|SWI]]<br /><ref name="SWI"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[UK Singles Chart|UK]]<br /><ref name="UK"/>
+! scope="col" style="width:2.5em;font-size:90%;" | [[Billboard Global 200|WW]]<br /><ref name="Global 200">{{Cite magazine |title=Chappell Roan Chart History (Global 200) |url=https://www.billboard.com/artist/Chappell-Roan/chart-history/glo/ |access-date=October 27, 2026 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+! scope="row"| "[[Expectations (Olivia Rodrigo song)|Expectations]]"<br />{{small|([[Olivia Rodrigo]] featuring Chappell Roan)}}
+| 2026
+| 3 || 6 || 2 || 20 || 3 || 2
+|
+* BPI: Silver<ref name="BPI"/>
+| ''[[You Seem Pretty Sad for a Girl So in Love]]''
+|}
+
+==Other charted and certified songs==
+{| class="wikitable plainrowheaders" style="text-align:center"
+! scope="col" rowspan="2" | Title
+! scope="col" rowspan="2" | Year
+! scope="col" colspan="1" | Peak chart positions
+! scope="col" rowspan="2" | Certifications
+! scope="col" rowspan="2" | Album
+|-
+! scope="col" style="width:2.5em;font-size:90%;" | [[Bubbling Under Hot 100|US<br />Bub.]]<br /><ref name="Bubbling"/>
+|-
+! scope="row" | "[[After Midnight (Chappell Roan song)|After Midnight]]"
+| rowspan="3" | 2023
+| 22
+|
+* RIAA: Gold<ref name="RIAA" />
+* ARIA: Gold<ref name=ARIA25s/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name="RMNZ-singles"/>
+| rowspan="3" | ''The Rise and Fall of a Midwest Princess''
+|-
+! scope="row" | "Picture You"
+| —
+|
+* RIAA: Gold<ref name="RIAA" />
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name="RMNZ-singles"/>
+|-
+! scope="row" | "[[Super Graphic Ultra Modern Girl]]"
+| 16
+|
+* RIAA: Gold<ref name="RIAA" />
+* ARIA: Gold<ref name=ARIA25s/>
+* BPI: Silver<ref name="BPI" />
+* RMNZ: Gold<ref name="RMNZ-singles"/>
+|-
+| colspan="5" style="font-size:90%"| "—" denotes a recording that did not chart in that territory.
+|}
+
+==Guest appearances==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+ List of non-single guest appearances, with other performing artists, showing role, year released and album name
+! scope="col" | Title
+! scope="col" | Year
+! scope="col" | Other artist(s)
+! scope="col" | Role(s)
+! scope="col" | Album
+|-
+! scope="row"| "[[Better Days (Dermot Kennedy song)|Better Days]]"
+| rowspan="2"|2022
+| [[Dermot Kennedy]]
+| rowspan="7"| Background vocals
+| ''[[Sonder (Dermot Kennedy album)|Sonder]]''
+|-
+! scope="row"| "The Hardest Part"
+| [[Alexander 23]]
+| ''Aftershock''
+|-
+! scope="row"| "[[Bad Idea Right?]]"
+| rowspan="5"|2023
+| rowspan="5"|[[Olivia Rodrigo]]
+| rowspan="4"|''[[Guts (album)|Guts]]''
+|-
+! scope="row"| "[[Lacy (song)|Lacy]]"
+|-
+! scope="row"| "[[Get Him Back!]]"
+|-
+! scope="row"| "[[Obsessed (Olivia Rodrigo song)|Obsessed]]"
+|-
+! scope="row"| "[[Can't Catch Me Now]]"
+| ''[[The Hunger Games: The Ballad of Songbirds & Snakes (soundtrack)|The Hunger Games: The Ballad of Songbirds & Snakes]]''
+|-
+! scope="row"| "Hey You"
+| 2024
+| [[Blu DeTiger]]
+| {{flatlist|
+*Songwriting
+*Background vocals}}
+| ''All I Ever Want Is Everything''
+|-
+|}
+
+==Music videos==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+! scope="col" | Title
+! scope="col" | Year
+! scope="col" | Director
+!{{Abbr|Ref(s)|Reference(s)}}
+|-
+! scope="row" | "Good Hurt"
+| 2017
+| Griffin Stoddard
+| <ref name="Czemier 2017">{{Cite web |last=Czemier |first=Zuzanna |date=August 1, 2017 |title=Exclusive Track & Video Premiere: 'Good Hurt,' Chappell Roan |url=https://www.interviewmagazine.com/music/premiere-good-hurt-chappell-roan |url-status=live |archive-url=https://web.archive.org/web/20170805160608/http://www.interviewmagazine.com/music/premiere-good-hurt-chappell-roan |archive-date=August 5, 2017 |access-date=December 26, 2021 |magazine=Interview }}</ref>
+|-
+! scope="row" | "Die Young"
+| rowspan="2"|2018
+| Catie Laffoon
+|<ref>{{Cite web|date=January 4, 2018|title=Chappell Roan - Die Young (Official Music Video)|url=https://www.youtube.com/watch?v=6PXz2gNNR9o|url-status=live|access-date=January 4, 2018|website=YouTube|archive-date=June 28, 2018|archive-url=https://web.archive.org/web/20180628053002/https://www.youtube.com/watch?v=6PXz2gNNR9o}}</ref>
+|-
+! scope="row" | "Sugar High"
+| Ethan Seneker
+|<ref>{{Cite web |date=February 28, 2020 |title=Chappell Roan - Sugar High (Official Music Video)|url=https://www.youtube.com/watch?v=O4RARnYN7Sw|access-date=February 28, 2020 |website=YouTube}}</ref>
+|-
+! scope="row" | "Pink Pony Club"
+|2020
+|Griffin Stoddard
+|<ref>{{Cite web|date=April 3, 2020|title=Chappell Roan - Pink Pony Club (Official Music Video)|url=https://www.youtube.com/watch?v=GR3Liudev18|url-status=live|access-date=April 3, 2020|website=YouTube|archive-date=April 12, 2020|archive-url=https://web.archive.org/web/20200412130600/https://www.youtube.com/watch?v=GR3Liudev18}}</ref>
+|-
+! scope="row" | "Naked in Manhattan"
+|rowspan="3"|2022
+|Ryan Clemens and Chappell Roan
+|<ref>{{Cite web|date=February 18, 2022|title=Chappell Roan - Naked in Manhattan (Official Music Video)|url=https://www.youtube.com/watch?v=nXZuv1T8bfg|url-status=live|access-date=February 18, 2022|website=YouTube|archive-date=February 18, 2022|archive-url=https://web.archive.org/web/20220218083959/https://www.youtube.com/watch?v=nXZuv1T8bfg}}</ref>
+|-
+! scope="row" | "My Kink Is Karma"
+|rowspan="3"|Hadley Hillel
+|<ref>{{Cite web|date=May 13, 2022|title=Chappell Roan - My Kink is Karma (Official Music Video)|url=https://www.youtube.com/watch?v=ePsqyPMIg6I|url-status=live|access-date=May 13, 2022|website=YouTube|archive-date=May 13, 2022|archive-url=https://web.archive.org/web/20220513064754/https://www.youtube.com/watch?v=ePsqyPMIg6I}}</ref>
+|-
+! scope="row" | "Casual"
+|<ref>{{Cite web|date=March 9, 2023|title=Chappell Roan - Casual (Official Music Video)|url=https://www.youtube.com/watch?v=AfSjnsYiY_A|url-status=live|access-date=March 9, 2023|website=YouTube|archive-date=March 10, 2023|archive-url=https://web.archive.org/web/20230310025414/https://www.youtube.com/watch?v=AfSjnsYiY_A}}</ref>
+|-
+! scope="row" | "Kaleidoscope"<br>{{small|(Official Live Performance)}}
+|rowspan="3"|2023
+|<ref>{{Cite web|date=March 31, 2023|title=Chappell Roan - Kaleidoscope (Official Live Performance)|url=https://www.youtube.com/watch?v=imHkz5nD6gs|url-status=live|access-date=March 31, 2023|website=YouTube|archive-date=March 31, 2023|archive-url=https://web.archive.org/web/20230331030457/https://www.youtube.com/watch?v=imHkz5nD6gs&feature=youtu.be}}</ref>
+|-
+! scope="row" | "Red Wine Supernova"<br>{{small|(Magician's Cut)}}
+|Ryan Clemens
+|<ref>{{Cite web|date=June 15, 2023|title=Chappell Roan - Red Wine Supernova (Magician's Cut)|url=https://www.youtube.com/watch?v=VS6ixn2berk|url-status=live|access-date=June 15, 2023|website=YouTube|archive-date=June 16, 2023|archive-url=https://web.archive.org/web/20230616073344/https://www.youtube.com/watch?v=VS6ixn2berk}}</ref>
+|-
+! scope="row" | "Hot to Go!"
+|Jackie! Zhou
+|<ref>{{Cite web |last=Klinger |first=Doug |date=June 12, 2024 |title=Jackie! Zhou talks about Chappell Roan "Hot To Go!" and "Super Graphic Ultra Modern Girl" |url=https://www.mvnd.co/p/jackie-zhou-talks-about-chappell |url-status=live |access-date=June 12, 2024 |website=Music Videos Never Die |archive-date=July 23, 2024 |archive-url=https://web.archive.org/web/20240723203210/https://www.mvnd.co/p/jackie-zhou-talks-about-chappell }}</ref>
+|-
+! scope="row" | "The Subway"
+|2025
+|Amber Grace Johnson
+|<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=woLfAvD5iXI |title=Chappell Roan - The Subway (Official Music Video) |date=2025-08-01 |last=ChappellRoanVEVO |access-date=2025-08-01 |via=YouTube}}</ref>
+|}
+
+==Notes==
+{{notelist-ua}}
+{{NoteFoot}}
+
+==References==
+{{reflist}}
+
+{{Chappell Roan}}
+{{DEFAULTSORT:Roan, Chappell}}
+[[Category:Chappell Roan|discography]]
+[[Category:Discographies of American artists]]
+[[Category:Pop music discographies]]

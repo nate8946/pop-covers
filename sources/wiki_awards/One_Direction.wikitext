@@ -1,0 +1,1771 @@
+{{Short description|none}}
+{{EngvarB|date=June 2015}}
+{{Use dmy dates|date=June 2015}}
+{{more citations needed|date=March 2015}}
+{{Infobox awards list
+| name = One Direction
+| image = One Direction 2013.jpg
+| caption = One Direction in 2013<br>From left to right: [[Harry Styles]], [[Zayn Malik]], [[Niall Horan]], [[Liam Payne]] and [[Louis Tomlinson]]
+| wins = 177
+| nominations = 285
+| AmericanW = 7
+| AmericanN = 10
+| BillboardW = 6
+| BillboardN = 17
+| BRITW = 7
+| BRITN = 12
+| TeenW = 28
+| TeenN = 31
+| KerrangW = 2
+| KerrangN = 7
+| JunoW = 4
+| JunoN = 7
+| MTVVideoW = 1
+| MTVVideoN = 4
+| NMEW = 3
+| NMEN = 7
+| PeopleW = 1
+| PeopleN = 2
+| WorldW = 3
+| WorldN =5
+| award1 = [[ARIA Music Awards]]
+| award1W = 5
+| award1N = 5
+| award2 = [[Bambi Awards]]
+| award2W = 1
+| award2N = 1
+| award3 = [[Bravo Otto]]
+| award3W = 5
+| award3N = 5
+| award4 = Do Something Awards
+| award4W = 0
+| award4N = 1
+| award5 = [[Golden Trailer Awards]]
+| award5W = 0
+| award5N = 1
+| award6  = [[Global Recording Artist Awards]]
+| award6W = 2
+| award6N = 4<!-- This award is special, there were no nominees -->
+| award7 = [[Japan Gold Disc Awards]]
+| award7W = 1
+| award7N = 5<!-- This award is special, there were no nominees -->
+| award8 = [[Los Premios 40 Principales|40 Principales España]]
+| award8W = 3
+| award8N = 7
+| award9 = [[Los Premios 40 Principales|40 Principales América]]
+| award9W = 3
+| award9N = 5
+| award10 = [[MuchMusic Video Awards]]
+| award10W = 2
+| award10N = 5
+| award11 = [[Myx Music Awards]]
+| award11W = 2
+| award11N = 4
+| award12 = [[Neox Fan Awards]]
+| award12W = 0
+| award12N = 1
+| award13 = [[NewNowNext Awards]]
+| award13W = 2
+| award14 = [[NRJ Music Awards]]
+| award14W = 2
+| award14N = 6
+| award15 = [[Popjustice £20 Music Prize]]
+| award15W = 3
+| award15N = 4
+| award16 = [[Radio Disney Music Awards]]
+| award16W = 2
+| award16N = 3
+| award17 = [[Rockbjornen]]
+| award17W = 2
+| award17N = 6
+| award18 = [[Telehit Awards]]
+| award18W = 1
+| award18N = 1
+| award19 = [[UK Music Video Awards]]
+| award19W = 1
+| award19N = 1
+| award20 = [[Young Hollywood Awards]]
+| award20W = 2
+| award20N = 3
+<!--
+| award53 = [[Youtube Music Awards]]
+| award53W = 3
+| award53N = 4
+|award54 = [[Shorty Awards]]
+|award54W = 2
+|award54N = 4
+-->
+}}
+
+[[One Direction]] was an English-Irish [[boy band]] that consisted of members [[Niall Horan]], [[Harry Styles]], [[Louis Tomlinson]] and [[Zayn Malik]] until his departure from the band in March 2015. One Direction have released five albums, ''[[Up All Night (One Direction album)|Up All Night]]'' (2011), ''[[Take Me Home (One Direction album)|Take Me Home]]'' (2012), ''[[Midnight Memories]]'' (2013), ''[[Four (One Direction album)|Four]]'' (2014), and ''[[Made in the A.M.]]'' (2015). The band has won numerous awards, among them six [[Billboard Music Award]]s, seven [[Brit Awards]], seven [[American Music Award]]s and 28 [[Teen Choice Awards]].
+
+==Music Video Honours==
+The Music Video Honours is an Annual music awards show by [[4Music]], a music and entertainment channel in the United Kingdom and available on some digital television providers in the Republic of Ireland. One Direction have received eight awards out of eight nominations.<ref>{{cite web|url=http://www.4music.com/shows/4music-video-honours-2014|title=The Box Plus Network|first=The Box Plus|last=Network|website=4music.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20160408181522/http://www.4music.com/shows/4music-video-honours-2014|archive-date=8 April 2016|url-status=dead|df=dmy-all}}</ref>
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2011<ref>{{cite web|url=http://www.4music.com/photos/4music-video-honours-2011-results|title=4Music Video Honours 2011 - The Results|work=4Music|access-date=10 March 2015|archive-url=https://web.archive.org/web/20141109194649/http://www.4music.com/photos/4music-video-honours-2011-results|archive-date=9 November 2014|url-status=dead|df=dmy-all}}</ref>
+| rowspan="2"| One Direction
+| Best Breakthrough
+| rowspan="8" {{won}}
+|-
+| Best Group
+|-
+| ''[[What Makes You Beautiful]]''
+| Best Video
+|-
+| 2012<ref>{{cite web|url=http://www.4music.com/shows/4Music-Video-Honours-2012|title=4Music Video Honours 2012|work=4Music|access-date=10 March 2015|archive-url=https://web.archive.org/web/20150702232909/http://www.4music.com/shows/4Music-Video-Honours-2012|archive-date=2 July 2015|url-status=dead|df=dmy-all}}</ref>
+| rowspan="2"|One Direction
+| Best Group
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=http://www.4music.com/shows/4Music-Video-Honours-2013|title=4Music Video Honours 2013|work=4Music|access-date=10 March 2015|archive-url=https://web.archive.org/web/20150402142629/http://www.4music.com/shows/4Music-Video-Honours-2013|archive-date=2 April 2015|url-status=live|df=dmy-all}}</ref>
+|Best Boys
+|-
+| ''[[Best Song Ever (song)|Best Song Ever]]''
+| Best Video
+|-
+| rowspan="2"| 2014<ref>{{cite web|url=http://www.4music.com/shows/4music-video-honours-2014|title=4Music Video Honours 2014|work=4Music|access-date=10 March 2015|archive-url=https://web.archive.org/web/20160408181522/http://www.4music.com/shows/4music-video-honours-2014|archive-date=8 April 2016|url-status=dead|df=dmy-all}}</ref>
+| One Direction
+| Best Boy
+|-
+| ''[[Midnight Memories]]''
+| Best Video
+|}
+
+==American Music Awards==
+The [[American Music Awards]], (AMA) is an annual [[United States|American]] music awards show, created by [[Dick Clark]] in 1973 for ABC when the network's contract to present the [[Grammy Awards]] expired. Unlike the Grammys, which are awarded on the basis of votes by members of the Recording Academy, the AMAs are determined by a poll of the public and music buyers. One Direction have won seven out of ten awards.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2012<ref>{{cite web|url=http://beta.abc.go.com/shows/american-music-awards/blogs/show-news/2012-ama-nominees-list|title=American Music Awards - ABC.com<!-- Bot generated title -->|website=Beta.abc.go.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20130510155605/http://beta.abc.go.com/shows/american-music-awards/blogs/show-news/2012-ama-nominees-list|archive-date=10 May 2013|url-status=dead|df=dmy-all}}</ref>
+| ''[[Up All Night (One Direction album)|Up All Night]]''
+| Favorite Pop/Rock Album
+| rowspan="3" {{nom}}
+|-
+| rowspan="2"| One Direction
+| Favorite Pop/Rock Band/Duo/Group
+|-
+| New Artist of the Year
+|-
+| rowspan="2"| 2013<ref>{{cite web|last=Dove|first=Steve|url=http://abc.go.com/shows/american-music-awards/blogs/show-news/10102013-nominations-for-the-2013-american-music-awards-have-been-announced|title=Nominations for the 2013 American Music Awards Have Been Announced|archive-url=https://web.archive.org/web/20131029185842/http://abc.go.com/shows/american-music-awards/blogs/show-news/10102013-nominations-for-the-2013-american-music-awards-have-been-announced|archive-date=29 October 2013|url-status=dead|df=dmy-all}}</ref>
+| ''[[Take Me Home (One Direction album)|Take Me Home]]''
+| Favorite Pop/Rock Album
+| rowspan="7" {{Won}}
+|-
+| rowspan="3"| One Direction
+| Favorite Pop/Rock Band/Duo/Group
+|-
+| rowspan="3"| 2014<ref>{{cite web |last1=LaCroix |first1=Emy |title=FULL LIST OF 2014 AMERICAN MUSIC AWARDS® WINNERS |url=https://www.theamas.com/2014/11/2014-american-music-awards-winners/ |website=[[American Music Awards]] |access-date=6 November 2018 |date=23 November 2014 |archive-url=https://web.archive.org/web/20160324143158/http://www.theamas.com/2014/11/2014-american-music-awards-winners/ |archive-date=24 March 2016 |url-status=live |df=dmy-all }}</ref>
+| Artist of the Year
+|-
+| Favorite Pop/Rock Band/Duo/Group
+|-
+| ''[[Midnight Memories]]''
+| Favorite Pop/Rock Album
+|-
+| rowspan="2"|2015<ref>{{Cite web |title=2015 Winners |url=https://www.theamas.com/winners/2015-winners/ |access-date=2024-04-23 |website=American Music Awards |language=en |archive-date=12 June 2019 |archive-url=https://web.archive.org/web/20190612214937/https://www.theamas.com/winners/2015-winners/ |url-status=dead }}</ref>
+| rowspan="2"| One Direction
+| Artist of the Year
+|-
+| Favorite Pop/Rock Band/Duo/Group
+|}
+
+==ARIA Music Awards==
+The Australian Recording Industry Association Music Awards (commonly known as [[ARIA Music Awards]] or ARIA Awards) is an annual series of awards nights celebrating the Australian music industry, put on by the [[Australian Recording Industry Association]] (ARIA). One Direction have received five awards of the nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{Cite web |title=2012 ARIA Awards Winners |url=https://www.aria.com.au/awards/past-winners/2012 |access-date=2024-04-23 |website=www.aria.com.au |language=en}}</ref>
+| ''Up All Night''
+| rowspan="5"| Best International Artist 
+| rowspan="5" {{won}}
+|-
+| 2013<ref>{{Cite web |title=2013 ARIA Awards Winners |url=https://www.aria.com.au/awards/past-winners/2013 |access-date=2024-04-23 |website=www.aria.com.au |language=en}}</ref>
+| ''Take Me Home''
+|-
+| 2014<ref>{{Cite web |title=2014 ARIA Awards Winners |url=https://www.aria.com.au/awards/past-winners/2014 |access-date=2024-04-23 |website=www.aria.com.au |language=en}}</ref>
+| ''Midnight Memories''
+|-
+| 2015<ref>{{Cite web |title=2015 ARIA Awards Winners |url=https://www.aria.com.au/awards/past-winners/2015 |access-date=2024-04-23 |website=www.aria.com.au |language=en}}</ref>
+| ''Four''
+|-
+|2016<ref>{{Cite web |title=2016 ARIA Awards Winners |url=https://www.aria.com.au/awards/past-winners/2016 |access-date=2024-04-23 |website=www.aria.com.au |language=en}}</ref>
+| ''Made In The A.M.'' & ''Four''
+|}
+
+==Bambi Awards==
+The [[Bambi Award|Bambi]], often simply called Bambi Awards and stylised as BAMBI, are presented annually by Hubert Burda Media to recognize excellence in international media and television "with vision and creativity who affected and inspired the German public that year," both domestic and foreign. One Direction have won one award.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=http://www.bambi.de/BAMBI-fuer-One-Direction_mtid_391.html|title=BAMBI für One Direction|archive-url=https://web.archive.org/web/20121014191326/http://www.bambi.de/BAMBI-fuer-One-Direction_mtid_391.html|archive-date=14 October 2012|url-status=dead|df=dmy-all}}</ref>
+| One Direction
+| Pop International
+|{{won}}
+|}
+
+==BBC Radio 1 Teen Awards==
+The [[BBC Radio 1|BBC Radio 1 Teen Awards]] is an award show by the British radio station [[BBC Radio 1]] to honor the top artists in music and acting of the year. One Direction have won seven awards out of nine nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2012<ref>{{cite web|url=http://www.viva.tv/news/18303-one-direction-raumen-bei-den-bbc-radio-1-teen-awards-ab|title=One Direction räumen bei den BBC Radio 1 Teen Awards ab|website=VIVA.tv|access-date=6 January 2018|archive-url=https://web.archive.org/web/20180107060907/http://www.viva.tv/news/18303-one-direction-raumen-bei-den-bbc-radio-1-teen-awards-ab|archive-date=7 January 2018|url-status=live|df=dmy-all}}</ref>
+| ''[[Up All Night (One Direction album)|Up All Night]]''
+| Best British Album
+| rowspan="5" {{Won}}
+|-
+| One Direction
+| Best British Music Act
+|-
+| "[[One Thing (One Direction song)|One Thing]]"
+| Best British Single
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=https://www.bbc.co.uk/programmes/profiles/S8BP9HytvP5sBDtdKZX57S/teen-awards-winners-2013|title=Teen Awards Winners 2013|publisher=BBC|access-date=2015-05-29|archive-url=https://web.archive.org/web/20160121062849/http://www.bbc.co.uk/programmes/profiles/S8BP9HytvP5sBDtdKZX57S/teen-awards-winners-2013|archive-date=21 January 2016|url-status=live|df=dmy-all}}</ref>
+| One Direction
+| Best British Group
+|-
+| "[[Best Song Ever (song)|Best Song Ever]]"
+| rowspan="2"|Best British Single
+|-
+|rowspan="2"|2014<ref>{{cite web|url=https://www.bbc.co.uk/programmes/articles/2LTZkvGzGRSwTw1cHpb592T/bbc-radio-1-teen-awards-winners-2014|title=BBC Radio 1 Teen Awards Winners 2014|work=BBC|access-date=10 March 2015|archive-url=https://web.archive.org/web/20150405114538/http://www.bbc.co.uk/programmes/articles/2LTZkvGzGRSwTw1cHpb592T/bbc-radio-1-teen-awards-winners-2014|archive-date=5 April 2015|url-status=live|df=dmy-all}}</ref>
+|"[[Story of My Life (One Direction song)|Story of My Life]]"
+|rowspan=2 {{nom}}
+|-
+|One Direction
+|Best British Group
+|-
+|rowspan="2"|2015<ref>{{cite news|url=https://www.bbc.co.uk/news/newsbeat-34761657|title=One Direction win big at Radio 1 Teen Awards|work=BBC|date=8 November 2015 |access-date=9 November 2015|archive-url=https://web.archive.org/web/20151109012447/http://www.bbc.co.uk/newsbeat/article/34761657/one-direction-win-big-at-radio-1-teen-awards|archive-date=9 November 2015|url-status=live|df=dmy-all}}</ref>
+|"[[Drag Me Down]]"
+|Best British Single
+|rowspan=2 {{won}}
+|-
+|One Direction
+|Best British Group
+|}
+
+==''Billboard'' Music Awards==
+The [[Billboard Music Award|''Billboard'' Music Award]]s is an honor given by ''[[Billboard (magazine)|Billboard]]'', the preeminent publication covering the music business. The Billboard Music Awards show had been held annually in December until it went dormant in 2007, but it returned in May 2011. One Direction have won six awards out of seventeen nominations.
+
+{| class="wikitable" Style="width:100%;"
+|-
+! width=5%|Year
+! Style="width:40%;"| Nominated
+! Style="width:45%;"| Award
+! Style="width:10%;"| Result
+|-
+| rowspan="10"| 2013<ref>{{cite magazine|url=http://www.billboard.com/bbma|title=Billboard Music Awards 2014 - Official Music Awards (BBMA)|magazine=Billboard|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150128014929/http://www.billboard.com/bbma|archive-date=28 January 2015|url-status=live|df=dmy-all}}</ref>
+| ''[[Take Me Home (One Direction album)|Take Me Home]]''
+| rowspan="2"| ''Billboard'' 200 Album
+| rowspan="5" {{nom}}
+|-
+| ''[[Up All Night (One Direction album)|Up All Night]]''
+|-
+| rowspan="6"| One Direction
+| Artist of the Year
+|-
+| Top ''Billboard'' 200 Artist
+|-
+| Top Social Artist
+|-
+| Top Duo/Group
+| rowspan="3" {{won}}
+|-
+| New Artist of the Year
+|-
+| Top Pop Artist
+|-
+|-
+| ''[[Take Me Home (One Direction album)|Take Me Home]]''
+| rowspan="2"| Top Pop Album
+| rowspan="5" {{nom}}
+|-
+| ''[[Up All Night (One Direction album)|Up All Night]]''
+|-
+| 2014<ref>{{cite magazine|url=https://www.billboard.com/articles/events/bbma-2014/6092028/billboard-music-awards-winners-list-complete-full|title=Billboard Music Awards 2014: Full Winners List|magazine=Billboard|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150111152121/http://www.billboard.com/articles/events/bbma-2014/6092028/billboard-music-awards-winners-list-complete-full|archive-date=11 January 2015|url-status=live|df=dmy-all}}</ref>
+| [[One Direction]]
+| Top Duo/Group
+|-
+|rowspan="4"| 2015
+|rowspan="6"|One Direction
+|Top Artist
+|-
+|Top ''Billboard'' 200 Artist
+|-
+|Top Touring Artist
+|rowspan=3 {{Won}}
+|-
+|Top Duo/Group
+|-
+|rowspan="2"|2016<ref name="Nominations">{{cite magazine|title=Billboard Music Awards 2016: See the Finalists|author=Billboard Staff|url=http://www.billboard.com/articles/news/bbma/7326512/billboard-music-awards-2016-nominations|magazine=Billboard|date=April 11, 2016|access-date=12 April 2016|archive-url=https://web.archive.org/web/20160411215913/http://www.billboard.com/articles/news/bbma/7326512/billboard-music-awards-2016-nominations|archive-date=11 April 2016|url-status=live|df=dmy-all}}</ref>
+|Top Duo/Group
+|-
+|Top Touring Artist
+|{{nom}}
+|}
+
+==''Billboard'' Touring Awards==
+''Billboard'' honours the industry's top artists, venues and professionals of the year at the annual [[Billboard Touring Awards|''Billboard'' Touring Awards]] reception. These awards are based primarily on the Billboard Boxscore chart, recognizing true box office success and industry achievement. One Direction won five awards out of six nominations.<ref>{{cite magazine|url=http://www.billboard.com/articles/events/bb-touring-conference/6327215/one-direction-touring-awards-winners|title=One Direction, Lionel Richie & Katy Perry Win at Billboard Touring Awards|magazine=[[Billboard (magazine)|Billboard]] |access-date=15 January 2015|archive-url=https://web.archive.org/web/20151115070146/http://www.billboard.com/articles/events/bb-touring-conference/6327215/one-direction-touring-awards-winners|archive-date=15 November 2015|url-status=live|df=dmy-all}}</ref>
+
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"| 2013<ref>{{cite magazine|url=http://www.billboard.com/articles/news/5793048/billboard-touring-awards-winners-bon-jovi-one-direction-pink-coachella?page=0%2C1|title=Bon Jovi, One Direction, P!nk Among Big Winners at 2013 Billboard Touring Awards|magazine=Billboard|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150516030406/http://www.billboard.com/articles/news/5793048/billboard-touring-awards-winners-bon-jovi-one-direction-pink-coachella?page=0%2C1|archive-date=16 May 2015|url-status=live|df=dmy-all}}</ref>
+| rowspan="2"| One Direction
+| Concert Marketing & Promotion Award
+|{{nom}}
+|-
+| Breakthrough
+| rowspan="5" {{won}}
+|-
+| rowspan="2"| 2014
+| rowspan="2"| One Direction
+| Top Draw
+|-
+| Top Tour
+|-
+| rowspan="2"| 2015
+| rowspan="2"| One Direction
+| Top Draw
+|-
+| Top Tour
+|}
+
+==Bravo Otto==
+The [[Bravo Otto]] is an award show by the German teen magazine ''[[Bravo (magazine)|Bravo]]'' to honor the top artists in music, acting and sports of the year. The award is presented in gold, silver and bronze and, since 1996, an honorary platinum statuette presented for lifetime achievement. One Direction have received five awards out of five nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"|2012<ref>{{cite web|url=http://www.onedirectionmusic.com/de/news/entry/votet_fuer_1d_bei_der_bravo-otto-wahl_2011/|title=One Direction {{!}} News|archive-url=https://web.archive.org/web/20120423063102/http://www.onedirectionmusic.com/de/news/entry/votet_fuer_1d_bei_der_bravo-otto-wahl_2011/|archive-date=23 April 2012|url-status=dead|df=dmy-all}}</ref>
+| rowspan="3"| One Direction
+| Super Pop Band - (gold otto)
+|rowspan=5 {{won}}
+|-
+|Internet Star - (bronze otto)
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=http://starity.hu/magazin/36758-bravo-otto-2013-ime-a-jeloltek/|title=Bravo Otto 2013: íme, a jelöltek!|date=4 April 2013 |access-date=27 February 2015|archive-url=https://web.archive.org/web/20150104235358/http://starity.hu/magazin/36758-bravo-otto-2013-ime-a-jeloltek/|archive-date=4 January 2015|url-status=live|df=dmy-all}}</ref>
+|Az év legjobb külföldi együttese (The year's best foreign band)
+|-
+|"[[Live While We're Young]]"
+|Az év legjobb külföldi dala (Best International Song of the Year)
+|-
+|2014<ref>{{cite web|url=http://neon.hu/bravo_otto_blog_2014/bravo-otto-2014-elindult-a-szavazas-287853|title=BRAVO OTTO 2014 - Elindult a szavazás!|access-date=27 February 2015|archive-url=https://web.archive.org/web/20150629181051/http://neon.hu/bravo_otto_blog_2014/bravo-otto-2014-elindult-a-szavazas-287853|archive-date=29 June 2015|url-status=dead|df=dmy-all}}</ref>
+|One Direction
+|Az év együttese (The band of the year)
+|}
+
+==Brit Awards==
+The [[Brit Awards]] are the [[British Phonographic Industry]]'s annual pop music awards. One Direction have received seven awards out of twelve nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| [[2012 Brit Awards|2012]]<ref>{{cite news |url=http://www.capitalfm.com/artists/one-direction/news/brit-awards-2012-british-single/ |title=One Direction Win Best British Single At BRIT Awards 2012 |work=[[Capital (radio network)|Capital FM]] |publisher=[[Global Radio]] |date=21 February 2011 |access-date=15 March 2012 |archive-url=https://web.archive.org/web/20120223033956/http://www.capitalfm.com/artists/one-direction/news/brit-awards-2012-british-single/ |archive-date=23 February 2012 |url-status=dead |df=dmy-all }}</ref>
+| "[[What Makes You Beautiful]]"
+| British Single of the Year
+| {{won}}
+|-
+| rowspan="2"| [[2013 Brit Awards|2013]]<ref>{{cite web |url=http://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced-0 |title=BRIT Awards 2013 Nominees Announced &#124; The BRIT Awards 2013 |publisher=Brits.co.uk |access-date=2013-04-16 |url-status=dead |archive-url=https://web.archive.org/web/20130416042824/http://www.brits.co.uk/news/2013/brit-awards-2013-nominees-announced-0 |archive-date=16 April 2013 |df=dmy-all }}</ref>
+| rowspan="2"| One Direction
+| British Group
+| {{nominated}}
+|-
+| BRITs Global Success
+| {{won}}
+|- 
+| rowspan="4"| [[2014 Brit Awards|2014]]<ref>{{cite web|url=http://www.capitalfm.com/brits/news/winners-list-2014/|title=BRIT Awards 2014: Winners List|work=Capital FM|access-date=19 February 2014|archive-url=https://web.archive.org/web/20140219085040/http://www.capitalfm.com/brits/news/winners-list-2014/|archive-date=19 February 2014|url-status=live|df=dmy-all}}</ref>
+| "[[One Way or Another (Teenage Kicks)]]"
+| British Single of the Year
+| rowspan="2" {{nom}}
+|-
+| One Direction
+| British Group
+|-
+| "[[Best Song Ever (song)|Best Song Ever]]"
+| British Video
+| rowspan="2" {{won}}
+|-
+| rowspan="2"| One Direction
+| BRITs Global Success
+|-
+| rowspan="2"| [[2015 Brit Awards|2015]]<ref>{{cite web|url=http://popcrush.com/2015-brit-awards-winners-list/|title=2015 BRIT Awards Winners List|work=PopCrush|date=25 February 2015 |access-date=26 February 2015|archive-url=https://web.archive.org/web/20150226052529/http://popcrush.com/2015-brit-awards-winners-list/|archive-date=26 February 2015|url-status=live|df=dmy-all}}</ref>
+| British Group
+| {{nom}}
+|-
+| "[[You & I (One Direction song)|You & I]]"
+| British Artist Video Of The Year
+| {{won}}
+|-
+| rowspan="2"| [[2016 Brit Awards|2016]]<ref>{{cite magazine | url=https://www.billboard.com/music/pop/brit-awards-2016-nominations-6843707/ | title=Adele, James Bay, Years & Years Lead Brit Awards 2016 Nominations | magazine=Billboard | access-date=16 January 2016 | archive-url=https://web.archive.org/web/20160115143823/http://www.billboard.com/articles/columns/pop/6843707/brit-awards-2016-nominations | archive-date=15 January 2016 | url-status=live | df=dmy-all }}</ref>
+| One Direction
+| British Group
+| {{nom}}
+|-
+| "[[Drag Me Down]]"
+| British Artist Video Of The Year
+| rowspan="2" {{won}}
+|-
+| rowspan="1"|[[2017 Brit Awards|2017]]<ref>{{cite web|url=http://www.brits.co.uk/voting/british-video|title=Winners|website=BRIT Awards|access-date=6 January 2018|archive-url=https://web.archive.org/web/20180117025925/http://www.brits.co.uk/voting/british-video|archive-date=17 January 2018|url-status=dead|df=dmy-all}}</ref>
+| "[[History (One Direction song)|History]]"
+| British Artist Video Of The Year
+|}
+
+==Canadian Radio Music Awards==
+The [[Canadian Radio Music Awards]] are an annual series of awards presented by the Canadian Association of Broadcasters that are part of Canadian Music Week.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="1"| 2013<ref>{{cite web|url=http://cmw.net/media/press-room/nominees-performers-announced-for-2013-canadian-radio-music-awards-featuring-a-special-concert-performance-by-marianas-trench/|title=Nominees & Performers Announced For 2013 CRMA Featuring Marianas Trench|work=CMS|access-date=15 May 2015|url-status=dead|archive-url=https://web.archive.org/web/20150518073510/http://cmw.net/media/press-room/nominees-performers-announced-for-2013-canadian-radio-music-awards-featuring-a-special-concert-performance-by-marianas-trench/|archive-date=18 May 2015|df=dmy-all}}</ref>
+| rowspan="1"| [[One Direction]]
+| International Group Of The Year
+| rowspan="1" {{nom}}
+|}
+
+==Do Something Awards==
+The [[Do Something#Do Something Awards|Do Something Awards]] culminated in 1996 to recognize young people under the age of 25 who have done outstanding work in their communities and the world. The awards include both young people involved in activism and individuals from the entertainment industry who have dedicated their time to activism and charity. One Direction have received one nomination.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=http://www.vh1.com/shows/events/do_something_awards/2012/music-artist/|title=VH1 Original TV Shows, Reality TV Shows - VH1|website=VH1|access-date=6 January 2018|archive-url=https://web.archive.org/web/20130606085751/http://www.vh1.com/shows/events/do_something_awards/2012/music-artist/|archive-date=6 June 2013|url-status=dead|df=dmy-all}}</ref>
+| One Direction
+| Music Artist
+|{{nom}}
+|}
+
+==FiFi Awards==
+The [[FiFi Awards]] are an annual event sponsored by The Fragrance Foundation which honor the fragrance industry's creative achievements and is the most prominent and prestigious celebratory event of the fragrance industry. One Direction have received two nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;" | Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"| 2014<ref>{{cite web|url=http://www.cafleurebon.com/fragrance-foundation-finalists-2014-announced/|title=The Fragrance Foundation Finalists (FIFI) 2014 Announced|work=Cafleurebon|date=28 March 2014 |access-date=28 March 2014|archive-url=https://web.archive.org/web/20160220205335/http://www.cafleurebon.com/fragrance-foundation-finalists-2014-announced/|archive-date=20 February 2016|url-status=live|df=dmy-all}}</ref>
+| rowspan="2" |  ''[[Our Moment]]''
+| Fragrance of The Year: Women's Popular
+| {{Nominated}}
+|-
+| Fragrance of The Year: Consumer's Choice- Celebrity
+| {{Won}}
+|}
+
+==Golden Trailer Awards==
+The [[Golden Trailer Awards]] is an annual awards show that honors achievements in motion picture marketing, including film trailers, posters and television advertisements. One Direction have received one nomination.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=http://www.goldentrailer.com/awards.gta13.php|title=Golden Trailer Awards<!-- Bot generated title -->|website=Goldentrailer.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20130527235505/http://www.goldentrailer.com/awards.gta13.php|archive-date=27 May 2013|url-status=dead|df=dmy-all}}</ref>
+| ''[[One Direction: Up All Night – The Live Tour|Up All Night – The Live Tour]]''
+| Technical - Best Trailer: No Movie
+|{{nom}}
+|}
+
+==International Dance Music Awards==
+The International Dance Music Awards are held annually as part of the [[Winter Music Conference]]. One Direction has received a nomination.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+|2013<ref>{{cite web|title=28th Annual International Dance Music Awards (IDMA) 2013 winners|url=http://houseplanet.dj/2013/03/22/28th-annual-international-dance-music-awards-idma-2013-winners/|website=House Planet|access-date=9 April 2014|date=22 March 2013|archive-url=https://web.archive.org/web/20140413131746/http://houseplanet.dj/2013/03/22/28th-annual-international-dance-music-awards-idma-2013-winners/|archive-date=13 April 2014|url-status=live|df=dmy-all}}</ref>
+|[[One Direction]]
+|Best New Artist (group)
+|{{nom}}
+|}
+
+==IFPI Global Recording Artist Award==
+IFPI published its first [[Global Recording Artist of the Year]] on 30 January 2014 to accurately capture the popularity of artists across streaming channels, alongside digital and physical album and singles sales the previous year.
+The independently verified chart included sales of albums - across digital, CD and vinyl formats; singles, both downloaded and physical; on-demand streams and music videos. The chart included all the music of each artist featured, not just one track or album. It used track and album equivalents to combine measurements of downloads, physical sales and streams. One Direction have collected their award after being named the IFPI Global Recording Artist of 2013. The award, which honours the most popular act globally across downloading, streaming and physical format sales, was presented by IFPI's chief executive Frances Moore.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2014<ref>{{cite web|url=http://www.ifpi.org/news/One-Direction-are-officially-the-biggest-global-recording-artists-of-2013|title=One Direction are officially the biggest global recording artists of 2013|work=ifpi|access-date=26 February 2015|archive-url=https://web.archive.org/web/20150225134236/http://www.ifpi.org/news/One-Direction-are-officially-the-biggest-global-recording-artists-of-2013|archive-date=25 February 2015|url-status=live|df=dmy-all}}</ref>
+| One Direction
+| [[Global Recording Artist of the Year|Global Recording Artist of 2013]]
+|{{won}}
+|}
+
+==iHeartRadio Music Awards==
+The [[iHeartRadio Music Awards]] held their first ever ceremony on 1 May 2014. It is fan-voted.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="1"| 2015<ref>{{cite web|url=http://news.iheart.com/features/iheartradio-music-awards-15/photos/6/pop-pics/2015-iheartradio-music-awards-best-fan-415076/|title=2015 iHeartRadio Music Awards Best Fan Army Nominees|work=IHEARTRADIO|access-date=6 March 2015|archive-url=https://web.archive.org/web/20150402123916/http://news.iheart.com/features/iheartradio-music-awards-15/photos/6/pop-pics/2015-iheartradio-music-awards-best-fan-415076/|archive-date=2 April 2015|url-status=dead|df=dmy-all}}</ref>
+| rowspan="1"| Directioners
+| Best Fan Army
+| rowspan="3" {{nom}}
+|-
+| rowspan="2"| 2016
+| rowspan="1"| One Direction
+| Best Duo/Group of the Year
+|-
+| rowspan="1"| Directioners
+| Best Fan Army
+|}
+
+==Japan Gold Disc Awards==
+The [[Japan Gold Disc Award]]s (日本ゴールドディスク大賞) for Music sales in the Recording Industry Association of Japan, is major music awards held annually in Japan also released as a CD. One Direction have received eight awards out of eight nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Won
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"| 2013<ref>{{cite web |url=http://www.golddisc.jp/award/27/index.html |title=The Gold Disc |publisher=Golddisc.jp |access-date=2013-04-16 |archive-url=https://web.archive.org/web/20130111035152/http://www.golddisc.jp/award/27/index.html |archive-date=11 January 2013 |url-status=live |df=dmy-all }}</ref>
+| rowspan="3"| One Direction
+| New Artist of the Year (Western)
+| rowspan="8" {{won}}
+|-
+| One of the Best 3 New Artists (Western)
+|-
+| rowspan="3"| 2014
+| Artist of the Year
+|-
+| rowspan="2"| ''[[Take Me Home (One Direction album)|Take Me Home]]''
+| Album of the Year
+|-
+| One of the Best 3 Albums in Western Music
+|-
+|rowspan="3"|2015<ref>{{cite web|url=http://aramajapan.com/news/the-japan-gold-disc-award-2015-winners-announced/17222/|title=The Japan Gold Disc Award 2015 Winners Announced|work=aramajapan|date=4 March 2015 |access-date=9 March 2015|archive-url=https://web.archive.org/web/20150310182900/http://aramajapan.com/news/the-japan-gold-disc-award-2015-winners-announced/17222/|archive-date=10 March 2015|url-status=live|df=dmy-all}}</ref>
+|[[One Direction]]
+|Artist of the Year (Western)
+|-
+|''[[Four (One Direction album)|Four]]''
+|Best 3 Albums (Western)
+|-
+|"Where We Are" Live from [[San Siro]] Stadium (Western)
+|Best Music Video
+|}
+
+==JIM Awards==
+The [[JIM (Flemish TV channel)|JIM Awards]] (also "Jimmies") are an annual awards show presented by the Flemish TV channel [[JIM (Flemish TV channel)|JIM]]. One Direction have received five awards out of seven nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Won
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=http://jim.be/jim/de-jimmies-2012-de-winnaars|title=JIM Mobile|website=JIM Mobile|access-date=6 January 2018|archive-url=https://web.archive.org/web/20160304040404/http://jim.be/jim/de-jimmies-2012-de-winnaars|archive-date=4 March 2016|url-status=live|df=dmy-all}}</ref>
+|rowspan="3"|[[One Direction]]
+| Best Newcomer - International
+| rowspan="4" {{won}}
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=http://jim.be/jimmies2013/winnaars|title=DE JIMMIES 2013 - WINNAARS|work=JIM|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150217025555/http://jim.be/jimmies2013/winnaars|archive-date=17 February 2015|url-status=live|df=dmy-all}}</ref>
+| Best Group
+|-
+| Best Pop
+|-
+| rowspan="2"| 2014<ref>{{cite web|url=http://jimmies2015.jim.be/winnaars|title=DE JIMMIES 2013 - WINNAARS|work=JIM|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150218044809/http://jimmies2015.jim.be/winnaars|archive-date=18 February 2015|url-status=dead|df=dmy-all}}</ref>
+| rowspan="3"|[[One Direction]]
+| rowspan="1"|Best Band International
+|-
+| Best Album International 
+|{{nom}}
+|-
+|rowspan="2"|2015<ref>{{cite web|url=http://jimmies2015.jim.be/stemmen?nologin=1|title=DE JIMMIES 2015 - Stem op jouw helden!|work=JIM|access-date=25 January 2015|url-status=dead|archive-url=https://web.archive.org/web/20150218045327/http://jimmies2015.jim.be/stemmen?nologin=1|archive-date=18 February 2015|df=dmy-all}}</ref>
+|Best Band International
+|{{won}}
+|-
+|"[[Night Changes]]"
+|Best Video
+|{{nom}}
+|}
+
+==Juno Awards==
+The [[Juno Award]]s are presented annually to [[Music of Canada|Canadian]] [[music]]al [[art]]ists and bands to acknowledge their artistic and technical achievements in all aspects of music. New members of the [[Canadian Music Hall of Fame]] are also inducted as part of the awards ceremonies. One Direction have received three nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Won
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2013<ref>{{cite web |url=http://junoawards.ca/nominees-winners/ |title=2013 JUNO Award Nominees &#124; The JUNO Awards |publisher=Junoawards.ca |access-date=2013-04-16 |archive-url=https://web.archive.org/web/20130221085934/http://junoawards.ca/nominees-winners/ |archive-date=21 February 2013 |url-status=dead |df=dmy-all }}</ref>
+| ''[[Up All Night (One Direction album)|Up All Night]]''
+| rowspan="3"| International Album of the Year
+| rowspan="3" {{nom}}
+|-
+| 2014
+| ''[[Take Me Home (One Direction album)|Take Me Home]]''
+|-
+| 2015<ref>{{cite web|url=http://www.billboard.com/articles/events/grammys-2015/6451070/juno-awards-nominations|title=Magic!, Kiesza and Leonard Cohen Lead Juno Awards Nominations|publisher=Billboard|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150130011353/http://www.billboard.com/articles/events/grammys-2015/6451070/juno-awards-nominations|archive-date=30 January 2015|url-status=live|df=dmy-all}}</ref>
+| ''[[Midnight Memories]]''
+|}
+
+==Kerrang! Awards==
+The [[Kerrang! Awards]] is an annual music awards show in the [[United Kingdom]], founded by the music magazine, Kerrang!. One Direction have received a nomination.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=https://www.theguardian.com/music/2012/may/02/kerrang-awards-2012-you-me-at-six?newsfeed=true|title=Kerrang! awards 2012: You Me at Six lead nominations|work=theguardian|date=2 May 2012 |access-date=29 May 2015|archive-url=https://web.archive.org/web/20151208041923/http://www.theguardian.com/music/2012/may/02/kerrang-awards-2012-you-me-at-six?newsfeed=true|archive-date=8 December 2015|url-status=live|df=dmy-all}}</ref>
+| [[One Direction]]
+| Villain of the Year
+| rowspan="1" {{nom}}
+|}
+
+==Los Premios 40 Principales==
+[[Los Premios 40 Principales]], is an award show by the Spanish musical radio station [[Los 40 Principales]]. Created in 2006 to celebrate the fortieth anniversary of the founding of the worldwide station. From 2012 the American national categories were declared extinct and Los Premios 40 Principales America were created in their place as a separate show from the one in Spain.
+
+===Los Premios 40 Principales España===
+For the Spanish version, One Direction have received four awards out of seven nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=http://www.los40.com/premios-40-principales/nominados/|title=Premios 40 Principales|website=Los40.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20121211123241/http://www.los40.com/premios-40-principales/nominados/|archive-date=11 December 2012|url-status=live|df=dmy-all}}</ref>
+| One Direction
+| Best International New Artist
+| rowspan="2"  {{won}}
+|-
+| rowspan="2"| 2013
+| ''[[Take Me Home (One Direction album)|Take Me Home]]''
+| Best International Album
+|-
+| One Direction
+| Best International Act
+| rowspan="3" {{nom}}
+|-
+| rowspan="4" | 2014<ref>{{cite web|url=http://los40.com/especiales/2014/conciertos-40/premios-40-principales/2014/nominados/|title=Premios 40 Principales|date=9 October 2014|website=Los40.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20150709153332/http://los40.com/especiales/2014/conciertos-40/premios-40-principales/2014/nominados/|archive-date=9 July 2015|url-status=dead|df=dmy-all}}</ref>
+| ''[[Where We Are Tour (One Direction)|Where We Are Tour]]''
+| Best Festival, Tour or Concert in Spain
+|-
+| ''[[Midnight Memories]]''
+| Best International Album
+|-
+| One Direction
+| Best International Act
+| rowspan="2" {{won}}
+|-
+| ''[[Story of My Life (One Direction song)|Story of My Life]]''
+| Best International Video
+|}
+
+===Los Premios 40 Principales América===
+For the American version, One Direction have received two awards out of three nominations.<ref>{{cite web |url=http://premios40america.los40.com/ganadores/ |title=Premios 40 Principales |access-date=2013-07-01 |url-status=dead |archive-url=https://web.archive.org/web/20131226085451/http://premios40america.los40.com/ganadores/ |archive-date=26 December 2013 |df=dmy-all }}</ref>
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+|rowspan="2"| 2012
+|rowspan="3"|One Direction
+|Best International Pop Act
+|rowspan="2" {{won}}
+|-
+|Best International New Act
+|-
+|2014<ref>{{cite web|url=http://premios40america.los40.com/candidatos/|title=LOS40 - Music Inspires Life|date=6 January 2018|website=Los40.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20141019025919/http://premios40america.los40.com/candidatos/|archive-date=19 October 2014|url-status=dead|df=dmy-all}}</ref>
+|Best English Language Act
+|{{nom}}
+|}
+<!-- Don't add MTV's Hottest Summer Superstar, MTV's Star & MTV's Best Artists Of The Year. They're already written in the rankings-->
+
+==MTV Awards==
+===MTV Europe Music Awards===
+The [[MTV Europe Music Awards]] (EMA) were established in 1994 by [[MTV Networks Europe]] to celebrate the most popular music videos in Europe. One Direction received twelve awards out of their sixteen nominations; three out of four in 2012,<ref>MTV Europe Music Awards 2012:
+* {{cite web|url=http://www.amebortalk.com/exclusive-gist/foreign-gist/2238-full-list-of-mtv-ema-2012-nominees-and-winners|title=Full List of MTV EMA 2012 Nominees and Winners|work=AmeborTalk|access-date=12 November 2012|archive-url=https://web.archive.org/web/20121116030010/http://www.amebortalk.com/exclusive-gist/foreign-gist/2238-full-list-of-mtv-ema-2012-nominees-and-winners|archive-date=16 November 2012|url-status=dead|df=dmy-all}} 
+* {{cite web|url=http://www.sugarscape.com/tags/win/789929/mtv-emas-2012-full-winners-list-one-direction-taylor-swift-and-justin-bieber-win-big|title=MTV EMAs 2012 full winners list: One Direction, Taylor Swift and Justin Bieber win big|work=Sugarscape|access-date=12 November 2012|archive-url=https://web.archive.org/web/20130606092400/http://www.sugarscape.com/tags/win/789929/mtv-emas-2012-full-winners-list-one-direction-taylor-swift-and-justin-bieber-win-big|archive-date=6 June 2013|url-status=live|df=dmy-all}}
+* {{cite web|url=http://www.digitalspy.co.uk/music/news/a430807/one-direction-win-best-uk-and-ireland-act-at-mtv-emas-2012.html|title=One Direction win 'Best UK and Ireland Act' at MTV EMAs 2012|work=Digital Spy|date=15 October 2012 |access-date=15 October 2012|archive-url=https://web.archive.org/web/20121103035032/http://www.digitalspy.co.uk/music/news/a430807/one-direction-win-best-uk-and-ireland-act-at-mtv-emas-2012.html|archive-date=3 November 2012|url-status=live|df=dmy-all}}</ref> four out of six in 2013,<ref>MTV Europe Music Awards 2013:
+* {{cite web|url=http://www.mtv.com/news/1717181/ema-winners-list-2013/|title=2013 MTV EMA: The Complete Winners List|work=MTV|access-date=10 November 2013|archive-url=https://web.archive.org/web/20141216075525/http://www.mtv.com/news/1717181/ema-winners-list-2013/|archive-date=16 December 2014|url-status=dead|df=dmy-all}}
+</ref> and five out of six in 2014.
+
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="4"| 2012
+| rowspan="3"| One Direction
+| Best European Act
+| {{nom}}
+|-
+| Best New Artist
+| rowspan="6" {{won}}
+|-
+| Best UK & Ireland Act
+|-
+| Directioners
+| Biggest Fans 
+|-
+| rowspan="5"| 2013
+| rowspan="4"| One Direction
+| Best Northern European Act
+|-
+| Best Pop Artist
+|-
+| Best UK & Ireland Act
+|-
+| Best Worldwide Act
+| rowspan="2" {{nom}}
+|-
+| Directioners
+| Biggest Fans
+|-
+| rowspan="6"| 2014<ref>{{cite web|url=http://www.j-14.com/posts/full-list-of-2014-mtv-european-music-awards-nominees-released-43058|title=Full List of 2014 MTV European Music Awards Nominees Released!|date=16 September 2014|work=J-14|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150119104423/http://www.j-14.com/posts/full-list-of-2014-mtv-european-music-awards-nominees-released-43058|archive-date=19 January 2015|url-status=live|df=dmy-all}}</ref>
+| rowspan="5"| One Direction
+| Best UK & Ireland Act
+| rowspan="4" {{won}}
+|-
+| Best North Europe Act
+|-
+| Best Pop Artist
+|-
+| Best Live 
+|-
+| Best Worldwide Act
+| rowspan="1" {{nom}}
+|-
+| Directioners
+| Biggest Fans
+| rowspan="2" {{won}}
+|-
+|rowspan="3"|2015<ref>{{cite web|url=http://www.gossipcop.com/emas-winner-list-2015-mtv-ema-winners-categories-europe-music-awards/|title=2015 MTV EMAs Winners List!|access-date=26 October 2015|archive-url=https://web.archive.org/web/20151026104710/http://www.gossipcop.com/emas-winner-list-2015-mtv-ema-winners-categories-europe-music-awards/|archive-date=26 October 2015|url-status=dead|df=dmy-all}}</ref>
+|rowspan="2"| One Direction 
+|Best Pop
+|-
+|Best UK/Ireland Act
+| rowspan="2"{{nom}}
+|-
+|Directioners
+|Biggest Fans
+|}
+
+===MTV Video Music Awards===
+The American [[MTV Video Music Award]]s (VMAs) is an award show by the cable network [[MTV]] to honor the top music videos of the year. It was first held at the end of the summer of 1984, and originally as an alternative to the Grammy Award in the video category. One Direction have won four awards out of four nominations.
+
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2012<ref>{{cite magazine|url=http://www.billboard.com/articles/news/480696/rihanna-drake-lead-mtv-video-music-award-nominations|title=Rihanna, Drake Lead MTV VMA Nominations With Five|author=Billboard Staff|magazine=[[Billboard (magazine)|Billboard]]|publisher=[[Prometheus Global Media]]|date=31 July 2012|access-date=31 July 2012|archive-url=https://web.archive.org/web/20130330100703/http://www.billboard.com/articles/news/480696/rihanna-drake-lead-mtv-video-music-award-nominations|archive-date=30 March 2013|url-status=live|df=dmy-all}}</ref>
+| One Direction
+| Best New Artist
+| rowspan="4" {{Won}}
+|-
+| rowspan="2"| "[[What Makes You Beautiful]]"
+| Best Pop Video
+|-
+| Most Share-Worthy Video
+|-
+| 2013<ref>{{cite web|url=http://www.mtv.com/ontv/vma/2013/|title=2013 MTV Video Music Awards - Highlights, Winners, Performers and Photos from the 2013 MTV VMAs|work=mtv.com|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150203034239/http://www.mtv.com/ontv/vma/2013/|archive-date=3 February 2015|url-status=dead|df=dmy-all}}</ref>
+| "[[Best Song Ever (song)|Best Song Ever]]"
+| Best Song of the Summer
+|}
+
+===MTV Video Music Awards Brazil===
+The [[MTV Video Music Brazil]] awards (originally Video Music Awards Brazil), more commonly known as VMB, are [[MTV Brasil]]'s annual award ceremony, established in 1995. MTV viewers pick the winners for most categories since 2001. One Direction have received one award out of one nomination.<ref>{{cite web |url=http://votorama.mtv.uol.com.br/artista-internacional-vmb-2012-1 |title=MTV Votorama &#124; MTV Brasil |access-date=2012-08-13 |url-status=dead |archive-url=https://web.archive.org/web/20120727040915/http://votorama.mtv.uol.com.br/artista-internacional-vmb-2012-1 |archive-date=27 July 2012 |df=dmy-all }}</ref>
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012
+| One Direction
+| International Artist
+|{{won}}
+|}
+
+===MTV Video Music Awards Japan===
+The [[MTV Video Music Awards Japan]] are the Japanese version of the MTV Video Music Awards. One Direction have received five nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2013<ref>{{cite web|url=http://creativedisc.com/2013/04/2013-mtv-video-music-awards-japan-nominations-list/|title=2013 MTV Video Music Awards Japan Nominations List|publisher=creativedisc|date=1 April 2013|access-date=10 March 2015|archive-url=https://web.archive.org/web/20150402092801/http://creativedisc.com/2013/04/2013-mtv-video-music-awards-japan-nominations-list/|archive-date=2 April 2015|url-status=live|df=dmy-all}}</ref>
+| ''[[Take Me Home (One Direction album)|Take Me Home]]''
+| Album of the Year
+| rowspan="5" {{nom}}
+|-
+| "[[What Makes You Beautiful]]"
+| Best Group Video
+|-
+| One Direction
+| Best New Artist
+|-
+| rowspan="2"| 2014
+| rowspan="2"| "[[Story of My Life (One Direction song)|Story of My Life]]"
+| Best Group Video<ref>{{cite web|url=http://www.mtvjapan.com/vmaj2014/best-group-video/|title=Best Group Video|publisher=VMAJ14|date=1 April 2014|access-date=10 March 2015|archive-url=https://web.archive.org/web/20141006122829/http://www.mtvjapan.com/vmaj2014/best-group-video/|archive-date=6 October 2014|url-status=dead|df=dmy-all}}</ref>
+|-
+| Best Karaokee! Song<ref>{{cite web|url=http://www.mtvjapan.com/vmaj2014/best-karaoke-song/|title=Best Karaokee! Video|publisher=VMAJ14|date=1 April 2014|access-date=10 March 2015|archive-url=https://web.archive.org/web/20150702013358/http://www.mtvjapan.com/vmaj2014/best-karaoke-song/|archive-date=2 July 2015|url-status=live|df=dmy-all}}</ref>
+|}
+
+===MTV Music Awards Italy===
+The [[TRL Awards|MTV Music Awards Italy]] are an annual award ceremony hosted by [[MTV Italy]]. The ceremony awards the best video, performers, and artists of the year. One Direction have received five awards out of eight nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite news|url=http://trlawards.mtv.it/articoli/trl-awards-2012-torniamo-a-firenze/|title=MTV conquista Firenze sabato 5 maggio!|publisher=[[MTV News]] ([[MTV Networks]])|date=20 March 2012|access-date=24 March 2012|language=it|archive-url=https://archive.today/20130401130413/http://trlawards.mtv.it/articoli/trl-awards-2012-torniamo-a-firenze/|archive-date=1 April 2013|url-status=dead|df=dmy-all}}</ref>
+| rowspan="2"| Directioners
+| Best Fans
+|{{nom}}
+|-
+| rowspan="2"| 2013
+|Best Fans
+| rowspan="3" {{won}}
+|-
+| [[One Direction]]
+| rowspan="2"| Best Band
+|-
+| rowspan="1"| 2014<ref>{{cite web|url=http://mtvawards.mtv.it/vincitori-2014-2/|title=MTV Awards 2014 - Vincitori 2014|work=Mtv Awards 2014|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150112095414/http://mtvawards.mtv.it/vincitori-2014-2/|archive-date=12 January 2015|url-status=dead|df=dmy-all}}</ref>
+|[[One Direction]]
+|-
+|rowspan="2"|2015<ref>{{cite web|url=http://mtvawards.mtv.it/vota/|title=MTV AWARDS 2015 Le votazioni sono chiuse, scopri tutti i vincitori degli MTV Awards 2015 il 14 giugno alle 21.10 su MTV!|access-date=17 June 2015|archive-url=https://web.archive.org/web/20150430010444/http://mtvawards.mtv.it/vota/|archive-date=30 April 2015|url-status=dead|df=dmy-all}}</ref>
+|rowspan="2"|[[One Direction]]
+|Best Band
+| rowspan=2 {{nom}}
+|-
+|Best Fan
+|-
+|rowspan="2"|2016<ref>{{cite web|url=http://mtvawards.mtv.it/vincitori-2016/|title=Vincitori 2016|publisher=mtv.it|access-date=January 5, 2017|archive-url=https://web.archive.org/web/20160622135808/http://mtvawards.mtv.it/vincitori-2016/|archive-date=22 June 2016|url-status=dead|df=dmy-all}}</ref>
+|rowspan="2"|[[One Direction]]
+|Best International Band
+|rowspan="2" {{won}}
+|-
+|Best Fan
+|}
+
+==MuchMusic Video Awards==
+The [[MuchMusic Video Awards]] is an annual awards ceremony presented by the Canadian music video channel [[MuchMusic]]. One Direction have won one award out of six nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2012<ref>{{cite web|url=http://mmva.muchmusic.com/marianas-trench-leads-with-seven-nominations-at-the-2012-mmvas/|title=Marianas Trench leads with seven nominations at the 2012 MMVAs|publisher=[[MuchMusic]] ([[Bell Media]])|date=15 May 2012|access-date=16 June 2012|archive-url=https://web.archive.org/web/20120721005505/http://mmva.muchmusic.com/marianas-trench-leads-with-seven-nominations-at-the-2012-mmvas/|archive-date=21 July 2012|url-status=dead|df=dmy-all}}</ref>
+| "[[One Thing (One Direction song)|One Thing]]"
+| International Video of the Year - Group
+| rowspan="6" {{nom}}
+|-
+| "[[What Makes You Beautiful]]"
+| [[MuchMusic Video Award for Best Watched Video|MuchMusic.com Most Streamed Video]]
+|-
+| rowspan="2"| One Direction
+| rowspan="2"| UR Fave: International Artist or Group
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=http://www.huffingtonpost.ca/2013/06/17/2013-mmva-winners_n_3451685.html|title=2013 MMVA Winners: Taylor Swift, Demi Lovato, Drake And More Make The List|work=The Huffington Post|date=17 June 2013 |access-date=25 January 2015|archive-url=https://web.archive.org/web/20141109070217/http://www.huffingtonpost.ca/2013/06/17/2013-mmva-winners_n_3451685.html|archive-date=9 November 2014|url-status=live|df=dmy-all}}</ref>
+|-
+| "[[Kiss You]]"
+| rowspan="2"| International Video of the Year - Group
+|-
+| 2014<ref>{{cite web|url=http://mmva.muchmusic.com/nominees/|title=2014 MMVA Nominees|work=muchmusic.com|access-date=25 January 2015|archive-url=https://web.archive.org/web/20110714131806/http://mmva.muchmusic.com/nominees/|archive-date=14 July 2011|url-status=dead|df=dmy-all}}</ref>
+| "[[Story of My Life (One Direction song)|Story of My Life]]"
+|-
+| 2015<ref name="muchmusic.com">{{cite web|url=http://mmva.muchmusic.com/check-out-the-full-list-of-mmva-winners-now/|title=Check Out Full List Of MMVA Winners|work=muchmusic.com|access-date=June 21, 2015|url-status=dead|archive-url=https://web.archive.org/web/20160403220846/http://mmva.muchmusic.com/check-out-the-full-list-of-mmva-winners-now/|archive-date=3 April 2016|df=dmy-all}}</ref>
+| One Direction
+| Fan Fave International Artist or Group
+| {{won}}
+|-
+| 2016<ref name="muchmusic.com"/>
+|"[[Drag Me Down]]"
+|iHeartRadio International Duo or Group
+|{{nom}}
+|}
+
+==Myx Music Awards==
+The [[Myx Music Awards]] honor the biggest hitmakers in the Philippines. One Direction have received one award out of four nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012
+| "[[What Makes You Beautiful]]"
+| rowspan="5"| Favorite International Video
+|{{nom}}
+|-
+| 2013<ref>{{cite web|url=http://www.myxph.com/features/5107/here-is-the-official-myx-music-awards-2013-winners-list/|title=Here Is The Official MYX MUSIC AWARDS 2013 Winners List!|publisher=Zsaris Mendioro|date=18 February 2013|access-date=20 March 2013|archive-url=https://web.archive.org/web/20130324020503/http://www.myxph.com/features/5107/here-is-the-official-myx-music-awards-2013-winners-list/|archive-date=24 March 2013|url-status=live|df=dmy-all}}</ref>
+| "[[One Thing (One Direction song)|One Thing]]"
+|{{won}}
+|-
+| 2014
+| "[[Best Song Ever (song)|Best Song Ever]]"
+| rowspan="3" {{nom}}
+|-
+|2015<ref>{{cite web|title=MYX Music Awards Vote|url=http://myxph.com/myxmusicawards/vote/|publisher=myx|access-date=21 February 2015|archive-url=https://web.archive.org/web/20170630092524/http://myxph.com/myxmusicawards/vote/|archive-date=30 June 2017|url-status=dead|df=dmy-all}}</ref>
+|"[[Steal My Girl]]"
+|-
+| 2017<ref>{{cite web|title=MYX Music Awards Vote|url=http://myxph.com/myxmusicawards/vote/|publisher=myx|access-date=21 March 2017|archive-url=https://web.archive.org/web/20170630092524/http://myxph.com/myxmusicawards/vote/|archive-date=30 June 2017|url-status=dead|df=dmy-all}}</ref>
+| "[[History (One Direction song)|History]]"
+|}
+
+== Neox Fan Awards ==
+The [[Neox Fan Awards]] were created by [[Atresmedia]] for teenage audiences to honor the best of the year in television, music, sports and films. One Direction has been nominated once
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+|2013<ref>{{cite web|url=http://www.antena3.com/neox-fan-awards/2013/nominados/temazo-ano_2013071900091.html|title=Neox Fan Awards 2013: Temazo del a帽o|date=10 August 2014|work=Antena3.com|access-date=25 January 2015|archive-url=https://web.archive.org/web/20141009214428/http://www.antena3.com/neox-fan-awards/2013/nominados/temazo-ano_2013071900091.html|archive-date=9 October 2014|url-status=live|df=dmy-all}}</ref>
+|"[[Kiss You]]"
+|Best Song of the Year
+|{{nom}}
+|}
+
+==Nickelodeon Kids' Choice Awards==
+
+===Nickelodeon Kids' Choice Awards USA===
+
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"| 2013
+| One Direction
+| Favorite Music Group
+| rowspan="5" {{won}}
+|-
+| "What Makes You Beautiful"
+| rowspan="2"|Favorite Song
+|-
+| rowspan="2"| 2014
+| "Story of My Life"
+|-
+| rowspan="3"| One Direction
+| rowspan="3"|Favorite Music Group
+|-
+| rowspan="1"| 2015
+|-
+| rowspan="1"| 2016
+|{{nominated}}
+|}
+
+===Nickelodeon Kids' Choice Awards Argentina===
+For the [[Kids' Choice Awards Argentina]], One Direction have received one award out of two nominations.<ref>{{cite web|url=http://radiotkm.mundotkm.com/novedades/1482-Kids-Choice-Awards-Argentina-2012-con-nominados|title=Kids' Choice Awards Argentina 2012 con pre-nominados!|work=Radio TKM|access-date=12 July 2012|language=pt|archive-url=https://web.archive.org/web/20120920024318/http://radiotkm.mundotkm.com/novedades/1482-Kids-Choice-Awards-Argentina-2012-con-nominados|archive-date=20 September 2012|url-status=dead|df=dmy-all}}</ref>
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"| 2012
+| One Direction
+| Artist or Group International
+|{{nom}}
+|-
+| "[[What Makes You Beautiful]]"
+| Favorite Song
+| rowspan="2" {{won}}
+|}
+
+===Nickelodeon Kids' Choice Awards Australia===
+For the [[Nickelodeon Australian Kids' Choice Awards]], One Direction have received two awards out of three nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"| 2013<ref>{{cite web |url=http://kca.nickelodeon.com.au/vote#category:Aussie%E2%80%99s_Fave_Music_Act |title=2013 Nickelodeon Kids' Choice Awards |publisher=Kca.nickelodeon.com.au |access-date=2013-04-16 |archive-url=https://web.archive.org/web/20140226031225/http://kca.nickelodeon.com.au/vote#category:Aussie%E2%80%99s_Fave_Music_Act |archive-date=26 February 2014 |url-status=live |df=dmy-all }}</ref>
+| One Direction
+| Aussie's Fave Music Act
+| rowspan="2" {{won}}
+|-
+| "[[One Thing (One Direction song)|One Thing]]"
+| Aussie's Fave Song
+|-
+|2015<ref>{{cite web|title=Kids' Choice Awards Vote|url=http://kca.nickelodeon.com.au/vote|publisher=nickelodeon|access-date=21 February 2015|archive-url=https://web.archive.org/web/20140226031225/http://kca.nickelodeon.com.au/vote|archive-date=26 February 2014|url-status=live|df=dmy-all}}</ref>
+|Directioners
+|Aussie/Kiwi's Favorite Fan Army
+|{{nom}}
+|}
+
+===Meus Prêmios Nick===
+For the [[Meus Prêmios Nick]], One Direction have received two awards out of seven nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=https://www.terra.com.br/diversao/tv/premios-shows-e-duetos-veja-como-foi-o-meus-premios-nick-2012,eb98f2479a96a310VgnCLD200000bbcceb0aRCRD.html|title=Prêmios, shows e duetos: veja como foi o Meus Prêmios Nick 2012|language=es|date=5 October 2012|access-date=6 November 2018|archive-date=6 November 2018|archive-url=https://web.archive.org/web/20181106034114/https://www.terra.com.br/diversao/tv/premios-shows-e-duetos-veja-como-foi-o-meus-premios-nick-2012,eb98f2479a96a310VgnCLD200000bbcceb0aRCRD.html|url-status=live}}</ref>
+| rowspan="2"|One Direction
+| rowspan="2"|Favorite International Artist
+|{{won}}
+|-
+|2013<ref>{{cite web|title=Pre Nominados Oficiales A Los Meus Premios Nick 2013|url=http://nicknewstv.blogspot.co.id/2013/07/pre-nominados-oficiales-los-meus.html|publisher=nicknews|access-date=5 September 2015|archive-url=https://web.archive.org/web/20151208051951/http://nicknewstv.blogspot.co.id/2013/07/pre-nominados-oficiales-los-meus.html|archive-date=8 December 2015|url-status=live|df=dmy-all}}</ref>
+|rowspan=3 {{nom}}
+|-
+|rowspan="2"|2014<ref>{{cite web|title=Conheça a lista dos indicados ao Meus Prêmios Nick 2014|url=http://capricho.abril.com.br/famosos/conheca-lista-indicados-ao-meus-premios-nick-2014-793315.shtml?ref=lista|publisher=Capricho|access-date=5 September 2015|archive-url=https://web.archive.org/web/20151208145509/http://capricho.abril.com.br/famosos/conheca-lista-indicados-ao-meus-premios-nick-2014-793315.shtml?ref=lista|archive-date=8 December 2015|url-status=live|df=dmy-all}}</ref>
+|"Directioners"
+|Fanaticos Favoritos
+|-
+|One Direction
+|Favorite International Artist
+|-
+|rowspan="1"|2015
+|One Direction
+|Favorite International Artist
+|{{won}}
+|-
+|rowspan="1"|2016<ref>{{cite web|title=ARTISTA INTERNACIONAL FAVORITO A VOTAÇÃO ESTÁ ENCERRADA!|url=http://meuspremiosnick.uol.com.br/vote#cat=artista_internacional_favorito|website=Meuspremiosnick.uol.com.br|access-date=5 January 2017|archive-url=https://web.archive.org/web/20161231190159/http://meuspremiosnick.uol.com.br/vote#cat=artista_internacional_favorito|archive-date=31 December 2016|url-status=live|df=dmy-all}}</ref>
+|One Direction
+|Favorite International Artist
+|{{nom}}
+|-
+| 2018
+| Directioners
+| Fandom of the Year
+| {{nom}}
+|<ref>{{cite web|url=https://trendybynick.uol.com.br/kca/meus-premios-nick-2019-a-segunda-fase-da-votacao-comecou/|title=Conheça os finalistas do #MPN 2018!|access-date=September 4, 2019|language=pt|work=trendybynick|archive-date=3 September 2019|archive-url=https://web.archive.org/web/20190903162106/https://trendybynick.uol.com.br/kca/meus-premios-nick-2019-a-segunda-fase-da-votacao-comecou/|url-status=live}}</ref>
+|-
+|}
+
+===Nickelodeon Kids' Choice Awards Colombia===
+The [[Kids' Choice Awards Colombia]] is the Colombian edition of Nickelodeon's Kids Choice Awards, held in Bogota.<ref>{{cite web|url=http://www.elespectador.com/entretenimiento/premios-kids-choice-colombia-anuncia-nominados-articulo-506192|title=Premios Kids' Choice Colombia anuncia nominados|website=Elespectador.com|date=23 July 2014|access-date=6 January 2018|archive-url=https://web.archive.org/web/20170802042723/http://www.elespectador.com/entretenimiento/premios-kids-choice-colombia-anuncia-nominados-articulo-506192|archive-date=2 August 2017|url-status=live|df=dmy-all}}</ref>
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2014
+| rowspan="2"|One Direction
+| Favorite International Artist
+| rowspan=2 {{won}}
+|-
+|2015<ref>{{cite web|title=Kids Choice Awards Colombia: Conoce la lista oficial de ganadores|url=http://peru.com/entretenimiento/espectaculos/kids-choice-awards-colombia-conoce-lista-oficial-ganadores-noticia-395624|publisher=peru.com|access-date=9 September 2015|archive-url=https://web.archive.org/web/20150905053347/http://peru.com/entretenimiento/espectaculos/kids-choice-awards-colombia-conoce-lista-oficial-ganadores-noticia-395624|archive-date=5 September 2015|url-status=live|df=dmy-all}}</ref>
+|Artista O Grupo Internacional Favorito
+|}
+
+===Nickelodeon Mexico Kids' Choice Awards===
+For the [[Nickelodeon Mexico Kids' Choice Awards]], One Direction have won five awards out of seven nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+|rowspan="2"|2012<ref>{{cite web|title=Lista de ganadores de los Kids' Choice Awards México 2012|url=http://entretenimiento.starmedia.com/alfombra-roja/lista-ganadores-kids-choice-awards-mexico-2012.html|publisher=starMedia|access-date=9 September 2015|archive-url=https://web.archive.org/web/20140401051021/http://entretenimiento.starmedia.com/alfombra-roja/lista-ganadores-kids-choice-awards-mexico-2012.html|archive-date=1 April 2014|url-status=live|df=dmy-all}}</ref>
+|"[[What Makes You Beautiful]]"
+|Canción Favorita
+|rowspan=3 {{won}}
+|-
+|One Direction
+|Artista internacional favorito
+|-
+|rowspan="2"|2013<ref>{{cite web|title=Lista de ganadores de los Kids' Choice Awards México 2013|url=http://www.sdpnoticias.com/enelshow/television/2013/08/31/lista-de-ganadores-de-los-kids-choice-awards-mexico-2013|publisher=SDP noticias.com|access-date=9 September 2015|archive-url=https://web.archive.org/web/20151208082947/http://www.sdpnoticias.com/enelshow/television/2013/08/31/lista-de-ganadores-de-los-kids-choice-awards-mexico-2013|archive-date=8 December 2015|url-status=dead|df=dmy-all}}</ref>
+|"[[One Way or Another (Teenage Kicks)]]"
+|Canción Favorita
+|-
+|rowspan="1"|One Direction
+|Artista Internacional Favorito
+|rowspan=1 {{nom}}
+|-
+|rowspan="2"|2014<ref>{{cite web|title=Nominados a los Kid's Choice Awards México 2014|url=http://www.publimetro.com.mx/entretenimiento/nominados-a-los-kids-choice-awards-mexico-2014/mnhs!pyUCeP2Xs23E/|publisher=publimetro|access-date=9 September 2015|archive-url=https://web.archive.org/web/20151208104609/http://www.publimetro.com.mx/entretenimiento/nominados-a-los-kids-choice-awards-mexico-2014/mnhs!pyUCeP2Xs23E/|archive-date=8 December 2015|url-status=live|df=dmy-all}}</ref>
+|"Directioners"
+|Club de fans favorito
+|{{won}}
+|-
+|rowspan="2"|One Direction
+|Artista o grupo internacional favorito
+|{{nom}}
+|-
+| 2015<ref>{{cite web|title=Ellos son los ganadores de los Kids' Choice Awards México 2015|url=http://television.televisa.com/programas-tv/especiales/noticias/2015-08-15/ganadores-lista-completa-kids-choice-awards-mexico-nickelodeon-p/|publisher=televisa.com|access-date=9 September 2015|archive-url=https://web.archive.org/web/20150820010513/http://television.televisa.com/programas-tv/especiales/noticias/2015-08-15/ganadores-lista-completa-kids-choice-awards-mexico-nickelodeon-p/|archive-date=20 August 2015|url-status=live|df=dmy-all}}</ref>
+| Grupo Internacional Favorito
+| rowspan=1 {{won}}
+|}
+
+===Nickelodeon UK Kids' Choice Awards===
+For the [[Nickelodeon UK Kids' Choice Awards]], One Direction have won four awards out of four nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+|2012<ref name=nickuk2012>{{cite web |last=Hewett |first=Emily |url=http://www.metro.co.uk/music/894873-one-direction-steal-the-show-at-nickelodeon-kids-choice-awards |title=One Direction steal the show at Nickelodeon Kids' Choice Awards |work=[[Metro (British newspaper)|Metro]] |publisher=[[Associated Newspapers]] |date=20 April 2012 |access-date=27 April 2012 |archive-url=https://web.archive.org/web/20120509231241/http://www.metro.co.uk/music/894873-one-direction-steal-the-show-at-nickelodeon-kids-choice-awards |archive-date=9 May 2012 |url-status=live |df=dmy-all }}</ref>
+| rowspan="3"|[[One Direction]]
+| Favorite UK Band
+| rowspan="4"  {{won}}
+|-
+| 2012<ref name=nickuk2012 />
+| Favorite UK Newcomer
+|-
+|rowspan="2"|2015<ref>{{cite web|title=Kids' Choice Awards Vote|url=http://kca.nick.co.uk/vote|publisher=nickelodeon|access-date=21 February 2015|archive-url=https://web.archive.org/web/20130327235626/http://kca.nick.co.uk/vote|archive-date=27 March 2013|url-status=dead|df=dmy-all}}</ref>
+|UK Favourite Music Act
+|-
+|Directioners
+|UK Favourite Fan Family
+|}
+
+==NewNowNext Awards==
+The [[NewNowNext Awards]] is an American annual entertainment awards show, presented by the lesbian, gay, bisexual and transgender-themed channel Logo. One Direction has won an award.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="1"| 2013<ref>{{cite web|url=http://www.newnownext.com/2013-logo-newnownext-awards-nominees/03/2013/|title=2013 Logo NewNowNext Awards: And The Nominees Are…|date=2013-03-15|access-date=2015-03-10|publisher=LOGO|archive-url=https://web.archive.org/web/20150101123122/http://www.newnownext.com/2013-logo-newnownext-awards-nominees/03/2013/|archive-date=1 January 2015|url-status=live|df=dmy-all}}</ref>
+| rowspan="1"| [[One Direction]]
+| Foreign Import of the Year 
+| rowspan="1" {{won}}
+|}
+
+==''NME'' Awards==
+The [[NME Awards|''NME'' Awards]] is an annual music awards show in the [[United Kingdom]], founded by the music magazine ''NME'' (''New Musical Express''). One Direction have received two awards out of five nominations.
+
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="2"|2012<ref>{{cite web|title=NME Awards 2012 winners in full: Arctic Monkeys, Vaccines, more|date=March 2012 |url=http://www.digitalspy.co.uk/music/news/a368642/nme-awards-2012-winners-in-full-arctic-monkeys-vaccines-more.html#~oYKF4N2tiVf5Ml|publisher=Digital Spy.|access-date=10 March 2015|archive-url=https://web.archive.org/web/20150706000755/http://www.digitalspy.co.uk/music/news/a368642/nme-awards-2012-winners-in-full-arctic-monkeys-vaccines-more.html#~oYKF4N2tiVf5Ml|archive-date=6 July 2015|url-status=live|df=dmy-all}}</ref>
+|''[[Up All Night (One Direction album)|Up All Night]]''
+|Best Album
+|{{nom}}
+|-
+|One Direction
+||Best Band
+| rowspan="2" {{won}}
+|-
+|rowspan="1"|2013<ref>{{cite web|title=NME Awards 2013 winners in full: Arctic Monkeys, The Killers, more|date=27 February 2013 |url=http://www.digitalspy.co.uk/music/news/a462143/nme-awards-2013-winners-in-full-arctic-monkeys-the-killers-more.html#~oYKGSqJ6OKLeTX|publisher=Digital Spy.|access-date=10 March 2015|archive-url=https://web.archive.org/web/20131019204650/http://www.digitalspy.co.uk/music/news/a462143/nme-awards-2013-winners-in-full-arctic-monkeys-the-killers-more.html#~oYKGSqJ6OKLeTX|archive-date=19 October 2013|url-status=live|df=dmy-all}}</ref>
+|One Direction
+||Best Band
+|-
+|rowspan="1"|2014<ref>{{cite web|title=NME Awards 2014: Winners list in full|url=https://www.independent.co.uk/arts-entertainment/music/news/nme-awards-2014-winners-list-in-full-9155199.html|work=THE INDEPENDENT|date=26 February 2014 |access-date=10 March 2015|archive-url=https://web.archive.org/web/20141222184827/http://www.independent.co.uk/arts-entertainment/music/news/nme-awards-2014-winners-list-in-full-9155199.html|archive-date=22 December 2014|url-status=live|df=dmy-all}}</ref>
+|One Direction
+|Best Band
+|rowspan=2 {{nom}}
+|-
+|rowspan="1"|2015<ref>{{cite web|url=http://www.nme.com/news/various-artists/81778|title=Kasabian, Royal Blood, Jamie T lead nominations for NME Awards 2015 with Austin, Texas - voting open - NME|date=16 December 2014|website=Nme.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20150627194228/http://www.nme.com/news/various-artists/81778|archive-date=27 June 2015|url-status=live|df=dmy-all}}</ref>
+|One Direction
+|Best Band
+|}
+
+==NRJ Music Awards==
+The [[NRJ Music Awards]], created in 2000 by the radio station [[NRJ]] in partnership with the television network TF1, takes place every year in mid-January at Cannes (PACA, France) as the opening of MIDEM (Marché international de l'édition musicale). They give out awards to popular musicians by different categories. One Direction have received four awards out of four nominations.
+
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012
+| [[One Direction]]
+| International Duo/Group of the Year
+| rowspan="4" {{won}}
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=https://www.mirror.co.uk/3am/celebrity-news/one-direction-fashion-verdict-nrj-2929397|title=One Direction and Katy Perry biggest winners at NRJ Music Awards: Red carpet pictures|first=James|last=Robertson|date=15 December 2013|website=Mirror.co.uk|access-date=6 January 2018|archive-url=https://web.archive.org/web/20180107174831/http://www.mirror.co.uk/3am/celebrity-news/one-direction-fashion-verdict-nrj-2929397|archive-date=7 January 2018|url-status=live|df=dmy-all}}</ref>
+| "[[Best Song Ever (One Direction song)|Best Song Ever]]"
+| Video of the Year
+|-
+| rowspan="2"|[[One Direction]]
+| International Duo/Group of the Year
+|-
+|2014<ref>{{cite web|url=http://nrjmusicawards.nrj.fr/palmares-3889/|title=NRJ Music Awards 2017 - Site Officiel|website=Nrjmusicawards.nrj.fr|access-date=6 January 2018|archive-url=https://web.archive.org/web/20151011115340/http://nrjmusicawards.nrj.fr/palmares-3889|archive-date=11 October 2015|url-status=dead|df=dmy-all}}</ref>
+|International Duo/Group of the Year
+|}
+
+==O Music Awards==
+The [[O Music Awards]] (commonly abbreviated as OMAs) is an awards show presented by Viacom to honor music, technology and the intersection between the two. One Direction have received a nomination.
+
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="1"| 2012<ref>{{cite web|url=http://www.hypebot.com/hypebot/2012/05/o-music-awards-flaming-lips-vs-jay-zs-world-record-fan-army-ftw-award.html|title=O Music Awards Tips Nominees, Lineup: Flaming Lips vs. Jay-Z, Most Fucked Up Live Show & More|date=23 May 2012 |access-date=2015-03-09|publisher=Hypebot.com|archive-url=https://web.archive.org/web/20141205110708/http://www.hypebot.com/hypebot/2012/05/o-music-awards-flaming-lips-vs-jay-zs-world-record-fan-army-ftw-award.html|archive-date=5 December 2014|url-status=live|df=dmy-all}}</ref>
+| The Directioners
+| Fan Army FTW
+|{{nom}}
+|}
+
+==People's Choice Awards==
+The [[People's Choice Awards]] is an American awards show recognizing the people and the work of popular culture. The show has been held annually since 1975 and is voted on by the general public. One Direction have received three awards out of eight nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="4"| 2013<ref>{{cite web|url=http://www.peopleschoice.com/pca/vote/votenow.jsp|title=Cast your votes now for People's Choice Awards 2013|website=Peopleschoice.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20121118011626/http://www.peopleschoice.com/pca/vote/votenow.jsp|archive-date=18 November 2012|url-status=live|df=dmy-all}}</ref>
+| ''[[Up All Night (One Direction album)|Up All Night]]''
+| Favorite Album
+|{{won}}
+|-
+| [[One Direction]]
+| Favorite Breakout Artist
+| rowspan="2" {{nom}}
+|-
+| Directioners
+| Favorite Music Fan Following
+|-
+| "[[What Makes You Beautiful]]"
+| Favorite Song
+| rowspan="2" {{won}}
+|-
+| rowspan="3"| 2014<ref name="Nov">{{cite web|title=NOMINEES & WINNERS|url=http://www.peopleschoice.com/pca/awards/nominees/|website=People's Choice Awards|publisher=One Three Digital, LLC|access-date=10 January 2015|date=4 November 2014|archive-url=https://web.archive.org/web/20150107003655/http://www.peopleschoice.com/pca/awards/nominees/|archive-date=7 January 2015|url-status=live|df=dmy-all}}</ref>
+| [[One Direction]]
+| Favorite Band
+|-
+| Directioners
+| Favorite Music Fan Following
+| rowspan="4" {{nom}}
+|-
+| "[[Best Song Ever (One Direction song)|Best Song Ever]]"
+| Favorite Music Video
+|-
+| 2015
+| rowspan="2"|[[One Direction]]
+| rowspan="2"|Favorite Group
+|-
+| 2016
+|}
+
+==Pollstar Awards==
+The [[Pollstar|Pollstar Awards]] is an annual award ceremony to honor artists and professionals in the concert industry held by "[[Pollstar]]".
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+|2013<ref>{{cite web|url=http://www.pollstarpro.com/PCIA-Static/awards2013.htm|title=Pollstar Awards Archive|author=Pollstar Creative Service|work=pollstarpro.com|access-date=25 January 2015|archive-url=https://web.archive.org/web/20140311093157/http://www.pollstarpro.com/PCIA-Static/awards2013.htm|archive-date=11 March 2014|url-status=dead|df=dmy-all}}</ref>
+|rowspan="2"|One Direction
+|Best New Touring Artist
+|rowspan=2 {{nom}}
+|-
+|2015<ref>{{cite web|title=Jason Aldean leads 2015 Pollstar Awards country nominations|url=http://www.axs.com/jason-aldean-leads-2015-pollstar-awards-country-nominations-28166|publisher=axs|access-date=21 February 2015|archive-url=https://web.archive.org/web/20150402102344/http://www.axs.com/jason-aldean-leads-2015-pollstar-awards-country-nominations-28166|archive-date=2 April 2015|url-status=live|df=dmy-all}}</ref>
+|Major Tour Of The Year
+|}
+
+== Popjustice's Twenty Quid Music Prize ==
+The [[Popjustice £20 Music Prize]], also known as the Popjustice Twenty Quid Prize, is an annual prize awarded by music website Popjustice to recognise the best British pop single of the previous year. The prize was conceived by Popjustice founder Peter Robinson in 2003 as a reaction to what he perceived as the pompous and elitist nature of the existing Mercury Prize, which recognises the best album of the previous year, and in particular its exclusion of pop music acts in favour of those from more esoteric genres. The shortlist for the Popjustice prize is announced in September of each year and the winner named the following month, to coincide with the presentation of the Mercury Prize. Popjustice gives a token prize of £20 to the winner of its award, in contrast to the £20,000 given to the winner of the Mercury Prize.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+|2014
+| "[[Story of My Life (One Direction song)|Story of My Life]]"
+|Best Track Of The Year
+|rowspan="1" {{nom}}
+|}
+
+==Premios Oye!==
+The [[Premios Oye!]] (Premio Nacional a la Música Grabada) are presented annually by the Academia Nacional de la Música en México for outstanding achievements in the Mexican record industry.<ref>{{cite web|url=http://www.tvyespectaculos.com/2013/03/07/lista-de-nominados-de-los-premios-oye-2013/|title=Lista de nominados de los Premios OYE 2013 - TV y Espectáculos|website=Tvyespectaculos.com|date=7 March 2013|access-date=6 January 2018|archive-url=https://web.archive.org/web/20160322100637/http://www.tvyespectaculos.com/2013/03/07/lista-de-nominados-de-los-premios-oye-2013/|archive-date=22 March 2016|url-status=dead|df=dmy-all}}</ref>
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2013
+| [[One Direction]]
+| Álbum en Inglés
+| {{nom}}
+|}
+
+==Pure Beauty Awards==
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2013<ref>{{cite web|url=http://www.sasandcompany.com/news-and-press/2012-2013/our-moment-by-one-direction-receives-award-win-in-pure-beauty-awards-2013/|title=Our Moment by One Direction receives award in Pure Beauty Awards 2013|url-status=dead|archive-url=https://web.archive.org/web/20140201171357/http://www.sasandcompany.com/news-and-press/2012-2013/our-moment-by-one-direction-receives-award-win-in-pure-beauty-awards-2013/|archive-date=1 February 2014|df=dmy-all}}</ref>
+| ''[[Our Moment]]''
+| Best Female Fragrance
+| {{won}}
+|-
+|rowspan="2"|2014<ref>{{cite web|url=http://www.cosmeticsbusiness.com/news/article_page/Pure_Beauty_Awards_celebrate_best_of_beauty_industry/103020|title=Pure Beauty Awards celebrate best of beauty industry|work=cosmeticsbusiness|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150206045343/http://www.cosmeticsbusiness.com/news/article_page/Pure_Beauty_Awards_celebrate_best_of_beauty_industry/103020|archive-date=6 February 2015|url-status=live|df=dmy-all}}</ref>
+|rowspan="2"|''You and I''
+|Best New Female Fragrance
+|{{nominated}}
+|-
+|Best New Design & Packaging Award
+|{{won}}
+|}
+
+==Radio Disney Music Awards==
+The [[Radio Disney Music Awards]] is an annual awards show which is operated and governed by [[Radio Disney]], an American radio network. One Direction have won four out of thirteen awards.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2013<ref>{{cite news | url=http://www.hollywoodreporter.com/news/taylor-swift-justin-bieber-one-428787 | work=The Hollywood Reporter | first=Philiana | last=Ng | title=Taylor Swift, Justin Bieber and One Direction Among Radio Disney Music Award Nominees | date=15 March 2013 | access-date=11 March 2015 | archive-url=https://web.archive.org/web/20150726131915/http://www.hollywoodreporter.com/news/taylor-swift-justin-bieber-one-428787 | archive-date=26 July 2015 | url-status=live | df=dmy-all }}</ref>
+| One Direction
+| Best Music Group
+| rowspan="2" {{won}}
+|-
+| Directioners
+| Fiercest Fans
+|-
+| [[Live While We're Young]]
+| Song of the Year
+|{{nom}}
+|-
+| rowspan="3"| 2014
+| One Direction
+| Best Music Group
+|{{won}}
+|-
+| [[Best Song Ever (song)|Best Song Ever]]
+| Song of the Year
+| rowspan="6" {{nom}}
+|-
+| Directioners
+| Fiercest Fans
+|-
+| rowspan="3"| 2015<ref>{{cite web|title=2015 RDMA Voting Is Live! Check Out the "Fancy" Category|url=http://blogs.disney.com/disney-style/news/2015/02/27/2015-rdma-voting-is-live-check-out-the-fancy-category/|publisher=DisneyStyle|access-date=1 March 2015|url-status=dead|archive-url=https://web.archive.org/web/20150502111037/http://blogs.disney.com/disney-style/news/2015/02/27/2015-rdma-voting-is-live-check-out-the-fancy-category/|archive-date=2 May 2015|df=dmy-all}}</ref>
+| [[One Direction]]
+| Best Music Group
+|-
+| [[Steal My Girl]]
+| Best Crush Song
+|-
+| Directioners
+| Fiercest Fans
+|-
+| rowspan="4"| 2016
+| [[One Direction]]
+| Best Music Group
+|-
+| [[Perfect (One Direction song)|Perfect]]
+| Best Crush Song
+| {{won}}
+|-
+| Directioners
+| Fiercest Fans
+| rowspan="3" {{nom}}
+|-
+| [[One Direction]]
+| Radio Disney's Most Talked About Artist
+|-
+| rowspan="5"| 2017
+| [[One Direction]]
+| Best Music Group
+|}
+
+==Rockbjörnen==
+[[Rockbjörnen]] is a music prize in Sweden, divided into several categories, which is awarded annually by the newspaper ''Aftonbladet''. The prize was first awarded in 1979, and is mostly centered on pop and rock.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2014<ref>{{cite web|url=http://www.aftonbladet.se/nojesbladet/musik/rockbjornen/article12709037.ab|title=RÖSTA PÅ ROCKBJÖRNEN 2017|website=Aftonbladet.se|date=19 May 2015 |access-date=6 January 2018|archive-url=https://web.archive.org/web/20171006022612/http://www.aftonbladet.se/nojesbladet/musik/rockbjornen/article12709037.ab|archive-date=6 October 2017|url-status=live|df=dmy-all}}</ref>
+| One Direction – "[[Friends Arena]]"
+| Concert of the year
+| rowspan=6 {{nom}}
+|-
+| "[[Story of My Life (One Direction song)|Story of My Life]]"
+| rowspan="2"| Foreign song of the year
+|-
+| "[[You & I (One Direction song)|You & I]]"
+|-
+|rowspan="3"|2015<ref>{{cite web|url=http://www.aftonbladet.se/nojesbladet/musik/rockbjornen/article21237780.ab|title=Nominerade & vinnare i Rockbjörnen 2015|website=Aftonbladet.se|date=11 August 2015 |access-date=28 August 2015|archive-url=https://web.archive.org/web/20150906220450/http://www.aftonbladet.se/nojesbladet/musik/rockbjornen/article21237780.ab|archive-date=6 September 2015|url-status=live|df=dmy-all}}</ref>
+|"[[Night Changes]]"
+|Årets utländska låt
+|-
+|One Direction Göteborg (Ullevi)
+|Årets konsert
+|-
+|Directioners
+|Årets fans
+|}
+
+==Shorty Awards==
+The [[Shorty Awards]], also known as the Shorties, are an annual awards event that honors the best short-form content creators on the [[micro-blogging]] website [[Twitter]] and on other social media sites.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2011
+| rowspan="6"|One Direction
+| Music
+| rowspan=2 {{nom}}
+|-
+|2012<ref>{{cite web|url=http://blog.shortyawards.com/post/20015133735/shorty4winners|title=Congratulations to the Winners of the 4th Annual Shorty Awards!|date=2012-03-27|access-date=2015-03-10|publisher=CBSNEWS|archive-url=https://web.archive.org/web/20150317055013/http://blog.shortyawards.com/post/20015133735/shorty4winners|archive-date=17 March 2015|url-status=live|df=dmy-all}}</ref>
+|rowspan="2"|Band
+|-
+|2013<ref>{{cite web|url=http://www.cbsnews.com/news/shorty-awards-2013-honors-michelle-obama-jimmy-kimmel/|title=Shorty Awards 2013 honors Michelle Obama, Jimmy Kimmel|date=2013-04-09|access-date=2015-03-10|publisher=CBSNEWS|archive-url=https://web.archive.org/web/20141105151855/http://www.cbsnews.com/news/shorty-awards-2013-honors-michelle-obama-jimmy-kimmel/|archive-date=5 November 2014|url-status=live|df=dmy-all}}</ref>
+|{{won}}
+|-
+|rowspan="2"|2014<ref>{{cite web|url=http://www.hollywoodreporter.com/news/shorty-awards-2014-nominees-682714|title=Justin Bieber, Lena Dunham, Jimmy Fallon Among Shorty Awards Finalists (Exclusive)|date=2014-02-24|access-date=2015-03-07|publisher=Hollywood Reporter|archive-url=https://web.archive.org/web/20150712081312/http://www.hollywoodreporter.com/news/shorty-awards-2014-nominees-682714|archive-date=12 July 2015|url-status=live|df=dmy-all}}</ref>
+|UK
+|rowspan=3 {{nom}}
+|-
+|Band
+|-
+|2015<ref>{{cite web|url=http://shortyawards.com/|title=7th Annual Shorty Award Finalists|access-date=2015-03-07|publisher=Shorty Awards|archive-url=https://web.archive.org/web/20150711173200/http://shortyawards.com/|archive-date=11 July 2015|url-status=live|df=dmy-all}}</ref>
+|Band
+|}
+
+==Teen Choice Awards==
+The [[Teen Choice Awards]] were established in 1999 to honor the year's biggest achievements in music, movies, sports and television, being voted by young people aged between 13 and 19. One Direction have won 28 out of the 31 awards that for which they have been nominated. They currently hold the record for most Teen Choice Awards.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| [[2012 Teen Choice Awards|2012]]<ref>{{cite web|url=http://www.mtv.com/news/1690174/teen-choice-awards-winners-list/|title=Teen Choice Awards 2012: Complete Winners List|work=MTV News|access-date=25 January 2015|archive-url=https://web.archive.org/web/20150702121854/http://www.mtv.com/news/1690174/teen-choice-awards-winners-list/|archive-date=2 July 2015|url-status=dead|df=dmy-all}}</ref>
+| One Direction
+| Choice Music: Breakout Group
+| rowspan="18" {{won}}
+|-
+| "[[What Makes You Beautiful]]"
+| Choice Music: Love Song
+|-
+| rowspan="2"| One Direction
+| Choice Summer: Music Star - Group
+|-
+| rowspan="4"| [[2013 Teen Choice Awards|2013]]<ref>{{cite web|url=http://www.mtv.com/news/1712166/teen-choice-awards-2013-winners/|title=2013 Teen Choice Awards: The Winners List|work=MTV News|access-date=25 January 2015|archive-url=https://web.archive.org/web/20160303194231/http://www.mtv.com/news/1712166/teen-choice-awards-2013-winners/|archive-date=3 March 2016|url-status=dead|df=dmy-all}}</ref>
+| Choice Music: Group
+|-
+| "[[Little Things (One Direction song)|Little Things]]"
+| Choice Music: Love Song
+|-
+| "[[Live While We're Young]]"
+| Choice Music: Single - Group
+|-
+| "[[Take Me Home Tour (One Direction)|Take Me Home Tour]]"
+| Choice Summer: Tour
+|-
+| rowspan="9"| [[2014 Teen Choice Awards|2014]]<ref>{{cite web|url=http://www.hollywoodreporter.com/news/teen-choice-awards-2014-winners-724423|title=Teen Choice Awards: The Complete Winners List|work=The Hollywood Reporter|date=10 August 2014 |access-date=6 June 2017|archive-url=https://web.archive.org/web/20141012164927/http://www.hollywoodreporter.com/news/teen-choice-awards-2014-winners-724423|archive-date=12 October 2014|url-status=live|df=dmy-all}}</ref>
+| rowspan="4"| One Direction
+| Choice Music: Group
+|-
+| Choice Other: Male Hottie
+|-
+| Choice Web: Social Media King
+|- 
+| Choice Web: Twit
+|-
+| "[[Story of My Life (One Direction song)|Story of My Life]]"
+| Choice Music: Break-up Song 
+|-
+| "[[You & I (One Direction song)|You & I]]"
+| Choice Music: Love Song
+|-
+| "[[Where We Are Tour (One Direction)|Where We Are Tour]]"
+| Choice Summer: Tour
+|-
+| Directioners
+| Choice Web: Fanatic Fans
+|-
+| "[[Story of My Life (One Direction song)|Story of My Life]]"
+|Choice Music: Single - Group
+|-
+|rowspan="10"|[[2015 Teen Choice Awards|2015]]<ref>{{cite magazine|last=Coggan|first=Devan|title=Teen Choice Award nominations pit Zayn Malik against One Direction|url=http://www.ew.com/article/2015/06/09/teen-choice-award-nominations-2015|magazine=[[Entertainment Weekly]]|publisher=[[Time Inc.]]|date=June 9, 2015|access-date=July 12, 2015|archive-url=https://web.archive.org/web/20150626173322/http://www.ew.com/article/2015/06/09/teen-choice-award-nominations-2015|archive-date=26 June 2015|url-status=live|df=dmy-all}}</ref><ref>{{cite web|url=https://ca.eonline.com/news/674216/teen-choice-awards-2015-nominees-wave-2-revealed|last=Johnson|first=Zach|title=Teen Choice Awards 2015 Nominees: Wave 2 Revealed!|publisher=[[E! Online]]|date=July 8, 2015|access-date=July 12, 2015|archive-url=https://web.archive.org/web/20150819004740/http://www.eonline.com/news/674216/teen-choice-awards-2015-nominees-wave-2-revealed|archive-date=19 August 2015|url-status=live|df=dmy-all}}</ref>
+|rowspan="5"|One Direction
+|Choice Music: Group - Male
+|-
+|Choice Fashion: Male Hottie
+|-
+|Choice International Artist
+| rowspan="1" {{nominated}}
+|-
+|Choice Summer Music Star: Group
+| rowspan="6" {{won}}
+|-
+|Choice Selfie Taker
+|-
+|"[[Steal My Girl]]"
+|Choice Music: Song - Group
+|-
+|"[[Night Changes]]"
+|Choice Love Song
+|-
+|"No Control"
+|Choice Party Song
+|-
+|''[[On the Road Again Tour]]''
+|Choice Summer Tour
+|-
+|"Directioners"
+|Choice Fandom
+|{{nom}}
+|-
+|rowspan="4"|[[2016 Teen Choice Awards|2016]]
+|One Direction
+|Choice Music: Group
+|rowspan="4" {{won}}
+|-
+|"[[Home (One Direction song)|Home]]"
+|Choice Music Single: Group
+|-
+|"[[Perfect (One Direction song)|Perfect]]"
+|Choice Music: Love Song
+|-
+|"Directioners"
+| Choice Fandom
+|-
+|rowspan="1"|[[2018 Teen Choice Awards|2018]]
+|"Directioners"
+|Choice Fandom
+|{{nom}}
+|}
+
+==Telehit Awards==
+The [[Telehit Awards]] are an annual award show. One Direction have won nine awards out of nine nominations.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="3"| 2012<ref>{{cite web|url=http://www2.esmas.com/telehit/premios-telehit-2012/nominados/|title=Home Telehit -|website=2.esmas.com|access-date=6 January 2018|archive-url=https://web.archive.org/web/20140302193531/http://www2.esmas.com/telehit/premios-telehit-2012/nominados/|archive-date=2 March 2014|url-status=live|df=dmy-all}}</ref>
+| rowspan="2"| One Direction
+| Most Popular Artist in Telehit
+| rowspan="9" {{won}}
+|-
+| Best International Pop Group
+|-
+| "[[What Makes You Beautiful]]"
+| Song of the Public
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=http://tutupash.com/ganadores-de-los-premios-telehit-2013/|title=Ganadores de los premios Telehit 2013|archive-url=https://web.archive.org/web/20140904143818/http://tutupash.com/ganadores-de-los-premios-telehit-2013/|archive-date=4 September 2014|url-status=dead|language=es}}</ref>
+| One Direction
+| Boyband of the Year
+|-
+| "[[Best Song Ever (One Direction song)|Best Song Ever]]"
+| Most Popular Video on Telehit
+|-
+| rowspan="1"| 2014
+| rowspan="3"|One Direction
+| Boyband of the Year
+|-
+| rowspan="3"| 2015
+| Most Popular Artist
+|-
+| Boyband of the Year
+|-
+| "[[Drag Me Down (One Direction song)|Drag Me Down]]"
+| Most Popular Video on Telehit
+|}
+
+==UK Music Video Awards==
+The [[UK Music Video Awards]] is an annual celebration of creativity, technical excellence and innovation in music video and moving image for music. One Direction have one nomination.
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2012<ref>{{cite web|url=http://www.ukmva.com/content/nominations/individual-categories|title=individual categories|archive-url=https://web.archive.org/web/20130102232053/http://www.ukmva.com/content/nominations/individual-categories|archive-date=2 January 2013|url-status=dead|df=dmy-all}}</ref>
+| "[[Live While We're Young]]"
+| People's Choice
+|{{Nominated}}
+|}
+
+==United By Pop Awards==
+The United By Pop Awards is an annual fan-voted digital event which takes place on [https://www.unitedbypop.com UnitedbyPop.com]
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| 2018<ref>{{cite web |title=United By Pop Awards 2018 winners |url=https://www.unitedbypop.com/music/fandoms/united-by-pop-awards-2018/ |website=United By Pop |date=31 December 2018 |access-date=4 February 2019 |archive-date=18 February 2020 |archive-url=https://web.archive.org/web/20200218170849/https://www.unitedbypop.com/music/fandoms/united-by-pop-awards-2018/ |url-status=live }}</ref>
+| "[[Directioners]]"
+| Fandom of the Year
+|{{Won}}
+|}
+
+==World Music Awards==
+The [[World Music Awards]] is an international awards show founded in 1989 that annually honors recording artists based on worldwide sales figures provided by the [[International Federation of the Phonographic Industry]] (IFPI). One Direction have received four awards out of five nominations.{{citation needed|date=January 2016}}
+{| class="wikitable" style="width:100%;"
+|-
+! width=5%|Year
+! style="width:40%;"| Nominated
+! style="width:45%;"| Award
+! style="width:10%;"| Result
+|-
+| rowspan="5"| 2014
+| rowspan="5"| One Direction
+| World's Best Selling Group
+| rowspan="4" {{won}}
+|- 
+| World's Best Selling British Artist
+|-
+| World's Best Selling Recording Act
+|-
+| World's Best Selling Pop Act
+|-
+| World's Best Live Act 
+| rowspan="1" {{nom}}
+|}
+
+==Young Hollywood Awards==
+The [[Young Hollywood Awards]] is an annual award event that took place since 1999, honoring promising and up-and-coming stars in Hollywood.
+{| class="wikitable" width=100%
+|-
+! width=5%|Year
+! width=40%| Nominated
+! width=45%| Award
+! width=10%| Result
+|-
+| 2014<ref name="yhawards.com">{{cite web|url=http://yhawards.com/nominees/|title=Nominees and Winners|work=Young Hollywood Awards|access-date=17 November 2014|archive-url=https://web.archive.org/web/20140702155952/http://yhawards.com/nominees/|archive-date=2 July 2014|url-status=live|df=dmy-all}}</ref>
+| One Direction
+| Hottest Music Artist
+|{{nom}}
+|}
+
+==Youth Rock Awards==
+The annual Youth Rock Awards founded by JG Entertainment, that honors artists that are twenty-five years old or under and excel in dance, music or acting. One Direction won one award.<ref>{{cite web |url=http://youthrocksawards.com/?p=2327 |title=And the winners are... |work=JG Entertainment |access-date=31 July 2012 |archive-url=https://web.archive.org/web/20120105120115/http://youthrocksawards.com/?p=2327 |archive-date=5 January 2012 |url-status=live |df=dmy-all }}</ref>
+{| class="wikitable" width=100%
+|-
+! width=5%|Year
+! width=40%| Nominated
+! width=45%| Award
+! width=10%| Result
+|-
+| 2011
+| One Direction
+| Rockin' Breakout Group of the Year
+|{{won}}
+|}
+
+==YouTube Music Awards==
+The [[YouTube Music Awards]], abbreviated as the YTMA, was the inaugural music award show presented by [[YouTube]].
+{| class="wikitable" width=100%
+|-
+! width=5%|Year
+! width=40%| Nominated
+! width=45%| Award
+! width=10%| Result
+|-
+| rowspan="2"| 2013<ref>{{cite web|url=http://www.tvguide.com/news/youtube-music-awards-arcade-fire-eminem-taylor-swift-1072966.aspx|title=Eminem, Taylor Swift Top First-Ever YouTube Music Awards|author=Liz Raftery|date=4 November 2013|work=TVGuide.com|access-date=25 January 2015|archive-url=https://web.archive.org/web/20141022052335/http://www.tvguide.com/News/YouTube-Music-Awards-Arcade-Fire-Eminem-Taylor-Swift-1072966.aspx|archive-date=22 October 2014|url-status=live|df=dmy-all}}</ref>
+| "[[Best Song Ever (song)|Best Song Ever]]"
+| Video of the Year
+| rowspan="2" {{nom}}
+|-
+| rowspan="2"|One Direction
+| Artist of the Year
+|-
+|2015
+|50 Artists to Watch
+|{{won}}
+|}
+
+==References==
+{{Reflist}}
+
+{{One Direction}}
+
+{{DEFAULTSORT:One Direction}}
+[[Category:One Direction|Awards and nominations]]
+[[Category:Lists of awards received by British musician]]
+[[Category:Lists of awards received by Irish musician]]
+[[Category:Lists of awards received by musical group]]

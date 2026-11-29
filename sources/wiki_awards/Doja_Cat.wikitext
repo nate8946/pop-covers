@@ -1,0 +1,2416 @@
+{{Short description|None}}
+{{Use mdy dates|date=June 2025}}
+{{Infobox awards list
+| title = [[Doja Cat]] awards and nominations
+| image = Doja Cat at Billboard Women In Music, March 2022.jpg
+| caption = [[Doja Cat]] at the 2022 ''[[Billboard Women in Music]]'', where she was honored with the [[Billboard Women in Music#Powerhouse Award|Powerhouse Award]] for 'dominating the year in streaming, sales and radio'.
+| total_width = 200
+| wins = 268
+| nominations = 498
+| customs = {{Infobox musician awards/customs|[[American Music Awards]]|5|11}}
+{{Infobox musician awards/customs|[[Billboard Music Awards]]|6|23}}
+{{Infobox musician awards/customs|[[Grammy Awards]]|1|19}}
+{{Infobox musician awards/customs|[[MTV Video Music Awards]]|6|27}}
+{{Infobox musician awards/customs|[[iHeartRadio Music Awards]]{{efn|Including iHeartRadio Titanium Awards.}}|8|33}}
+{{Infobox musician awards/customs|[[NAACP Image Awards]]|2|5}}
+{{Infobox musician awards/customs|[[NRJ Music Awards]]|1|3}}
+{{Infobox musician awards/customs|[[MTV Europe Music Awards]]|2|16}}
+{{Infobox musician awards/customs|[[MTV Video Music Awards Japan]]|1|1}}
+{{Infobox musician awards/customs|[[Clio Awards]]|20|20}}
+{{Infobox musician awards/customs|[[BMI Awards]]{{efn|BMI Pop Awards, BMI R&B/Hip-Hop Awards and BMI London Awards, as a songwriter and as a publisher.}}|46|46}}
+{{Infobox musician awards/customs|[[People Choice Awards]]|1|9}}
+{{Infobox musician awards/customs|[[Spotify|Spotify Plaques]]|7|7}}
+{{Infobox musician awards/customs|[[Billboard Women in Music]]|1|1}}
+{{Infobox musician awards/customs|[[The One Club|The One Show Awards]]|19|19}}
+{{Infobox musician awards/customs|[[Webby Awards]]|4|6}}
+}}
+
+American rapper and singer [[Doja Cat]] has won over 325 awards, including one [[Grammy Award]], six [[Billboard Music Awards|''Billboard'' Music Awards]], five [[American Music Awards]] (AMAs), six [[MTV Video Music Awards]] (VMAs) and eight [[iHeartRadio Music Awards]] (including 6 Titanium Awards for over 1 billion spins on iHeartRadio stations).
+
+After the largely ignored rollout of her debut studio album, ''[[Amala (album)|Amala]]'' (2018), Doja Cat released ''[[Hot Pink (album)|Hot Pink]]'' on November 7, 2019, through [[Kemosabe Records|Kemosabe]] and [[RCA Records]]. It received nominations for [[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]] at the [[American Music Awards of 2020|48th annual AMAs]], and [[Billboard Music Award for Top R&B Album|Top R&B Album]] at the [[2021 Billboard Music Awards|2021 ''Billboard'' Music Awards]]. Its lead single—a remix of "[[Juicy (Doja Cat song)|Juicy]]" featuring rapper [[Tyga]]—was her first entry into ''[[Billboard (magazine)|Billboard]]''{{'s}} [[Billboard Hot 100|Hot 100]] chart, and was nominated for [[Billboard Music Award for Top R&B Song|Top R&B Song]] at the [[2020 Billboard Music Awards|2020 ''Billboard'' Music Awards]]. "[[Say So]]", another single from ''Hot Pink'', reached number one on the Hot 100 following a remix with rapper [[Nicki Minaj]], which gave Minaj and Doja Cat a [[Guinness World Records|Guinness World Record]] for becoming the first female rap duo to top the chart. "Say So" received a [[MTV Video Music Awards for Song of the Year|Song of the Year]] nomination at the [[2020 MTV Video Music Awards|2020 VMAs]]. During the same year, its music video was nominated for a "Video of the Year" accolade two times: from the AMAs and the [[BET Awards]]. In 2021, "Say So" received multiple nominations, including [[Grammy Award for Record of the Year|Record of the Year]] and [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]] at the [[63rd Annual Grammy Awards]].
+
+== Awards and nominations ==
+{| id="toc" class="toc" summary="Class"
+! {{MediaWiki:Toc}}
+|-
+| {{Hlist|&nbsp; [[#A|A]]|[[#B|B]]|[[#C|C]]|[[#D|D]]|[[#E|E]]|[[#F|F]]|[[#G|G]]|[[#H|H]]|[[#I|I]]|[[#J|J]]|[[#K|K]]|[[#L|L]]|[[#M|M]]|[[#N|N]]|[[#P|P]]|[[#R|R]]|[[#S|S]]|[[#T|T]]|[[#U|U]]|[[#V|V]]|[[#W|W]]|[[#X|X]]|[[#Y|Y]]&nbsp;}}
+|}
+
+{| class="wikitable sortable plainrowheaders"
+|+ List of award nominations, with the year of ceremony, nominee or work, category, and result
+|-
+! scope="col" |Organization
+! scope="col" |Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" |Category
+! scope="col" |Nominated work
+! scope="col" |Result
+! scope="col" class="unsortable" |{{Abbr|Ref.|References}}
+|-
+! scope="row" | [[Ad Age|Ad Age Creativity Awards]] {{anchor|A}}
+|2023
+|Best Use of TikTok
+|Doja Cat x Taco Bell: The Anti-Hero
+|{{Won}}
+|<ref name=":1">{{Cite web |title=2023 Creativity Award Winners – Ad Age |url=https://adage.com/CreativityWinners2023/ |access-date=2025-04-14 |website=adage.com}}</ref>
+|-
+! scope="row" |[[Ad Age|Ad Age Small Agency Awards]]
+|2022
+|Silver Award – Digital Campaign
+|DojaCode
+|{{won}}
+|<ref>{{Cite web |last=Adlatina |title=Small Agency Awards 2022: Lerma, We Believers y L&C, entre los ganadores latinos {{!}} Adlatina |url=https://www.adlatina.com/publicidad/small-agency-awards-2022-lerma-we-believers-y-lc-entre-los-ganadores-latinos |access-date=2025-05-03 |website=www.adlatina.com |language=es}}</ref>
+|-
+! rowspan="11" scope="row" | [[American Music Awards]]
+| rowspan="4" | [[American Music Awards of 2020|2020]]
+| [[American Music Award for New Artist of the Year|New Artist of the Year]]
+| rowspan="2" | Herself
+| {{won}}
+| rowspan="4" style="text-align:center;" |<ref name=":14">{{Cite web |last=Dinges |first=Gary |date=November 22, 2020 |title=American Music Awards 2020: The Winners List |url=https://www.usatoday.com/story/entertainment/music/2020/11/22/american-music-awards-2020-winners-list/6347928002/ |url-status=live |archive-url=https://web.archive.org/web/20201123032049/https://www.usatoday.com/story/entertainment/music/2020/11/22/american-music-awards-2020-winners-list/6347928002/ |archive-date=November 23, 2020 |access-date=June 25, 2022 |website=[[USA Today]]}}</ref>
+|-
+| [[American Music Award for Favorite Soul/R&B Female Artist|Favorite Female Soul/R&B Artist]]
+| {{won}}
+|-
+| [[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]]
+|''[[Hot Pink (album)|Hot Pink]]''
+| {{nom}}
+|-
+| [[American Music Award for Video of the Year|Video of the Year]]
+| rowspan="1" |{{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+|-
+| rowspan="5" |[[American Music Awards of 2021|2021]]
+|[[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+| rowspan="2" |Herself
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite magazine |last=Atkinson |first=Katie |date=November 22, 2021 |title=Here Are All the 2021 American Music Awards Winners |url=https://www.billboard.com/music/awards/2021-amas-winners-list-1235000924/ |access-date=February 27, 2025 |magazine=[[Billboard (magazine)|Billboard]] |language=en-US |archive-date=January 5, 2022 |archive-url=https://web.archive.org/web/20220105032628/https://www.billboard.com/music/awards/2021-amas-winners-list-1235000924/ |url-status=live }}</ref>
+|-
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+| {{won}}
+|-
+|[[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]]
+|''[[Planet Her]]''
+| {{won}}
+|-
+| [[American Music Award for Collaboration of the Year|Collaboration of the Year]]
+| rowspan="2" | {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{won}}
+|-
+| [[American Music Award for Favorite Pop/Rock Song|Favorite Pop/Rock Song]]
+| {{nom}}
+|-
+| rowspan="2"| [[American Music Awards of 2022|2022]]
+| [[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop Female Artist]]
+| rowspan="2"|Herself
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref name=":0">{{Cite magazine |last1=Brathwaite |first1=Lester Fabian |last2=Lamphie |first2=Jason |date=November 20, 2022 |title=American Music Awards 2022: See the Complete List of Winners |url=https://ew.com/awards/american-music-awards-2022-winners-list/ |access-date=February 27, 2025 |magazine=[[Entertainment Weekly]] |language=en |archive-date=November 20, 2022 |archive-url=https://web.archive.org/web/20221120230001/https://ew.com/awards/american-music-awards-2022-winners-list/ |url-status=live }}</ref>
+|-
+| [[American Music Award for Favorite Soul/R&B Female Artist|Favorite R&B Female Artist]]
+| {{nom}}
+|-
+! rowspan="1" scope="row" | [[ARIA Music Awards]]
+| rowspan="1" | [[2021 ARIA Music Awards|2021]]
+| [[ARIA Award for Best International Artist|Best International Artist]]
+| ''[[Planet Her]]''
+| {{nom}}
+| rowspan="1" style="text-align:center;" |<ref name="ARIAAwards">{{ubl|'''Nominees''': {{cite web |last=Kelly |first=Vivienne |date=October 20, 2021 |title=ARIA Awards Nominees Revealed: Amy Shark & Genesis Owusu Lead the Charge |url=https://themusicnetwork.com/2021-aria-awards-nominees/ |url-status=live |archive-url=https://web.archive.org/web/20211020000045/https://themusicnetwork.com/2021-aria-awards-nominees/ |archive-date=October 20, 2021 |access-date=February 27, 2025 |work=[[The Music Network]]}}|
+'''Winners''': {{cite web |last=Moran |first=Robert |date=November 24, 2021 |title=ARIA 2021 Winners: Genesis Owusu and the Kid Laroi Break Hip-Hop Ceiling |url=https://www.smh.com.au/culture/music/genesis-owusu-and-the-kid-laroi-break-hip-hop-ceiling-at-aria-awards-20211122-p59azh.html |url-access=limited |access-date=February 27, 2025 |archive-date=December 9, 2024 |url-status=live |archive-url=https://web.archive.org/web/20241209201619/https://www.smh.com.au/culture/music/genesis-owusu-and-the-kid-laroi-break-hip-hop-ceiling-at-aria-awards-20211122-p59azh.html |work=[[The Sydney Morning Herald]]}}}}</ref>
+|-
+! scope="row"| [[Asian Pop Music Awards]]
+| 2025
+| Record of the Year
+| {{Sort|Born Again|"[[Born Again (Lisa song)|Born Again]]"}} {{small|([[Lisa (rapper)|Lisa]] featuring Doja Cat and [[Raye]])}}
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite magazine|last=McIntyre|first=Hugh|title=Asian Pop Music Awards 2025: Jennie, G-Dragon, Lay Zhang, Jackson Wang Lead Nominees|url=https://www.forbes.com/sites/jeffbenjamin/2025/12/02/asian-pop-music-awards-2025-jennie-g-dragon-lay-zhang-jackson-wang-lead-nominees/|magazine=[[Forbes (magazine)|Forbes]]|date=December 2, 2025|access-date=December 2, 2025|archive-url=https://web.archive.org/web/20251204003025/https://www.forbes.com/sites/jeffbenjamin/2025/12/02/asian-pop-music-awards-2025-jennie-g-dragon-lay-zhang-jackson-wang-lead-nominees/|archive-date=December 4, 2025|url-status=live}}</ref>
+|-
+![[Berlin Music Video Awards]]
+|2026
+|Best Art Direction 
+|"[[Jealous Type]]"
+|{{Nominated}}
+| style="text-align: center;" |<ref>{{Cite web |title=Berlin Music Video Awards |url=https://www.berlinmva.com/ |access-date=2026-04-08 |website=Berlin Music Video Awards |language=en-US}}</ref>
+|-
+! rowspan="18" scope="row" |[[BET Awards]] {{anchor|B}}
+| rowspan="2" |[[BET Awards 2020|2020]]
+| [[BET Award for Video of the Year|Video of the Year]]
+| rowspan="1" |{{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |last=Tapp |first=Tom |date=June 29, 2020 |title=Complete 2020 BET Awards Winners List: Big Night for Roddy Ricch, Chris Brown |url=https://deadline.com/2020/06/bet-awards-2020-winners-list-updating-live-1202972284/ |access-date=February 27, 2025 |website=[[Deadline Hollywood]] |language=en-US}}</ref>
+|-
+| rowspan="3" | [[BET Award for Best Female Hip-Hop Artist|Best Female Hip Hop Artist]]
+| rowspan="4" | Herself
+| {{nom}}
+|-
+| [[BET Awards 2021|2021]]
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |last=Ferme |first=Antonio |date=June 28, 2021 |title=BET Awards 2021: The Complete Winners List (Updating Live) |url=https://variety.com/2021/music/news/bet-awards-2021-winners-list-1235002578/ |access-date=February 27, 2025 |website=[[Variety (magazine)|Variety]] |language=en-US}}</ref>
+|-
+| rowspan="6" |[[BET Awards 2022|2022]]
+|{{nom}}
+| rowspan="6" style="text-align:center;"|<ref name="BET2022">{{cite magazine |last=Atkinson |first=Katie |date=June 26, 2022 |title=Here Are All the 2022 BET Awards Winners: Full List |url=https://www.billboard.com/music/awards/2022-bet-awards-winners-list-1235106301/ |access-date=June 27, 2022 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=June 27, 2022 |archive-url=https://web.archive.org/web/20220627045913/https://www.billboard.com/music/awards/2022-bet-awards-winners-list-1235106301/ |url-status=live}}</ref>
+|-
+|[[BET Award for Best Female R&B/Pop Artist|Best Female R&B/Pop Artist]]
+|{{nom}}
+|-
+|[[BET Award for Album of the Year|Album of the Year]]
+|''[[Planet Her]]''
+|{{nom}}
+|-
+|[[BET Award for Video of the Year|Video of the Year]]
+| rowspan="2" |{{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+|{{nom}}
+|-
+|[[BET Award for Best Collaboration|Best Collaboration]]
+|{{nom}}
+|-
+|[[BET Her Award]]
+|{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+|{{nom}}
+|-
+| rowspan="4" |[[BET Awards 2024|2024]]
+|[[BET Award for Best Female Hip Hop Artist|Best Female Hip-Hop Artist]]
+| rowspan="2" |Herself
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite magazine |last=Brathwaite |first=Lester Fabian |date=July 1, 2024 |title=BET Awards 2024: See the Full List of Winners |url=https://ew.com/bet-awards-2024-winners-list-8669253 |access-date=February 27, 2025 |magazine=[[Entertainment Weekly]] |language=en |archive-date=February 5, 2025 |archive-url=https://web.archive.org/web/20250205145144/https://ew.com/bet-awards-2024-winners-list-8669253 |url-status=live }}</ref>
+|-
+|[[BET Award for Best Female R&B/Pop Artist|Best Female R&B/Pop Artist]]
+| {{nom}}
+|-
+| [[BET Award for Video of the Year|Video of the Year]]
+| rowspan="2" | {{Sort|Agora Hills|"[[Agora Hills]]"}}
+| {{nom}}
+|-
+| [[BET Award for Viewer's Choice|Viewer's Choice Award]]
+| {{nom}}
+|-
+|[[BET Awards 2025|2025]]
+| rowspan="2" |[[BET Award for Best Female Hip Hop Artist|Best Female Hip Hop Artist]]
+| rowspan="2" |Herself
+|{{nom}}
+| style="text-align: center;" |<ref>{{Cite magazine |last=Kaufman |first=Gil |date=May 8, 2025 |title=Kendrick Lamar Leads 2025 BET Awards Nominees With 10 Nods |url=https://www.billboard.com/music/awards/2025-bet-awards-nominees-list-nominations-lamar-1235965832/ |access-date=2025-05-09 |magazine=Billboard |language=en-US}}</ref>
+|-
+| rowspan="4" |[[BET Awards 2026|2026]]
+|{{nom}}
+| rowspan="4" style="text-align: center;" |<ref>{{Cite web |last=Grein |first=Paul |date=2026-05-19 |title=Cardi B Leads 2026 BET Awards Nominations: Full List |url=https://www.billboard.com/lists/2026-bet-awards-nominations-full-list/ |access-date=2026-05-21 |website=Billboard |language=en-US}}</ref>
+|-
+|[[BET Award for Best Collaboration|Best Collaboration]]
+| rowspan="2" |"[[Go Girl (Summer Walker, Latto and Doja Cat song)|Go Girl]]" {{small|(with [[Summer Walker]] and [[Latto]])}}
+|{{Pending}}
+|-
+| rowspan="2" |[[BET Her Award]]
+|{{nom}}
+|-
+|"[[Gorgeous (Doja Cat song)|Gorgeous]]"
+|{{nom}}
+|-
+! rowspan="7" scope="row" |[[BET Hip Hop Awards]]
+| rowspan="2" |[[2021 BET Hip Hop Awards|2021]]
+| Best Live Performer
+| Herself
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{Cite web |last=Minsker |first=Evan |date=October 6, 2021 |title=BET Hip Hop Awards 2021: The Full Winners List |url=https://pitchfork.com/news/bet-hip-hop-awards-2021-the-full-winners-list/ |access-date=February 27, 2025 |website=[[Pitchfork (website)|Pitchfork]] |language=en-US}}</ref>
+|-
+| Best Hip Hop Video
+| {{Sort|Best Friend|"[[Best Friend (Saweetie song)|Best Friend]]"}} {{small|([[Saweetie]] featuring Doja Cat)}}
+| {{nom}}
+|-
+| rowspan="3" |[[2022 BET Hip Hop Awards|2022]]
+|Best Live Performer
+| rowspan="2" |Herself
+| {{nom}}
+| rowspan="3" style="text-align:center;"|<ref>{{Cite web |last=Minsker |first=Evan |date=October 4, 2022 |title=BET Hip Hop Awards 2022 Winners: See the Full List Here |url=https://pitchfork.com/news/bet-hip-hop-awards-2022-winners-see-the-full-list-here/ |url-status=live |archive-url=https://web.archive.org/web/20221102014938/https://pitchfork.com/news/bet-hip-hop-awards-2022-winners-see-the-full-list-here/ |archive-date=November 2, 2022 |access-date=November 3, 2022 |website=[[Pitchfork (website)|Pitchfork]] |language=en-US}}</ref>
+|-
+|Hip Hop Artist of the Year
+| {{nom}}
+|-
+|Impact Track
+|{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+| {{nom}}
+|-
+| rowspan="2"| [[2024 BET Hip Hop Awards|2024]]
+| Video Director of the Year
+| Doja Cat & Nina McNeely
+| {{nom}}
+|style="text-align:center;" rowspan="2"|<ref>{{Cite magazine |last=Atkinson |first=Katie |date=October 16, 2024 |title=The 2024 BET Hip Hop Awards: Complete Winners List |url=https://www.billboard.com/music/music-news/bet-hip-hop-awards-winners-list-2024-1235801702/ |access-date=February 27, 2025 |magazine=[[Billboard (magazine)|Billboard]] |language=en-US |archive-date=December 4, 2024 |archive-url=https://web.archive.org/web/20241204190429/https://www.billboard.com/music/music-news/bet-hip-hop-awards-winners-list-2024-1235801702/ |url-status=live }}</ref>
+|-
+| Song of the Year
+| {{Sort|Agora Hills|"[[Agora Hills]]"}}
+| {{nom}}
+|-
+! scope="row" |[[Public Relations Society of America|Big Apple Awards]] 
+|2023
+|Best Use of Owned Social Media
+|"Doja Introduces Jibble"
+|{{won}}
+| style="text-align: center;" |<ref>{{Cite web |title=Stephens Calls for 'End of Cult of Celebrity' in News Biz |url=https://www.odwyerpr.com/story/public/20462/2023-11-20/stephens-calls-for-end-cult-celebrity-news-biz.html |access-date=2025-05-10 |website=O'Dwyers PR}}</ref>
+|-
+! rowspan="24" scope="row" |[[Billboard Music Awards|''Billboard'' Music Awards]]
+| [[2020 Billboard Music Awards|2020]]
+| [[Billboard Music Award for Top R&B Song|Top R&B Song]]
+| {{Sort|Juicy|"[[Juicy (Doja Cat song)|Juicy]]"}} {{small|(with [[Tyga]])}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |last1=Nordyke |first1=Kimberly |last2=Drury |first2=Sharareh |date=October 14, 2020 |title=''Billboard'' Music Awards: Post Malone Named Top Artist; Billie Eilish, Lizzo, Lil Nas X Among Winners |url=https://www.hollywoodreporter.com/news/music-news/billboard-music-awards-winners-list-updating-live-4076812/ |access-date=February 27, 2025 |website=[[The Hollywood Reporter]] |language=en-US |archive-date=June 6, 2024 |archive-url=https://web.archive.org/web/20240606051727/https://www.hollywoodreporter.com/news/music-news/billboard-music-awards-winners-list-updating-live-4076812/ |url-status=live }}</ref>
+|-
+| rowspan="5" |[[2021 Billboard Music Awards|2021]]
+| [[Billboard Music Award for Top New Artist|Top New Artist]]
+| rowspan="3" |Herself
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite magazine |last1=Lash |first1=Jolie |last2=Lamphier |first2=Jason |date=May 24, 2021 |title=The Weeknd Wins Big at the ''Billboard'' Music Awards: See the Full Winners List |url=https://ew.com/awards/billboard-music-awards-2021-full-list-winners/ |url-status=live |archive-url=https://web.archive.org/web/20211008045049/https://ew.com/awards/billboard-music-awards-2021-full-list-winners/ |archive-date=October 8, 2021 |access-date=June 25, 2022 |magazine=[[Entertainment Weekly]]}}</ref>
+|-
+| [[Billboard Music Award for Top R&B Artist|Top R&B Artist]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top R&B Female Artist|Top R&B Female Artist]]
+| {{won}}
+|-
+| [[Billboard Music Award for Top R&B Album|Top R&B Album]]
+|''[[Hot Pink (album)|Hot Pink]]''
+| {{nom}}
+|-
+|[[Billboard Music Award for Top R&B Song|Top R&B Song]]
+| rowspan="1" |{{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+|-
+| rowspan="14" |[[2022 Billboard Music Awards|2022]]
+|[[Billboard Music Award for Top Artist|Top Artist]]
+| rowspan="8" |Herself
+|{{nom}}
+| rowspan="14" style="text-align:center;" |<ref>{{Cite web |last=Irvin |first=Jack |date=May 15, 2022 |title=''Billboard'' Music Awards 2022: See the Complete List of Winners! |url=https://people.com/music/billboard-music-awards-2022-winners-list/ |access-date=February 27, 2025 |website=[[People (magazine)|People]] |language=en |archive-date=February 3, 2025 |archive-url=https://web.archive.org/web/20250203160044/https://people.com/music/billboard-music-awards-2022-winners-list/ |url-status=live }}</ref>
+|-
+|[[Billboard Music Award for Top Female Artist|Top Female Artist]]
+|{{nom}}
+|-
+|[[Billboard Music Award for Top Hot 100 Artist|Top Hot 100 Artist]]
+|{{nom}}
+|-
+|[[Billboard Music Award for Top Streaming Songs Artist|Top Streaming Artist]]
+|{{nom}}
+|-
+|[[Billboard Music Award for Top Radio Songs Artist|Top Radio Songs Artist]]
+|{{nom}}
+|-
+|Top ''Billboard'' Global 200 Artist
+|{{nom}}
+|-
+|[[Billboard Music Award for Top R&B Artist|Top R&B Artist]]
+|{{won}}
+|-
+|[[Billboard Music Award for Top R&B Female Artist|Top R&B Female Artist]]
+|{{won}}
+|-
+|[[Billboard Music Award for Top Billboard 200 Album|Top ''Billboard'' 200 Album]]
+| rowspan="2" |''[[Planet Her]]''
+| {{nom}}
+|-
+|[[Billboard Music Award for Top R&B Album|Top R&B Album]]
+|{{won}}
+|-
+|[[Billboard Music Award for Top Hot 100 Song|Top Hot 100 Song]]
+| rowspan="3" |{{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+|{{nom}}
+|-
+|[[Billboard Music Award for Top Collaboration|Top Collaboration]]
+|{{nom}}
+|-
+|Top Viral Song
+|{{won}}
+|-
+|[[Billboard Music Award for Top R&B Song|Top R&B Song]]
+|{{Sort|You Right|"[[You Right]]"}} {{small|(with [[the Weeknd]])}}
+|{{nom}}
+|-
+| rowspan="4" |[[2024 Billboard Music Awards|2024]]
+|[[Billboard Music Award for Top Radio Songs Artist|Top Radio Songs Artist]]
+| rowspan="2" |Herself
+|{{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite web |last=Segarra |first=Edward |date=December 14, 2024 |title=''Billboard'' Music Awards 2024: Complete Winners List, Including Taylor Swift's Historic Night |url=https://www.usatoday.com/story/entertainment/music/2024/12/12/billboard-music-awards-2024-winners-list/76932873007/ |access-date=February 27, 2025 |website=[[USA Today]] |language=en-US |archive-date=December 20, 2024 |archive-url=https://web.archive.org/web/20241220232343/https://www.usatoday.com/story/entertainment/music/2024/12/12/billboard-music-awards-2024-winners-list/76932873007/ |url-status=live }}</ref>
+|-
+|[[Billboard Music Award for Top Rap Female Artist|Top Rap Female Artist]]
+|{{won}}
+|-
+| rowspan="2" |[[Billboard Music Award for Top Rap Song|Top Rap Song]]
+|{{Sort|Agora Hills|"[[Agora Hills]]"}}
+|{{nom}}
+|-
+|{{Sort|Paint the Town Red|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"}}
+|{{nom}}
+|-
+! rowspan="1" scope="row" |[[Billboard Women in Music|''Billboard'' Women in Music]]
+| 2022
+| [[Billboard Women in Music#Powerhouse Award|Powerhouse Award]]
+|Herself
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |last=DeSantis |first=Rachel |date=January 27, 2022 |title=Doja Cat, Phoebe Bridgers, Saweetie and More to Be Honored at ''Billboard''{{'s}} 2022 Women in Music Event |url=https://people.com/music/billboard-2022-women-in-music-awards-honorees/ |access-date=February 27, 2025 |website=[[People (magazine)|People]] |language=en |archive-date=February 2, 2025 |archive-url=https://web.archive.org/web/20250202202051/https://people.com/music/billboard-2022-women-in-music-awards-honorees/ |url-status=live }}</ref>
+|-
+! rowspan="4" scope="row"|[[BMI Film & TV Awards|BMI London Awards]]
+| rowspan="4" |2023
+|Song of the Year 
+| rowspan="2" |"[[Woman (Doja Cat song)|Woman]]"
+|{{Won}}
+| rowspan="4" |<ref>{{Cite web |title=2023 BMI London Awards |url=https://www.bmi.com/award-shows/london-2023/ |access-date=2025-05-05 |website=BMI.com}}</ref>
+|-
+| rowspan="17" |Most Performed Songs of the Year
+|{{Won}}
+|-
+|"[[Ain't Shit]]"
+|{{Won}}
+|-
+|"[[Vegas (Doja Cat song)|Vegas]]"
+|{{Won}}
+|-
+! rowspan="11" scope="row"|[[BMI Film & TV Awards|BMI Pop Publishing Awards]] {{efn|As her own publishing label "Doja Cat Music".}}
+| rowspan="2" |2021
+|"[[Say So]]"
+|{{won}}
+| rowspan="2" |<ref name=":5" />
+|-
+|"[[Like That (Doja Cat song)|Like That]]" {{small|(featuring [[Gucci Mane]])}}
+|{{won}}
+|-
+|2022
+|"[[Kiss Me More]]" {{small|(featuring [[SZA]])}}
+|{{won}}
+|<ref name=":6" />
+|-
+| rowspan="6" |2023
+|"[[Get Into It (Yuh)]]"
+|{{won}}
+| rowspan="6" |<ref name=":7" />
+|-
+|[[I Like You (A Happier Song)|I Like You]] {{small|([[Post Malone]] featuring Doja Cat)}}
+|{{won}}
+|-
+|"[[Need to Know (Doja Cat song)|Need to Know]]"
+|{{won}}
+|-
+|"[[Vegas (Doja Cat song)|Vegas]]"
+|{{won}}
+|-
+|"[[Woman (Doja Cat song)|Woman]]"
+|{{won}}
+|-
+|"[[You Right]]" {{small|(with [[the Weeknd]])}}
+|{{won}}
+|-
+|2024
+|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"
+|{{won}}
+|<ref name=":8" />
+|-
+|2025
+|"[[Agora Hills]]"
+|{{won}}
+|<ref name=":9" />
+|-
+! rowspan="12" scope="row" |[[BMI Awards|BMI Pop Songwriting Awards]] 
+| rowspan="2" |2021
+|{{Sort|Say So|"[[Say So]]"}}
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref name=":5">{{Cite web |title=BMI Pop Awards 2021 |url=https://www.bmi.com/award-shows/pop-2021/ |url-status=live |archive-url=https://web.archive.org/web/20241210014233/https://www.bmi.com/award-shows/pop-2021/ |archive-date=December 10, 2024 |access-date=February 27, 2025 |work=[[Broadcast Music, Inc.]]}}</ref>
+|-
+| {{Sort|Like That|"[[Like That (Doja Cat song)|Like That]]"}} {{small|(featuring [[Gucci Mane]])}}
+| {{won}}
+|-
+| 2022
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{won}}
+| style="text-align:center;" |<ref name=":6">{{Cite web |title=BMI Pop Awards 2022 |url=https://www.bmi.com/award-shows/pop-2022/ |url-status=live |archive-url=https://web.archive.org/web/20241007181907/https://www.bmi.com/award-shows/pop-2022/ |archive-date=October 7, 2024 |access-date=February 27, 2025 |work=[[Broadcast Music, Inc.]]}}</ref>
+|-
+| rowspan="7" |2023
+|Songwriter of the Year
+|Herself
+|{{Won}}
+| rowspan="7" style="text-align:center;" |<ref name=":7">{{Cite web |title=BMI Pop Awards 2023 |url=https://www.bmi.com/award-shows/pop-2023/ |url-status=live |archive-url=https://web.archive.org/web/20241210014544/https://www.bmi.com/award-shows/pop-2023/https://web.archive.org/web/20241210014544/https://www.bmi.com/award-shows/pop-2023/ |archive-date=December 10, 2024 |access-date=February 27, 2025 |work=[[Broadcast Music, Inc.]]}}</ref>
+|-
+| rowspan="8" |Most Performed Songs of the Year
+|{{Sort|Get into It (Yuh)|"[[Get Into It (Yuh)]]"}}
+|{{Won}}
+|-
+|{{Sort|I Like You (A Happier Song)|"[[I Like You (A Happier Song)]]"}} {{small|([[Post Malone]] featuring Doja Cat)}}
+|{{Won}}
+|-
+|{{Sort|Need to Know|"[[Need to Know (Doja Cat song)|Need to Know]]"}}
+|{{Won}}
+|-
+|{{Sort|Vegas|"[[Vegas (Doja Cat song)|Vegas]]"}}
+|{{Won}}
+|-
+|{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+|{{Won}}
+|-
+|{{Sort|You Right|"[[You Right]]"}} {{small|(with [[the Weeknd]])}}
+|{{Won}}
+|-
+|2024
+|[[Paint the Town Red (Doja Cat song)|"Paint The Town Red"]]
+|{{Won}}
+|<ref name=":8">{{Cite web |title=2024 BMI Pop Music Awards |url=https://www.bmi.com/award-shows/pop-2024/ |access-date=2025-04-14 |website=BMI.com}}</ref>
+|-
+|2025
+|"[[Agora Hills]]"
+|{{Won}}
+|<ref name=":9">{{Cite web |title=2025 BMI Pop Music Awards |url=https://www.bmi.com/award-shows/pop-2025/ |access-date=2025-05-14 |website=BMI.com}}</ref>
+|-
+! rowspan="9" scope="row" |[[BMI Film & TV Awards|BMI R&B/Hip-Hop Publishing Awards]] {{efn|As her own publishing label "Doja Cat Music".}}
+| rowspan="3" |2021
+|Song of the Year
+| rowspan="2" |"[[Say So]]"
+|{{won}}
+| rowspan="3" style="text-align: center;" |<ref name=":11" />
+|-
+| rowspan="8" |Most Performed R&B/Hip-Hop Songs
+|{{won}}
+|-
+|"[[Like That (Doja Cat song)|Like That]]" {{small|(featuring [[Gucci Mane]])}}
+|{{won}}
+|-
+| rowspan="2" |2022
+|"[[Best Friend (Saweetie song)|Best Friend]]" {{small|([[Saweetie]] featuring Doja Cat)}}
+|{{won}}
+| rowspan="2" |<ref>{{Cite web |title=2022 BMI R&B/Hip-Hop Awards |url=https://www.bmi.com/award-shows/r-and-b-hip-hop-2022/ |access-date=2025-05-29 |website=BMI.com |language=en}}</ref>
+|-
+|"[[You Right]]" {{small|(with [[the Weeknd]])}}
+|{{won}}
+|-
+| rowspan="3" |2023
+|"[[Get Into It (Yuh)]]"
+|{{won}}
+| rowspan="3" style="text-align: center;" |<ref name=":12" />
+|-
+|"[[Vegas (Doja Cat song)|Vegas]]"
+|{{won}}
+|-
+|"[[Woman (Doja Cat song)|Woman]]"
+|{{won}}
+|-
+|2024
+|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"
+|{{won}}
+| style="text-align: center;" |<ref name=":13" />
+|-
+! rowspan="10" scope="row" | [[BMI Film & TV Awards|BMI R&B/Hip-Hop Songwriting Awards]]
+| rowspan="3" |2021
+| Song of the Year
+| rowspan="2" |{{Sort|Say So|"[[Say So]]"}}
+| {{won}}
+| rowspan="3" style="text-align:center;" | <ref name=":11">{{Cite web |title=BMI R&B/Hip-Hop Awards 2021 |url=https://www.bmi.com/award-shows/r-and-b-hip-hop-2021/ |url-status=live |archive-url=https://web.archive.org/web/20250118221838/https://www.bmi.com/award-shows/r-and-b-hip-hop-2021/ |archive-date=January 18, 2025 |access-date=February 27, 2025 |work=[[Broadcast Music, Inc.]]}}</ref>
+|-
+| rowspan="4" | Most Performed R&B/Hip-Hop Songs
+| {{won}}
+|-
+| {{Sort|Like That|"[[Like That (Doja Cat song)|Like That]]"}} {{small|(featuring [[Gucci Mane]])}}
+| {{won}}
+|-
+| rowspan="2" |2022
+|"[[Best Friend (Saweetie song)|Best Friend]]" {{small|([[Saweetie]] featuring [[Doja Cat]])}}
+|{{won}}
+| rowspan="2" |<ref>{{Cite web |title=2022 BMI R&B/Hip-Hop Awards |url=https://www.bmi.com/award-shows/r-and-b-hip-hop-2022/ |access-date=2025-05-29 |website=BMI.com |language=en}}</ref>
+|-
+|"[[You Right]]" {{small|(with [[the Weeknd]])}}
+|{{won}}
+|-
+| rowspan="4" |2023
+|Songwriter of the Year
+|Herself
+|{{Won}}
+| rowspan="4" style="text-align:center;" |<ref name=":12">{{Cite web |title=BMI R&B/Hip-Hop Awards 2023 |url=https://www.bmi.com/award-shows/rnb-2023/ |url-status=live |archive-url=https://archive.today/20241023012648/https://www.bmi.com/award-shows/rnb-2023/ |archive-date=October 23, 2024 |access-date=February 27, 2025 |work=[[Broadcast Music, Inc.]]}}</ref>
+|-
+| rowspan="4" |Most Performed R&B/Hip-Hop Songs
+|{{Sort|Get into It (Yuh)|"[[Get Into It (Yuh)]]"}}
+|{{Won}}
+|-
+|{{Sort|Vegas|"[[Vegas (Doja Cat song)|Vegas]]"}}
+|{{Won}}
+|-
+|{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+|{{Won}}
+|-
+|2024
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Won}}
+|<ref name=":13">{{Cite web |title=2024 BMI R&B/Hip-Hop Awards |url=https://www.bmi.com/award-shows/rnb-2024/ |access-date=2025-04-14 |website=BMI.com}}</ref>
+|-
+! scope="row" | [[Bravo Otto]]
+|2021
+|International Singer 
+|Herself
+|{{nom}}
+|<ref>{{Cite web |date=November 9, 2021 |title=BRAVO Otto Wahl 2021: Vote für deinen Star! |url=https://www.bravo.de/bravo-otto-wahl-2021-396142.html |access-date=2025-04-18 |website=www.bravo.de |language=de}}</ref>
+|-
+! rowspan="3" scope="row" |[[Brit Awards]]
+| rowspan="2" |[[Brit Awards 2022|2022]]
+| [[Brit Award for International Solo Artist|Best International Artist]]
+| Herself
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite magazine |last=Reilly |first=Nick |date=February 8, 2022 |title=Brit Awards 2022: The Complete Winners List |url=https://www.rollingstone.com/music/music-news/brit-awards-2022-winners-list-1297090/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20250114181537/https://www.rollingstone.com/music/music-news/brit-awards-2022-winners-list-1297090/ |archive-date=January 14, 2025 |access-date=February 27, 2025 |magazine=[[Rolling Stone]] |language=en-US}}</ref>
+|-
+| rowspan="2" | [[Brit Award for International Song|International Song of the Year]] 
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+|-
+|[[Brit Awards 2024|2024]]
+|{{Sort|Paint the Town Red|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"}}
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite news |date=March 2, 2024 |title=Brit Awards 2024 – Full List of Winners |url=https://www.theguardian.com/music/2024/mar/02/brit-awards-2024-full-list-of-winners |access-date=February 27, 2025 |work=[[The Guardian]] |language=en-GB |archive-date=March 4, 2024 |archive-url=https://web.archive.org/web/20240304042231/https://www.theguardian.com/music/2024/mar/02/brit-awards-2024-full-list-of-winners |url-status=live }}</ref>
+|-
+! rowspan="3" scope="row" |[[:es:Premios BAMV Fest|Buenos Aires Music Video Festival Awards]]
+| rowspan="3" |[[:es:Anexo:BAMV Fest 2021|2021]]
+|Video of the Year
+|"[[34+35 Remix]]" {{small|(with [[Ariana Grande]] and [[Megan Thee Stallion]])}}
+|{{nom}}
+| rowspan="3" |<ref>{{Cite web |title=Buenos Aires Music Video Festival 2021 {{!}} Buenos Aires Ciudad – Gobierno de la Ciudad Autónoma de Buenos Aires |url=https://buenosaires.gob.ar/cultura/impulso-cultural/noticias/buenos-aires-music-video-festival-2021 |access-date=2025-04-14 |website=buenosaires.gob.ar}}</ref>
+|-
+|Best Styling
+|"[[Streets (song)|Streets]]"
+|{{won}}
+|-
+|Sci-Fi
+|"[[Del Mar (song)|Del Mar]]" {{small|(with [[Ozuna]] and [[Sia]])}}
+|{{nom}}
+|-
+
+! scope="row" | [[Campaign (magazine)|Campaign Big Awards (United States)]]
+|2022
+|Social Media 
+|"Doja Cat and the Return of Taco Bell's Mexican Pizza"
+|{{runner-up}}
+|<ref>{{Cite web |title=Campaign Campaign US: Big Awards Page 4 |url=https://www.qgdigitalpublishing.com/publication/?i=767592&p=4&view=issueViewer |access-date=2025-04-14 |website=www.qgdigitalpublishing.com |language=en-US}}</ref>
+|-
+! rowspan="4" scope="row" |[[Ciclope Festival|Ciclope Festival Awards]]
+| rowspan="2" |2023
+|Silver – Music Video – Cinematography 
+|"[[Attention (Doja Cat song)|Attention]]"
+|{{won}}
+| rowspan="2" |<ref>{{Cite web |title=Ciclope Festival 2023 Winners |url=https://awards.ciclopefestival.com/winners/2023 |access-date=2025-04-15 |website=awards.ciclopefestival.com |language=en}}</ref>
+|-
+|Music Video – Color Grading
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{nom}}
+|-
+| rowspan="2" |2024
+|Silver – Sound & Music – Licensed Music 
+| rowspan="2" |"A Life in Sound" {{small|(ft. [[Paint the Town Red (Doja Cat song)|Paint The Town Red]])}}
+|{{Won}} 
+| rowspan="2" |<ref>{{Cite web |title=Ciclope Festival 2024 Winners |url=https://awards.ciclopefestival.com/winners |access-date=2025-05-02 |website=awards.ciclopefestival.com |language=en}}</ref>
+|-
+|Production – Casting 
+|{{nom}}
+|-
+! scope="row" |[[List of film awards|CinEuphoria Awards]]
+|2023 
+|Best Song (Original or Adapted) – International Competition
+|"[[Vegas (Doja Cat song)|Vegas]]"
+|{{nom}}
+|<ref>{{Cite web |title=CinEuphoria Awards (2023) |url=https://m.imdb.com/event/ev0002264/2023/1/ |access-date=2025-04-30 |website=IMDb |language=en-US}}</ref>
+|-
+! rowspan="5" scope="row" |[[Clio Awards]]
+|2022
+|Silver Award – Music 
+|Elvis {{small|[[Vegas (Doja Cat song)|(Vegas)]]}}
+|{{won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Elvis: Icon – The Clios |url=https://clios.com/winners-gallery/details/149557 |access-date=2025-05-08 |language=en-US}}</ref>
+|-
+| rowspan="2" |2023
+|Silver Award – Partnerships & Collaborations (Mediums) 
+| rowspan="2" |{{Sort|Doja Cat and the Return of the Mexican Pizza|"Doja Cat and the Return of the Mexican Pizza"}}
+|{{Won}}
+| rowspan="1" style="text-align:center;" |<ref>{{Cite web|title=Taco Bell: Doja Cat and the Return of the Mexican Pizza|url=https://clios.com/awards/winner/partnerships-collaborations/taco-bell/doja-cat-and-the-return-of-the-mexican-pizza-141823|access-date=December 21, 2023|website=[[Clio Awards]]|language=en|archive-date=May 30, 2024|archive-url=https://web.archive.org/web/20240530130234/https://clios.com/awards/winner/partnerships-collaborations/taco-bell/doja-cat-and-the-return-of-the-mexican-pizza-141823|url-status=live}}</ref>
+|-
+|Silver Award – Social Media (Use of Talent & Influencers)
+|{{won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Taco Bell: Doja Cat and the Return of the Mexican Pizza – The Clios |url=https://clios.com/winners-gallery/details/158271 |access-date=2025-05-05 |language=en-US}}</ref>
+|-
+| rowspan="2" |2025
+|Silver – Music – Licensed (Professional)
+| rowspan="2" |"A Life in Sound" {{small|(ft.  [[Paint the Town Red (Doja Cat song)|Paint The Town Red]])}}
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=SiriusXM: A Life In Sound – The Clios |url=https://clios.com/winners-gallery/details/178146 |access-date=2025-05-15 |language=en-US}}</ref>
+|-
+|Bronze Award – Direction (Professional) 
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=SiriusXM: A Life in Sound – The Clios |url=https://clios.com/winners-gallery/details/174266 |access-date=2025-05-15 |language=en-US}}</ref>
+|-
+! rowspan="15" scope="row" |[[Clio Awards|Clio Music Awards]]
+| rowspan="6" |2022
+|Grand Gold Award – Partnerships & Collaborations (Music Marketing)
+| rowspan="3" |DojaCode
+|{{Won}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite web |title=2022 Clio Music Winners: Doja Cat |url=https://clios.com/music/winners?program=music&year=2022&search=Doja%2BCat |access-date=December 21, 2023 |website=[[Clio Awards]]}}</ref>
+|-
+|Gold Award – Innovation (Music Marketing)
+|{{Won}}
+|-
+|Gold Award – Integrated Campaign (Music Marketing)
+|{{Won}}
+|-
+|Silver Award – Album Launch/ Artist Promotion Integrated Campaign (Music Marketing) 
+|''[[Planet Her]]''
+|{{Won}}
+|-
+|Bronze Award – Film/Video (Music Marketing – Music Video) 
+|{{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+|{{Won}}
+|-
+|Shortlist Award – Use of Music in Film/Video (30 Seconds)
+|Doja Cat x Coors Selzter: America Has a New Thirst Trap
+|{{Won}}
+|-
+| rowspan="9" |2024
+|Bronze Award – Digital, Mobile & Social Media Craft (Music)
+|Doja Cat x AEW: Original Video
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=WBD {{!}} TBS & TNT: AEW x Doja Cat Original Video – The Clios |url=https://clios.com/winners-gallery/details/35033 |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+|Bronze – Film & Video (Music Videos)
+|"[[Demons (Doja Cat song)|Demons]]"
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Doja Cat: "Demons" – The Clios |url=https://clios.com/winners-gallery/details/7019 |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+|Bronze Award – Public Relations (Music Marketing)
+|"JBL Dares to Doja"
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=JBL: JBL Dares To Doja – The Clios |url=https://clios.com/winners-gallery/details/4072 |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+|Silver Award – Public Relations (Music Marketing)
+|"Doja Introduces Jibble"
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=JBL: Doja Introduces Jibble – The Clios |url=https://clios.com/winners-gallery/details/4068 |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+|Gold Award – Integrated Campaign (Music Marketing)
+| rowspan="2" |Doja Cat x Taco Bell: A "Contractual" Partnership 
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Taco Bell: Doja Cat: A "Contractual" Partnership – The Clios |url=https://clios.com/winners-gallery/details/8021 |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+|Grand Gold Award – Creative Effectiveness (Music Marketing)
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Taco Bell: Doja Cat: A "Contractual" Partnership – The Clios |url=https://clios.com/winners-gallery/details/8114 |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+|Bronze Award – Album Launch/Artist Promotion Integrated Campaign (Music Marketing)
+|Elvis: The Soundtrack {{small|[[Vegas (Doja Cat song) |(Vegas)]]}}
+|{{won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Sony Music Entertainment: Elvis Presley 2022 – Integrated Campaign – The Clios |url=https://clios.com/winners-gallery/details/3913 |access-date=2025-05-08 |language=en-US}}</ref>
+|-
+|Silver Award – Social Media (Music Marketing)
+|Doja Cat x Taco Bell: Mexican Pizza
+|{{won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Taco Bell: Mexican Pizza: The Musical – The Clios |url=https://clios.com/winners-gallery/details/8112 |access-date=2025-04-15 |language=en-US}}</ref>
+|-
+|Shortlist Award – Digital/Mobile (Music Marketing) 
+|Doja Cat:  Official Website 
+|{{Won}}
+|<ref>{{Cite web |date=November 1, 2024 |title=Doja Cat: Official Website – The Clios |url=https://clios.com/winners-gallery/details/3766 |access-date=2025-04-15 |language=en-US}}</ref>
+|-
+! scope="row" |[[Creative Circle|Creative Circle Awards]]
+|2024
+|Silver Award – Best Use of Existing Music
+|"A Life in Sound" {{small|(ft.  [[Paint the Town Red (Doja Cat song)|Paint The Town Red]])}}
+|{{Won}}
+|<ref>{{Cite web |title=Winners of the 2024 Creative Circle Awards Unveiled {{!}} LBBOnline |url=https://lbbonline.com/news/winners-of-the-2024-creative-circle-awards-unveiled |access-date=2025-05-02 |website=lbbonline.com |language=en}}</ref>
+|-
+! rowspan="4" scope="row" |[[CSS Design Awards]]
+| rowspan="4" |2021
+|Website of the Day 
+| rowspan="4" |DojaCode
+|{{Won}}
+| rowspan="4" |<ref>{{Cite web |last=Awards |first=CSS Design |title=DojaCode – CSS Design Awards |url=https://www.cssdesignawards.com/sites/dojacode/40388/ |access-date=2025-04-15 |website=www.cssdesignawards.com}}</ref>
+|-
+|Innovation
+|{{Won}}
+|-
+|UI Design
+|{{Won}}
+|-
+|UX Design
+|{{Won}}
+|-
+! scope="row" | [[Daily Front Row|Daily Front Row Fashion Media Awards]] {{anchor|D}}
+|2022
+|Breakthrough Fashion Icon
+|Herself
+| {{won}}
+|style="text-align:center;"|<ref>{{Cite web |date=September 11, 2022 |title=Inside ''The Daily''{{'s}} 9th Annual Fashion Media Awards |url=https://fashionweekdaily.com/fashion-media-awards-4/ |url-status=live |archive-url=https://web.archive.org/web/20241109062556/https://fashionweekdaily.com/fashion-media-awards-4/ |archive-date=November 9, 2024 |access-date=2025-02-28 |website=[[Daily Front Row]] |language=en}}</ref>
+|-
+! rowspan="3" scope="row" |[[Los 40|DeGira Awards]]
+| rowspan="2" |2020
+|Best New Artist (In English)
+|Herself
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |last=LOS40 |date=November 28, 2020 |title=The Weeknd, Bad Bunny y Doja Cat, los grandes ganadores de los Premios DeGira 2020 {{!}} Música {{!}} LOS40 México |url=https://los40.com.mx/los40/2020/11/27/musica/1606515740_695362.html |access-date=2025-04-16 |website=LOS40 |language=es-ES}}</ref>
+|-
+|The Best of TikTok
+|"[[Say So]]"
+|{{Won}}
+|-
+|2022
+|Best Music Video (In English)
+|"[[Woman (Doja Cat song)|Woman]]"
+|{{Won}}
+|<ref>{{Cite web |title=24,000 UNIVERSITARIOS SE CONECTAN A LOS PREMIOS DEGIRA 2021 – DeGira |url=https://degira.com.mx/premios-degira-2021/ |access-date=2025-04-16 |language=es}}</ref>
+|-
+! rowspan="2" scope="row" |[[Digiday|DigiDay Awards]]
+|2022
+|Best Use of Influencer Marketing
+|Herself x JBL
+|{{nom}}
+|<ref>{{Cite web |date=November 1, 2022 |title=Teads, Edelman, VICE Media Group and Imagination are among this year's Digiday Awards finalists |url=https://digiday.com/announcement/awards/teads-edelman-vice-media-group-and-imagination-are-among-this-years-digiday-awards-finalists/ |access-date=2025-05-08 |website=Digiday |language=en-US}}</ref>
+|-
+|2025
+|Best Brand Partnership – B2C category
+|Brisk x Genius Featuring Doja Cat: Cold Takes
+|{{won}}
+|<ref>{{Cite web |title=DigiDay Media Awards 2025: Winners |url=https://www.canva.com/design/DAGoFXz3K9s/Y3XsRyxSI_LDGyKRTUhkmw/view |access-date=2025-06-15 |website=[[DigiDay]] |language=en}}</ref>
+|-
+! rowspan="2" scope="row" |[[List of film awards|Discussing Film Critics Awards]]
+|2020
+| rowspan="2" |Best Original Song
+|"[[Boss Bitch]]"
+|{{runner-up}}
+|<ref>{{Cite web |date=January 11, 2021 |title=The 2nd Annual DiscussingFilm Critic Awards Winners |url=https://discussingfilm.net/2021/01/11/the-2nd-annual-discussingfilm-critic-awards-winners/ |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+|2022
+|"[[Vegas (Doja Cat song)|Vegas]]"
+|{{runner-up}}
+|<ref>{{Cite web |date=January 4, 2023 |title=DiscussingFilm Critic Awards 2023: The Winners |url=https://discussingfilm.net/2023/01/04/discussingfilm-critic-awards-2023-the-winners/ |access-date=2025-04-14 |language=en-US}}</ref>
+|-
+! scope="row" |[[Ebony (magazine)|Ebony Black Month]] {{anchor|E}}
+|2024
+|Freedom in the Present
+|Herself
+|{{Won}}
+|<ref>{{Cite web |title=Black Music Month Freedom List |url=https://www.ebony.com/black-music-month-2024/ |access-date=2025-05-25 |website=EBONY |language=en-US}}</ref>
+|-
+! scope="row" | [[List of advertising awards|Effie Awards (United States)]]
+|2023
+|Bronze Award – Marketing Disruptors – Products
+|Doja Cat x Taco Bell: The Anti-Hero
+|{{Won}}
+|<ref>{{Cite web |title=Hello World |url=https://www.effie.org/hello-world/ |access-date=2025-04-13 |website=Effie Worldwide, Inc. |language=en-US}}</ref>
+|-
+! scope="row"|[[Fast Company|Fast Company's World Changing Ideas Awards]] {{anchor|F}}
+|2023 
+|Advertising 
+|DojaCode
+|{{Won|Honoree}}
+|<ref>{{Cite news |last=Beer |first=Jeff |date=May 2, 2023 |title=These 9 clever campaigns show how advertising can have a massive impact |url=https://www.fastcompany.com/90869265/world-changing-ideas-advertising-2023 |archive-url=https://web.archive.org/web/20240511221919/https://www.fastcompany.com/90869265/world-changing-ideas-advertising-2023 |archive-date=2024-05-11 |access-date=2025-04-30 |work=Fast Company |language=en-US}}</ref>
+|-
+! scope="row"|FilmLight Colour Awards
+|2023 
+|Music Video
+|"[[Attention (Doja Cat song)|Attention]]"
+|{{nom}}
+|<ref>{{Cite web |last=admin |title=FilmLight {{!}} News |url=https://www.filmlight.ltd.uk/store/press_releases/filmlight-colour-awards-reveals-nominees-for-2023/ |access-date=2025-04-30 |language=en-US}}</ref>
+|-
+! rowspan="2" scope="row"|[[TheFWA|FWA Awards]]
+| rowspan="2" |2021
+| rowspan="2" |FWA of the Day Award
+|Doja Cat InterstellHER Air
+|{{Won}}
+|<ref>{{Cite web |title=Doja Cat InterstellHER Air |url=https://thefwa.com/cases/doja-cat-interstellher-air |access-date=2025-04-14 |website=The FWA}}</ref>
+|-
+|DojaCode
+|{{Won}}
+|<ref>{{Cite web |title=DojaCode |url=https://thefwa.com/cases/dojacode |access-date=2025-04-14 |website=The FWA}}</ref>
+|-
+! rowspan="4" scope="row" |[[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Denmark)]] {{anchor|G}}
+| rowspan="4" |2021
+| Best International New Act
+| rowspan="2" |Herself
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Svidt |first=Ole Rosenstand |date=March 5, 2021 |title=GAFFA-Prisen – og vinderne er… |url=https://gaffa.dk/nyhed/147979/gaffa-prisen-og-vinderne-er |url-status=live |archive-url=https://web.archive.org/web/20210304224208/https://gaffa.dk/nyhed/147979/gaffa-prisen-og-vinderne-er |archive-date=March 4, 2021 |access-date=June 25, 2022 |website=[[Gaffa (magazine)|Gaffa]] |language=da}}</ref>
+|-
+| International Solo Artist of the Year
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=Afstemningen: GAFFA-Prisen 2021 |url=https://gaffa.dk/prisen/afstemningen |archive-url=https://web.archive.org/web/20210410185314/https://gaffa.dk/prisen/afstemningen |archive-date=April 10, 2021 |access-date=June 25, 2022 |website=[[Gaffa (magazine)|Gaffa]] |language=da}}</ref>
+|-
+| International Album of the Year
+| ''[[Hot Pink (album)|Hot Pink]]''
+| {{nom}}
+|-
+| International Song of the Year
+| {{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+|-
+! rowspan="2" scope="row" |Gail Awards
+| rowspan="2" |2023
+|Silver Award – Social
+| rowspan="2" |Doja Cat x Taco Bell: A "Contractual" Partnership 
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |title=Winners {{!}} The Gail Awards |url=https://www.awardcore.com/gailawards/winners/index.php?type= |access-date=2025-04-14 |website=www.awardcore.com}}</ref>
+|-
+|Silver Award – Engagement
+|{{Won}}
+|-
+! scope="row" | [[Mary Frances Gerety#Gerety Awards|Gerety Awards]]
+|2024
+|Bronze Award – Music (Craft Cut) 
+|"A Life In Sound" {{small|(ft.  [[Paint the Town Red (Doja Cat song)|Paint The Town Red]])}}
+|{{Won}}
+|<ref>{{Cite web |title=Gerety Awards Winners |url=https://www.geretyawards.com/winners |access-date=2025-04-15 |website=www.geretyawards.com |language=en}}</ref>
+|-
+! rowspan="19" scope="row" |[[Grammy Award]]s
+| rowspan="3" |[[63rd Annual Grammy Awards|2021]]
+| [[Grammy Award for Record of the Year|Record of the Year]]
+| rowspan="2" |{{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite news |last=Horton |first=Adrian |date=March 15, 2021 |title=Grammy Awards 2021: The Full List of Winners |url=https://www.theguardian.com/culture/2021/mar/14/grammy-awards-2021-winners-list |access-date=February 28, 2025 |work=[[The Guardian]] |language=en-GB}}</ref>
+|-
+|[[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+| {{nom}}
+|-
+| [[Grammy Award for Best New Artist|Best New Artist]]
+| Herself
+| {{nom}}
+|-
+| rowspan="8" |[[64th Annual Grammy Awards|2022]]
+|[[Grammy Award for Record of the Year|Record of the Year]]
+| rowspan="3" | {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+| rowspan="8" style="text-align:center;" |<ref>{{Cite news |date=April 3, 2022 |title=2022 Grammy Awards: The full List of Nominees and Winners |url=https://www.npr.org/2022/04/03/1090342877/2022-grammys-full-list-winners-nominees |access-date=February 28, 2025 |work=[[NPR Music]] |language=en}}</ref>
+|-
+| [[Grammy Award for Song of the Year|Song of the Year]]
+| {{nom}}
+|-
+| [[Grammy Award for Best Pop Duo/Group Performance|Best Pop Duo/Group Performance]]
+| {{won}}
+|-
+| rowspan="2" |[[Grammy Award for Album of the Year|Album of the Year]]
+|''[[Montero (album)|Montero]]'' {{small|(as a featured artist)}}
+| {{nom}}
+|-
+| rowspan="2" |''[[Planet Her]]'' (deluxe)
+| {{nom}}
+|-
+|[[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]
+| {{nom}}
+|-
+|[[Grammy Award for Best Rap Song|Best Rap Song]]
+|{{Sort|Best Friend|"[[Best Friend (Saweetie song)|Best Friend]]"}} {{small|([[Saweetie]] featuring Doja Cat)}}
+| {{nom}}
+|-
+|[[Grammy Award for Best Melodic Rap Performance|Best Melodic Rap Performance]]
+|{{Sort|Need to Know|"[[Need to Know (Doja Cat song)|Need to Know]]"}}
+| {{nom}}
+|-
+| rowspan="5" |[[65th Annual Grammy Awards|2023]]
+|[[Grammy Award for Record of the Year|Record of the Year]]
+| rowspan="3" |{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite news |date=February 6, 2023 |title=Grammy Awards 2023: See the Full List of Winners and Nominees |url=https://www.bbc.com/news/entertainment-arts-63636596 |access-date=February 28, 2025 |work=[[BBC News]] |language=en-GB}}</ref>
+|-
+|[[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+| {{nom}}
+|-
+|[[Grammy Award for Best Music Video|Best Music Video]]
+| {{nom}}
+|-
+|[[Grammy Award for Best Pop Duo/Group Performance|Best Pop Duo/Group Performance]]
+|{{Sort|I Like You (A Happier Song)|"[[I Like You (A Happier Song)]]"}} {{small|([[Post Malone]] featuring Doja Cat)}}
+| {{nom}}
+|-
+|[[Grammy Award for Best Rap Performance|Best Rap Performance]]
+|{{Sort|Vegas|"[[Vegas (Doja Cat song)|Vegas]]"}}
+| {{nom}}
+|-
+| rowspan="3" |[[66th Annual Grammy Awards|2024]]
+| [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+|{{Sort|Paint the Town Red|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"}}
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite news |date=February 5, 2024 |title=Winners at Grammy Awards 2024 – The Full List |url=https://www.bbc.com/news/entertainment-arts-67380225 |access-date=February 28, 2025 |work=[[BBC News]] |language=en-GB}}</ref>
+|-
+| [[Grammy Award for Best Rap Song|Best Rap Song]]
+| rowspan="2" |{{Sort|Attention|"[[Attention (Doja Cat song)|Attention]]"}}
+| {{nom}}
+|-
+| [[Grammy Award for Best Melodic Rap Performance|Best Melodic Rap Performance]]
+| {{nom}}
+|-
+! scope="row" |[[Guild of Music Supervisors Awards]]
+|2023
+|[[Guild of Music Supervisors Award for Best Song Written and/or Recording Created for a Film|Best Song Written and/or Recording Created for a Film]]
+| rowspan="2" |"[[Vegas (Doja Cat song)|Vegas]]"
+|{{nom}}
+|<ref>{{Cite magazine |last=Grein |first=Paul |date=March 6, 2023 |title='Everything Everywhere All at Once' Wins Big at 2023 Guild of Music Supervisors Awards: Full Winners List |url=https://www.billboard.com/music/awards/guild-of-music-supervisors-awards-2023-full-winners-list-1235280135/ |access-date=2025-04-30 |magazine=Billboard |language=en-US}}</ref>
+|-
+! scope="row" |[[Hollywood Creative Alliance|HCA Creative Arts Awards]] {{anchor|H}}
+|2023 
+|Best Original Song 
+|{{nom}}
+|<ref>{{Cite web |title='Everything Everywhere' Leads 2023 HCA Awards with 7 Wins – Awards Daily |url=https://www.awardsdaily.com/2023/02/24/everything-everywhere-leads-2023-hca-awards-with-7-wins/ |access-date=2025-04-30 |language=en-US}}</ref>
+|-
+! rowspan="11" scope="row" |[[:zh: Hit FM (中国国际广播电台)|Hit FM Music Awards]]
+| rowspan="2" |2021
+|New Artist of the Year 
+|Herself
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |title=Sina Visitor System |url=https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2F1712356403%2FK0I4e5NyF&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F110.0.0.0%20Safari%2F537.36%20Citoid%2FWMF%20%28mailto%3Anoc%40wikimedia.org%29&_rand=1746481584852&sudaref= |access-date=2025-05-05 |website=passport.weibo.com}}</ref>
+|-
+|Top 10 Singles
+|[[Say So]]
+|{{Won}}
+|-
+| rowspan="3" |2022
+|Collaboration of the Year 
+| rowspan="2" |"[[Kiss Me More]]" {{small|(featuring [[SZA]])}}
+|{{nom}}
+| rowspan="3" |<ref>{{Cite web |title=2022 HMA |url=https://grajqw.fanqier.cn/f/ikhsimcc/readonly |access-date=2025-05-02 |website=grajqw.fanqier.cn}}</ref>
+|-
+|Top 10 Singles
+|{{nom}}
+|-
+|Live Act of the Year 
+|Herself
+|{{nom}}
+|-
+| rowspan="3" |2023
+| rowspan="2" |Top 10 Singles 
+|"[[I Like You (A Happier Song)]]" {{small|(with [[Post Malone]])}}
+|{{won}}
+|<ref>{{Cite web |title=Sina Visitor System |url=https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2F7749920215%2FMpmi88Xh5&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F110.0.0.0%20Safari%2F537.36%20Citoid%2FWMF%20%28mailto%3Anoc%40wikimedia.org%29&_rand=1746211938178&sudaref= |access-date=2025-05-02 |website=passport.weibo.com}}</ref>
+|-
+| rowspan="2" |[[Woman (Doja Cat song)|Woman]]
+|{{nom}}
+| rowspan="2" |<ref>{{Cite web |title=2023 HMA |url=https://grajqw.fanqier.cn/f/wkwwpjih?continueFlag=a4d1792eaad17f7d405bed4cca42c743 |access-date=2025-05-05 |website=grajqw.fanqier.cn}}</ref>
+|-
+|Dolby Atmos Music Experience 
+|{{nom}}
+|-
+| rowspan="3" |2024
+|Female Artist of the Year
+|Herself          
+|{{nom}}
+| rowspan="3" |<ref>{{Cite web |title=Sina Visitor System |url=https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2F7749920215%2FNESntoTog&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F110.0.0.0%20Safari%2F537.36%20Citoid%2FWMF%20%28mailto%3Anoc%40wikimedia.org%29&_rand=1744611791927&sudaref= |access-date=2025-04-14 |website=passport.weibo.com}}</ref>
+|-
+|Top 10 Singles
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Won}}
+|-
+|Entertainment of the Year
+|Herself
+|{{Won}}
+|-
+! scope="row" | [[Hito Music Awards]]
+|2024
+|Song of the Year (Western)
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Won}}
+|<ref>{{Cite web |title=《2024 hito流行音樂獎》絕對音樂 絕對星勢力 |url=https://www.hitoradio.com/activities2024/2024HITOMUSICAWARDS/Awards_list.php |access-date=2025-04-14 |website=Hitoradio.com}}</ref>
+|-
+! scope="row" |[[Hungarian Music Awards]]
+|2024
+|International Rap or Hip-Hop Album or Recording of the Year 
+|[[Scarlet (Doja Cat album)|Scarlet]]
+|{{nom}}
+|<ref>{{Cite web |date=April 1, 2024 |title=Jelöltek 2024 |url=https://fonogram.hu/jeloltek-2024 |access-date=2025-05-03 |website=Fonogram |language=hu}}</ref>
+|-
+! rowspan="27" scope="row" |[[iHeartRadio Music Awards]] {{anchor|H}}
+| rowspan="3" |[[2021 iHeartRadio Music Awards|2021]]
+| Best New Pop Artist
+| Herself
+| {{won}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite magazine |last=Atkinson |first=Katie |date=May 27, 2021 |title=Here Are All the 2021 iHeartRadio Music Awards Winners |url=https://www.billboard.com/articles/news/awards/9579320/2021-iheartradio-music-awards-winners-list |url-status=live |archive-url=https://web.archive.org/web/20210530072535/https://www.billboard.com/articles/news/awards/9579320/2021-iheartradio-music-awards-winners-list |archive-date=May 30, 2021 |access-date=June 25, 2022 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| Favorite Music Video Choreography
+| rowspan="2" |{{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+|-
+| TikTok Bop of the Year
+| {{nom}}
+|-
+| rowspan="7" |[[2022 iHeartRadio Music Awards|2022]]
+|[[IHeartRadio Music Award for Female Artist of the Year|Female Artist of the Year]]
+|Herself
+| {{nom}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |last=DeSantis |first=Rachel |date=March 22, 2022 |title=iHeartRadio Music Awards 2022: See the Complete List of Winners |url=https://people.com/music/iheartradio-music-awards-2022-complete-winners-list/ |access-date=February 28, 2025 |website=[[People (magazine)|People]] |language=en}}</ref>
+|-
+| rowspan="2" |Best Collaboration
+| {{Sort|Best Friend|"[[Best Friend (Saweetie song)|Best Friend]]"}} {{small|([[Saweetie]] featuring Doja Cat)}}
+| {{nom}}
+|-
+| rowspan="4" |{{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+|-
+| Song of the Year
+| {{nom}}
+|-
+| [[iHeartRadio Music Award for Best Music Video|Best Music Video]]
+| {{nom}}
+|-
+| rowspan="2" |TikTok Bop of the Year
+| {{nom}}
+|-
+| {{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+| {{nom}}
+|-
+| rowspan="6" |[[2023 iHeartRadio Music Awards|2023]]
+|[[iHeartRadio Music Award for Artist of the Year|Artist of the Year]]
+| rowspan="2" |Herself
+|{{nom}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite magazine |last=Atkinson |first=Katie |date=March 28, 2023 |title=Here Are the 2023 iHeartRadio Music Awards Winners: Full List |url=https://www.billboard.com/music/awards/2023-iheartradio-music-awards-winners-list-1235293648/ |access-date=February 28, 2025 |magazine=[[Billboard (magazine)|Billboard]] |language=en-US}}</ref>
+|-
+|Most Played Titanium Award
+|{{won}}
+|-
+|Song of the Year
+|{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+|{{nom}}
+|-
+|Favorite Use of a Sample
+|{{Sort|Vegas|"[[Vegas (Doja Cat song)|Vegas]]"}}
+|{{nom}}
+|-
+| rowspan="2" |Best Collaboration
+|{{Sort|I Like You (A Happier Song)|"[[I Like You (A Happier Song)]]"}} {{small|([[Post Malone]] featuring Doja Cat)}}
+|{{nom}}
+|-
+|{{Sort|You Right|"[[You Right]]"}} {{small|(with [[the Weeknd]])}}
+|{{nom}}
+|-
+| rowspan="6" | [[2024 iHeartRadio Music Awards|2024]]
+| Pop Artist of the Year
+| rowspan="2" |Herself
+| {{nom}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite magazine |last=Atkinson |first=Katie |date=April 1, 2024 |title=Here Are the 2024 iHeartRadio Music Awards Winners |url=https://www.billboard.com/music/awards/2024-iheartradio-music-awards-winners-list-1235646726/ |access-date=February 28, 2025 |magazine=[[Billboard (magazine)|Billboard]] |publisher=}}</ref>
+|-
+| Favorite Tour Style
+| {{nom}}
+|-
+| Song of the Year
+| rowspan="4"| {{Sort|Paint the Town Red|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"}}
+| {{nom}}
+|-
+| Best Lyrics
+| {{nom}}
+|-
+| [[iHeartRadio Music Award for Best Music Video|Best Music Video]]
+| {{nom}}
+|-
+| TikTok Bop of the Year
+| {{nom}}
+|-
+| rowspan="3" |[[2025 iHeartRadio Music Awards|2025]]
+|[[iHeartRadio Music Award for Artist of the Year|Artist of the Year]]
+|Herself
+|{{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=January 22, 2025 |title=Taylor Swift & Morgan Wallen Lead Nominees at 2025 iHeartRadio Music Awards, Where Eras Tour Will Be Named 'Tour of the Century' |url=https://www.billboard.com/music/awards/2025-iheartradio-music-awards-nominations-full-list-taylor-swift-morgan-wallen-1235880128/ |url-status=live |archive-url=https://web.archive.org/web/20250123093552/https://www.billboard.com/music/awards/2025-iheartradio-music-awards-nominations-full-list-taylor-swift-morgan-wallen-1235880128/ |archive-date=January 23, 2025 |access-date=February 28, 2025 |magazine=[[Billboard (magazine)|Billboard]] |language=en-US}}</ref>
+|-
+|Song of the Year
+| rowspan="2" |{{Sort|Agora Hills|"[[Agora Hills]]"}}
+|{{nom}}
+|-
+|Pop Song of the Year
+|{{nom}}
+|-
+| rowspan="2" | [[2026 iHeartRadio Music Awards|2026]]
+| [[iHeartRadio Music Award for Best Music Video|Best Music Video]]
+| rowspan="2" | {{Sort|Born Again|"[[Born Again (Lisa song)|Born Again]]"}} {{small|([[Lisa (rapper)|Lisa]] featuring Doja Cat and [[Raye]])}}
+| {{nom}}
+| style="text-align:center" rowspan="2" | <ref>{{cite magazine|last=Millman|first=Ethan|url=https://www.hollywoodreporter.com/music/music-news/iheartradio-music-award-nominations-taylor-swift-leads-1236467699/|title=iHeartRadio Music Award Nominations: Taylor Swift Leads With Nine|date=January 8, 2026|magazine=[[The Hollywood Reporter]]|access-date=January 8, 2026|archive-date=January 8, 2026|archive-url=https://web.archive.org/web/20260108230851/https://www.hollywoodreporter.com/music/music-news/iheartradio-music-award-nominations-taylor-swift-leads-1236467699/|url-status=live}}</ref>
+|-
+| Favorite K-pop Collab
+| {{nom}}
+|-
+! rowspan="6" scope="row" |[[iHeartRadio Music Awards|iHeartRadio Titanium Music Awards]]
+|2020
+| rowspan="6" |One billion total spins on iHeartRadio stations
+|"[[Say So]]"
+|{{won}}
+| style="text-align: center;" |<ref>{{Cite magazine |last=Aniftos |first=Rania |date=2021-01-08 |title=Ariana Grande, Justin Bieber, The Weeknd & More Earn iHeartRadio Titanium Awards for 1 Billion Spins in 2020 |url=https://www.billboard.com/music/pop/ariana-grande-justin-bieber-the-weeknd-iheartradio-titanium-awards-billion-spins-9502016/ |access-date=2025-07-02 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2021
+|{{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Reul |first=Katie |date=February 3, 2023 |title=Adele, Doja Cat and Harry Styles Among iHeartRadio Titanium Award Recipients |url=https://variety.com/2023/music/awards/adele-doja-cat-harry-styles-iheartradio-titanium-award-1235512206/ |url-status=live |archive-url=https://web.archive.org/web/20230207155146/https://variety.com/2023/music/awards/adele-doja-cat-harry-styles-iheartradio-titanium-award-1235512206/ |archive-date=February 7, 2023 |access-date=February 7, 2023 |website=[[Variety (magazine)|Variety]] |language=en-US}}</ref>
+|-
+|2022
+|{{Sort|Need to Know|"[[Need to Know (Doja Cat song)|Need to Know]]"}}
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite magazine |last=Aniftos |first=Rania |date=February 2, 2023 |title=Doja Cat, Lil Nas X, Glass Animals & More Earn iHeartRadio Titanium Awards for 1 Billion Spins |url=https://www.billboard.com/music/awards/2023-titanium-awards-doja-cat-lil-nas-x-glass-animals-1235209915/ |url-status=live |archive-url=https://web.archive.org/web/20240314204528/https://www.billboard.com/music/awards/2023-titanium-awards-doja-cat-lil-nas-x-glass-animals-1235209915/ |archive-date=March 14, 2024 |access-date=February 28, 2025 |magazine=[[Billboard (magazine)|Billboard]] |language=en}}</ref>
+|-
+|2023
+|{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+|{{Won}}
+|style="text-align:center;"|<ref>{{Cite magazine |last=Aniftos |first=Rania |date=June 20, 2023 |title=Doja Cat, Ed Sheeran, Jack Harlow & More Earn iHeartRadio Titanium Awards for 1 Billion Spins |url=https://www.billboard.com/music/awards/iheartradio-titanium-awards-ed-sheeran-doja-cat-jack-harlow-1235357051/ |url-status=live |archive-url=https://web.archive.org/web/20230620180011/https://www.billboard.com/music/awards/iheartradio-titanium-awards-ed-sheeran-doja-cat-jack-harlow-1235357051/ |archive-date=June 20, 2023 |access-date=December 25, 2024 |magazine=[[Billboard (magazine)|Billboard]] |language=en}}</ref>
+|-
+| rowspan="2" |2025
+|"[[Agora Hills]]"
+|{{Won}}
+| rowspan="2" |<ref>{{Cite magazine |last=Atkinson |first=Katie |date=May 23, 2025 |title=Sabrina Carpenter, SZA, Shaboozey & More Earn 2025 iHeartRadio Titanium Awards for 1 Billion Spins |url=https://www.billboard.com/music/awards/2025-iheartradio-titanium-awards-billion-spins-sabrina-sza-1235979349/ |access-date=2025-05-29 |magazine=Billboard |language=en-US}}</ref>
+|-
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Won}}
+|-
+! scope="row" |Iberian Festival Awards 
+|2025
+|Best Live Performance (Int.) 
+|Herself at [[Rock in Rio Lisboa]]
+|{{Won}}
+|<ref>{{Cite web |title=2025 WINNERS |url=https://www.talkfest.eu/2025-winners |access-date=2025-05-01 |website=talkfest |language=en}}</ref>
+|-
+! rowspan="8" scope="row" | Intensive Watch Awards {{Efn|The Intensive Watch Awards are an awards created by the Intensive Watch Company, a company that monitors radio spins, ads and illegal ads in Thailand. Each month, one song is awarded for being the most popular on TV & Radio in Thailand. The annual awards are based on performance of the songs on Radio & TV}}
+| rowspan="2" |2021
+|Song of the Month – August (International)
+| rowspan="2" |"[[Like That (Doja Cat song)|Like That]]"{{Small|(featuring [[Gucci Mane]])}}
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |last=Intensive Watch |first=Awards |title=Intensive Watch: Song of the Year 2021 |url=https://x.com/intensivewatch/status/1355060723966070785?t=0FsPHwIF9UvghDNw1oA-Ww&s=19 }}</ref>
+|-
+| rowspan="2" |Song of the Year (International)
+|{{runner-up}}
+|-
+| rowspan="3" |2022
+|"[[I Like You (A Happier Song)]]" {{Small|(with [[Post Malone]])}}
+|{{Won}}
+|<ref name=":2">{{Cite web |last=Intensive |first=Watch |date= |title=Intensive Watch: Song of the Year |url=https://x.com/intensivewatch/status/1610525519753408512?t=dKEB9T6fC3aMBR7T0kafzA&s=19 |website=}}</ref>
+|-
+|Song of the Month – June (International) 
+|"[[Freaky Deaky (song)|Freaky Deaky]]"
+|{{Won}}
+|<ref>{{Cite web |last=Intensive Watch |first=Thailand |title=International Song of the Month Award |url=https://x.com/intensivewatch/status/1542770216136212480?t=anlW1v6SXoD4pnO8kAZiXw&s=19}}</ref>
+|-
+|Song of the Month – August (International)
+|"[[I Like You (A Happier Song)]]" {{small|(with [[Post Malone]])}}
+|{{Won}}
+|<ref name=":2" />
+|-
+| rowspan="3" |2023
+|Song of the Month – October (International) 
+| rowspan="3" |"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Won}}
+| rowspan="3" |<ref>{{Cite web |title=Home |url=https://ecomicrolab.com/?d02m4hd3kl6c73brr280 |access-date=2025-04-20 |website=Intensive Watch |language=en-US}}</ref>
+|-
+|Song of the Month – November (International) 
+|{{Won}}
+|-
+|Song of the Year (International)
+|{{Runner-up}}
+|-
+! rowspan="2" scope="row" |[[Joox Thailand Music Awards]] {{anchor|J}}
+| rowspan="2" |2022
+|International Song of the Year 
+|"[[Kiss Me More]]"
+|{{nom}}
+| rowspan="2" style="text-align: center;" |<ref>{{Cite web |date=March 10, 2022 |title=JOOX Thailand Music Awards 2022 เปิดโหวตแล้ว! พร้อมสุดยอดรางวัลดนตรีแห่งปี 12 สาขา |url=https://www.sanook.com/music/2442081/ |access-date=2025-05-09 |website=www.sanook.com/music |language=th}}</ref>
+|-
+|Top Social Global Artist of the Year 
+|Herself
+|{{nom}}
+|-
+! scope="row" |[[Juno Award]]s
+| [[Juno Awards of 2022|2022]]
+| [[Juno Award for International Album of the Year|International Album of the Year]]
+| ''[[Planet Her]]''
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |date=May 16, 2022 |title=Here Are All the 2022 Juno Award Winners |url=https://www.cbc.ca/music/junos/here-are-all-the-2022-juno-award-winners-1.6453668https://www.cbc.ca/music/junos/here-are-all-the-2022-juno-award-winners-1.6453668 |url-status=live |archive-url=https://web.archive.org/web/20241225103526/https://www.cbc.ca/music/junos/here-are-all-the-2022-juno-award-winners-1.6453668 |archive-date=December 25, 2024 |access-date=February 28, 2025 |website=[[Canadian Broadcasting Corporation]]}}</ref>
+|-
+! scope="row" | [[List of film awards|Las Vegas Film Critics Society Awards]] {{anchor|L}}
+|2022
+|Best Original Song
+|"[[Vegas (Doja Cat song)|Vegas]]"
+|{{Won}}
+|<ref>{{Cite web |title=Las Vegas Film Critics SocietySierra Award Winners |url=http://www.lvfcs.org/sierra-award-winners.html |access-date=2025-04-14 |website=www.lvfcs.org}}</ref>
+|-
+! scope="row" |[[Latin American Music Awards]]
+| [[Latin American Music Awards of 2021|2021]]
+| Favorite Video
+| {{Sort|Del Mar|"[[Del Mar (song)|Del Mar]]"}} {{small|(with [[Ozuna]] and [[Sia]])}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite magazine |date=March 3, 2021 |title=Karol G & J Balvin Lead 2021 Latin American Music Awards Nominations |url=https://www.billboard.com/music/latin/latin-american-music-awards-2021-nominations-complete-list-9533523/ |url-status=live |magazine=Billboard |archive-url=https://web.archive.org/web/20210427200736/https://www.billboard.com/articles/columns/latin/9533523/latin-american-music-awards-2021-nominations-complete-list |archive-date=April 27, 2021 |access-date=June 25, 2022}}</ref>
+|-
+! rowspan="4" scope="row" |[[List of advertising awards|London International Awards]]
+| rowspan="2" |2023
+|Use of Social Media & Influencers
+| rowspan="2" |Doja Cat x Taco Bell: Mexican Pizza 
+|{{nom}}
+| rowspan="4" |<ref>{{Cite web |title=LIA Winners & Finalists {{!}} London International Awards |url=https://www.liaawards.com/winners/archive/ |access-date=2025-04-15 |website=www.liaawards.com}}</ref>
+|-
+|Use of TikTok
+|{{nom}}
+|-
+| rowspan="2" |2024
+|Bronze Award – Production & Post-Production 
+| rowspan="2" |'A Life in Sound' {{small|(ft. [[Paint the Town Red (Doja Cat song)|Paint The Town Red]])}}
+|{{Won}}
+|-
+|Bronze Award – Use of Music, Direction
+|{{Won}}
+|-
+! scope="row" | [[Lo Nuestro Awards]]
+|2022
+|Crossover Collaboration of the Year 
+|"[[Del Mar (song)|Del Mar]]"
+|{{nom}}
+|<ref>{{Cite web |author=Por Por The Associated Press|agency=Associated Press |date=January 26, 2022 |title=Toda la lista de nominados a Premio Lo Nuestro 2022 |url=https://www.latimes.com/espanol/entretenimiento/articulo/2022-01-25/lista-de-nominados-al-premio-lo-nuestro-2022 |access-date=2025-04-15 |website=Los Angeles Times en Español |language=es-US}}</ref>
+|-
+! rowspan="2" scope="row" | [[LOS40 Music Awards]]
+| [[LOS40 Music Awards 2020|2020]]
+| [[Premios 40 Principales for Best International New Artist|Best International New Act]]
+| rowspan="2" | Herself
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |date=December 6, 2020 |title=Complete list of 2020 LOS40 Music Awards winners |url=https://www.explica.co/complete-list-of-2020-los40-music-awards-winners/ |url-status=dead |archive-url=https://web.archive.org/web/20210119173634/https://www.explica.co/complete-list-of-2020-los40-music-awards-winners/ |archive-date=January 19, 2021 |access-date=June 25, 2022 |website=[[Viputheshwar Sitaraman#Explica|Explica]] |language=es}}</ref>
+|-
+|[[LOS40 Music Awards 2021|2021]]
+|[[Premios 40 Principales for Best International Artist|Best International Act]]
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |date=October 5, 2021 |title=LOS40 Music Awards 2021 – Nominados |url=https://los40.com/especiales/los40-music-awards/2021/nominados/ |url-status=live |archive-url=https://web.archive.org/web/20211006005201/https://los40.com/especiales/los40-music-awards/2021/nominados/ |archive-date=October 6, 2021 |access-date=June 25, 2022 |website=[[Los 40]] |language=Spanish}}</ref>
+|-
+! scope="row" |[[Marketing Week|Marketing Week Awards]] {{anchor|M}}
+|2023
+|Best Use of Influencer 
+|Doja Cat x JBL: "JBL Dares to Doja"
+|{{Won}}
+|<ref>{{Cite web |date=July 13, 2023 |title=2023 Winners Showcase {{!}} Marketing Week Awards |url=https://www.marketingweek.com/event/marketing-week-awards/2023-shortlist/ |access-date=2025-04-14 |website=Marketing Week |language=en}}</ref>
+|-
+! scope="row"| [[MTV Millennial Awards]]
+| [[2021 MTV Millennial Awards|2021]]
+| Global Hit of the Year
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite news |date=June 7, 2021 |title=La lista completa de los nominados a los Premios MTV MIAW 2021 |publisher=UnoTV |url=https://www.unotv.com/entretenimiento/la-lista-completa-de-los-nominados-a-los-premios-mtv-miaw-2021/ |url-status=live |access-date=June 25, 2022 |archive-url=https://web.archive.org/web/20210607210401/https://www.unotv.com/entretenimiento/la-lista-completa-de-los-nominados-a-los-premios-mtv-miaw-2021/ |archive-date=June 7, 2021}}</ref>
+|-
+! rowspan="3" scope="row" |[[MTV Millennial Awards Brazil]]
+| rowspan="2" |[[2020 MTV MIAW Awards Brazil|2020]]
+| Global Hit
+| rowspan="2" |{{Sort|Say So|"[[Say So]]"}} {{small|(featuring [[Nicki Minaj]])}}
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web |date=September 24, 2020 |title=MTV Miaw 2020: Confira os vencedores da premiação |url=https://www.uol.com.br/splash/noticias/2020/09/24/mtv-miaw-2020-vencedores.htm |url-status=live |archive-url=https://web.archive.org/web/20200928034313/https://www.uol.com.br/splash/noticias/2020/09/24/mtv-miaw-2020-vencedores.htm |archive-date=September 28, 2020 |access-date=June 25, 2022 |work=Splash |publisher=[[Universo Online|UOL]] |language=pt}}</ref>
+|-
+| rowspan="2" |International Collaboration
+| {{nom}}
+|-
+| 2021
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |date=August 23, 2021 |title=Luísa Sonza, Anitta, Pabllo Vittar: confira os indicados do 'MTV MIAW 2021' |trans-title=Luísa Sonza, Anitta, Pabllo Vittar: check out the 'MTV MIAW 2021' nominees |url=https://www.uol.com.br/splash/noticias/2021/08/23/indicacoes-e-categorias-mtv-miaw-2021.htm |url-status=live |archive-url=https://web.archive.org/web/20210823142756/https://www.uol.com.br/splash/noticias/2021/08/23/indicacoes-e-categorias-mtv-miaw-2021.htm |archive-date=August 23, 2021 |access-date=June 25, 2022 |publisher=[[Universo Online|UOL]] |language=pt}}</ref>
+|-
+! scope="row" | [[MTV Movie & TV Awards]]
+|2023
+|Best Song
+|"[[Vegas (Doja Cat song)|Vegas]]"
+|{{nom}}
+|<ref>{{Cite web |title=2023 MTV Movie & TV Awards Winners: See The Full List |url=https://www.mtv.com/info-page/x3xmyg/2023-mtv-movie-tv-awards-winners-see-the-full-list |access-date=2025-04-18 |website=MTV |language=en}}</ref>
+|-
+! rowspan="17" scope="row" |[[MTV Europe Music Awards]]
+| rowspan="2" |[[2020 MTV Europe Music Awards|2020]]
+| [[MTV Europe Music Award for Best Push Act|Best Push Act]]
+| rowspan="5" |Herself
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref name=":15">{{Cite web|last=Hosken|first=Patrick|date=November 9, 2020|title=2020 MTV EMA Winners: See The Full List|url=http://www.mtv.com/news/3171512/mtv-ema-2020-winners/|access-date=June 25, 2022|website=[[MTV News]]|archive-date=November 8, 2020|archive-url=https://web.archive.org/web/20201108231055/http://www.mtv.com/news/3171512/mtv-ema-2020-winners/|url-status=dead}}</ref>
+|-
+| [[MTV Europe Music Award for Best New Act|Best New Act]]
+| {{won}}
+|-
+| rowspan="6" |[[2021 MTV Europe Music Awards|2021]]
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| {{nom}}
+| rowspan="6" style="text-align:center;" |<ref name=":27">{{cite magazine |last=Grein |first=Paul |date=October 20, 2021 |title=Justin Bieber Leads 2021 MTV EMA Nominations |url=https://www.billboard.com/articles/news/awards/9647596/2021-mtv-ema-nominations/ |url-status=live |archive-url=https://web.archive.org/web/20211020101432/https://www.billboard.com/articles/news/awards/9647596/2021-mtv-ema-nominations/ |archive-date=October 20, 2021 |access-date=June 25, 2022 |magazine=Billboard}}</ref>
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| rowspan="3" |{{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| {{nom}}
+|-
+| rowspan="2"|[[MTV Europe Music Award for Best Collaboration|Best Collaboration]]
+| {{won}}
+|-
+| rowspan="4"|[[2022 MTV Europe Music Awards|2022]]
+| {{Sort|I Like You (A Happier Song)|"[[I Like You (A Happier Song)]]"}} {{small|([[Post Malone]] featuring Doja Cat)}}
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite web |last=Szalai |first=Georg |date=October 12, 2022 |title=Harry Styles Leads Nominations for MTV EMAs |url=https://www.hollywoodreporter.com/news/music-news/mtv-europe-music-awards-emas-2022-nominations-list-nominees-1235239755/ |access-date=October 12, 2022 |website=[[The Hollywood Reporter]] |language=en-US |url-status=live |archive-url=https://web.archive.org/web/20221025021646/https://www.hollywoodreporter.com/news/music-news/mtv-europe-music-awards-emas-2022-nominations-list-nominees-1235239755/ |archive-date=October 25, 2022}}</ref>
+|-
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| {{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| rowspan="2"|Herself
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{nom}}
+|-
+| rowspan="4"|[[2023 MTV Europe Music Awards|2023]]
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| rowspan="2"| {{Sort|Paint the Town Red|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"}}
+| {{Nominated}}
+| rowspan="4" align="center"|<ref>{{Cite magazine |last=Kaufman |first=Gil |date=October 4, 2023 |title=Taylor Swift, Olivia Rodrigo and SZA Lead 2023 MTV EMAs Nominations: See List |url=https://www.billboard.com/music/awards/2023-mtv-emas-nominations-list-1235432723/ |access-date=October 4, 2023 |magazine=[[Billboard (magazine)|Billboard]] |archive-date=October 9, 2023 |archive-url=https://web.archive.org/web/20231009150344/https://www.billboard.com/music/awards/2023-mtv-emas-nominations-list-1235432723/ |url-status=live }}</ref>
+|-
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| {{Nominated}}
+|-
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| rowspan="4"| Herself
+| {{Nominated}}
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{Nominated}}
+|-
+| [[2024 MTV Europe Music Awards|2024]]
+| [[MTV Europe Music Award for Best Live Act|Best Live]]
+| {{nom}}
+| align="center"|<ref>{{cite web|url=https://www.officialcharts.com/chart-news/mtv-ema-nominees-2024-full/|title=MTV EMA 2024 nominees: Taylor Swift, Burna Boy, Ariana Grande and more|date=October 8, 2024|access-date=December 25, 2024|publisher=[[Official Charts Company]]|first=Carl|last=Smith|archive-date=October 8, 2024|archive-url=https://web.archive.org/web/20241008135408/https://www.officialcharts.com/chart-news/mtv-ema-nominees-2024-full/|url-status=live}}</ref><br/><ref>{{cite news|url=https://people.com/mtv-emas-2024-complete-winners-list-8741964|title=MTV EMAs 2024: See the Complete Winners List!|magazine=Billboard|last=Saunders|first=David|date=November 10, 2024|accessdate=December 25, 2024|archive-date=November 11, 2024|archive-url=https://archive.today/20241111045823/https://people.com/mtv-emas-2024-complete-winners-list-8741964|url-status=live}}</ref>
+|-
+! rowspan="28" scope="row" |[[MTV Video Music Award]]s
+| rowspan="4" |[[2020 MTV Video Music Awards|2020]]
+| [[MTV Video Music Award for Push Best New Artist|Push Best New Artist]]
+| {{won}}
+| rowspan="4" style="text-align:center;" |<ref name=":3">{{cite news|last=Hosken|first=Patrick|date=August 30, 2020|title=2020 MTV VMA Winners: see the full list|publisher=[[MTV News]]|url=http://www.mtv.com/news/3169506/vmas-winners-list-2020/|access-date=June 25, 2022|archive-date=August 31, 2020|archive-url=https://web.archive.org/web/20200831025120/http://www.mtv.com/news/3169506/vmas-winners-list-2020/|url-status=dead}}</ref>
+|-
+| [[MTV Video Music Awards for Song of the Year|Song of the Year]]
+| rowspan="3" |{{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Direction|Best Direction]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{nom}}
+|-
+| rowspan="6" |[[2021 MTV Video Music Awards|2021]]
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| rowspan="2" |{{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+| rowspan="5" style="text-align:center;"| <ref name="2021 VMAs">{{cite web |last=Seemayer |first=Zach |date=September 12, 2021 |title=2021 MTV VMAs: The Complete Winners List |url=https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/ |url-status=live |archive-url=https://web.archive.org/web/20210811160219/https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/ |archive-date=August 11, 2021 |access-date=June 25, 2022 |website=[[Entertainment Tonight]]}}</ref>
+|-
+| [[MTV Video Music Award for Best Collaboration|Best Collaboration]]
+| {{won}}
+|-
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{Sort|Best Friend|"[[Best Friend (Saweetie song)|Best Friend]]"}} {{small|([[Saweetie]] featuring Doja Cat)}}
+| {{won}}
+|-
+| [[MTV Video Music Award for Best Visual Effects|Best Visual Effects]]
+| {{Sort|You Right|"[[You Right]]"}} {{small|(with [[the Weeknd]])}}
+| {{nom}}
+|-
+| [[MTV Video Music Award for Artist of the Year|Artist of the Year]]
+| Herself
+| {{nom}}
+|-
+| [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{Sort|Need to Know|"[[Need to Know (Doja Cat song)|Need to Know]]"}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |date=September 3, 2021 |title=Vote for the MTV VMA Group of the Year and Song of the Summer starting tomorrow |url=https://lakesmedianetwork.com/ac/vote-for-the-mtv-vma-group-of-the-year-and-song-of-the-summer-starting-tomorrow/ |url-status=live |archive-url=https://web.archive.org/web/20210904002725/https://lakesmedianetwork.com/ac/vote-for-the-mtv-vma-group-of-the-year-and-song-of-the-summer-starting-tomorrow/ |archive-date=September 4, 2021 |access-date=June 25, 2022 |website=Lakes Media Network}}</ref>
+|-
+| rowspan="8" |[[2022 MTV Video Music Awards|2022]]
+|[[MTV Video Music Award for Video of the Year|Video of the Year]]
+| rowspan="4" |{{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+|{{nom}}
+| rowspan="8" style="text-align:center;" |<ref>{{Cite web |date=August 28, 2022 |title=MTV VMAs 2022: See All the Winners Here |url=https://www.vogue.com/article/mtv-vmas-2022-winners-list |archive-url=https://web.archive.org/web/20221003070939/https://www.vogue.com/article/mtv-vmas-2022-winners-list |archive-date=October 3, 2022 |access-date=November 3, 2022 |website=[[Vogue (magazine)|Vogue]] |language=en-US}}</ref>
+|-
+|[[MTV Video Music Awards for Song of the Year|Song of the Year]]
+|{{nom}}
+|-
+|[[MTV Video Music Award for Best Pop Video|Best Pop]]
+|{{nom}}
+|-
+|[[MTV Video Music Award for Best Choreography|Best Choreography]]
+|{{won}}
+|-
+|[[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| rowspan="2" |{{Sort|Get into It (Yuh)|"[[Get Into It (Yuh)]]"}}
+|{{nom}}
+|-
+|[[MTV Video Music Award for Best Editing|Best Editing]]
+|{{nom}}
+|-
+| rowspan="2"|[[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{Sort|Vegas|"[[Vegas (Doja Cat song)|Vegas]]"}}
+| {{nom}}
+|-
+| {{Sort|I Like You (A Happier Song)|"[[I Like You (A Happier Song)]]"}} {{small|([[Post Malone]] featuring Doja Cat)}}
+| {{nom}}
+|- 
+| rowspan="6"|[[2023 MTV Video Music Awards|2023]]
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| rowspan="3"|{{Sort|Attention|"[[Attention (Doja Cat song)|Attention]]"}}
+| {{nom}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite web |url=https://pitchfork.com/news/mtv-vmas-2023-nominees-announced-see-the-full-list-here/ |access-date=August 8, 2023 |website=[[Pitchfork (website)|Pitchfork]] |title=MTV VMAs 2023 Nominees Announced: See the Full List Here |date=August 8, 2023 |archive-date=September 13, 2023 |archive-url=https://web.archive.org/web/20230913104014/https://pitchfork.com/news/mtv-vmas-2023-nominees-announced-see-the-full-list-here/ |url-status=live }}</ref>
+|-
+| [[MTV Video Music Award for Best Direction|Best Direction]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{won}}
+|-
+| [[MTV Video Music Award for Best Collaboration|Best Collaboration]]
+| {{Sort|I Like You (A Happier Song)|"[[I Like You (A Happier Song)]]"}} {{small|([[Post Malone]] featuring Doja Cat)}}
+| {{nom}}
+|-
+| [[MTV Video Music Award for Artist of the Year|Artist of the Year]]
+| Herself
+| {{nom}}
+|-
+| [[MTV Video Music Award for Song of Summer|Song of the Summer]]
+| rowspan="2"| {{Sort|Paint the Town Red|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"}}
+| {{nom}}
+|-
+| rowspan="1"|[[2024 MTV Video Music Awards|2024]]
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| {{nom}}
+| rowspan="1" style="text-align:center;" |<ref>{{Cite web |title=2024 MTV VMA nominations: See the full list |url=https://abcnews.go.com/GMA/Culture/2024-mtv-vma-nominations-full-list/story?id=112618357 |access-date=August 17, 2024 |website=ABC News |language=en |archive-date=September 7, 2024 |archive-url=https://web.archive.org/web/20240907010701/https://abcnews.go.com/GMA/Culture/2024-mtv-vma-nominations-full-list/story?id=112618357 |url-status=live }}</ref>
+|-
+| rowspan="2"| [[2025 MTV Video Music Awards|2025]]
+| [[MTV Video Music Award for Best K-Pop|Best K-Pop]]
+| {{Sort|Born Again|"[[Born Again (Lisa song)|Born Again]]"}} {{small|([[Lisa (rapper)|Lisa]] featuring Doja Cat and [[Raye]])}}
+| {{won}}
+| style="text-align:center;" | <ref>{{cite magazine|last=Green|first=Walden|date=September 7, 2025|title=MTV VMAs 2025 Winners: See the Full List Here|url=https://pitchfork.com/news/mtv-vmas-2025-winners-see-the-full-list-here/|url-status=live|magazine=[[Pitchfork (magazine)|Pitchfork]]|archive-url=https://archive.today/20250908040318/https://pitchfork.com/news/mtv-vmas-2025-winners-see-the-full-list-here/|archive-date=September 8, 2025|access-date=September 8, 2025}}</ref>
+|-
+| rowspan="2" | [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{Sort|Jealous Type|"[[Jealous Type]]"}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite magazine|url=https://www.billboard.com/music/awards/2025-mtv-vmas-social-categories-nominations-full-list-1236054338/|title=Tate McRae, Sabrina Carpenter & More Nominated in Social Categories at 2025 VMAs: Full List|last=Grein|first=Paul|date=August 29, 2025|magazine=[[Billboard (magazine)|Billboard]]|archive-url=https://web.archive.org/web/20250829134737/https://www.billboard.com/music/awards/2025-mtv-vmas-social-categories-nominations-full-list-1236054338/|archive-date=August 29, 2025|url-status=live|access-date=August 29, 2025}}</ref>
+|-
+|[[2026 MTV Video Music Awards|2026]]
+|"[[Okayyy]]"
+([[Latto]] featuring Doja Cat)
+|
+| style="text-align: center;" |
+|-
+! scope="row" |[[MTV Video Music Awards Japan]]
+|[[2020 MTV Video Music Awards Japan|2020]]
+|Best New International Artist Video
+| rowspan="2" |{{Sort|Say So|"[[Say So]]"}}
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |title=VMAJ: 2020 Winners |url=http://www2.mtvjapan.com/vmaj/2020/winners.html |archive-url=https://archive.today/20201211194233/http://www2.mtvjapan.com/vmaj/2020/winners.html |archive-date=December 11, 2020 |access-date=June 25, 2022 |website=[[MTV Japan]]}}</ref>
+|-
+! rowspan="2" scope="row" |[[MTV (British and Irish TV channel)|MTV Video Play Awards]]
+| 2020
+| Top 10 Music Videos
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |date=December 16, 2020 |title=2020 MTV Video Play Awards: Top 10 Music Videos |url=https://www.mtv.co.uk/news/rz42p3/the-weeknd-blinding-lights-was-mtvs-most-played-video-of-2020 |url-status=live |archive-url=https://web.archive.org/web/20201217180137/http://www.mtv.co.uk/the-weeknd/news/the-weeknd-blinding-lights-was-mtvs-most-played-video-of-2020 |archive-date=December 17, 2020 |access-date=June 25, 2022 |website=[[MTV UK]]}}</ref>
+|-
+| 2021
+| Top 20 Music Videos
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |date=December 14, 2021 |title=The Weeknd's 'Save Your Tears' Was MTV's Most Played Video of 2021! |url=https://www.mtv.co.uk/news/4cptf3/the-weeknds-save-your-tears-was-mtvs-most-played-video-of-2021 |url-status=live |archive-url=https://web.archive.org/web/20211214120657/http://www.mtv.co.uk/the-weeknd/news/the-weeknds-save-your-tears-was-mtvs-most-played-video-of-2021 |archive-date=December 14, 2021 |access-date=June 25, 2022 |website=[[MTV]]}}</ref>
+|-
+! scope="row" | [[List of architecture awards|Muse Awards]]
+|2024
+|Gold Award – Event – Concert 
+|[[The Scarlet Tour]] {{small|(Set & Stage Pieces)}}
+|{{Won}}
+|<ref>{{Cite web |last=Awards |first=MUSE Advertising |title=Doja Cat The Scarlet Tour, Set & Stage Pieces by NEWSUBSTANCE |url=https://museaward.com/winner-info.php?id=229560 |access-date=2025-04-15 |website=MUSE Advertising Awards |language=en}}</ref>
+|-
+! rowspan="4" scope="row" |MusicDaily Awards 
+| rowspan="3" |2020
+|Best New Artist 
+|Herself
+|{{won}}
+| rowspan="3" |<ref>{{Cite web |last=MusicDaily |first=HU |date=December 28, 2020 |title=MusicDaily Awards 2020 |url=https://x.com/MusicDailyHU/status/1343611957874720770?t=0VmM4k0aL-RcyRHp7FRBAg&s=19 |access-date=April 14, 2025 |website=X}}</ref>
+|-
+|Best Viral TikTok Song
+|"[[Say So]]"
+|{{Won}}
+|-
+| rowspan="2" |Collaboration of the Year 
+|"[[Say So Remix]]"
+|{{Won}}
+|-
+|2021
+|"[[34+35 Remix|34+35 (Remix)]]" {{small|(with [[Ariana Grande]] and [[Megan Thee Stallion]])}}
+|{{Won}}
+|<ref>{{Cite web |title=MUSICDAILY AWARDS 2021 |url=https://musicdaily.hu/awards/en.html |access-date=2025-04-14 |website=musicdaily.hu}}</ref>
+|-
+! scope="row" | Music+Sound Awards
+|2024
+|Best Sync in Online, Social + Digital Advertising
+|"A Life in Sound" {{small|(ft. [[Paint the Town Red (Doja Cat song)|Paint The Town Red]])}}
+|{{Won}}
+|<ref>{{Cite web |title=2024 Sync Winners |url=https://www.masawards.com/2024-sync-winners |access-date=2025-04-15 |website=Music+Sound Awards |language=en-GB}}</ref>
+|-
+! scope="row" rowspan="4" |[[MVPA Awards]]
+| rowspan="4" |2021
+| Best Pop Video
+| rowspan="3" | {{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+| rowspan="2" style="text-align:center;" | <ref name=":33">{{Cite web |date=December 17, 2020 |title=The 2020 MVPA Awards Nominations are Here |url=https://www.mvpa.comproject//post/2020-mvpa-awards |access-date=June 25, 2022 |website=[[MVPA Awards|Music Video Production Association]]}}{{Dead link|date=April 2022|bot=InternetArchiveBot|fix-attempted=yes}}</ref>
+|-
+| Best Cinematography in a Video
+| {{nom}}
+|-
+| Best Colour Grading in a Video
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Gottlieb |first=Steven |date=December 17, 2021 |title=2020 MVPA Award Winners |url=https://www.videostatic.com/news/2021/12/17/mvpa-award-winners |url-status=live |archive-url=https://web.archive.org/web/20211219161540/https://www.videostatic.com/news/2021/12/17/mvpa-award-winners |archive-date=December 19, 2021 |access-date=June 25, 2022 |publisher=VideoStatic}}</ref>
+|-
+| Best Lockdown Video
+| {{Sort|To Be Young|"[[To Be Young]]"}} {{small|([[Anne-Marie]] featuring Doja Cat)}}
+| {{nom}}
+| style="text-align:center;" | <ref name=":33" />
+|-
+! rowspan="5" scope="row" |[[NAACP Image Awards]] {{anchor|N}}
+| [[52nd NAACP Image Awards|2021]]
+| rowspan="2" | [[NAACP Image Award for Outstanding New Artist|Outstanding New Artist]]
+|Herself
+| {{Won}}
+| style="text-align:center;" |<ref>{{cite magazine |last1=Davis |first1=Clayton |date=March 27, 2021 |title=2021 NAACP Image Awards Winners: Complete List |url=https://www.billboard.com/articles/news/awards/9547403/2021-naacp-image-awards-winners-list/ |url-status=live |magazine=Billboard |archive-url=https://web.archive.org/web/20210330111936/https://www.billboard.com/articles/news/awards/9547403/2021-naacp-image-awards-winners-list |archive-date=March 30, 2021 |access-date=June 25, 2022}}</ref>
+|-
+| rowspan="4" |[[53rd NAACP Image Awards|2022]]
+|[[Saweetie]], [[Best Friend (Saweetie song)|Best Friend]] {{Small|(featuring [[Doja Cat]])}}
+|{{won}}
+| rowspan="4" |<ref>{{Cite web |last=Spivey |first=Kemberlie |title=2022 NAACP Image Awards Nominations: The Full List |url=https://www.forbes.com/sites/kemberliespivey/2022/01/18/2022-naacp-image-awards-nominations-the-full-list/ |access-date=2025-04-30 |website=Forbes |language=en}}</ref>
+|-
+|[[NAACP Image Award for Outstanding Music Video|Outstanding Music Video/Visual Album]]
+| rowspan="2" |"[[Best Friend (Saweetie song)|Best Friend]]"
+|{{nom}}
+|-
+|Outstanding Hip Hop/Rap Song
+|{{nom}}
+|-
+|Outstanding Duo, Group or Collaboration (Traditional)
+|"[[Kiss Me More]]" {{Small|(featuring [[SZA]])}}
+|{{nom}}
+|-
+! rowspan="5" scope="row"|[[New Music Awards]]
+| rowspan="3" |2022
+|Top40/CHR Female Artist of the Year
+|Herself
+|{{Nom}}
+| rowspan="3" |<ref>{{Cite web |last=Awards |first=New Music |date=March 22, 2022 |title=2022 Winners |url=https://newmusicawards.com/2022-winners/ |access-date=December 20, 2023 |website=New Music Awards |language=en-US |archive-date=April 22, 2023 |archive-url=https://web.archive.org/web/20230422012636/https://newmusicawards.com/2022-winners/ |url-status=live }}</ref>
+|-
+|Top40/CHR Group of the Year
+|Herself & [[SZA]]
+|{{Nom}}
+|-
+|AC Group of the Year
+|Herself & [[the Weeknd]]
+|{{Nom}}
+|-
+| rowspan="2" |2023
+|Top40/CHR Female Artist of the Year
+|Herself
+|{{Nom}}
+| rowspan="2" |<ref>{{Cite web |title=NMA Winners |url=https://newmusicawards.com/nma-winners/ |access-date=December 20, 2023 |website=New Music Awards |language=en-US |archive-date=June 25, 2022 |archive-url=https://web.archive.org/web/20220625231542/https://newmusicawards.com/nma-winners/ |url-status=live }}</ref>
+|-
+|Top40/CHR Group of the Year
+|Herself & [[Post Malone]]
+|{{Won}}
+|-
+! scope="row" |[[New Music Weekly]]
+| 2025
+| Top40 Radio Format
+| {{Sort|Born Again|"[[Born Again (Lisa song)|Born Again]]"}} {{small|([[Lisa (rapper)|Lisa]] featuring Doja Cat and [[Raye]])}}
+|{{Won}}
+|<ref>{{Cite web |last=Weir |first=Larry |date=April 3, 2025 |title=Winners at the Top40 Radio Format? |url=https://newmusicweekly.com/winners-at-the-top40-radio-format/ |access-date=2025-05-07 |website=New Music Weekly |language=en-US}}</ref>
+|-
+! scope="row" |[[Nickelodeon Kids' Choice Awards]]
+| [[2022 Kids' Choice Awards|2022]]
+| Favorite Music Collaboration
+| {{Sort|Best Friend|"[[Best Friend (Saweetie song)|Best Friend]]"}} {{small|([[Saweetie]] featuring Doja Cat)}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |last=Vulpo |first=Mark |date=March 9, 2022 |title=Nickelodeon Kids' Choice Awards 2022 Nominations: See the Complete List |url=https://www.eonline.com/news/1322486/nickelodeon-kids-choice-awards-2022-nominations-see-the-complete-list |url-status=live |archive-url=https://web.archive.org/web/20220311173217/https://www.eonline.com/news/1322486/nickelodeon-kids-choice-awards-2022-nominations-see-the-complete-list |archive-date=March 11, 2022 |website=[[E! Online]] |access-date=June 25, 2022}}</ref>
+|-
+! rowspan="3" scope="row" | [[NRJ Music Award]]s
+| rowspan="2" |2020
+| Video of the Year
+| {{Sort|Say So|"[[Say So]]"}}
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web |date=December 5, 2020 |title=NRJ Music Awards 2020 : le tapis rouge et les lauréats |url=https://www.parismatch.com/People/NRJ-Music-Awards-2020-toutes-les-photos-du-tapis-rouge-1715273 |url-status=live |archive-url=https://web.archive.org/web/20201205203427/https://www.parismatch.com/People/NRJ-Music-Awards-2020-toutes-les-photos-du-tapis-rouge-1715273 |archive-date=December 5, 2020 |access-date=June 25, 2022 |publisher=[[Paris Match]] |language=fr}}</ref>
+|-
+| Best New International Artist
+| rowspan="3" |Herself
+| {{won}}
+|-
+| 2021
+| International Female Artist of the Year
+| {{nom}}
+| rowspan="1" style="text-align:center;" |<ref>{{cite web |last=Laura |date=October 11, 2021 |title=NRJ Music Awards 2021 – Qui sont les nommés? |url=https://www.nrj.fr/music-awards/actualites/qui-sont-les-nommes-71355541 |url-status=dead |archive-url=https://web.archive.org/web/20211011104045/https://www.nrj.fr/music-awards/actualites/qui-sont-les-nommes-71355541 |archive-date=October 11, 2021 |access-date=June 25, 2022 |publisher=[[NRJ]]}}</ref>
+|-
+! rowspan="9" scope="row" | [[People's Choice Awards]] {{anchor|P}}
+| rowspan="2" | [[46th People's Choice Awards|2020]]
+| Best New Artist of 2020
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref name=":10">{{Cite web|last=Nordyke|first=Kimberlu|date=November 15, 2020|title=E! People's Choice Awards: Tyler Perry, Jennifer Lopez and More Winners Share Inspirational Messages|url=https://www.hollywoodreporter.com/news/e-peoples-choice-awards-winners-and-highlights-updating-live|access-date=June 25, 2022|website=[[The Hollywood Reporter]]|archive-date=November 16, 2020|archive-url=https://web.archive.org/web/20201116025544/https://www.hollywoodreporter.com/news/e-peoples-choice-awards-winners-and-highlights-updating-live|url-status=live}}</ref>
+|-
+| Soundtrack Song of 2020
+| {{Sort|Boss Bitch|"[[Boss Bitch]]"}}
+| {{nom}}
+|-
+| rowspan="5" | [[47th People's Choice Awards|2021]]
+| [[People's Choice Award for Favorite Female Artist|The Female Artist of 2021]]
+| Herself
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{cite magazine |last=Lenker |first=Maureen Lee |date=October 27, 2021 |title=Here are the nominees for the 2021 People's Choice Awards |url=https://ew.com/awards/peoples-choice-awards-2021-nominees-list/ |url-status=live |archive-url=https://web.archive.org/web/20211027155802/https://ew.com/awards/peoples-choice-awards-2021-nominees-list/ |archive-date=October 27, 2021 |access-date=June 25, 2022 |magazine=[[Entertainment Weekly]]}}</ref>
+|-
+| The Album of 2021
+| ''[[Planet Her]]''
+| {{nom}}
+|-
+| rowspan="3" | The Collaboration Song of 2021
+| {{Sort|Best Friend|"[[Best Friend (Saweetie song)|Best Friend]]"}} {{small|([[Saweetie]] featuring Doja Cat)}}
+| {{nom}}
+|-
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+|-
+| {{Sort|You Right|"[[You Right]]"}} {{small|(with [[the Weeknd]])}}
+| {{nom}}
+|-
+| rowspan="2" |[[48th People's Choice Awards|2022]]
+| [[People's Choice Award for Favorite Female Artist|The Female Artist of 2022]]
+| Herself
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite news |last=Hicap |first=Jonathan |date=October 27, 2022 |title=BTS, Jungkook, Blackpink Score People's Choice Awards Nominations |url=https://mb.com.ph/2022/10/27/bts-jungkook-blackpink-score-peoples-choice-awards-nominations/ |url-status=live |archive-url=https://web.archive.org/web/20221102104844/https://mb.com.ph/2022/10/27/bts-jungkook-blackpink-score-peoples-choice-awards-nominations/ |archive-date=November 2, 2022 |access-date=November 3, 2022 |newspaper=[[Manila Bulletin]] |language=en-US}}</ref>
+|-
+| The Collaboration Song of 2022
+| {{Sort|Freaky Deaky|"[[Freaky Deaky (song)|Freaky Deaky]]"}} {{small|(with [[Tyga]])}}
+| {{nom}}
+|-
+! rowspan="4" scope="row" |[[:es:Radio Planeta|Planeta Awards]]
+| rowspan="3" |2021
+|Album of the Year
+|[[Hot Pink (album)|Hot Pink]]
+|{{Nom}}
+| rowspan="3" |<ref>{{Cite web |title=¡PLANETA AWARDS 2020! Revive el programa y conoce a los ganadores de la música actual en inglés |url=https://www.planeta.pe/noticias/musica/planeta-awards-2020-estos-son-los-ganadores-de-lo-mejor-de-la-musica-actual-en-ingles-98995/ |access-date=2025-04-20 |website=Planeta |language=es}}</ref>
+|-
+|Best New Artist/Group
+|Herself 
+|{{Won}}
+|-
+| rowspan="2" |Best Hip-Hop/R&B Song
+|"[[Say So]]"
+|{{Nom}}
+|-
+|2023
+|[[I Like You (A Happier Song)|"I Like You (A Happier Song)]]" {{small|(with [[Post Malone]])}}
+|{{Won}}
+|<ref>{{Cite web |title=Instagram |url=https://www.instagram.com/p/Cp6LXnIOHBv/ |access-date=2025-04-20 |website=www.instagram.com}}</ref>
+|-
+! scope="row" | [[PR Newswire|PR News Digital Awards]]
+|2024
+|Brand Partnership 
+| rowspan="2" |"JBL Dares to Doja"
+|{{runner-up}}
+|<ref>{{Cite web |date=July 9, 2023 |title=2024 PRNEWS Digital Awards |url=https://www.prnewsonline.com/go/2024-digital-awards/ |access-date=2025-04-15 |website=PRNEWS |language=en}}</ref>
+|-
+! rowspan="2" scope="row" |[[PR Newswire|PR News Platinum Awards]]
+| rowspan="2" |2023
+|Integrated Communications, Marketing & PR
+|{{runner-up}}
+| rowspan="2" |<ref>{{Cite web |date=January 19, 2023 |title=2023 PRNEWS Platinum Awards |url=https://www.prnewsonline.com/go/2023-platinum-pr-awards/ |access-date=2025-04-17 |website=PRNEWS |language=en}}</ref>
+|-
+|PR Stunt
+|"Doja Introduces Jibble"
+|{{runner-up}}
+|-
+! scope="row" |[[RTHK International Pop Poll Awards]] {{anchor|R}}
+|2021
+|International Gold Song
+|{{Sort|Say So|"[[Say So]]"}}
+|{{Won}}
+| rowspan="1" style="text-align:center;" |<ref>{{Cite web |title=香港電台網站: 第三十二屆國際流行音樂大獎 The 32nd International Pop Poll |url=https://app7.rthk.hk/special/poppoll32/ |access-date=December 22, 2023 |website=app7.rthk.hk |language=zh-hk |archive-date=May 29, 2021 |archive-url=https://web.archive.org/web/20210529141147/https://app7.rthk.hk/special/poppoll32/ |url-status=live }}</ref>
+|-
+! rowspan="2" scope="row" |Sabre Awards {{anchor|S}}
+| rowspan="2" |2023
+|Technology 
+| rowspan="2" |Doja Cat x JBL
+|{{Won}}
+| rowspan="2" style="text-align: center;" |<ref>{{Cite web |title=2023 Finalists |url=https://www.provokemedia.com/events-awards/sabre-awards/sabre-awards-north-america/2023-finalists |access-date=2025-05-10 |website=PRovoke Media |language=en}}</ref>
+|-
+|Experiential 
+|{{nom}}
+|-
+! scope="row" |[[Satellite Awards]]
+| [[27th Satellite Awards|2023]]
+| [[Satellite Award for Best Original Song|Best Original Song]]
+| {{Sort|Vegas|"[[Vegas (Doja Cat song)|Vegas]]"}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |date=December 8, 2022 |title='Top Gun: Maverick' leads International Press Academy's 27th Satellite Awards nominations |url=https://awardswatch.com/top-gun-maverick-leads-international-press-academys-27th-satellite-awards-nominations/ |url-status=live |archive-url=https://web.archive.org/web/20210930112314/https://awardswatch.com/top-gun-maverick-leads-international-press-academys-27th-satellite-awards-nominations/ |archive-date=September 30, 2021 |access-date=December 9, 2022 |publisher=awardswatch.com}}</ref>
+|-
+! rowspan="2" scope="row" |[[Kinsale Shark Awards|Shark Awards]]
+| rowspan="2" |2024
+|Silver Award – Best Use of Licensed Music 
+|"A Life in Sound" {{small|(ft.  [[Paint the Town Red (Doja Cat song)|Paint The Town Red]])}}
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |title=Shark Search |url=https://www.kinsalesharks.com/search |access-date=2025-05-02 |website=The Shark Awards |language=en}}</ref>
+|-
+|Best Colour Grading
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{nom}}
+|-
+! rowspan="4" scope="row" |[[Shorty Awards]]
+| rowspan="3" |2022
+|Silver Award – Earned Media 
+|"Doja Introduces Jibble, Jibble, Jibble"
+|{{Won}}
+|<ref>{{Cite web |title=Doja Introduces Jibble, Jibble, Jibble – The Shorty Awards |url=https://shortyawards.com/15th/doja-introduces-jibble-jibble-jibble |access-date=2025-04-13 |website=shortyawards.com}}</ref>
+|-
+|Multi-Platform Partnership
+| rowspan="2" |"Dare to Doja"
+|{{Nom}}
+| rowspan="2" |<ref>{{Cite web |title=Dare To Doja – JBL x Doja team up – The Shorty Awards |url=https://shortyawards.com/15th/dare-to-doja-jbl-x-doja-team-up |access-date=2025-04-21 |website=shortyawards.com}}</ref>
+|-
+|Technology
+|{{Nom}}
+|-
+|2025
+|Brand Partnership
+|Brisk x Genius featuring Doja Cat: "Cold Takes" 
+|{{nom}}
+|<ref>{{Cite web |title=Brisk x Genius: Cold Takes Featuring Doja Cat – The Shorty Awards |url=https://shortyawards.com/17th/brisk-x-genius-cold-takes-featuring-doja-cat |access-date=2025-04-21 |website=shortyawards.com}}</ref>
+|-
+! scope="row" |[[List of advertising awards|Shots Awards]]
+|2023
+|Production and Styling
+|"The Grande Escape" {{small|(with [[Taco Bell]])}}
+|{{nom|Finalist}}
+|<ref>{{Cite web |title=Production and Styling – The Americas – 2023 |url=https://awards.shots.net/showreel/view/641335ea8360c |access-date=2025-04-30 |website=shots Awards}}</ref>
+|-
+! scope="row" |[[Signal Awards]]
+|2023
+|Music – Individual Episode
+|{{Sort|Origins: Doja Cat from Audible|"Origins: Doja Cat from Audible"}}
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |title=Signal Award Winner |url=https://www.signalaward.com/winners/details/ |access-date=December 22, 2023 |website=Signal Awards |language=en |archive-date=January 2, 2025 |archive-url=https://web.archive.org/web/20250102235537/https://www.signalaward.com/winners/details/ |url-status=live }}</ref>
+|-
+! scope="row" |[[Society of Composers, Authors and Music Publishers of Canada|SOCAN Music Awards]]
+|2022
+|R&B Music
+|"[[You Right]]" {{small|(with [[The Weeknd]])}}
+|{{Won}}
+|<ref>{{Cite web |last=SOCAN |first=Awards |title=R&B Music Awards |url=https://www.socanawards.com/wp-content/uploads/2022/10/SOCAN-Awards-Winners-List-2022-2.pdf}}</ref>
+|-
+! scope="row" | Social Media Marketing Awards 
+|2023
+|Best Mega Influencer Campaign
+|"JBL Dares to Doja"
+|{{won}}
+|<ref>{{Cite web |title=The 2023 Social Shake Up Social Media Marketing Awards |url=https://www.socialshakeupshow.com/go/2023-social-media-awards/ |access-date=2025-04-16 |website=The Social Shake-Up Show |language=en}}</ref>
+|-
+! rowspan="4" scope="row" | [[Soul Train Music Awards]]
+| rowspan="3" | [[2021 Soul Train Music Awards|2021]]
+| [[Soul Train Music Award for Best Album of the Year|Album of the Year]]
+| ''[[Planet Her]]''
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{cite magazine |title=H.E.R. Is Top Nominee at 2021 Soul Train Awards; Maxwell & Ashanti to Receive Special Awards: Exclusive |url=https://www.billboard.com/music/awards/her-2021-soul-train-awards-nominees-9654359/ |url-status=live |magazine=[[Billboard (magazine)|Billboard]] |archive-url=https://web.archive.org/web/20211107021104/https://www.billboard.com/amp/articles/news/awards/9654359/her-2021-soul-train-awards-nominees |archive-date=November 7, 2021 |access-date=June 25, 2022}}</ref>
+|-
+| [[Soul Train Music Award for Best R&B/Soul Female Artist|Best R&B/Soul Female Artist]]
+| Herself
+| {{nom}}
+|-
+| [[Soul Train Music Award for Best Collaboration|Best Collaboration]]
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+|- 
+| [[2022 Soul Train Music Awards|2022]]
+| [[Soul Train Music Award for Best Dance Performance|Best Dance Performance]]
+| {{Sort|Woman|"[[Woman (Doja Cat song)|Woman]]"}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |last=Seemayer |first=Zach |date=October 20, 2022 |title=BET Soul Train Awards 2022 Nominations: See the Full List |url=https://www.etonline.com/bet-soul-train-awards-2022-nominations-see-the-full-list-193017 |access-date=October 20, 2022 |website=[[Entertainment Tonight]] |language=en-US |url-status=live |archive-url=https://web.archive.org/web/20221031082030/https://www.etonline.com/bet-soul-train-awards-2022-nominations-see-the-full-list-193017 |archive-date=October 31, 2022}}</ref>
+|-
+! rowspan="2" scope="row" |[[List of business and industry awards|Stevie Awards]]
+| rowspan="2" |2022
+|Gold Award – Campaign of the Year – Social Media Focused 
+| rowspan="2" |"Doja Cat Introduces Jibble"
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |title=Search All Past Stevie® Winners and Finalists |url=https://mobile.stevieawards.com/search-past-winners-and-finalists?site_type=&year=&company_name=&award=&nomination_title=Doja+Cat+Introduces+Jibble&country=&category_group=&state=&category=&city=&submitted_by=&industry=&items_per_page=10&captcha_sid=30565844&captcha_token=22bcff0e3f1fb99f5462349f89158d06&captcha_response= |access-date=2025-04-14 |website=Stevie Awards |language=en}}</ref>
+|-
+|Gold Award – Campaign of the Year – Influencer Marketing
+|{{Won}}
+|-
+! scope="row" |[[TEC Awards]] {{anchor|T}}
+| 2021
+| Outstanding Creative Achievement – Record Production/Album
+| ''[[Hot Pink (album)|Hot Pink]]''
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |date=September 16, 2020 |title=Nominees for the 36th Annual TEC Awards Announced |url=https://www.tecawards.org/nominees-for-36th-tec-awards-announced |url-status=live |archive-url=https://web.archive.org/web/20201026130307/https://www.tecawards.org/nominees-for-36th-tec-awards-announced |archive-date=October 26, 2020 |access-date=June 25, 2022 |website=[[TEC Awards]]}}</ref>
+|-
+! scope="row" | [[:it:TellyAwards|Telly Awards]]
+|2023
+|Silver Award – General – Music
+|Doja Cat x JBL: "Dare To Relive"
+|{{Won}}
+|<ref>{{Cite web |title=Winners |url=https://www.tellyawards.com/winners/ |access-date=2025-04-14 |website=Telly Awards |language=en-US}}</ref>
+|-
+! rowspan="14" scope="row" | TGJ Awards
+| rowspan="3" |2020
+|Single of the Year 
+|"[[Say So]]"
+|{{won}}
+| rowspan="3" |<ref>{{Cite web |title=That Grape Juice: End of Year Awards 2020 – Winners! – That Grape Juice |url=https://thatgrapejuice.net/2020/12/that-grape-juice-end-year-awards-2020-winners/?amp |access-date=2025-05-01 |website=thatgrapejuice.net}}</ref>
+|-
+|Best Collaboration
+|"[[Say So Remix]]" {{Small|(featuring [[Nicki Minaj]])}}
+|{{Won}}
+|-
+|Best Female Artist 
+|Herself
+|{{Won}}
+|-
+| rowspan="5" |2021
+|Album of the Year 
+|[[Planet Her]]
+|{{nom}}
+| rowspan="5" |<ref>{{Cite web |title=That Grape Juice: End of Year Awards 2021 – Winners! – That Grape Juice |url=https://thatgrapejuice.net/2021/12/that-grape-juice-end-year-awards-2021-winners/?amp |access-date=2025-05-01 |website=thatgrapejuice.net}}</ref>
+|-
+|Single of the Year 
+| rowspan="2" |"[[Kiss Me More]]"
+|{{nom}}
+|-
+|Best Collaboration 
+|{{nom}}
+|-
+|Best Female Artist 
+|Herself
+|{{nom}}
+|-
+|Best Music Video
+|"[[Streets (song)|Streets]]"
+|{{nom}}
+|-
+| rowspan="2" |2022
+|Best Female Artist 
+|Herself
+|{{nom}}
+| rowspan="2" |<ref>{{Cite web |title=That Grape Juice: End of Year Awards 2022 – Winners! – That Grape Juice |url=https://thatgrapejuice.net/2022/12/that-grape-juice-end-year-awards-2022-winners/?amp |access-date=2025-05-01 |website=thatgrapejuice.net}}</ref>
+|-
+|Music Video of the Year 
+|"[[Get Into It (Yuh)]]"
+|{{nom}}
+|-
+| rowspan="4" |2023
+|Album of the Year 
+|[[Scarlet (Doja Cat album)|Scarlet]]
+|{{nom}}
+| rowspan="4" |<ref>{{Cite web |title=That Grape Juice: End of Year Awards 2023 – Winners! – That Grape Juice |url=https://thatgrapejuice.net/2023/12/that-grape-juice-end-of-year-awards-2023-winners/?amp |access-date=2025-05-01 |website=thatgrapejuice.net}}</ref>
+|-
+|Single of the Year 
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{nom}}
+|-
+|Best Female Artist 
+|Herself
+|{{nom}}
+|-
+|Music Video of the Year 
+|"[[Demons (Doja Cat song)|Demons]]"
+|{{nom}}
+|-
+! rowspan="5" scope="row" |[[Austin American-Statesman|The Austin American-Statesman's Dojie Awards]]
+| rowspan="5" |2021
+|Best Choreography 
+| rowspan="5" |Herself at [[Austin City Limits Music Festival|ACL Music Festival]]
+|{{Won}}
+| rowspan="5" |<ref>{{Cite web |last=Stith |first=Deborah Sengupta |title=The Dojies: Five awards for Doja Cat's excellent ACL Fest Weekend 2 performance |url=https://www.statesman.com/story/entertainment/music/acl-fest/2021/10/10/acl-2021-doja-chat-weekend-2-review/6028955001/ |access-date=2025-04-30 |website=Austin American-Statesman |language=en-US}}</ref>
+|-
+|Best Emotional Range 
+|{{Won}}
+|-
+|Best Fantasy World Building 
+|{{Won}}
+|-
+|Best Girlfriendly Advice 
+|{{Won}}
+|-
+|Best Unexpected Opportunity To Mosh
+|{{Won}}
+|-
+! rowspan="3" scope="row" |[[Awwwards|The Awwwards]]
+| rowspan="3" |2021
+| rowspan="3" |Site of the Day 
+|Doja Cat InterstellHER Air
+|{{runner-up}}
+|<ref>{{Cite web |title=Doja Cat InterstellHER Air – Awwwards Honorable Mention |url=https://www.awwwards.com/sites/doja-cat-interstellher-air |access-date=2025-04-15 |website=www.awwwards.com |language=en}}</ref>
+|-
+|DojaCode
+|{{runner-up}}
+|<ref>{{Cite web |title=DojaCode – Awwwards Honorable Mention |url=https://www.awwwards.com/sites/dojacode |access-date=2025-04-15 |website=www.awwwards.com |language=en}}</ref>
+|-
+|Doja Cat Website 
+|{{runner-up}}
+|<ref>{{Cite web |title=Doja – Awwwards Honorable Mention |url=https://www.awwwards.com/sites/doja |access-date=2025-04-15 |website=www.awwwards.com |language=en}}</ref>
+|-
+! rowspan="19" scope="row" |The Bulletin Awards {{efn|The Bulletin Awards is an online awards group}}
+| rowspan="6" |2020
+|Artist of the Year 
+|Herself
+|{{nom}}
+| rowspan="6" |<ref>{{Cite web |date=August 12, 2023 |title=2020 Bulletin Awards — The Bulletin |url=https://www.onthebulletin.com/bulletin-awards/2020/07/10/2020-bulletin-awards |access-date=2025-05-11 |archive-url=https://web.archive.org/web/20230812150027/https://www.onthebulletin.com/bulletin-awards/2020/07/10/2020-bulletin-awards |archive-date=August 12, 2023 }}</ref>
+|-
+|Album of the Year
+|[[Hot Pink (album)|Hot Pink]]
+|{{nom}}
+|-
+|Single of the Year 
+|"[[Say So Remix|Say So (Remix)]]"
+|{{nom}}
+|-
+|Music Video of the Year
+|"[[Say So]]"
+|{{nom}}
+|-
+|Female Artist of the Year 
+|Herself
+|{{nom}}
+|-
+|Song of the Summer
+|"[[Like That (Doja Cat song)|Like That]]"
+|{{nom}}
+|-
+| rowspan="7" |2021
+|Artist of the Year 
+|Herself
+|{{Won}}
+| rowspan="7" |<ref>{{Cite web |date=August 12, 2023 |title=2021 Bulletin Awards — The Bulletin |url=https://www.onthebulletin.com/bulletin-awards/2021/05/28/2021-bulletin-awards |access-date=2025-05-11 |archive-url=https://web.archive.org/web/20230812150026/https://www.onthebulletin.com/bulletin-awards/2021/05/28/2021-bulletin-awards |archive-date=August 12, 2023 }}</ref>
+|-
+|Single of the Year 
+| rowspan="4" |"[[Kiss Me More]]"
+|{{nom}}
+|-
+|Collaboration of the Year 
+|{{nom}}
+|-
+|Song of the Summer 
+|{{Won}}
+|-
+| rowspan="2" |Music Video of the Year 
+|{{nom}}
+|-
+|"[[Streets (song)|Streets]]"
+|{{nom}}
+|-
+|Performance of the Year
+|Herself – [[2020 Billboard Music Awards]]
+|{{Won}}
+|-
+| rowspan="6" |2022
+|Artist of the Year 
+|Herself
+|{{won}}
+| rowspan="6" |<ref>{{Cite web |date=December 23, 2024 |title=2022 Bulletin Awards — The Bulletin |url=https://www.onthebulletin.com/bulletin-awards/30qz6l91ds78s08a6k9eqsmbelnb01 |access-date=2025-05-11 |archive-url=https://web.archive.org/web/20241223033828/https://www.onthebulletin.com/bulletin-awards/30qz6l91ds78s08a6k9eqsmbelnb01 |archive-date=December 23, 2024 }}</ref>
+|-
+|Album of the Year 
+|[[Planet Her]]
+|{{won}}
+|-
+|Music Video of the Year 
+| rowspan="2" |"[[Woman (Doja Cat song)|Woman]]"
+|{{nom}}
+|-
+|Best Choreography 
+|{{won}}
+|-
+|Performance of the Year 
+|Herself – [[Coachella 2022]]
+|{{won}}
+|-
+|Female Artist of the Year
+|Herself 
+|{{won}}
+|-
+! rowspan="6" scope="row" |[[The Daily Californian|The Daily Californian's Arts Awards]]
+|2020
+|Best Billboard Hot 100 Songle
+|"[[Say So]]"
+|{{runner-up}}
+|<ref>{{Cite web |date=February 17, 2021 |title=The Daily Californian's Arts Awards: Music of 2020 |url=https://www.dailycal.org/2020/12/03/the-daily-californians-arts-awards-music-of-2020/ |access-date=2025-04-14 |archive-url=https://web.archive.org/web/20210217104523/https://www.dailycal.org/2020/12/03/the-daily-californians-arts-awards-music-of-2020/ |archive-date=2021-02-17}}</ref>
+|-
+| rowspan="3" |2021
+|Song of the Year
+| rowspan="2" |"[[Kiss Me More]]" 
+|{{Won}}
+| rowspan="3" |<ref>{{Cite web |last=Arts |first=Daily Cal |date=December 3, 2021 |title=The Daily Californian's Arts Awards: Music of 2021 |url=https://www.dailycal.org/archives/the-daily-californians-arts-awards-music-of-2021/article_eaf4016b-8956-5919-83cc-c938430f2196.html |access-date=2025-04-14 |website=www.dailycal.org |language=en}}</ref>
+|-
+|Best Collaboration 
+|{{Won}}
+|-
+|Best Hip-Hop/Rap Album
+|"[[Planet Her]]"
+|{{Won}}
+|-
+|2022
+|Best Music Video
+|"[[Woman (Doja Cat song)|Woman]]"
+|{{runner-up}}
+|<ref>{{Cite web |last=Lee |first=Taila |date=December 13, 2022 |title=The Daily Californian's Arts Awards: Music of 2022 |url=https://www.dailycal.org/archives/the-daily-californians-arts-awards-music-of-2022/article_2d5ca345-ee92-5da5-acc0-7990dc286b2c.html |access-date=2025-04-14 |website=www.dailycal.org |language=en}}</ref>
+|-
+|2023
+|Best Billboard Hot 100 Single
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Won}}
+|<ref>{{Cite web |date=December 18, 2023 |title=The Daily Californian's Arts Awards: Music of 2023 |url=https://www.dailycal.org/arts/arts-awards/the-daily-californians-arts-awards-music-of-2023/article_879a99ce-9dec-11ee-a8ca-7f0eadf35fd0.html |access-date=2025-04-14 |website=www.dailycal.org |language=en}}</ref>
+|-
+! scope="row" | The Drum Social Media Awards 
+|2022
+|Best Celebrity and Influencer Brand Partnership 
+|Doja Cat x JBL 
+|{{Won}}
+|<ref>{{Cite web |title=Why JBL worked with Doja Cat to reach Gen Z |url=https://www.thedrum.com/news/2022/12/07/why-jbl-worked-with-doja-cat-reach-gen-z |access-date=2025-04-15 |website=The Drum}}</ref>
+|-
+! scope="row" |The D Show Awards
+|2023
+|Black Award – Live Music
+|Doja Cat x JBL: Dare to Get Into It
+|{{Won}}
+|<ref>{{Cite web |title=winning.work – 2023 D Show |url=https://winning.work/event/thedshow2023 |access-date=2025-04-30 |website=winning.work}}</ref>
+|-
+! scope="row" | The Indies Awards
+|2021
+|Best Pop Album
+|"[[Planet Her]]"
+|{{runner-up}}
+|<ref>{{Cite web |last=Millar |first=Will |date=December 31, 2021 |title=The Indiependent's Award Show: The INDIES |url=https://www.indiependent.co.uk/the-indiependents-award-show-the-indies/ |access-date=2025-04-15 |website=The Indiependent |language=en-GB}}</ref>
+|-
+! rowspan="19" scope="row" |[[The One Club|The One Show Awards]]
+| rowspan="19" |2022
+|Grand Prize Best of Discipline Award – Best of Interactive & Mobile Craft
+| rowspan="18" |''DojaCode''
+|{{Won|place=Grand Prize}}
+| rowspan="18" |<ref>{{Cite web |title=The One Show – Archive of Winners {{!}} The One ClubOne Show {{!}} Awards Archive {{!}} 2024 |url=https://www.oneclub.org/awards/theoneshow/-search/DojaCode |access-date=2025-04-13 |website=www.oneclub.org |language=en}}</ref><ref>{{Cite web |title=Girls Who Code {{!}} DojaCode |url=https://www.oneclub.org/awards/theoneshow/-award/44007/dojacode/ |access-date=2025-04-13 |website=www.oneclub.org |language=en}}</ref>
+|-
+|Best of Discipline Award – Best of Branded Entertainment
+|{{Won|place=Grand Prize}}
+|-
+|Gold Pencil Award – Music Videos 
+|{{Won}}
+|-
+|Gold Pencil Award – Online & Mobile Video: Interactive Video 
+|{{Won}}
+|-
+|Gold Pencil Award – Innovation & Transformation: Innovation in Interactive & Mobile Craft
+|{{Won}}
+|-
+|Gold Pencil Award – Experiential & Inmersive: Use of Technology 
+|{{Won}}
+|-
+|Gold Pencil Award – Innovation & Transformation: Innovation in Branded Entertainment 
+|{{Won}}
+|-
+|Gold Pencil Award – Branded Entertainment: Use of Technology
+|{{Won}}
+|-
+|Silver Pencil Award – UX / UI / User Experience / CD / DX 
+|{{Won}}
+|-
+|Bronze Pencil Award – Creative Effectiveness: non-profit: Charity
+|{{Won}}
+|-
+|Bronze Pencil Award – Innovation & Transformation: Innovation In Experiential
+|{{Won}}
+|-
+|Bronze Pencil Award – Digital Product: / Promotional
+|{{Won}}
+|-
+|Bronze Pencil Award – Innovation & Transformation: Innovation in Interactive, Online & Mobile
+|{{Won}}
+|-
+|Merit Award – Artist: Brand Collaboration
+|{{won|Merit}}
+|-
+|Merit Award – Cultural Driver 
+|{{won|Merit}}
+|-
+|Merit Award – Websites: Desktop & Responsive 
+|{{won|Merit}}
+|-
+|Merit Award – Visual Craft: Visual Effects 
+|{{won|Merit}}
+|-
+|Merit Award – Creative Effectiveness: non-profit: Charity 
+|{{won|Merit}}
+|-
+|Merit Award – Artist: Brand Collaboration 
+|Doja Cat x Taco Bell: A "Contractual" Partnership 
+|{{won|Merit}}
+|<ref>{{Cite web |title=The One Show – Archive of Winners {{!}} The One ClubOne Show {{!}} Awards Archive {{!}} 2024 |url=https://www.oneclub.org/awards/theoneshow/-search/Doja%20Cat%20x%20Taco%20Bell:%20A%20%22Contractual%22%20Partnership |access-date=2025-04-14 |website=www.oneclub.org |language=en}}</ref>
+|-
+! scope="row" | ThinkLA Idea Awards 
+|2023
+|Best Social Media Campaign
+|Doja Cat x Taco Bell: A "Contractual" Partnership 
+|{{Won}}
+|<ref>{{Cite web |title=ThinkLA 2025 Idea Awards |url=https://www.thinklaawards.org/2023-winners |access-date=2025-04-14 |website=THINKLA 2023 IDEA AWARDS |language=en-US}}</ref>
+|-
+! scope="row" |[[Ticketmaster|Ticketmaster Awards (United Kingdom)]]
+|2025
+|Act of the Year
+|Herself
+|{{nom}}
+|<ref>{{Cite web |last=Westend |first=Theatre |date=February 7, 2025 |title=Ticketmaster UK Awards 2025 Winners announced; Wicked wins West End Show of the Year {{!}} West End Theatre |url=https://www.westendtheatre.com/274415/news/awards/ticketmaster-uk-awards-2025-winners-announced-wicked-wins-west-end-show-of-the-year/ |access-date=2025-05-08 |website=www.westendtheatre.com |language=en-GB}}</ref>
+|-
+! scope="row" | [[Triple J Hottest 100]]
+|[[Triple J Hottest 100, 2023|2023]]
+|[[Triple J Hottest 100, 2023|Song of the Year]]
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Won}}
+|<ref>{{Cite web |title=Hottest 100 2023 {{!}} triple j |url=https://www.abc.net.au/triplej/hottest100/23/ |access-date=2025-04-14 |website=www.abc.net.au |language=en}}</ref>
+|-
+! scope="row" rowspan="4" |[[UK Music Video Awards]] {{anchor|U}}
+| [[2021 UK Music Video Awards|2021]]
+| Best R&B/Soul Video – International
+| {{Sort|Streets|"[[Streets (song)|Streets]]"}}
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |date=September 29, 2021 |title=UK Music Video Awards 2021 nominations revealed |url=https://www.shots.net/news/view/uk-music-video-awards-2021-nominations-revealed |url-status=live |archive-url=https://web.archive.org/web/20210930112314/https://shots.net/news/view/uk-music-video-awards-2021-nominations-revealed |archive-date=September 30, 2021 |access-date=June 25, 2022 |publisher=shots.net}}</ref>
+|-
+| rowspan="2"| [[2023 UK Music Video Awards|2023]]
+| Best Hip Hop/Grime/Rap Video – International
+| rowspan="2"| {{Sort|Attention|"[[Attention (Doja Cat song)|Attention]]"}}
+| {{nom}}
+| align="center" rowspan="2"|<ref>{{cite web|url=https://completemusicupdate.com/uk-music-video-award-nominations-2023/|title=UK Music Video Award Nominations 2023|website=Complete Music Update|first=Andy|last=Malt|date=September 28, 2023|accessdate=October 7, 2023|archive-date=October 4, 2023|archive-url=https://web.archive.org/web/20231004124135/https://completemusicupdate.com/uk-music-video-award-nominations-2023/|url-status=live}}</ref>
+|-
+| Best Editing in a Video
+| {{nom}}
+|-
+| [[2024 UK Music Video Awards|2024]]
+| Best Hip Hop/Grime/Rap Video – International
+| {{Sort|Demons|"[[Demons (Doja Cat song)|Demons]]"}}
+| {{nom}}
+| align="center" rowspan="1"|<ref>{{cite web|url=https://www.promonews.tv/news/2024/09/25/uk-music-video-awards-2024-all-nominations-years-ukmvas/88248|title=UK Music Video Awards 2024: all the nominations for this year's UKMVAs|website=Promonews|date=September 25, 2024|accessdate=September 27, 2024|archive-date=September 26, 2024|archive-url=https://web.archive.org/web/20240926052631/https://www.promonews.tv/news/2024/09/25/uk-music-video-awards-2024-all-nominations-years-ukmvas/88248|url-status=live}}</ref>
+|-
+! rowspan="2" scope="row" |[[Urban Music Awards]]
+| rowspan="2" |2021
+| Artist of the Year (USA)
+| Herself
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=August 25, 2021 |title=Kanye West, Dua Lipa, Beyonce, Russ Millions, Dave, Ghetts & Jorja Smith make the shortlist for this year's 18th annual Urban Music Awards |url=https://www.urbanmusicawards.co/kanye-west-dua-lipa-beyonce-russ-millions-dave-ghetts-jorja-smith-make-the-shortlist-for-this-years-18th-annual-urban-music-awards/ |url-status=live |archive-url=https://web.archive.org/web/20210827110735/https://www.urbanmusicawards.co/kanye-west-dua-lipa-beyonce-russ-millions-dave-ghetts-jorja-smith-make-the-shortlist-for-this-years-18th-annual-urban-music-awards/ |archive-date=August 27, 2021 |access-date=June 25, 2022 |website=[[Urban Music Awards]]}}</ref>
+|-
+| Best Collaboration
+| {{Sort|Kiss Me More|"[[Kiss Me More]]"}} {{small|(featuring [[SZA]])}}
+| {{nom}}
+|-
+! scope="row" |[[Vevo|Vevo First LIFT]] {{anchor|V}}
+|2020
+|[[Streets (song)|Artist of the Year]]
+|Herself
+|{{won}}
+| style="text-align: center;" |<ref>{{Cite web |last=Vandala |date=March 6, 2020 |title=Doja Cat Named Vevo's First LIFT Artist of 2020 – Watch "Streets" Now |url=https://vandalamagazine.com/2020/03/06/doja-cat-named-vevos-first-lift-artist-of-2020-watch-streets-now/ |access-date=2025-05-27 |website=Vandala Magazine |language=en}}</ref>
+|-
+! rowspan="6" scope="row"|[[Webby Awards]] {{anchor|W}}
+| rowspan="4" |2023
+|Advertising, Media & PR Best Partnership or Collaboration
+| rowspan="3" |Doja Cat x [[Taco Bell]]: A Contractual Partnership
+|{{nom}}
+|<ref>{{Cite web |title=NEW Webby Gallery + Index |url=https://winners.webbyawards.com/2023/advertising-media-pr/advertising-campaigns/best-partnership-or-collaboration/257352/doja-cat-x-taco-bell-a-contractual-partnership |access-date=2025-05-01 |website=NEW Webby Gallery + Index |language=en}}</ref>
+|-
+|Best Influencer or Creator Endorsement, Features (Social)
+|{{Won}}
+| rowspan="1" |<ref>{{Cite web |title=Variety Wins Three 2023 Webby Awards |url=https://variety.com/2023/awards/news/webby-awards-2023-winners-variety-1235592795/ |access-date=December 22, 2023 |first=Todd |last=Spangler |date=April 25, 2023 |archive-date=May 2, 2023 |archive-url=https://web.archive.org/web/20230502043901/https://variety.com/2023/awards/news/webby-awards-2023-winners-variety-1235592795/ |url-status=live }}</ref>
+|-
+|People's Voice: Social, Best Creator or Influencer Collaboration
+|{{Won}}
+|<ref>{{Cite web |title=NEW Webby Gallery + Index |url=https://winners.webbyawards.com/2023/social/features/best-influencer-or-creator-endorsement/257590/doja-cat-x-taco-bell-a-contractual-partnership |access-date=2025-04-13 |website=NEW Webby Gallery + Index |language=en}}</ref>
+|-
+|People's Voice: Websites and Mobile Sites: Best Visual Design – Aesthetic
+|Doja Cat Website
+|{{Won}}
+|<ref>{{Cite web |title=NEW Webby Gallery + Index |url=https://winners.webbyawards.com/2023/websites-and-mobile-sites/features-design/best-visual-design-aesthetic/247132/doja-cat-website |access-date=2025-04-13 |website=NEW Webby Gallery + Index |language=en}}</ref>
+|-
+|2024
+|Best Music Video
+|"[[Paint the Town Red (Doja Cat song)|Paint The Town Red]]"
+|{{Nom}}
+|<ref>{{Cite web |title=NEW Webby Gallery + Index |url=https://winners.webbyawards.com/2024/video/general-video/music-video/290305/doja-cat-paint-the-town-red |access-date=2025-04-16 |website=NEW Webby Gallery + Index |language=en}}</ref>
+|-
+|2025
+|AI, Immersive & Games: Best Music/Sound Design
+|Doja Cat – [[Hot Pink (album)|Hot Pink]] vs. [[Scarlet (Doja Cat album)|Scarlet]] ([[Fortnite]])
+|{{Won|Honoree}}
+|<ref>{{Cite web |title=NEW Webby Gallery + Index |url=https://winners.webbyawards.com/2025/ai-immersive-games/games-features/best-musicsound-design/329938/doja-cat--hot-pink-vs-scarlet |access-date=2025-04-30 |website=NEW Webby Gallery + Index |language=en}}</ref>
+|-
+! rowspan="5" scope="row" |[[XXL (magazine)|''XXL'' Awards]] {{anchor|X}}
+| rowspan="5" |2022
+| Artist of the Year
+| rowspan="4" |Herself
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |date=January 24, 2022 |title=XXL Awards 2022 Winners |url=https://www.xxlmag.com/xxl-awards-winners/ |url-status=live |archive-url=https://web.archive.org/web/20220124174206/https://www.xxlmag.com/xxl-awards-winners/ |archive-date=January 24, 2022 |access-date=June 25, 2022 |website=[[XXL (magazine)|XXL]]}}</ref>
+|-
+| Female Rapper of the Year
+| {{won}}
+|-
+| Performer of the Year
+| {{won}}
+|-
+| The People's Champ
+| {{nom}}
+|-
+| Album of the Year
+|''[[Planet Her]]''
+| {{nom}}
+|-
+! rowspan="3" scope="row" |[[YouTube Creator Awards]] {{anchor|Y}}
+| rowspan="3" |2020–2022
+|Silver Play Button
+| rowspan="3" |Herself 
+|{{Won}}
+| rowspan="3" |<ref>{{Cite web |title=Doja Cat's YouTube Statistics |url=https://socialblade.com/youtube/c/dojacat |access-date=2025-04-16 |website=Social Blade |language=en-US}}</ref>
+|-
+|Gold Play Button
+|{{Won}}
+|-
+|Diamond Play Button 
+|{{won}}
+|}
+
+== Other accolades ==
+=== ''Guinness World Records'' ===
+As of April 2025, Doja Cat has acquired 1 ''[[Guinness World Records]]''.
+{| class="wikitable" style="font-size:90%;"
+|+Key
+| style="background-color:#CCF6FF" |{{dagger|alt=Indicates a record that was eventually broken}}<!-- Do not remove the dagger; this is a requirement per Wikipedia's guidelines on color. -->
+| Indicates a former world-record holder
+|}
+{| class="wikitable sortable plainrowheaders"
+
+|+Name of publication, year the record was awarded, name of the record, and the name of the record holder
+! scope="col" | Publication
+! scope="col" | Year
+! scope="col" | World record
+! scope="col" | Record holder
+! scope="col" | {{Abbr|R. Status|Record Status}}
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! scope="row" rowspan="26"| ''[[Guinness World Records]]''
+| rowspan="5" style="text-align:center;"| 2020
+| First female rap duo to reach No.1 on the US Singles Chart.
+| rowspan="13"| Herself & [[Nicki Minaj]]
+| {{won|Record}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.guinnessworldrecords.com/world-records/617361-first-female-rap-duo-to-reach-no-1-on-the-us-singles-chart|title=First female rap duo to reach No.1 on the US Singles Chart|
+date=May 16, 2020}}</ref>
+|}
+
+=== Listicles ===
+{| class="wikitable plainrowheaders sortable" style="margin-right: 0;"
+|+Name of publisher, name of [[listicle]], year(s) listed, and placement result
+|-
+! scope="col" | Publisher
+! scope="col" | Listicle
+! scope="col" | Year(s)
+! scope="col" | Result
+! scope="col" class="unsortable" | {{Abbr|Ref.|Reference(s)}}
+|-
+! rowspan="11" scope="row" |[[Apple Music]]
+| rowspan="11" |Top Global Songs of the Year
+|2020
+|36 {{small|([[Say So]])}}
+|<ref>{{Cite web |title=Top 100 Songs of 2020: Global on Apple Music |url=https://music.apple.com/gb/playlist/top-100-songs-of-2020-global/pl.ce25c7c7bd30485ea94e3bd5a91a1e94 |access-date=2025-05-12 |website=Apple Music – Web Player |language=en-GB}}</ref>
+|-
+| rowspan="4" |2021
+|12 {{small|([[Kiss Me More]])}} {{small|(featuring [[SZA]])}}
+| rowspan="4" |<ref>{{Cite web |title=Top Songs of 2021: Global on Apple Music |url=https://music.apple.com/us/playlist/top-songs-of-2021-global/pl.db803163f811479e9d00f921f74684fc |access-date=2025-05-12 |website=Apple Music – Web Player |language=en-US}}</ref>
+|-
+|36 {{small|([[Streets (song)|Streets]])}}
+|-
+|92 {{small|([[Need to Know (Doja Cat song)|Need to Know]])}}
+|-
+|93 {{small|([[Best Friend (Saweetie song)|Best Friend]])}} {{small|(with [[Saweetie]])}}
+|-
+| rowspan="3" |2022
+|31 {{small|([[Kiss Me More]])}} {{small|(featuring [[SZA]])}}
+| rowspan="3" |<ref>{{Cite web |title=Top Songs of 2022: Global on Apple Music |url=https://music.apple.com/us/playlist/top-songs-of-2022-global/pl.a012b60412c6416391c4e1cd3645a45f |access-date=2025-05-12 |website=Apple Music – Web Player |language=en-US}}</ref>
+|-
+|35 {{small|([[Need to Know (Doja Cat song)|Need to Know]])}}
+|-
+|49 {{small|([[Woman (Doja Cat song)|Woman]])}}
+|-
+|2023
+|67 {{small|([[Paint the Town Red (Doja Cat song)|Paint the Town Red]])}}
+|<ref>{{Cite web |title=Top Songs of 2023: Global on Apple Music |url=https://music.apple.com/us/playlist/top-songs-of-2023-global/pl.725f85cacfa441f9add011681898ba71 |access-date=2025-05-12 |website=Apple Music – Web Player |language=en-US}}</ref>
+|-
+| rowspan="2" |2024
+|35 {{small|([[Paint the Town Red (Doja Cat song)|Paint the Town Red]])}}
+| rowspan="2" |<ref>{{Cite web |title=Top Songs of 2024: Global on Apple Music |url=https://music.apple.com/us/playlist/top-songs-of-2024-global/pl.481355b12b9a4287bcb88cd671479b4a |access-date=2025-05-12 |website=Apple Music – Web Player |language=en-US}}</ref>
+|-
+|30 {{small|([[Agora Hills]])}}
+|-
+! rowspan="8" scope="row" |[[Billboard (magazine)|Billboard]]
+|Top Artists (Female)
+| rowspan="5" |2022
+|2 
+| rowspan="5" |<ref>{{Cite web |title=Rock On The Net: 2022 Billboard Year-End Chart-Toppers |url=http://www.rockonthenet.com/archive/2022/bbyearend.htm |access-date=2025-05-12 |website=www.rockonthenet.com}}</ref>
+|-
+|Top Hot 100 Artists
+|2
+|-
+|Top Hot 100 Artists (Female) 
+|1
+|-
+|Top R&B Songs
+|2 {{small|([[Woman (Doja Cat song)|Woman]])}}
+|-
+|Top Radio Artists
+|1
+|-
+|Best Songs of 2023
+|2023
+|5 {{small|([[Paint the Town Red (Doja Cat song)|Paint the Town Red]])}}
+|<ref>{{Cite magazine |last=Werthman |first=Rania Aniftos,Katie Atkinson,Eric Renner Brown,Hannah Dailey,Stephen Daw,Kyle Denis,James Dinh,Thom Duffy,Ingrid Fajardo,Griselda Flores,Josh Glicksman,Paul Grein,Lyndsey Havens,Rylee Johnston,Carl Lamarre,Elias Leight,Jason Lipshutz,Joe Lynch,Heran Mamo,Taylor Mims,Gail Mitchell,Melinda Newman,Jessica Nicholson,Danielle Pascual,Isabela Raygoza,Jessica Roiz,Andrew Unterberger,Christine |date=December 7, 2023 |title=The 100 Best Songs of 2023: Staff Picks |url=https://www.billboard.com/lists/best-songs-2023/doja-cat-paint-the-town-red/ |access-date=2025-05-12 |magazine=Billboard |language=en-US}}</ref>
+|-
+|[[Billboard's Greatest Pop Stars|Greatest Pop Stars of the 21st Century]]
+|2024
+|Placed {{efn|The 26th through 50th greatest pop stars on the 21st century were listed alphabetically as honorable mentions.}} {{Small|(25th – 50th)}}
+|<ref>{{Cite magazine |last=Unterberger |first=Katie Atkinson,Kyle Denis,Jason Lipshutz,Andrew |date=August 14, 2024 |title=The 25 Greatest Pop Stars of the 21st Century: Honorable Mentions |url=https://www.billboard.com/lists/best-pop-stars-21st-century-honorable-mentions |access-date=2025-05-12 |magazine=Billboard |language=en-US}}</ref>
+|-
+|Top Women Artists of the 21st Century
+|2025
+| style="text-align:center;" |24
+|<ref>{{Cite magazine |last=Zellner |first=Trevor Anderson,Jim Asker,Pamela Bustios,Keith Caulfield,Eric Frankenberg,Kevin Rutherford,Gary Trust,Xander |date=March 19, 2025 |title=Billboard's Top 100 Women Artists of the 21st Century Chart, Nos. 100–1 |url=https://www.billboard.com/lists/top-women-artists-21st-century-chart/ |access-date=2025-04-21 |magazine=Billboard |language=en-US}}</ref>
+|-
+! scope="row" |[[Forbes]]
+|[[Forbes 30 Under 30|30 Under 30]]
+|2021
+|Placed 
+|<ref>{{Cite web |title=Forbes 30 Under 30 2021: Music |url=https://www.forbes.com/30-under-30/2021/music/ |access-date=2025-04-21 |website=Forbes}}</ref>
+|-
+! rowspan="2" scope="row" |[[International Federation of the Phonographic Industry|IFPI]]
+|Top Global Albums
+|2021
+|10 {{small|([[Planet Her]])}}
+|<ref>{{Cite web |date=October 26, 2022 |title=IFPI Global Charts – IFPI |url=https://www.ifpi.org/our-industry/global-charts/ |access-date=2025-05-12 |archive-url=https://web.archive.org/web/20221026071000/https://www.ifpi.org/our-industry/global-charts/ |archive-date=October 26, 2022 }}</ref>
+|-
+|Top Global Streaming Albums
+|2022
+|8 {{small|([[Planet Her]])}}
+|<ref>{{Cite web |date=October 30, 2023 |title=IFPI Global Charts – IFPI |url=https://www.ifpi.org/our-industry/global-charts/ |access-date=2025-05-12 |archive-url=https://web.archive.org/web/20231030065341/https://www.ifpi.org/our-industry/global-charts/ |archive-date=October 30, 2023 }}</ref>
+|-
+! rowspan="3" scope="row"|[[iHeartRadio]]
+|Top Artists of 2024
+| rowspan="3" |2024
+|4
+| rowspan="3" |<ref name=":4">{{Cite web |title=Rewind 2024 with iHeartRadio's Top Artists and Songs of the Year {{!}} iHeart Blog |url=https://blog.iheart.com/post/rewind-2024-iheartradios-top-artists-and-songs-year |access-date=2025-04-18 |website=blog.iheart.com |language=en}}</ref>
+|-
+|Top Artists of 2024 (Pop)
+|2
+|-
+|Top Songs of 2024 
+|1 {{small|([[Agora Hills]])}}
+|-
+! scope="row" |[[Time (magazine)|Time]]
+|[[Time 100|Time 100: Most Influential People]]
+|2023
+|Placed 
+|<ref>{{Cite magazine |date=April 13, 2023 |title=Doja Cat: The 100 Most Influential People of 2023 |url=https://time.com/collection/100-most-influential-people-2023/6269994/doja-cat-2023/ |access-date=2025-04-21 |magazine=Time |language=en}}</ref>
+|}
+
+===Vevo-certified Videos ===
+{| class="wikitable"
+|-
+! Year !! Nominee/work !! Awarded videos
+!{{Abbr|Ref.|Reference}}
+|-
+|2024
+|Doja Cat
+|23
+|style="text-align:center;"|<ref>{{cite web |url=https://www.youtube.com/@dojacatVEVO |title=dojacatVEVO – YouTube |website=YouTube|access-date=April 21, 2025}}</ref><ref>{{Cite AV media |url=https://www.youtube.com/watch?v=7aekxC_monc |title=Post Malone – I Like You (A Happier Song) w. Doja Cat [Official Music Video] |date=July 25, 2022 |last=PostMaloneVEVO |access-date=2025-05-07 |via=YouTube}}</ref><ref>{{Cite AV media |url=https://www.youtube.com/watch?v=K2kUyHgadQo |title=Ozuna x Doja Cat x Sia – Del Mar (Video Oficial) |date=October 15, 2020 |last=Ozuna |access-date=2025-05-07 |via=YouTube}}</ref><ref>{{Cite AV media |url=https://www.youtube.com/watch?v=ssq6X6alZ3w |title=Ariana Grande – 34+35 (Remix) ft. Doja Cat, Megan Thee Stallion |date=February 11, 2021 |last=ArianaGrandeVevo |access-date=2025-05-07 |via=YouTube}}</ref>
+|-
+! colspan="4" style="text-align:center; font-size:8pt;" | As of May 6, 2025
+|}
+
+== Notes ==
+
+{{notelist}}
+
+== References ==
+
+{{reflist}}
+
+{{Doja Cat}}
+
+{{DEFAULTSORT:Awards and nominations received by Doja Cat}}
+[[Category:Doja Cat]]
+[[Category:Lists of awards received by American musician|Doja Cat]]

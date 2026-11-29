@@ -1,0 +1,587 @@
+{{Short description|none}}
+{{Use mdy dates|date=March 2026}}
+{{Infobox awards list
+| title = Halsey awards and nominations
+| image = Halsey LA (3).PNG
+| alt = 
+| caption = Halsey performing in Los Angeles
+| wins = 40 <!--- Include Place, Runner-up, State and cultural honors & World Records --->
+| nominations = 113 <!--- Include Longlisted & Finalist --->
+| awards = {{Custom award|[[American Music Awards]]|1|5}}
+{{Custom award|[[Billboard Music Award|''Billboard'' Music Awards]]|3|11}}
+{{Custom award|[[GLAAD Media Awards]]|2|2}}
+{{Custom award|[[Grammy Awards]]|0|3}}
+{{Custom award|[[MTV Europe Music Awards]]|2|6}}
+{{Custom award|[[MTV Video Music Awards]]|1|14}}
+{{Custom award|[[People's Choice Awards]]|0|3}}
+{{Custom award|[[Teen Choice Awards]]|2|8}}
+}}
+[[Halsey (singer)|Halsey]] is an American singer and songwriter who has received numerous accolades throughout her career. Her recognitions include three [[Grammy Award|Grammy Awards]] nominations, one [[American Music Award]], three [[Billboard Music Award|''Billboard'' Music Awards]], one [[MTV Video Music Award]], and two [[MTV Europe Music Awards]].
+
+== Awards and nominations ==
+{| class="wikitable sortable plainrowheaders"
+|-
+! scope="col" | Award
+! scope="col" | Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Recipient(s) and nominee(s)
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! rowspan="5" scope="row"| [[American Music Awards]]
+| rowspan="2"| [[American Music Awards of 2017|2017]]
+| rowspan="2"| "[[Closer (The Chainsmokers song)|Closer]]" {{small|(with [[The Chainsmokers]])}}
+| [[American Music Award for Favorite Pop/Rock Song|Favorite Pop/Rock Song]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{Cite web |title=2017 Winners |url=https://www.theamas.com/winners/2017-winners/ |access-date=October 28, 2024 |website=American Music Awards |language=en}}</ref>
+|-
+| [[American Music Award for Collaboration of the Year|Collaboration of the Year]]
+| {{nom}}
+|-
+| rowspan="3"| [[American Music Awards of 2019|2019]]
+| Herself
+| [[American Music Award for Artist of the Year|Artist of the Year]]
+| {{nom}}
+| rowspan="3" style="text-align:center;"| <ref>{{Cite web |last=Ivie |first=Devon |date=November 25, 2019 |title=Halsey, Definitely Not Feeling Snubbed, Shades Grammys During Her AMAs Speech |url=https://www.vulture.com/2019/11/halsey-ama-speech-2019-watch.html |access-date=October 28, 2024 |website=Vulture |language=en}}</ref>
+|-
+| rowspan="2"| "[[Without Me (Halsey song)|Without Me]]"
+| [[American Music Award for Video of the Year|Best Music Video]]
+| {{nom}}
+|-
+| [[American Music Award for Favorite Pop/Rock Song|Favorite Pop/Rock Song]]
+| {{won}}
+|-
+|[[Berlin Music Video Awards]]
+|2025
+|"Safeword"
+|Most Trashy
+| {{nom}}
+| style="text-align: center;" |<ref>{{Cite web |title=Berlin Music Video Awards |url=https://www.berlinmva.com/ |access-date=March 24, 2026 |website=Berlin Music Video Awards |language=en-US}}</ref>
+|-
+! rowspan="11" scope="row"| [[Billboard Music Awards|''Billboard'' Music Awards]]
+| rowspan="7"| [[2017 Billboard Music Awards|2017]]
+| rowspan="7"| "Closer" {{small|(with The Chainsmokers)}}
+| [[Billboard Music Award for Top Hot 100 Song|Top Hot 100 Song]]
+| {{won}}
+| rowspan="7" style="text-align:center;"| <ref>{{cite magazine |url=https://www.billboard.com/articles/news/bbma/7752631/billboard-music-awards-2017-nominations-full-list |title=Drake, The Chainsmokers Lead Nominees for the 2017 Billboard Music Awards |magazine=[[Billboard (magazine)|Billboard]] |date=April 10, 2017 |access-date=April 10, 2017 |archive-url=https://web.archive.org/web/20170411031615/http://www.billboard.com/articles/news/bbma/7752631/billboard-music-awards-2017-nominations-full-list |archive-date=April 11, 2017 |url-status=live }}</ref>
+|-
+| [[Billboard Music Award for Top Selling Song|Top Selling Song]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Radio Song|Top Radio Song]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Streaming Song (Audio)|Top Streaming Song (Audio)]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Streaming Song (Video)|Top Streaming Song (Video)]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Collaboration|Top Collaboration]]
+| {{won}}
+|-
+| [[Billboard Music Award for Top Dance/Electronic Song|Top Dance/Electronic Song]]
+| {{won}}
+|-
+| rowspan="2"| [[2018 Billboard Music Awards|2018]]
+| rowspan="3"| Herself
+| [[Billboard Music Award for Top Radio Songs Artist|Top Radio Songs Artist]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{Cite magazine |date=May 20, 2018 |title=Here Are All the Winners From the 2018 Billboard Music Awards |url=https://www.billboard.com/music/awards/billboard-music-awards-2018-winners-list-bbmas-8456842/ |access-date=October 28, 2024 |magazine=Billboard}}</ref>
+|-
+| rowspan="2"| [[Billboard Music Award for Top Female Artist|Top Female Artist]]
+| {{nom}}
+|-
+| rowspan="2"| [[2019 Billboard Music Awards|2019]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{Cite magazine |date=May 1, 2019 |title=2019 Billboard Music Awards Winners: The Complete List |url=https://www.billboard.com/music/awards/billboard-music-awards-2019-winners-list-8509655/ |access-date=October 28, 2024 |magazine=Billboard}}</ref>
+|-
+| "Without Me"
+| Top Selling Song
+| {{nom}}
+|-
+! scope="row"| [[Billboard Women in Music|''Billboard'' Women in Music]]
+| 2016
+| Herself
+| Rising Star
+| {{won}}
+| style="text-align:center;"| <ref>{{cite magazine |url=https://www.billboard.com/articles/news/women-in-music/7556725/shania-twain-halsey-women-in-music-2016/ |title=Shania Twain to Receive 'Icon' Award, Halsey Named 'Rising Star' at Billboard Women In Music 2016 |magazine=Billboard |date=October 26, 2016 |access-date=July 9, 2021 |archive-date=July 13, 2021 |archive-url=https://web.archive.org/web/20210713054308/https://www.billboard.com/articles/news/women-in-music/7556725/shania-twain-halsey-women-in-music-2016/ |url-status=live }}</ref>
+|-
+! rowspan="12" scope="row"| [[BMI Awards|BMI Pop Awards]]
+| 2017
+| "Closer" {{small|(with The Chainsmokers)}}
+| rowspan="6"| Award Winning Songs
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web |url=https://www.bmi.com/news/entry/pop-2017 |title=Barry Manilow Honored as BMI Icon at 65th Annual BMI Pop Awards |date=May 10, 2017 |access-date=June 4, 2017 |url-status=live |archive-url=https://web.archive.org/web/20170606234138/https://www.bmi.com/news/entry/pop-2017 |archive-date=June 6, 2017}}</ref>
+|-
+| 2018
+| "[[Now or Never (Halsey song)|Now or Never]]"
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|title=Mark Ronson Receives the BMI Champion Award at the 66th BMI Pop Awards|url=https://www.bmi.com/news/entry/2018-bmi-pop-awards|website=bmi.com|publisher=BMI|access-date=May 22, 2018|date=May 8, 2018|archive-url=https://web.archive.org/web/20180509155757/https://www.bmi.com/news/entry/2018-bmi-pop-awards|archive-date=May 9, 2018|url-status=live}}</ref>
+|-
+| rowspan="2"| 2019
+| "[[Bad at Love]]"
+| {{won}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite web| title=Sting, Imagine Dragons and Martin Bandier Honored at BMI's 67th Annual Pop Awards| url=https://www.bmi.com/news/entry/2019-bmi-pop-awards| access-date=May 16, 2019| date=May 16, 2019| archive-url=https://web.archive.org/web/20190515103536/https://www.bmi.com/news/entry/2019-bmi-pop-awards| archive-date=May 15, 2019| url-status=live}}</ref>
+|-
+| "[[Him & I]]" {{small|(with [[G-Eazy]])}}
+| {{won}}
+|-
+| rowspan="3"| 2020
+| "[[Eastside (song)|Eastside]]" {{small|(with [[Benny Blanco]] & [[Khalid (American singer)|Khalid]])}}
+| {{won}}
+| rowspan="3" style="text-align:center;"| <ref name="auto">{{cite web|url=https://www.bmi.com/award-shows/pop-2021/|title=2021 BMI Pop Awards|publisher=Broadcast Music, Inc.|date=May 10, 2021|access-date=May 10, 2021|url-status=live|archive-url= https://web.archive.org/web/20210510143935/https://www.bmi.com/award-shows/pop-2021/|archive-date=May 10, 2021}}</ref>
+|-
+| rowspan="2"| "Without Me"
+| {{won}}
+|-
+| Song of the Year
+| {{won}}
+|-
+| rowspan="5"| 2021
+| Herself
+| Songwriter of the Year
+| {{won}}
+| rowspan="5" style="text-align:center;"| <ref name="auto"/>
+|-
+| "[[Be Kind]]" {{small|(with [[Marshmello]])}}
+| rowspan="4"| Award Winning Songs
+| {{won}}
+|-
+| "[[Graveyard (song)|Graveyard]]"
+| {{won}}
+|-
+| "[[Nightmare (Halsey song)|Nightmare]]"
+| {{won}}
+|-
+| "[[You Should Be Sad]]"
+| {{won}}
+|-
+! rowspan="2" scope="row"| [[CMT Music Awards]]
+| [[2020 CMT Music Awards|2020]]
+| "Graveyard" {{small|(with [[Kelsea Ballerini]])}}
+| rowspan="2"| CMT Performance of the Year
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite web |url=https://people.com/country/cmt-awards-2020-winners-list/ |title=CMT Music Awards 2020: See the Complete List of Winners |last=Aderoju |first=Darlene |date=October 21, 2020 |website=People |language=en |access-date=July 9, 2021 |archive-date=August 3, 2021 |archive-url=https://web.archive.org/web/20210803231139/https://people.com/country/cmt-awards-2020-winners-list/ |url-status=live }}</ref>
+|-
+| [[2021 CMT Music Awards|2021]]
+| "[[The Other Girl (song)|The Other Girl]]" {{small|(with Kelsea Ballerini)}}
+| {{won}}
+| style="text-align:center;"| <ref>{{cite news|last1=Chan|first1=Anna|date=June 9, 2021|title=Taylor Swift Gives Her Mom the Sweetest Shoutout After Winning 2021 CMT Music Award For Best Family Feature|magazine=[[Billboard (magazine)|Billboard]]|url=https://www.billboard.com/articles/news/awards/9585249/taylor-swift-mom-shoutout-2021-cmt-music-awards-best-family-feature/|url-status=live|access-date=June 10, 2021|archive-url=https://web.archive.org/web/20210610024411/https://www.billboard.com/articles/news/awards/9585249/taylor-swift-mom-shoutout-2021-cmt-music-awards-best-family-feature/|archive-date=June 10, 2021}}</ref>
+|-
+! scope="row"| [[Gaon Chart Music Awards]]
+| 2020
+| "Boy with Luv" {{small|(with BTS)}}
+| Song of the Year{{snd}} April
+| {{nom}}
+| style="text-align:center;| <ref>{{cite web|url=http://gaonmusicawards.com/sub.php?sub=3&ti=2|script-title=ko:9th Gaon Chart Music Awards 율해의 기쉬(디지털음원) 후보차|date=November 1, 2019|publisher=[[Gaon Chart Music Awards]]|language=ko|trans-title=9th Gaon Chart Music Awards Song of the Year Nominees|url-status=live|archive-url=https://web.archive.org/web/20191125044615/http://gaonmusicawards.com/sub.php?sub=3&ti=2|archive-date=November 25, 2019|access-date=July 7, 2020|title=Gaonchart Music Awards}}</ref>
+|-
+! rowspan="2" scope="row"| [[GLAAD Media Awards]]
+| [[29th GLAAD Media Awards|2018]]
+| rowspan="2"| Herself
+| rowspan="2"| [[GLAAD Media Award for Outstanding Music Artist|Outstanding Music Artist]]
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite magazine |date=May 10, 2018 |title=Halsey Accepts GLAAD Media Award Via Video: 'Thank You for Giving Me the Strength to Be Myself' |url=https://www.billboard.com/culture/pride/halsey-glaad-media-award-video-8455463/ |access-date=October 28, 2024 |magazine=Billboard}}</ref>
+|-
+| [[32nd GLAAD Media Awards|2021]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web |last1=Ramos |first1=Dino-Ray |title=GLAAD Unveils Nominees For 32nd Annual GLAAD Media Awards; Deadline's New Hollywood Podcast Honored With Special Recognition Award |url=https://deadline.com/2021/01/glaad-media-awards-32nd-annual-deadlines-new-hollywood-podcast-representation-inclusion-diversity-lgtbq-1234681899/ |website=[[Deadline Hollywood]] |access-date=February 26, 2021 |date=January 28, 2021 |archive-date=February 21, 2021 |archive-url=https://web.archive.org/web/20210221130637/https://deadline.com/2021/01/glaad-media-awards-32nd-annual-deadlines-new-hollywood-podcast-representation-inclusion-diversity-lgtbq-1234681899/ |url-status=live }}</ref>
+|-
+! rowspan="4" scope="row"| [[Global Awards]]
+| rowspan="4"| [[2019 Global Awards|2019]]
+| rowspan="3"| Herself
+| Rising Star Award
+| {{won}}
+| rowspan="4" style="text-align:center;"| <ref>{{Cite web |title=The Global Awards 2019: Watch all the highlights from the special night |url=https://www.smoothradio.com/global-awards/2019-highlights-video/ |access-date=October 28, 2024 |website=Smooth |language=en}}</ref>
+|-
+| Best Female
+| {{nom}}
+|-
+| Social Media Superstar
+| {{nom}}
+|-
+| "Eastside" {{small|(with Benny Blanco & Khalid)}}
+| Best Song
+| {{nom}}
+|-
+! rowspan="3" scope="row"| [[Grammy Awards]]
+| rowspan="2"| [[59th Annual Grammy Awards|2017]]
+| ''[[Purpose (Justin Bieber album)|Purpose]]'' {{small|(as featured artist)}}
+| [[Grammy Award for Album of the Year|Album of the Year]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{Cite web |title=Halsey {{!}} Artist {{!}} GRAMMY.com |url=https://www.grammy.com/artists/halsey/19756 |access-date=October 28, 2024 |publisher=National Academy of Recording Arts and Sciences}}</ref>
+|-
+| "Closer" {{small|(with The Chainsmokers)}}
+| [[Grammy Award for Best Pop Duo/Group Performance|Best Pop Duo/Group Performance]]
+| {{nom}}
+|-
+| [[64th Annual Grammy Awards|2022]]
+| ''[[If I Can't Have Love, I Want Power]]''
+| [[Grammy Award for Best Alternative Music Album|Best Alternative Music Album]]
+| {{nom}}
+| <ref>{{cite web|url=https://www.grammy.com/news/2022-grammys-complete-winners-nominees-nominations-list|title=2022 GRAMMYs Awards Show: Complete Nominations List|website=Grammys.com|date=November 23, 2021|access-date=November 23, 2021|archive-date=November 25, 2021|archive-url=https://web.archive.org/web/20211125170413/https://www.grammy.com/grammys/news/2022-grammys-complete-winners-nominees-nominations-list|url-status=live}}</ref>
+|-
+! rowspan="13" scope="row"| [[iHeartRadio Music Awards]]
+| rowspan="4"| [[2017 iHeartRadio Music Awards|2017]]
+| rowspan="4"| "Closer" {{small|(with The Chainsmokers)}}
+| Song of the Year
+| {{nom}}
+| rowspan="4" style="text-align:center;"| <ref>{{Cite news|url=http://www.eonline.com/news/819406/2017-iheartradio-music-awards-complete-list-of-nominations|publisher=E!|title=2017 iHeartRadio Music Awards: Complete List of Nominations|date=January 3, 2017|access-date=January 4, 2017|archive-url=https://web.archive.org/web/20180617115958/https://www.eonline.com/news/819406/2017-iheartradio-music-awards-complete-list-of-nominations|archive-date=June 17, 2018|url-status=live}}</ref>
+|-
+| Dance Song of the Year
+| {{won}}
+|-
+| Best Collaboration
+| {{nom}}
+|-
+| Best Lyrics
+| {{nom}}
+|-
+| [[2018 iHeartRadio Music Awards|2018]]
+| rowspan="3"| Herself
+| rowspan="2"| [[iHeartRadio Music Award for Female Artist of the Year|Female Artist of the Year]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|url=https://news.iheart.com/featured/iheartradio-music-awards/content/2018-01-09-2018-iheartradio-music-awards-see-the-full-list-of-nominee/|title=2018 iHeartRadio Music Awards: See The Full List of Nominee|publisher=[[iHeartRadio]]|date=January 10, 2018|access-date=January 12, 2018|archive-url=https://web.archive.org/web/20180110235657/https://news.iheart.com/featured/iheartradio-music-awards/content/2018-01-09-2018-iheartradio-music-awards-see-the-full-list-of-nominee/|archive-date=January 10, 2018|url-status=live}}</ref>
+|-
+| rowspan="4"| [[2019 iHeartRadio Music Awards|2019]]
+| {{nom}}
+| rowspan="4" style="text-align:center;"| <ref>{{Cite web |title=2019 iHeartRadio Music Awards Winners: See The Complete List |url=https://www.iheart.com/content/2019-03-14-2019-iheartradio-music-awards-winners-see-the-complete-list/ |access-date=October 28, 2024 |website=iHeartRadio |language=en}}</ref>
+|-
+| Fangirls Award
+| {{won}}
+|-
+| "Without Me"
+| Best Lyrics
+| {{nom}}
+|-
+| "[[Lucid Dreams (Juice Wrld song)|Lucid Dreams]]"
+| Best Cover Song
+| {{nom}}
+|-
+| rowspan="4"| [[2020 iHeartRadio Music Awards|2020]]
+| Herself
+| Female Artist of the Year
+| {{nom}}
+| rowspan="4" style="text-align:center;"| <ref>{{Cite web|url=https://news.iheart.com/featured/iheartradio-music-awards/content/2020-01-08-2020-iheartradio-music-awards-nominees-revealed-see-the-full-list/|title=2020 iHeartRadio Music Awards Nominees Revealed: See the Full List {{!}} iHeartRadio Music Awards {{!}} iHeartRadio|website=iHeartRadio Music Awards|access-date=January 14, 2020|archive-date=February 27, 2020|archive-url=https://web.archive.org/web/20200227154902/https://news.iheart.com/featured/iheartradio-music-awards/content/2020-01-08-2020-iheartradio-music-awards-nominees-revealed-see-the-full-list/|url-status=live}}</ref>
+|-
+| "Boy with Luv" {{small|(with BTS)}}
+| [[iHeartRadio Music Award for Best Music Video|Best Music Video]]
+| {{won}}
+|-
+| Best Lyrics
+| "[[Nightmare (Halsey song)|Nightmare]]"
+| {{nom}}
+|-
+| "Without Me" {{small|(featuring [[Juice Wrld]])}}
+| Best Remix
+| {{nom}}
+|-
+! rowspan="3" scope="row"| [[iHeartRadio MMVAs]]
+| rowspan="3"| [[2018 iHeartRadio MMVAs|2018]]
+| "Bad at Love"
+| Video of the Year
+| {{nom}}
+| rowspan="3" style="text-align:center;"| <ref>{{Cite magazine |last=Kaufman |first=Gil |date=August 1, 2018 |title=Shawn Mendes, Drake Lead 2018 iHeartRadio Much Music Video Awards Nominees |url=https://www.billboard.com/music/awards/2018-iheartradio-much-music-video-awards-nominations-8468087/ |access-date=October 28, 2024 |magazine=Billboard |language=en-US}}</ref>
+|-
+| rowspan="2"| Herself
+| Best Pop Artist or Group
+| {{nom}}
+|-
+| Fan Fave Artist
+| {{nom}}
+|-
+! rowspan="4" scope="row" | [[iHeartRadio|iHeartRadio Titanium Award]]
+| rowspan="2"| 2018
+| "Bad at Love"
+| rowspan="2"| 1 Billion Total Audience Spins on iHeartRadio Stations
+| {{won}}
+| rowspan="2" style="text-align:center;"| <ref>{{Cite magazine|url=https://www.rollingstone.com/music/music-news/cardi-b-post-malone-camila-cabello-iheartradio-titanium-award-816485/|title=Cardi B, Post Malone, Camila Cabello Receive iHeartRadio Titanium Award|first1=Althea|last1=Legaspi|magazine=[[Rolling Stone]]|date=April 2, 2019|access-date=May 5, 2019|archive-url=https://web.archive.org/web/20190404213036/https://www.rollingstone.com/music/music-news/cardi-b-post-malone-camila-cabello-iheartradio-titanium-award-816485/|archive-date=April 4, 2019|url-status=live}}</ref>
+|-
+| "Him & I" {{small|(with G-Eazy)}}
+| {{won}}
+|-
+| rowspan="2" |2019
+|"Without Me"
+| rowspan="2" |1 Billion Total Audience Spins on iHeartRadio Stations
+| {{Won}}
+|
+|-
+|"Eastside" (with Benny Blanco & Khalid)
+| {{Won}}
+|
+|-
+! scope="row"| [[Meus Prêmios Nick]]
+| 2019
+| "Boy with Luv" {{small|(with BTS)}}
+| Favorite International Hit
+| {{won}}
+| style="text-align:center; |<ref>{{cite web|url=https://revistaquem.globo.com/Agito/noticia/2019/10/marina-ruy-barbosa-arrasa-em-vestido-de-bolinhas-nos-meus-premios-nick.html|title=Marina Ruy Barbosa e mais famosos brilham no Meus Prêmios Nick; veja vencedores|date=October 17, 2019|work=Quem|language=pt-br|trans-title=Marina Ruy Barbosa and more celebrities shine in My Nick Awards; see winners|url-status=live|archive-url=https://web.archive.org/web/20191017093737/https://revistaquem.globo.com/Agito/noticia/2019/10/marina-ruy-barbosa-arrasa-em-vestido-de-bolinhas-nos-meus-premios-nick.html|archive-date=October 17, 2019|access-date=July 7, 2020}}</ref>
+|-
+! rowspan="6" scope="row"| [[MTV Europe Music Awards]]
+| [[2015 MTV Europe Music Awards|2015]]
+| rowspan="4"| Herself
+| [[MTV Europe Music Award for Artist on the Rise|Artist on the Rise]]
+| {{nom}}
+| style="text-align:center;"| 
+|-
+| [[2016 MTV Europe Music Awards|2016]]
+| [[MTV Europe Music Award for Best Push Act|Best Push Act]]
+| {{nom}}
+| style="text-align:center;"| 
+|-
+| rowspan="3"| [[2019 MTV Europe Music Awards|2019]]
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{won}}
+| rowspan="3" style="text-align:center;| <ref>{{cite web|url=https://variety.com/2019/music/news/ariana-grande-billie-eilish-shawn-mendes-taylor-swift-mtv-ema-nominations-1203354459/|title=Ariana Grande Leads 2019 MTV EMA Nominations|last=Chu|first=Henry|date=October 1, 2019|work=[[Variety (magazine)|Variety]]|url-status=live|archive-url=https://web.archive.org/web/20191001094744/https://variety.com/2019/music/news/ariana-grande-billie-eilish-shawn-mendes-taylor-swift-mtv-ema-nominations-1203354459/|archive-date=October 1, 2019|access-date=July 7, 2020}}</ref>
+|-
+| [[MTV Europe Music Award for Best Look|Best Look]]
+| {{won}}
+|-
+| "Boy with Luv" {{small|(with BTS)}}
+| [[MTV Europe Music Award for Best Collaboration|Best Collaboration]]
+| {{nom}}
+|-
+| [[2021 MTV Europe Music Awards|2021]]
+| Herself
+| [[MTV Europe Music Award for Best Alternative|Best Alternative]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite magazine|last=Grein|first=Paul|title=Justin Bieber Leads 2021 MTV EMA Nominations|url=https://www.billboard.com/music/awards/2021-mtv-ema-nominations-9647596|access-date=October 20, 2021|magazine=Billboard|date=October 20, 2021|archive-date=October 20, 2021|archive-url=https://web.archive.org/web/20211020191131/https://www.billboard.com/amp/articles/news/awards/9647596/2021-mtv-ema-nominations|url-status=live}}</ref>
+|-
+! scope="row"| [[MTV Italian Music Awards]]
+| 2017
+| "Closer" {{small|(with The Chainsmokers)}}
+| Best Video
+| {{won}}
+| style="text-align:center;"| 
+|-
+! scope="row"| [[MTV Millennial Awards]]
+| [[2019 MTV Millennial Awards|2019]]
+| rowspan="2"| "Without Me"
+| rowspan="2"| Global Hit
+| {{nom}}
+| style="text-align:center;"| 
+|-
+! scope="row"| [[MTV Millennial Awards Brazil]]
+| 2019
+| {{nom}}
+| style="text-align:center;"| 
+|-
+! rowspan="14" scope="row"| [[MTV Video Music Awards]]
+| [[2016 MTV Video Music Awards|2016]]
+| rowspan="3"| "Closer" {{small|(with The Chainsmokers)}}
+| [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{nom}}
+| style="text-align:center;"| 
+|-
+| rowspan="3"| [[2017 MTV Video Music Awards|2017]]
+| [[MTV Video Music Award for Best Collaboration|Best Collaboration]]
+| {{nom}}
+| rowspan="3" style="text-align:center;"| 
+|-
+| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+|-
+| "Now or Never"
+| [[MTV Video Music Award for Best Cinematography|Best Cinematography]]
+| {{nom}}
+|-
+| rowspan="7"| [[2019 MTV Video Music Awards|2019]]
+| Herself
+| [[MTV Video Music Award for Artist of the Year|Artist of the Year]]
+| {{nom}}
+| rowspan="7" style="text-align:center;"| 
+|-
+| rowspan="4"| "Boy with Luv" {{small|(with BTS)}}
+| Best Collaboration
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best K-Pop Video|Best K-Pop]]
+| {{won}}
+|-
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Choreography|Best Choreography]]
+| {{nom}}
+|-
+| rowspan="2"| "Nightmare"
+| [[MTV Video Music Award for Best Video with a Social Message|Video for Good]]
+| {{nom}}
+|-
+| Best Power Anthem
+| {{nom}}
+|-
+| rowspan="2"| [[2020 MTV Video Music Awards|2020]]
+| "You Should Be Sad"
+| [[MTV Video Music Award for Best Pop Video|Best Pop]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite news|url=https://variety.com/2020/music/news/mtv-vmas-nominations-2020-full-list-ariana-grande-lady-gaga-1234721191/|title=Ariana Grande, Lady Gaga, Billie Eilish and The Weeknd Lead MTV VMAs Nominations|first=Ellise|last=Shafer|date=July 30, 2020|access-date=July 31, 2020|work=[[Variety (magazine)|Variety]]|archive-date=July 31, 2020|archive-url=https://web.archive.org/web/20200731182950/https://variety.com/2020/music/news/mtv-vmas-nominations-2020-full-list-ariana-grande-lady-gaga-1234721191/|url-status=live}}</ref>
+|-
+| "Graveyard"
+| Best Editing
+| {{nom}}
+|-
+| [[2021 MTV Video Music Awards|2021]]
+| "Be Kind" {{small|(with Marshmello)}}
+| [[MTV Video Music Award for Best Choreography|Best Choreography]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite magazine|url=https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/|title=2021 MTV VMAs: Justin Bieber, Megan Thee Stallion, Olivia Rodrigo Lead Nominations|magazine=Rolling Stone|last=Martoccio|first=Angie|date=August 11, 2021|access-date=August 11, 2021|archive-date=August 11, 2021|archive-url=https://web.archive.org/web/20210811160219/https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/|url-status=live}}</ref>
+|-
+! rowspan="2" scope="row"| [[Myx Music Awards]]
+| [[Myx Music Awards 2017|2017]]
+| "Closer" {{small|(with The Chainsmokers)}}
+| rowspan="2"| [[Myx Music Award for Favorite International Video|Favorite International Video]]
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite news|url=http://myxph.com/myxmusicawards/news/29679/here-are-the-myxmusicawards2017-list-of-winners/|title=Here Are The #MYXMusicAwards2017 List Of Winners!|access-date=March 17, 2017|language=en|archive-date=August 28, 2021|archive-url=https://web.archive.org/web/20210828050218/https://myx.global/vote/|url-status=live}}</ref>
+|-
+| [[Myx Music Awards 2020|2020]]
+| "Boy with Luv" {{small|(with BTS)}}
+| {{won}}
+| style"text-align:center;"| <ref>{{Cite web|title=Here Are The Myx Awards 2020 Nominees|url=https://myx.abs-cbn.com/features/24087/myx-awards-2020-nominees|date=May 21, 2020|website=[[Myx]]|url-status=dead|access-date=May 26, 2020|archive-date=May 29, 2020|archive-url=https://web.archive.org/web/20200529162158/https://myx.abs-cbn.com/features/24087/myx-awards-2020-nominees}}</ref>
+|-
+! rowspan="2" scope="row"| [[Nickelodeon Kids' Choice Awards]]
+| [[2021 Kids' Choice Awards|2021]]
+| "Be Kind" {{small|(with Marshmello)}}
+| rowspan="2" |Favorite Music Collaboration
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite magazine|last1=Grein|first1=Paul|url=https://www.billboard.com/articles/news/awards/9519632/2021-kids-choice-awards-nominations-music/|title=Justin Bieber Is Top Music Nominee at 2021 Nickelodeon Kids' Choice Awards|magazine=Billboard|access-date=February 2, 2021|date=February 2, 2021|archive-date=February 5, 2021|archive-url=https://web.archive.org/web/20210205014131/https://www.billboard.com/articles/news/awards/9519632/2021-kids-choice-awards-nominations-music/|url-status=live}}</ref>
+|-
+| [[2023 Kids' Choice Awards|2023]]
+| "[[Stay with Me (Calvin Harris, Justin Timberlake, Halsey and Pharrell Williams song)|Stay with Me]]" {{small|(with [[Calvin Harris]], [[Justin Timberlake]] & [[Pharrell Williams]])}}
+| {{nom}}
+| style="text-align:center";| <ref>{{Cite web |last=Nordyke |first=Kimberly |date=January 31, 2023 |title=Kids' Choice Awards: Nate Burleson, Charli D'Amelio to Host; 'Stranger Things' Leads Noms |url=https://www.hollywoodreporter.com/tv/tv-news/kids-choice-awards-2023-host-nominees-1235313208/ |access-date=January 31, 2023 |website=The Hollywood Reporter |language=en-US}}</ref>
+|-
+! rowspan="5" scope="row"| [[NME Awards]]
+| 2016
+| Herself
+| Best New Artist
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|url=https://www.msn.com/pt-br/musica/noticias/one-direction-est%C3%A1-entre-os-indicados-ao-pr%C3%AAmio-de-pior-banda-do-ano-da-nme/ar-AAg1u14|title=One Direction está entre os indicados ao prêmio de Pior Banda do Ano da NME|publisher=[[MSN]]|url-status=dead|archive-url=https://web.archive.org/web/20160823170622/http://www.msn.com/pt-br/musica/noticias/one-direction-est%C3%A1-entre-os-indicados-ao-pr%C3%AAmio-de-pior-banda-do-ano-da-nme/ar-AAg1u14|archive-date=August 23, 2016|language=pt}}</ref>
+|-
+| [[NME Awards 2020|2020]]
+| "Boy with Luv" {{small|(with BTS)}}
+| Best Collaboration 
+| {{nom}}
+| style="text-align:center; |<ref>{{cite web|url=https://www.nme.com/news/music/nme-awards-2020-nominations-2598499|title=NME Awards 2020: Full list of nominations revealed|last=Trendell|first=Andrew|date=January 20, 2020|work=[[NME]]|url-status=live|archive-url=https://archive.today/20200120121748/https://www.nme.com/news/music/nme-awards-2020-nominations-2598499|archive-date=January 20, 2020|access-date=July 3, 2020}}</ref>
+|-
+| rowspan="3" |[[NME Awards 2022|2022]]
+| Herself
+| Innovation Award
+| {{won}}
+| rowspan="3" |<ref>{{cite news |last=Peacock |first=Tim |date=January 27, 2022 |title=Sam Fender, Billie Eilish, Lana Del Rey Among Nominees For 2022 BandLab NME Awards |url=https://www.udiscovermusic.com/news/sam-fender-2022-bandlab-nme-awards/|url-status=live |work=[[Universal Music Group|UDiscoverMusic]] |archive-url=https://web.archive.org/web/20220128191258/https://www.udiscovermusic.com/news/sam-fender-2022-bandlab-nme-awards/ |archive-date=January 28, 2022 |access-date=January 28, 2022}}</ref>
+|-
+| rowspan="2" |''[[If I Can't Have Love, I Want Power]]''
+| Best Album in the World
+| {{nom}}
+|-
+| Best Music Film
+| {{nom}}
+|-
+! rowspan="3" scope="row"| [[People's Choice Awards]]
+| [[42nd People's Choice Awards|2016]]
+| Herself
+| Favorite Breakout Artist
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite magazine |date=January 7, 2016 |title=People's Choice Awards 2016: See the Full List of Winners Here |url=https://www.billboard.com/music/music-news/peoples-choice-awards-2016-winners-list-6835344/ |access-date=October 28, 2024 |magazine=Billboard}}</ref>
+|- 
+| [[45th People's Choice Awards|2019]]
+| "Boy with Luv" {{small|(with BTS)}}
+| Music Video of 2019
+| {{nom}}
+| style="text-align:center; |<ref>{{cite web|url=https://www.eonline.com/shows/peoples_choice_awards/news/1068008/2019-people-s-choice-awards-complete-list-of-nominees|title=2019 People's Choice Awards: Complete List of Nominees|last=Klemme|first=Kelsey|date=September 4, 2019|publisher=[[E!]]|url-status=live|archive-url=https://web.archive.org/web/20191214025416/https://www.eonline.com/news/1068008/2019-people-s-choice-awards-complete-list-of-nominees|archive-date=December 14, 2019|access-date=July 7, 2020}}</ref>
+|-
+| [[46th People's Choice Awards|2020]]
+| "Be Kind" {{small|(with Marshmello)}}
+| Collaboration Song of the Year
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|last1=Jackson|first1=Vannessa|url=https://www.eonline.com/news/1193078/2020-peoples-choice-awards-complete-list-of-nominees|title=2020 People's Choice Awards: Complete List of Nominees|publisher=E!|date=October 1, 2020|access-date=October 1, 2020|archive-date=September 4, 2019|archive-url=https://web.archive.org/web/20190904180520/https://www.eonline.com/news/1193078/2020-peoples-choice-awards-complete-list-of-nominees|url-status=live}}</ref>
+|-
+! rowspan="3" scope="row"| [[Radio Disney Music Awards]]
+| rowspan="2"| [[2017 Radio Disney Music Awards|2017]]
+| rowspan="2"| "Closer" {{small|(with The Chainsmokers)}}
+| [[Radio Disney Music Award for Song of the Year|Song of the Year]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{Cite web |title=2017 Radio Disney Music Awards: complete list of nominees |url=https://abcnews.go.com/Entertainment/2017-radio-disney-awards-complete-list-nominees/story?id=45892791 |access-date=October 28, 2024 |website=ABC News |language=en}}</ref>
+|-
+| Best Song To Lyp Sync To
+| {{nom}}
+|-
+| [[2018 Radio Disney Music Awards|2018]]
+| Herself
+| [[Radio Disney Music Award for Breakout Artist|Breakout Artist of the Year]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite web |last=jmcmullen |date=April 28, 2018 |title=The Complete List of 2018 RDMA Nominees Revealed |url=https://d23.com/the-complete-list-of-2018-rdma-nominees/ |access-date=October 28, 2024 |website=D23 |language=en-US}}</ref>
+|-
+! rowspan="2" scope="row"|[[Top Ten Chinese Gold Songs Award#International Pop Poll Awards|RTHK International Pop Poll Awards]]
+| 2017 
+| "Closer" {{small|(with The Chainsmokers)}}
+| rowspan="2"| Top Ten International Gold Songs
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|url=https://app4.rthk.hk/special/poppoll28/|title=28th International Pop Poll Awards – RTHK|publisher=RTHK|access-date=November 9, 2019|archive-url=https://web.archive.org/web/20170801170642/https://app4.rthk.hk/special/poppoll28/|archive-date=August 1, 2017}}</ref>
+|-
+| 2020
+| "Boy with Luv" {{small|(with BTS)}}
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite web|title=第三十一届国际流行音乐大奖 The 31st International Pop Poll|url=https://gbcode.rthk.hk/TuniS/app4.rthk.hk/special/poppoll31/|website=[[RTHK]]|language=ZH-CN|access-date=May 11, 2020|archive-date=May 14, 2020|archive-url=https://web.archive.org/web/20200514041253/https://gbcode.rthk.hk/TuniS/app4.rthk.hk/special/poppoll31/|url-status=live}}</ref>
+|-
+! scope="row"| [[Songwriters Hall of Fame]]
+| 2019
+| Herself
+| [[Songwriters Hall of Fame#Hal David Starlight Award|Hal David Starlight Award]]
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite web |last=Aswad |first=Jem |date=April 9, 2019 |title=Halsey to Receive New Artist Award From Songwriters Hall of Fame |url=https://variety.com/2019/music/news/halsey-new-artist-award-songwriters-hall-of-fame-1203184816/ |access-date=October 28, 2024 |website=Variety}}</ref>
+|-
+! rowspan="8" scope="row"| [[Teen Choice Awards]]
+| rowspan="3"| [[2017 Teen Choice Awards|2017]]
+| "Closer" {{small|(with The Chainsmokers)}}
+| Choice Pop Song
+| {{nom}}
+| rowspan="3" style="text-align:center;"| <ref>{{Cite web |last1=Rubin |first1=Rebecca |last2=Knapp |first2=J. D. |date=August 14, 2017 |title=Teen Choice Awards 2017: 'Riverdale,' Fifth Harmony Shut Out Competition |url=https://variety.com/2017/tv/awards/teen-choice-awards-2017-tcas-fox-winners-list-riverdale-fifth-harmony-1202526197/ |access-date=October 28, 2024 |website=Variety}}</ref>
+|-
+| rowspan="2"| Herself
+| [[Teen Choice Award for Choice Music – Breakout Artist|Choice Breakout Artist]]
+| {{nom}}
+|-
+| [[Teen Choice Award for Choice Summer Music Star: Female|Choice Summer Female Artist]]
+| {{nom}}
+|-
+| [[2018 Teen Choice Awards|2018]]
+| "Bad at Love"
+| rowspan="2"| [[Teen Choice Award for Choice Music – Single|Choice Song: Female Artist]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite magazine |date=August 13, 2018 |title=Teen Choice Awards Winners 2018: See the Full List |url=https://www.billboard.com/music/awards/teen-choice-awards-winners-list-2018-8469754/ |access-date=October 28, 2024 |magazine=Billboard}}</ref>
+|-
+| rowspan="4"| [[2019 Teen Choice Awards|2019]]
+| "Nightmare"
+| {{nom}}
+| rowspan="4" style="text-align:center;"| <ref>{{Cite web |title=Teen Choice Awards 2019: See the full list of winners and nominees |url=https://ew.com/awards/2019/08/11/teen-choice-awards-2019-see-full-list-winners-nominees/ |access-date=October 28, 2024 |website=Entertainment Weekly |language=en}}</ref>
+|-
+| "Boy with Luv" {{small|(with BTS)}}
+| [[Teen Choice Award for Choice Music – Collaboration|Choice Collaboration]]
+| {{won}}
+|-
+| rowspan="2"| Herself
+| Choice Female Artist
+| {{nom}}
+|-
+| Choice Summer Female Artist
+| {{won}}
+|-
+! scope="row" | [[Telehit Awards]]
+| 2019
+| "Boy with Luv" {{small|(with BTS)}}
+| People's Best Video
+| {{nominated}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.eluniversal.com.mx/espectaculos/asi-se-vivieron-los-premios-telehit-2019|title=Asi se vivieron los premios Telehit 2019|last=Escobar|first=Elizabeth|date=November 14, 2019|work=El Universal|language=es|trans-title=This is how the 2019 Telehit Awards went|archive-url=https://web.archive.org/web/20191114153313/https://www.eluniversal.com.mx/espectaculos/asi-se-vivieron-los-premios-telehit-2019|archive-date=November 14, 2019|url-status=live|access-date=July 7, 2020}}</ref>
+|}
+
+<references group="lower-alpha"/>
+
+== References ==
+{{reflist}}
+
+{{Halsey}}
+
+[[Category:Halsey (singer)|Awards and nominations]]
+[[Category:Lists of awards received by American musician|Halsey]]
+[[Category:American music-related lists|Halsey]]

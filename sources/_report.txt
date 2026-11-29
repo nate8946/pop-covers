@@ -1,0 +1,78 @@
+OK   wiki_awards: List of awards and nominations received by Beyoncé
+OK   wiki_awards: List of awards and nominations received by Adele
+OK   wiki_awards: List of awards and nominations received by Katy Perry
+OK   wiki_awards: List of awards and nominations received by Miley Cyrus
+OK   wiki_awards: List of awards and nominations received by Selena Gomez
+OK   wiki_awards: List of awards and nominations received by Demi Lovato
+OK   wiki_awards: List of awards and nominations received by Nicki Minaj
+OK   wiki_awards: List of awards and nominations received by Doja Cat
+OK   wiki_awards: List of awards and nominations received by SZA
+OK   wiki_awards: List of awards and nominations received by Tate McRae
+FAIL wiki_awards: List of awards and nominations received by Gracie Abrams: The page you specified doesn't exist.
+FAIL wiki_discog: Gracie Abrams albums discography: The page you specified doesn't exist.
+OK   wiki_discog: Gracie Abrams discography
+OK   wiki_awards: List of awards and nominations received by Chappell Roan
+OK   wiki_awards: List of awards and nominations received by Madonna
+OK   wiki_awards: List of awards and nominations received by Mariah Carey
+OK   wiki_awards: List of awards and nominations received by Jennifer Lopez
+OK   wiki_awards: List of awards and nominations received by Alicia Keys
+OK   wiki_awards: List of awards and nominations received by Kesha
+OK   wiki_awards: List of awards and nominations received by Sia
+OK   wiki_awards: List of awards and nominations received by Ellie Goulding
+OK   wiki_awards: List of awards and nominations received by Zara Larsson
+FAIL wiki_awards: List of awards and nominations received by Kehlani: The page you specified doesn't exist.
+FAIL wiki_awards: List of awards and nominations received by Summer Walker: The page you specified doesn't exist.
+FAIL wiki_discog: Summer Walker albums discography: The page you specified doesn't exist.
+OK   wiki_discog: Summer Walker discography
+OK   wiki_awards: List of awards and nominations received by Whitney Houston
+OK   wiki_awards: List of awards and nominations received by Janet Jackson
+OK   wiki_awards: List of awards and nominations received by Christina Aguilera
+FAIL wiki_awards: List of awards and nominations received by Latto: The page you specified doesn't exist.
+FAIL wiki_discog: Latto albums discography: The page you specified doesn't exist.
+OK   wiki_discog: Latto discography
+OK   wiki_awards: List of awards and nominations received by Little Mix
+OK   wiki_awards: List of awards and nominations received by Fifth Harmony
+OK   wiki_awards: List of awards and nominations received by Destiny's Child
+FAIL wiki_awards: List of awards and nominations received by Melanie Martinez: The page you specified doesn't exist.
+FAIL wiki_discog: Melanie Martinez albums discography: The page you specified doesn't exist.
+OK   wiki_discog: Melanie Martinez discography
+OK   wiki_awards: List of awards and nominations received by Marina Diamandis
+OK   wiki_awards: List of awards and nominations received by Ne-Yo
+OK   wiki_awards: List of awards and nominations received by Chris Brown
+OK   wiki_awards: List of awards and nominations received by Usher
+OK   wiki_awards: List of awards and nominations received by Harry Styles
+OK   wiki_awards: List of awards and nominations received by One Direction
+OK   wiki_awards: List of awards and nominations received by Bad Bunny
+OK   wiki_awards: List of awards and nominations received by Karol G
+OK   wiki_awards: List of awards and nominations received by Blackpink
+OK   wiki_awards: List of awards and nominations received by Jennie
+FAIL wiki_awards: List of awards and nominations received by Lisa (rapper): The page you specified doesn't exist.
+FAIL wiki_discog: Lisa (rapper) albums discography: The page you specified doesn't exist.
+OK   wiki_discog: Lisa (rapper) discography
+FAIL wiki_awards: List of awards and nominations received by Rosé (singer): The page you specified doesn't exist.
+FAIL wiki_discog: Rosé (singer) albums discography: The page you specified doesn't exist.
+OK   wiki_discog: Rosé (singer) discography
+OK   wiki_awards: List of awards and nominations received by Jisoo
+OK   kworb youtube index
+OK   kworb youtube video/-apU2sviHCM.html
+OK   chartmasters home
+OK   chartmasters https://chartmasters.org/album/
+OK   chartmasters https://chartmasters.org/artist/
+OK   chartmasters https://chartmasters.org/artists-global-performance/
+OK   chartmasters https://chartmasters.org/best-selling-artists-of-all-time/
+OK   chartmasters https://chartmasters.org/compare-artists/
+OK   chartmasters https://chartmasters.org/lynyrd-skynyrd-albums-and-songs-sales/
+OK   chartmasters https://chartmasters.org/most-streamed-artists-ever-on-spotify/
+OK   chartmasters https://chartmasters.org/most-successful-artists-by-decade/
+OK   chartmasters https://chartmasters.org/most-viewed-artists-on-youtube/
+OK   chartmasters https://chartmasters.org/radiohead-albums-and-songs-sales/
+OK   chartmasters https://chartmasters.org/rankings/
+OK   chartmasters https://chartmasters.org/spotify-most-followed-artists/
+OK   chartmasters https://chartmasters.org/spotify-most-streamed-albums/
+OK   chartmasters https://chartmasters.org/spotify-top-album-debuts/
+OK   chartmasters https://chartmasters.org/sublime-albums-and-songs-sales/
+OK   chartmasters https://chartmasters.org/the-artist-spotlight/
+OK   chartmasters https://chartmasters.org/the-offspring-albums-and-songs-sales/
+OK   chartmasters https://chartmasters.org/top-album/
+OK   chartmasters https://chartmasters.org/top-earning-artists-audio-streaming/
+OK   chartmasters https://chartmasters.org/top-songs/

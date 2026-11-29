@@ -1,0 +1,2423 @@
+{{Short description|none}}
+{{Use American English|date=November 2021}}
+{{Use mdy dates|date=August 2020}}
+{{Infobox awards list
+| title = [[Billie Eilish]] awards and nominations
+| image = Billie Eilish 2019 by Glenn Francis.jpg
+| caption = Eilish at the [[2019 iHeartRadio Music Awards]]
+| wins = 174<!--- Include Runner-up, Place, State and cultural honors & Guinness World Records --->
+| nominations = 473
+| awards = {{Custom award|[[Academy Awards]]|2|2}}
+{{Custom award|[[Golden Globe Awards]]|2|2}}
+{{Custom award|[[Grammy Awards]]|10|34}}
+}}
+
+American singer-songwriter [[Billie Eilish]] has won over 180 awards for her work in the music and film industries. For her efforts in music, she has been nominated for 34 [[Grammy Awards]] (with 10 wins), 31 [[MTV Video Music Awards]], 17 [[Billboard Music Awards|''Billboard'' Music Awards]], 9 [[Brit Awards]], 4 [[Teen Choice Awards]], 10 [[Nickelodeon Kids' Choice Awards]], 2 [[Golden Globe Awards]], and 11 [[People's Choice Awards]]. In film, she received two nominations for the [[Academy Awards]], winning both, making her the [[List of Academy Award records|youngest two-time Academy Award winner in history]] for any category.
+
+== Major associations ==
+=== [[Academy Awards]] ===
+{| class="wikitable sortable"
+|-
+! scope="col" style="width:4em;"| Year
+! scope="col" style="width:30em;"| Category
+! scope="col" style="width:30em;"| Nominee / work
+! scope="col" style="width:5em;"| Result
+! class="unsortable"| {{Abbr|Ref.|References}}
+|-
+| style="text-align:center;" | [[94th Academy Awards|2022]]
+| rowspan="2"| [[Academy Award for Best Original Song|Best Original Song]]
+| "[[No Time to Die (song)|No Time to Die]]" {{small|(from ''[[No Time to Die]]'')}}
+| {{won}}
+| style="text-align:center;" | <ref>{{cite news|url=https://www.oscars.org/oscars/ceremonies/2022|title=The 94th Academy Awards (2022) Nominees and Winners|access-date=March 14, 2023|publisher=[[Academy of Motion Picture Arts and Sciences]] (AMPAS)|url-status=live|archive-url=https://web.archive.org/web/20220401051947/https://www.oscars.org/oscars/ceremonies/2022|archive-date=April 1, 2022}}</ref>
+|-
+| style="text-align:center;" | [[96th Academy Awards|2024]]
+| "[[What Was I Made For?]]" {{small|(from ''[[Barbie (film)|Barbie]]'')}}
+| {{won}}
+| style="text-align:center;" | <ref>{{cite news|url=https://www.oscars.org/oscars/ceremonies/2024|title=The 96th Academy Awards (2024) Nominees and Winners|access-date=March 24, 2024|publisher=[[Academy of Motion Picture Arts and Sciences]] (AMPAS)|url-status=live|archive-url=https://web.archive.org/web/20240322080415/https://www.oscars.org/oscars/ceremonies/2024|archive-date=March 22, 2024}}</ref>
+|}
+
+=== [[Golden Globe Awards]] ===
+{| class="wikitable sortable"
+|-
+! scope="col" style="width:4em;"| Year
+! scope="col" style="width:30em;"| Category
+! scope="col" style="width:30em;"| Nominee / work
+! scope="col" style="width:5em;"| Result
+! class="unsortable"| {{Abbr|Ref.|References}}
+|-
+| style="text-align:center;" | [[79th Golden Globe Awards|2022]]
+| rowspan="2" | [[Golden Globe Award for Best Original Song|Best Original Song]]
+| "[[No Time to Die (song)|No Time to Die]]" {{small|(from ''[[No Time to Die]]'')}}
+| {{won}}
+| rowspan="2" style="text-align:center;" | <ref>{{cite web|url=https://goldenglobes.com/person/billie-eilish/|title=Billie Eilish|access-date=December 10, 2025|publisher=[[Golden Globe Awards]]|url-status=live|archive-url=https://web.archive.org/web/20250524091954/https://goldenglobes.com/person/billie-eilish/|archive-date=May 24, 2025}}</ref>
+|-
+| style="text-align:center;" | [[81st Golden Globe Awards|2024]]
+| "[[What Was I Made For?]]" {{small|(from ''[[Barbie (film)|Barbie]]'')}}
+| {{won}}
+|}
+
+=== [[Grammy Awards]] ===
+{| class="wikitable sortable"
+|-
+! scope="col" style="width:4em;"| Year
+! scope="col" style="width:30em;"| Category
+! scope="col" style="width:30em;"| Nominee / work
+! scope="col" style="width:5em;"| Result
+! class="unsortable"| {{Abbr|Ref.|References}}
+|-
+| rowspan="6" style="text-align:center;" |[[62nd Annual Grammy Awards|2020]]
+| [[Grammy Award for Record of the Year|Record of the Year]]
+| rowspan="3" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| rowspan="34" style="text-align:center;" | <ref>{{cite web|url=https://grammy.com/artists/billie-eilish/251741|title=Billie Eilish|publisher=[[National Academy of Recording Arts and Sciences]]|access-date=December 10, 2025|archive-date=December 10, 2025|archive-url=https://web.archive.org/web/20251210192345/https://www.grammy.com/artists/billie-eilish/251741|url-status=live}}</ref>
+|-
+| [[Grammy Award for Song of the Year|Song of the Year]]
+| {{won}}
+|-
+| [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+| {{nom}}
+|-
+|[[Grammy Award for Album of the Year|Album of the Year]]
+| rowspan="2" |''[[When We All Fall Asleep, Where Do We Go?]]''
+|{{won}}
+|-
+|[[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]
+| {{won}}
+|- 
+| [[Grammy Award for Best New Artist|Best New Artist]]
+| Herself
+| {{won}}
+|-
+| rowspan="4" style="text-align:center;" |[[63rd Annual Grammy Awards|2021]]
+| Record of the Year
+| rowspan="3" |"[[Everything I Wanted]]"
+| {{won}}
+|-
+| Song of the Year
+| {{nom}}
+|-
+| Best Pop Solo Performance
+| {{nom}}
+|-
+| [[Grammy Award for Best Song Written for Visual Media|Best Song Written for Visual Media]]
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+|-
+| rowspan="7" style="text-align:center;" |[[64th Annual Grammy Awards|2022]]
+| Record of the Year
+| rowspan="4" |"[[Happier Than Ever (song)|Happier Than Ever]]"
+| {{nom}}
+|-
+| Song of the Year
+|{{nom}}
+|-
+| Best Pop Solo Performance
+|{{nom}}
+|-
+|[[Grammy Award for Best Music Video|Best Music Video]]
+|{{nom}}
+|-
+| Album of the Year
+| rowspan="2" |''[[Happier Than Ever]]''
+|{{nom}}
+|-
+|Best Pop Vocal Album
+|{{nom}}
+|-
+| [[Grammy Award for Best Music Film|Best Music Film]]
+|''[[Happier Than Ever: A Love Letter to Los Angeles]]''
+|{{nom}}
+|-
+| rowspan="2" style="text-align:center;" |[[65th Annual Grammy Awards|2023]]
+| Best Song Written for Visual Media
+| "[[Nobody Like U]]"
+| {{nom}}
+|-
+| Best Music Film
+| ''Billie Eilish Live at the O2''
+| {{nom}}
+|-
+| rowspan="6" style="text-align:center;" |[[66th Annual Grammy Awards|2024]]
+| Record of the Year
+| rowspan="5" |"[[What Was I Made For?]]"
+| {{nom}}
+|-
+| Song of the Year
+|{{won}}
+|-
+| Best Pop Solo Performance
+|{{nom}}
+|-
+| Best Song Written for Visual Media
+| {{won}}
+|-
+| Best Music Video
+|{{nom}}
+|-
+| [[Grammy Award for Best Pop Duo/Group Performance|Best Pop Duo/Group Performance]]
+| "[[Never Felt So Alone]]"
+| {{nom}}
+|-
+| rowspan="7" style="text-align:center;" |[[67th Annual Grammy Awards|2025]]
+| Record of the Year
+| rowspan="3" |"[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{nom}}
+|-
+| Song of the Year
+| {{nom}}
+|-
+| Best Pop Solo Performance
+| {{nom}}
+|-
+| Album of the Year
+| rowspan="2" |''[[Hit Me Hard and Soft]]''
+| {{nom}}
+|-
+| Best Pop Vocal Album
+| {{Nominated}}
+|-
+| Best Pop Duo/Group Performance
+| "[[Guess (song)|Guess]]"
+| {{nom}}
+|-
+| [[Grammy Award for Best Dance Pop Recording|Best Dance Pop Recording]]
+| "[[L'Amour de Ma Vie|L'Amour de Ma Vie (Over Now Extended Edit)]]"
+| {{nom}}
+|-
+| rowspan="2" style="text-align: center;" |[[68th Annual Grammy Awards|2026]]
+| Record of the Year
+| rowspan="2" |"[[Wildflower (Billie Eilish song)|Wildflower]]"
+| {{nom}}
+|-
+| Song of the Year
+| {{won}}
+|}
+
+== Miscellaneous awards ==
+{{Compact TOC|side=yes|name=no|allowtoc=yes|center=yes|k=|q=|u=}}
+{| class="wikitable sortable plainrowheaders" 
+|+Name of the award ceremony, year presented, nominee(s) of the award, award category, and the result of the nomination
+! scope="col" | Award ceremony 
+! scope="col" | Year{{efn| Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Category
+! scope="col" | Nominee / work
+! scope="col" width=9% | Result
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! scope="row" |[[American Cinematheque]] {{anchor|A}}
+| style="text-align:center;" | 2022
+| Tribute to the Crafts – Feature Film
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{Won}} 
+| style="text-align:center;" | <ref>{{cite web|url=https://deadline.com/2021/12/american-cinematheque-tribute-to-the-crafts-film-honorees-dune-no-time-to-die-west-side-story-1234898695/ |last=Hammond |first=Pete |title=American Cinematheque Announces Inaugural 'Tribute To The Crafts' Film Honorees: 'Dune', 'No Time To Die', 'West Side Story', And More |date=December 17, 2021 |work=[[Deadline Hollywood|Deadline]] |access-date=December 18, 2021 |url-status=live |archive-url=https://web.archive.org/web/20211217193335/https://deadline.com/2021/12/american-cinematheque-tribute-to-the-crafts-film-honorees-dune-no-time-to-die-west-side-story-1234898695/ |archive-date=December 17, 2021 }}</ref>
+|-
+! rowspan="15" scope="row" | [[American Music Awards]] {{anchor|A}}
+| rowspan="6" style="text-align:center;" | [[American Music Awards of 2019|2019]]
+| [[American Music Award for New Artist of the Year|New Artist of the Year]]
+| rowspan="4" |Billie Eilish
+| {{won}}
+| rowspan="6" style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/articles/news/awards/8544788/billie-eilish-amas-outfit-music-declares-emergency |last=Aniftos |first=Rania |title=Billie Eilish's AMAs Outfit Was in Support of a Very |date=November 25, 2019 |magazine=[[Billboard (magazine)|Billboard]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200427113012/https://www.billboard.com/articles/news/awards/8544788/billie-eilish-amas-outfit-music-declares-emergency |archive-date=April 27, 2020 }}</ref><br/><ref>{{cite web|url=https://www.hollywoodreporter.com/lists/2019-american-music-awards-winners-complete-list-1250622/item/artist-year-1249344 |last=Lewis |first=Hilary |title=American Music Awards: Taylor Swift Breaks Michael Jackson's Record for All-Time Wins |date=November 24, 2019 |work=[[The Hollywood Reporter]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200124231422/https://www.hollywoodreporter.com/lists/2019-american-music-awards-winners-complete-list-1250622/item/artist-year-1249344 |archive-date=January 24, 2020 }}</ref>
+|-
+| Favorite Social Artist
+| {{nom}}
+|-
+| [[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+| {{nom}}
+|-
+| [[American Music Award for Favorite Alternative Artist|Favorite Alternative Artist]]
+| {{won}}
+|-
+| [[American Music Award for Video of the Year|Favorite Music Video]]
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|-
+| [[American Music Award for Favorite Pop/Rock Album|Favorite Pop/Rock Album]]
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{nom}}
+|-
+| rowspan="2" style="text-align:center;" | [[American Music Awards of 2020|2020]]
+| [[American Music Award for Favorite Alternative Artist|Favorite Alternative Artist]]
+| rowspan="5" |Billie Eilish
+| {{nom}}
+| rowspan="2" style="text-align:center;" | <ref name="GMAnoms">{{cite web|url=https://www.goodmorningamerica.com/culture/story/american-music-awards-2020-complete-list-nominations-73796655|title=American Music Awards 2020: Full list of nominations|author=<!--Staff writers; no by-line-->|date=October 26, 2020|website=[[Good Morning America]]|url-status=live|archive-url=https://archive.today/20201026161553/https://www.goodmorningamerica.com/culture/story/american-music-awards-2020-complete-list-nominations-73796655|archive-date=October 26, 2020|access-date=October 26, 2020}}</ref>
+|-
+| Favorite Social Artist
+| {{nom}}
+|-
+| rowspan="7" style="text-align: center;" |[[American Music Awards of 2025|2025]]
+|[[American Music Award for Artist of the Year|Artist of the Year]]
+| {{won}}
+| rowspan="7" style="text-align: center;" |<ref>{{Cite web |last=Oganesyan |first=Natalie |date=May 26, 2025 |title=Billie Eilish Dominates American Music Awards With Success In All Nominated Categories – See The Full Winners List |url=https://deadline.com/2025/05/american-music-awards-2025-winners-list-1236411280/ |access-date=May 27, 2025 |website=Deadline Hollywood}}</ref>
+|-
+|[[American Music Award for Favorite Pop/Rock Female Artist|Favorite Female Pop Artist]]
+| {{won}}
+|-
+|[[American Music Award for Favorite Touring Artist|Favorite Touring Artist]]
+| {{won}}
+|-
+|Album of the Year
+| rowspan="2" |''[[Hit Me Hard and Soft]]''
+| {{won}}
+|-
+|[[American Music Award for Favorite Pop/Rock Album|Favorite Pop Album]]
+| {{won}}
+|-
+|[[American Music Award for Single of the Year|Song of the Year]]
+| rowspan="2" |"[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{won}}
+|-
+|[[American Music Award for Favorite Pop/Rock Song|Favorite Pop Song]]
+| {{won}}
+|-
+!scope="row" | [[Annie Awards]]
+|style="text-align:center;" | [[50th Annie Awards|2023]]
+|[[Annie Award for Outstanding Achievement for Music in a Feature Production|Outstanding Achievement for Music in a Feature Production]]
+|''[[Turning Red]]'' <small>([[Billie Eilish]], [[Finneas O'Connell]], [[Ludwig Göransson]])</small>
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |last=Pedersen |first=Erik |date=2023-01-17 |title=Annie Awards Nominations: 'Guillermo del Toro's Pinocchio' & 'Marcel The Shell' Lead Field |url=https://deadline.com/2023/01/annie-awards-nominations-2023-list-1235224045/ |access-date=2023-02-17 |website=Deadline |language=en-US |archive-date=January 17, 2023 |archive-url=https://web.archive.org/web/20230117161140/https://deadline.com/2023/01/annie-awards-nominations-2023-list-1235224045/ |url-status=live }}</ref>
+|-
+! rowspan="5" scope="row" | [[Apple Music Awards]]
+| rowspan="3" style="text-align:center;" | 2019
+| Global Artist of the Year
+| rowspan="2" |Billie Eilish
+| {{won}}
+| rowspan="3" style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/articles/business/streaming/8545227/apple-music-awards-billie-eilish-lizzo-lil-nas-x |last=Singleton |first=Micah |title=Billie Eilish Earns Top Honors From Inaugural Apple Music Awards |date=December 2, 2019 |magazine=[[Billboard (magazine)|Billboard]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20191203180328/https://www.billboard.com/articles/business/streaming/8545227/apple-music-awards-billie-eilish-lizzo-lil-nas-x |archive-date=December 3, 2019 }}</ref>
+|-
+| Songwriter of the Year
+| {{won}}
+|-
+| Album of the Year
+| rowspan="2" |''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+|-
+| rowspan="2" style="text-align:center;" | 2024
+| [[Apple Music 100 Best Albums|100 Best Albums]]
+| {{won|Listed}}
+| style="text-align:center;" | <ref>{{Cite web |title=Apple Music 100 Best Albums |url=https://100best.music.apple.com/us |access-date=2024-08-13 |website=Apple Music 100 Best Albums |language=en-US |archive-date=May 14, 2024 |archive-url=https://web.archive.org/web/20240514224218/https://100best.music.apple.com/us |url-status=live }}</ref>
+|-
+| Artist of the Year
+| Billie Eilish
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite web |title=Billie Eilish is Apple Music's Artist of the Year for 2024 |url=https://www.apple.com/newsroom/2024/11/billie-eilish-is-apple-musics-artist-of-the-year-for-2024/ |access-date=2024-11-21 |website=Apple Newsroom |language=en-US |archive-date=December 4, 2024 |archive-url=https://web.archive.org/web/20241204051418/https://www.apple.com/newsroom/2024/11/billie-eilish-is-apple-musics-artist-of-the-year-for-2024/ |url-status=live }}</ref>
+|-
+!scope="row" | [[ARIA Charts|ARIA Charts Awards]]
+| style="text-align:center;" | 2020
+|International Artist of the Year
+|Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |title=Billie Eilish, ARIA's International Artist of 2019 |url=https://www.aria.com.au/charts/news/billie-eilish-arias-international-artist-of-2019 |access-date=2023-03-02 |website=www.aria.com.au |language=en |archive-date=March 2, 2023 |archive-url=https://web.archive.org/web/20230302192345/https://www.aria.com.au/charts/news/billie-eilish-arias-international-artist-of-2019 |url-status=live }}</ref>
+|-
+! rowspan="3" scope="row" | [[ARIA Music Awards]]
+| style="text-align:center;" | [[ARIA Music Awards of 2019|2019]]
+| rowspan="3" | [[ARIA Award for Best International Artist|Best International Artist]]
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.ariacharts.com.au/news/2020/billie-eilish-arias-international-artist-of-2019 |title=Billie Eilish ARIA's International Artist of 2019 |date=January 20, 2020 |work=Australian Recording Industry Association (ARIA) |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200309102735/https://www.ariacharts.com.au/news/2020/billie-eilish-arias-international-artist-of-2019 |archive-date=March 9, 2020 }}</ref>
+|-
+| style="text-align:center;" | [[2022 ARIA Music Awards|2022]]
+| ''[[Happier Than Ever]]''
+| {{nom}}
+|style="text-align:center;" | <ref>{{Cite web |title=ARIA Awards 2022 Nominees |url=https://www.aria.com.au/awards/nominees |access-date=2023-03-02 |website=www.aria.com.au |language=en |archive-date=October 20, 2020 |archive-url=https://web.archive.org/web/20201020024901/https://www.aria.com.au/awards/nominees |url-status=live }}</ref>
+|-
+| style="text-align:center;" |[[2024 ARIA Music Awards|2024]]
+| ''[[Hit Me Hard and Soft]]''
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |title=ARIA Awards 2024 Nominees |url=https://www.aria.com.au/awards/nominees |access-date=2024-09-27 |website=www.aria.com.au |language=en |archive-date=October 20, 2020 |archive-url=https://web.archive.org/web/20201020024901/https://www.aria.com.au/awards/nominees |url-status=live }}</ref>
+|-
+! rowspan="3" scope="row" |[[Art Directors Club of New York|Art Directors Club Awards]]
+| rowspan="3" style="text-align:center;" | 2022
+|Craft in Motion / Film / Direction
+| rowspan="3" |Billie Eilish x [[Beat Saber]]
+| {{won|place=Silver}}
+|style="text-align:center;" | <ref>{{Cite web |title=Meta Quest [fka Oculus] {{!}} Billie Eilish x Beat Saber |url=https://www.oneclub.org/awards/adcawards/-award/42964/billie-eilish-x-beat-saber |access-date=2023-09-17 |website=www.oneclub.org |language=en |archive-date=October 13, 2023 |archive-url=https://web.archive.org/web/20231013182626/https://www.oneclub.org/awards/adcawards/-award/42964/billie-eilish-x-beat-saber |url-status=live }}</ref>
+|-
+|Motion / Film / Short Video - Single
+| {{won|place=Bronze}}
+|style="text-align:center;" | <ref>{{Cite web |title=Meta Quest [fka Oculus] {{!}} Billie Eilish x Beat Saber |url=https://www.oneclub.org/awards/adcawards/-award/42989/billie-eilish-x-beat-saber |access-date=2023-09-17 |website=www.oneclub.org |language=en}}</ref>
+|-
+|Television / Film / Online Video / Online - Single
+| {{won|Merit}}
+|style="text-align:center;" | <ref>{{Cite web |title=Meta Quest [fka Oculus] {{!}} Billie Eilish x Beat Saber |url=https://www.oneclub.org/awards/adcawards/-award/42543/billie-eilish-x-beat-saber |access-date=2023-09-17 |website=www.oneclub.org |language=en |archive-date=October 13, 2023 |archive-url=https://web.archive.org/web/20231013182621/https://www.oneclub.org/awards/adcawards/-award/42543/billie-eilish-x-beat-saber |url-status=live }}</ref>
+|-
+! rowspan="4" scope="row" | [[ASCAP Pop Music Awards]]
+|style="text-align:center;" | 2019
+| [[ASCAP Vanguard Award|Vanguard Award]]
+| Billie Eilish & [[Finneas O'Connell|Finneas]]
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=https://variety.com/2019/music/news/julia-roberts-salutes-billie-eilish-ascap-pop-awards-1203218328/ |last=Willman |first=Chris |title=Julia Roberts Salutes Billie Eilish at ASCAP Pop Awards |date=May 16, 2019 |work=[[Variety (magazine)|Variety]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20190603035103/https://variety.com/2019/music/news/julia-roberts-salutes-billie-eilish-ascap-pop-awards-1203218328/ |archive-date=June 3, 2019 }}</ref>
+|-
+|style="text-align:center;"| 2020
+| rowspan="3" |Award Winning Songs
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+|{{won}}
+|style="text-align:center;"| <ref>{{Cite magazine |last=Eggertsen |first=Chris |date=2020-06-17 |title=ASCAP Pop Music Awards: Louis Bell No 'Sucker,' Repeats as Songwriter of the Year in Virtual Edition |url=https://www.billboard.com/pro/ascap-pop-music-awards-winners-2020/ |access-date=2023-01-26 |magazine=Billboard |language=en-US}}</ref>
+|-
+|style="text-align:center;"| 2021
+|"[[Everything I Wanted]]"
+|{{won}}
+|style="text-align:center;"| <ref>{{Cite web |last=findyoursounds |date=2021-04-13 |title=2021 ASCAP Pop Music Awards Winners |url=https://findyoursounds.com/2021-ascap-pop-music-awards-winners/ |access-date=2023-01-26 |website=FindYourSounds |language=en-US |archive-date=January 26, 2023 |archive-url=https://web.archive.org/web/20230126200343/https://findyoursounds.com/2021-ascap-pop-music-awards-winners/ |url-status=live }}</ref>
+|-
+|style="text-align:center;"| 2022
+|"[[Therefore I Am (song)|Therefore I Am]]"
+|{{won}}
+|style="text-align:center;"| <ref>{{Cite web |last=Major |first=Michael |title=2022 ASCAP Pop Music Awards Winners Announced |url=https://www.broadwayworld.com/bwwmusic/article/2022-ASCAP-Pop-Music-Awards-Winners-Announced-20220411 |access-date=2023-01-26 |website=BroadwayWorld.com |language=en}}</ref>
+|-
+!scope="row" | [[ASCAP Screen Music Awards]] 
+|style="text-align:center;"| 2022
+|Top Streaming Films
+|''[[Billie Eilish: The World's a Little Blurry]]''
+| {{won}}
+|style="text-align:center;"| <ref>{{Cite web |last=ASCAP |date=May 2, 2022 |title=2022 ASCAP Screen Music Awards |url=https://www.ascap.com/news-events/awards/2022/screen-awards |access-date=March 2, 2023 |website=ASCAP}}</ref>
+|-
+! scope="row" rowspan="3"| [[BBC Radio 1's Teen Awards]] {{anchor|B}}
+| style="text-align:center;" | 2018 
+| Best Social Media Star
+| rowspan="2" |Billie Eilish
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web|title=Best Social Media Star 2018|url=https://www.bbc.co.uk/programmes/articles/1TbbGdKlV8gYG7Spfmg6cD5/best-social-media-star|url-status=live|archive-url=https://web.archive.org/web/20181017003312/http://www.bbc.co.uk/programmes/articles/1TbbGdKlV8gYG7Spfmg6cD5/best-social-media-star|archive-date=October 17, 2018|access-date=August 5, 2020|website=[[BBC]]}}</ref>
+|-
+| rowspan="2" style="text-align:center;" | 2019
+| Best International Solo Artist
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web|title=Best International Solo Artist (2019)|url=https://www.bbc.co.uk/programmes/articles/5kg2l9lKRQdYmyJFNH0nHTJ/best-international-solo-artist|url-status=live|archive-url=https://archive.today/20200805123941/https://www.bbc.co.uk/programmes/articles/5kg2l9lKRQdYmyJFNH0nHTJ/best-international-solo-artist|archive-date=August 5, 2020|access-date=August 5, 2020|website=[[BBC]]}}</ref>
+|-
+| Best Single
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web|title=Best Single (2019)|url=https://www.bbc.co.uk/programmes/articles/lzqyqnDSDMbNYx0t0dLYZR/best-single|url-status=live|archive-url=https://archive.today/20200805123722/https://www.bbc.co.uk/programmes/articles/lzqyqnDSDMbNYx0t0dLYZR/best-single|archive-date=August 5, 2020|access-date=August 5, 2020|website=[[BBC]]}}</ref>
+|-
+! scope="row" | [[Berlin Music Video Awards]]
+| style="text-align:center;" | 2019
+| Best VFX
+| "[[Hostage (Billie Eilish song)|Hostage]]"
+| {{nom}}
+| 
+|-
+!scope="row" | [[Berlin Commercial Festival|Berlin Commercial Awards]]
+|style="text-align:center;" | 2023
+|Music Video <small>(Craft: Editing)</small>
+|"[[Never Felt So Alone]]" <small>(with [[Labrinth]])</small>
+| {{nom}}
+|style="text-align:center;" | <ref>{{Cite web |title=Never Felt So Alone |url=https://berlincommercial.awardsengine.com/index.cfm?action=ows:entries.details&e=126861&project_year=2023 |access-date=2023-09-19 |website=berlincommercial.awardsengine.com |language=en |archive-date=October 13, 2023 |archive-url=https://web.archive.org/web/20231013182623/https://berlincommercial.awardsengine.com/index.cfm?action=ows:entries.details&e=126861&project_year=2023 |url-status=live }}</ref>
+|-
+!scope="row" | [[Empik|Empik Bestsellers Awards]]
+|style="text-align:center;" | [[:pl:Bestsellery Empiku 2024|2025]]
+| ''[[Hit Me Hard and Soft]]''
+| Music: Pop & rock
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web |url=https://kultura.onet.pl/wiadomosci/nominowani-do-bestsellerow-empiku-2024/t6wxb2h |title=Sapkowski, Han Kang, Twardoch i Kaśka Sochacka wśród nominowanych do Bestsellerów Empiku 2024 |access-date=2025-02-16 |publisher=[[Onet.pl]] |date=2025-01-16 |language=pl}}</ref>
+|-
+! scope="row" | [[Billboard Live Music Awards|''Billboard'' Live Music Awards]] 
+| style="text-align:center;" | 2019
+| Concert and Marketing Promotions
+| [[Uber Eats]] x [[Khalid (American singer)|Khalid]] x Billie Eilish Activation at South by South
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/articles/events/billboard-live-music-summit/8541791/billboard-live-music-awards-2019-nominations |last=Brooks |first=Dave |title=Billboard Live Music Awards 2019 Nominations: Full List Includes P!nk, Ed Sheeran & Spice Girls |date=October 31, 2019 |magazine=[[Billboard (magazine)|Billboard]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20191217141845/https://www.billboard.com/articles/events/billboard-live-music-summit/8541791/billboard-live-music-awards-2019-nominations |archive-date=December 17, 2019 }}</ref>
+|-
+! rowspan="17" scope="row" | [[Billboard Music Awards|''Billboard'' Music Awards]]
+| rowspan="12" style="text-align:center;"| [[2020 Billboard Music Awards|2020]]
+| [[Billboard Music Award for Top Artist|Top Artist]]
+| rowspan="8"| Billie Eilish 
+| {{nom}}
+| rowspan="12" style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/articles/bbma/9453361/2020-billboard-music-awards-nominations-list|title=Post Malone Leads 2020 Billboard Music Awards Nominations With 16: Full List|date=September 22, 2020|access-date=September 22, 2020|magazine=[[Billboard (magazine)|Billboard]]|first=Rania|last=Aniftos|archive-date=September 22, 2020|archive-url=https://web.archive.org/web/20200922171546/https://www.billboard.com/articles/bbma/9453361/2020-billboard-music-awards-nominations-list|url-status=live}}</ref>
+|-
+| [[Billboard Music Award for Top New Artist|Top New Artist]]
+| {{won}}
+|-
+| [[Billboard Music Award for Top Female Artist|Top Female Artist]]
+| {{won}}
+|-
+| [[Billboard Music Award for Top Billboard 200 Artist|Top Billboard 200 Artist]]
+| {{nom}}
+|- 
+| [[Billboard Music Award for Top Hot 100 Artist|Top Hot 100 Artist]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Streaming Songs Artist|Top Streaming Songs Artist]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Song Sales Artist|Top Song Sales Artist]]
+| {{nom}}
+|-
+| [[Billboard Music Award for Top Social Artist|Top Social Artist]]
+| {{nom}}
+|- 
+| [[Billboard Music Award for Top Billboard 200 Album|Top Billboard 200 Album]]
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+|- 
+| [[Billboard Music Award for Top Hot 100 Song|Top Hot 100 Song]]
+| rowspan="3"| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|- 
+| [[Billboard Music Award for Top Streaming Song (Audio)|Top Streaming Song]]
+| {{nom}}
+|- 
+| [[Billboard Music Award for Top Selling Song|Top Selling Song]]
+| {{nom}}
+|-
+| style="text-align:center;" | [[2021 Billboard Music Awards|2021]]
+| rowspan="2" | [[Billboard Music Award for Top Female Artist|Top Female Artist]]
+| rowspan="5" | Billie Eilish
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite news|url=https://www.usmagazine.com/entertainment/news/billboard-music-awards-2021-complete-list-of-winners-nominees/|title=Billboard Music Awards 2021: Complete List of Winners and Nominees|last=Macke|first=Johnni|work=[[Us Weekly]]|date=May 23, 2021|access-date=May 23, 2021|archive-date=May 24, 2021|archive-url=https://web.archive.org/web/20210524055808/https://www.usmagazine.com/entertainment/news/billboard-music-awards-2021-complete-list-of-winners-nominees/|url-status=live}}</ref>
+|-
+| rowspan="4" style="text-align:center;" |2024
+| {{nom}}
+| rowspan="4"  style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=2024-11-25 |title=Zach Bryan, Taylor Swift, Morgan Wallen & Sabrina Carpenter Are Top 2024 Billboard Music Awards Finalists: Full List |url=https://www.billboard.com/music/awards/2024-billboard-music-awards-finalists-full-list-1235837820/ |access-date=2024-11-26 |magazine=Billboard |language=en-US |archive-date=November 25, 2024 |archive-url=https://web.archive.org/web/20241125211831/https://www.billboard.com/music/awards/2024-billboard-music-awards-finalists-full-list-1235837820/ |url-status=live }}</ref>
+|-
+|[[Billboard Music Award for Top Hot 100 Artist|Top Hot 100 Artist]]
+| {{nom}}
+|-
+|Top Billboard Global 200 Artist
+| {{nom}}
+|-
+|Top Billboard Global (Excl. U.S.) Artist
+| {{nom}}
+|-
+! scope="row" | [[Billboard Women in Music|''Billboard'' Women in Music]] 
+| style="text-align:center;" | 2019
+| [[Billboard Woman of the Year|Women of the Year]]
+|Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/music/awards/billie-eilish-billboard-2019-woman-of-the-year-8544457/ |last=Mamo |first=Henan |title=Billie Eilish Is Billboard's 2019 Woman of the Year |date=November 25, 2019 |magazine=[[Billboard (magazine)|Billboard]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200313140121/https://www.billboard.com/articles/columns/pop/8544457/billie-eilish-billboard-2019-woman-of-the-year |archive-date=March 13, 2020 }}</ref>
+|-
+! rowspan="5" scope="row" | [[Bravo Otto]]
+| style="text-align:center;" | 2020
+| rowspan="5" | Best International Singer
+| rowspan="5" |Billie Eilish
+| {{won|place=gold|Gold}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.bravo.de/bravo-otto-wahl-2019-vote-fuer-deinen-star-382841.html |title=BRAVO Otto election 2019: vote for your star! |date=October 23, 2019 |work=[[Bravo (magazine)|Bravo]] |language=de |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200101205718/https://www.bravo.de/bravo-otto-wahl-2019-vote-fuer-deinen-star-382841.html |archive-date=January 1, 2020 }}</ref>
+|-
+| style="text-align:center;" | 2021
+| {{won|place=bronze|Bronze}}
+| style="text-align:center;" | <ref>{{Cite web |title=BRAVO OTTO Sieger 2020 |url=https://www.bravo.de/bravo-otto-sieger-2020-388750.html |access-date=2023-01-27 |website=www.bravo.de |date=January 6, 2021 |language=de |archive-date=January 25, 2021 |archive-url=https://archive.today/20210125203750/https://www.bravo.de/bravo-otto-sieger-2020-388750.html |url-status=live }}</ref>
+|-
+| style="text-align:center;" | 2022
+| {{won|place=silver|Silver}}
+| style="text-align:center;" | <ref>{{Cite web |title=BRAVO-Otto-Sieger*innen 2021 |url=https://www.bravo.de/bravo-otto-sieger-innen-2021-398838.html |access-date=2023-01-27 |website=www.bravo.de |date=February 2, 2022 |language=de |archive-date=October 30, 2023 |archive-url=https://web.archive.org/web/20231030174514/https://www.bravo.de/bravo-otto-sieger-innen-2021-398838.html |url-status=live }}</ref>
+|-
+| style="text-align:center;" |2024
+| {{won|place=silver|Silver}}
+| style="text-align:center;" |<ref>{{Cite web |date=2023-11-07 |title=BRAVO Otto Wahl 2023: Vote für deinen Star! |url=https://www.bravo.de/bravo-otto-wahl-2023-403030.html |access-date=2023-11-20 |website=www.bravo.de |language=de |archive-date=November 8, 2023 |archive-url=https://web.archive.org/web/20231108152234/https://www.bravo.de/bravo-otto-wahl-2023-403030.html |url-status=live }}</ref>
+|-
+| style="text-align: center;" |2025
+| {{won|place=gold|Gold}}
+| style="text-align: center;" |<ref>{{Cite web |date=2025-03-25 |title=BRAVO Otto Wahl 2024: Diese Stars haben gewonnen 🥳 |url=https://www.bravo.de/bravo-otto-wahl-2024-diese-stars-haben-gewonnen-403483.html |access-date=2025-06-01 |website=www.bravo.de |language=de}}</ref>
+|-
+! rowspan="8" scope="row" | [[Brit Awards]]
+| style="text-align:center;" | [[2020 Brit Awards|2020]]
+| rowspan="2" | [[Brit Award for International Female Solo Artist|International Female Solo Artist]]
+| rowspan="3" |Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web|url=https://www.brits.co.uk/winners|title=BRIT Awards 2020 - Winners|date=January 11, 2020|website=[[BRIT Awards]]|language=en|url-status=live|archive-url=https://web.archive.org/web/20200728124018/https://www.brits.co.uk/winners|archive-date=July 28, 2020|access-date=August 5, 2020}}</ref>
+|-
+| style="text-align:center;" | [[2021 Brit Awards|2021]]
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web|title=Nominations Revealed 31st March!|url=https://www.brits.co.uk/news/nominations-revealed-31st-march|access-date=2021-01-25|website=BRIT Awards|archive-date=March 27, 2021|archive-url=https://web.archive.org/web/20210327163225/https://www.brits.co.uk/news/nominations-revealed-31st-march|url-status=dead}}</ref>
+|-
+| rowspan="2" style="text-align:center;"|[[42nd Brit Awards|2022]]
+|[[Brit Award for International Artist|International Artist of the Year]]
+|{{won}}
+|rowspan="2" style="text-align:center;" | <ref>{{Cite web|title=Brit Awards 2022 winners revealed as Adele and High School Musical's Olivia Rodrigo triumph|url=https://www.digitalspy.com/tv/a39014706/brit-awards-2021-winners-results/|website=Digital Spy|date=February 8, 2022|access-date=February 9, 2022|archive-date=October 2, 2024|archive-url=https://web.archive.org/web/20241002000301/https://www.digitalspy.com/tv/a39014706/brit-awards-2021-winners-results/|url-status=live}}</ref>
+|-
+| rowspan="3" |[[Brit Award for International Song|International Song of the Year]]
+|"[[Happier Than Ever (song)|Happier Than Ever]]"
+|{{nom}}
+|-
+| style="text-align:center;" |[[Brit Awards 2024|2024]]
+| "[[What Was I Made For?]]"
+| {{Nominated}}
+| style="text-align:center;" | <ref>{{Cite web |title=Nominees |url=https://www.brits.co.uk/nominees |access-date=2024-01-24 |website=BRIT Awards |language=en |archive-date=January 11, 2020 |archive-url=https://web.archive.org/web/20200111194725/https://www.brits.co.uk/nominees |url-status=dead }}</ref>
+|-
+| rowspan="3" style="text-align:center;" |[[Brit Awards 2025|2025]]
+| "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{Nominated}}
+| rowspan="3" style="text-align:center;" | <ref>{{Cite magazine |title=Nominees |url= https://www.billboard.com/music/awards/2025-brit-awards-nominees-list-charli-xcx-dua-lipa-1235880701/|access-date=2025-01-23 |magazine=[[Billboard (magazine)|Billboard]] |language=en}}</ref>
+|-
+| International Artist of the Year
+| Billie Eilish
+| {{Nominated}}
+|-
+|[[Brit Award for Song of the Year|Song of the Year]]
+|"[[Guess (song)|Guess]]" <small>(with [[Charli XCX]])</small>
+| {{Won}} 
+|-
+!scope="row" |[[British LGBT Awards]]
+|style="text-align:center;" |2019
+|LGBT+ Music Artist
+|Billie Eilish
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=MTV - Top 10 LGBT+ Music artists 2019 |url=https://britishlgbtawards.com/top-10-lgbt-music-artists-2019/ |access-date=2023-04-17 |website=British LGBT Awards |date=February 5, 2019 |language=en-GB |archive-date=April 17, 2023 |archive-url=https://web.archive.org/web/20230417103200/https://britishlgbtawards.com/top-10-lgbt-music-artists-2019/ |url-status=live }}</ref>
+|-
+!scope="row" rowspan="2" |[[Cannes Lions International Festival of Creativity]]
+| rowspan="2" style="text-align:center;" |2022
+|Entertainment Lions For Music <small>(Music Content)</small>
+|Billie Eilish x [[Beat Saber]] <small>([[Meta Quest]] [fka [[Oculus Quest|Oculus]]])</small>
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=Entertainment Lions For Music 2022 |url=https://www.lovethework.com/en-GB/awards/entertainment-lions-for-music-191?year=2022 |url-status=live |archive-url=https://web.archive.org/web/20230420144011/https://www.lovethework.com/en-GB/awards/entertainment-lions-for-music-191?year=2022 |archive-date=April 20, 2023 |access-date=April 20, 2023 |website=Love The Work}}</ref>
+|-
+|Entertainment <small>(Talent)</small>
+|Billie X [[Adobe Inc.|Adobe]] Partnership
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=Entertainment 2022 |url=https://www.lovethework.com/en-GB/awards/entertainment-203?year=2022 |url-status=live |archive-url=https://web.archive.org/web/20230420145526/https://www.lovethework.com/en-GB/awards/entertainment-203?year=2022 |archive-date=April 20, 2023 |access-date=April 20, 2023 |website=Love The Work}}</ref>
+|-
+!scope="row" | [[Capri Hollywood International Film Festival]] 
+|style="text-align:center;" |2022
+|Best Original Song
+|"[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Feinberg |first=Scott |date=2022-01-04 |title=Capri, Hollywood Film Fest: 'Power of the Dog' Named Best Picture |url=https://www.hollywoodreporter.com/movies/movie-news/capri-hollywood-film-fest-power-of-the-dog-named-best-picture-1235069563/ |access-date=2023-03-04 |website=The Hollywood Reporter |language=en-US |archive-date=January 9, 2022 |archive-url=https://web.archive.org/web/20220109181514/https://www.hollywoodreporter.com/movies/movie-news/capri-hollywood-film-fest-power-of-the-dog-named-best-picture-1235069563/ |url-status=live }}</ref>
+|-
+!scope="row" | [[CD Shop Awards]]
+|style="text-align:center;" |2020
+|Western Music
+|''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+|style="text-align:center;" | <ref>{{Cite web |title=全日本CDショップ店員組合 |url=http://www.cdshop-kumiai.jp/ |access-date=2023-03-04 |language=ja |archive-date=November 6, 2010 |archive-url=https://web.archive.org/web/20101106234335/http://www.cdshop-kumiai.jp/ |url-status=live }}</ref>
+|-
+! scope="row" | [[Cinema Eye Honors|Cinema Eye Honors Awards]]
+|style="text-align:center;" | [[15th Cinema Eye Honors|2022]]
+|Audience Choice Prize
+|''[[Billie Eilish: The World's a Little Blurry]]''
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Grobar |first=Matt |date=2021-11-10 |title='Flee' & 'Summer Of Soul' Lead Cinema Eye Honors Nominations |url=https://deadline.com/2021/11/2022-cinema-eye-honors-complete-nominations-list-flee-summer-of-soul-1234871458/ |access-date=2023-03-04 |website=Deadline |language=en-US |archive-date=November 10, 2021 |archive-url=https://web.archive.org/web/20211110215053/https://deadline.com/2021/11/2022-cinema-eye-honors-complete-nominations-list-flee-summer-of-soul-1234871458/ |url-status=live }}</ref>
+|-
+! rowspan="2" scope="row" |[[Clio Awards]]
+|style="text-align:center;" | 2022
+|Other <small>(Print & Out Of Home Craft)</small>
+|Billie Eilish x [[Beat Saber]] <small>([[Meta Quest]] [fka [[Oculus Quest|Oculus]]])</small>
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=Meta Quest [fka Oculus] - Billie Eilish x Beat Saber |url=https://clios.com/awards/winner/print-out-of-home-craft/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-109133 |access-date=2023-03-04 |website=Clios |language=en |archive-date=March 4, 2023 |archive-url=https://web.archive.org/web/20230304201751/https://clios.com/awards/winner/print-out-of-home-craft/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-109133 |url-status=live }}</ref>
+|-
+|style="text-align:center;" |2023
+|Film - Scripted <small>(Branded Entertainment & Content)</small>
+|[[The Simpsons]] - [[When Billie Met Lisa]]
+|{{won|place=Bronze}}
+|style="text-align:center;" |<ref>{{Cite web |title=The Simpsons - The Simpsons - When Billie Met Lisa |url=https://clios.com/awards/winner/branded-entertainment-content/the-simpsons/the-simpsons-when-billie-met-lisa-137632 |access-date=2023-04-12 |website=Clios |language=en |archive-date=April 12, 2023 |archive-url=https://web.archive.org/web/20230412193726/https://clios.com/awards/winner/branded-entertainment-content/the-simpsons/the-simpsons-when-billie-met-lisa-137632 |url-status=live }}</ref>
+|-
+!scope="row" rowspan="9" |[[Clio Awards|Clio Music Awards {{anchor|C}}]]
+| rowspan="3" style="text-align:center;" |2019
+|Music Videos <small>(Film/Video)</small>
+|"[[When the Party's Over (song)|When the Party's Over]]" 
+| {{won|place=Gold}}
+|style="text-align:center;" |<ref>{{Cite web |title=Billie Eilish (Artist) - Billie Eilish - when the party's over |url=https://clios.com/music/winner/film-video/billie-eilish-artist/billie-eilish-when-the-party-s-over-58899 |access-date=2023-03-06 |website=Clios |language=en |archive-date=December 15, 2019 |archive-url=https://web.archive.org/web/20191215141452/https://clios.com/music/winner/film-video/billie-eilish-artist/billie-eilish-when-the-party-s-over-58899 |url-status=live }}</ref>
+|-
+| Event Design <small>(Design)</small>
+| Billie Eilish Experience <small>([[Spotify]] In House)</small>
+| {{won|place=Gold}}
+| style="text-align:center;" |<ref>{{cite web |title=Billie Eilish Experience |url=https://clios.com/music/winner/design/spotify-in-house/billie-eilish-experience-70989 |url-status=live |archive-url=https://web.archive.org/web/20190920151920/https://clios.com/music/winner/design/spotify-in-house/billie-eilish-experience-70989 |archive-date=September 20, 2019 |access-date=May 2, 2020 |work=[[Clio Awards]]}}</ref>
+|-
+| 61 Seconds to Five Minutes <small>(Use of Music)</small>
+| Share Your Gifts <small>([[Apple Inc.|Apple]])</small>
+| {{won|place=Grand Gold}}
+| style="text-align:center;" | <ref>{{cite web |title=Share Your Gifts |url=https://clios.com/music/winner/use-of-music/apple/share-your-gifts-72803 |url-status=live |archive-url=https://web.archive.org/web/20190930125548/https://clios.com/music/winner/use-of-music/apple/share-your-gifts-72803 |archive-date=September 30, 2019 |access-date=May 2, 2020 |work=[[Clio Awards]]}}</ref>
+|-
+| rowspan="6" style="text-align:center;" |2022
+| 31 seconds to 60 seconds <small>(Film/Video)</small>
+| rowspan="2" | Billie X [[Adobe Inc.|Adobe]]: Create What's True To You <small>([[Adobe Inc.|Adobe]])</small>
+|  {{won|place=Silver}}
+| style="text-align:center;" | <ref>{{Cite web |title=Adobe - Billie X Adobe: Create What's True To You |url=https://clios.com/music/winner/film-video/adobe/billie-x-adobe-create-what-s-true-to-you-116384 |access-date=2023-03-04 |website=Clios |language=en |archive-date=March 4, 2023 |archive-url=https://web.archive.org/web/20230304201741/https://clios.com/music/winner/film-video/adobe/billie-x-adobe-create-what-s-true-to-you-116384 |url-status=live }}</ref>
+|-
+|Visual Effects <small>(Film/Video Craft)</small>
+|  {{won|place=Silver}}
+|style="text-align:center;" |<ref>{{Cite web |title=Adobe - Billie X Adobe: Create What's True To You |url=https://clios.com/music/winner/film-video-craft/adobe/billie-x-adobe-create-what-s-true-to-you-117671 |access-date=2023-03-04 |website=Clios |language=en |archive-date=March 4, 2023 |archive-url=https://web.archive.org/web/20230304201802/https://clios.com/music/winner/film-video-craft/adobe/billie-x-adobe-create-what-s-true-to-you-117671 |url-status=live }}</ref>
+|-
+|Out of Home <small>(Design)</small>
+| rowspan="4" |Billie Eilish x [[Beat Saber]] <small>([[Meta Quest]] [fka [[Oculus Quest|Oculus]]])</small>
+|  {{won|place=Silver}}
+|style="text-align:center;" |<ref>{{Cite web |title=Meta Quest [fka Oculus] - Billie Eilish x Beat Saber |url=https://clios.com/music/winner/design/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-118497 |access-date=2023-03-04 |website=Clios |language=en |archive-date=March 4, 2023 |archive-url=https://web.archive.org/web/20230304201751/https://clios.com/music/winner/design/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-118497 |url-status=live }}</ref>
+|-
+|Posters & Printed Materials <small>(Design)</small>
+| {{won|place=Silver}}
+|style="text-align:center;" |<ref>{{Cite web |title=Meta Quest [fka Oculus] - Billie Eilish x Beat Saber |url=https://clios.com/music/winner/design/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-118499 |access-date=2023-03-04 |website=Clios |language=en}}</ref>
+|-
+|61 Seconds to Five Minutes <small>(Film/Video)</small>
+| {{won|place=Bronze}}
+|style="text-align:center;" |<ref>{{Cite web |title=Meta Quest [fka Oculus] - Billie Eilish x Beat Saber |url=https://clios.com/music/winner/film-video/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-118496 |access-date=2023-03-04 |website=Clios |language=en}}</ref>
+|-
+|Brand and Artist Collaboration Integrated Campaign <small>(Integrated Campaign)</small>
+| {{won|place=Bronze}}
+|style="text-align:center;" |<ref>{{Cite web |title=Meta Quest [fka Oculus] - Billie Eilish x Beat Saber |url=https://clios.com/music/winner/integrated-campaign/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-118495 |access-date=2023-03-04 |website=Clios |language=en |archive-date=March 4, 2023 |archive-url=https://web.archive.org/web/20230304201812/https://clios.com/music/winner/integrated-campaign/meta-quest-fka-oculus-/billie-eilish-x-beat-saber-118495 |url-status=live }}</ref>
+|-
+! scope="row" | [[Costume Designers Guild Awards]]
+| style="text-align:center;" | [[26th Costume Designers Guild Awards|2024]]
+| Vanguard Spotlight Award
+| Billie Eilish 
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |last=Major |first=Michael |title=Billie Eilish To Receive Vanguard Spotlight Award At Costume Designers Guild Awards |url=https://www.broadwayworld.com/bwwmusic/article/Billie-Eilish-To-Receive-Vanguard-Spotlight-Award-At-Costume-Designers-Guild-Awards-20240207 |access-date=2024-02-07 |website=BroadwayWorld.com |language=en |archive-date=February 7, 2024 |archive-url=https://web.archive.org/web/20240207163303/https://www.broadwayworld.com/bwwmusic/article/Billie-Eilish-To-Receive-Vanguard-Spotlight-Award-At-Costume-Designers-Guild-Awards-20240207 |url-status=live }}</ref>
+|-
+! rowspan="2" scope="row" |[[Critics' Choice Movie Awards]] 
+| style="text-align:center;" | [[27th Critics' Choice Awards|2022]]
+| rowspan="2" | [[Critics' Choice Movie Award for Best Song|Best Song]]
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web |url=https://deadline.com/2021/12/critics-choice-awards-film-nominations-2022-1234889884/ |title=Critics Choice Awards Film Nominations Led By 'Belfast' And 'West Side Story' |last=Hammond |first=Pete |date=December 13, 2021 |work=[[Deadline Hollywood]] |access-date=December 13, 2021 |archive-date=July 11, 2023 |archive-url=https://web.archive.org/web/20230711040140/https://deadline.com/2021/12/critics-choice-awards-film-nominations-2022-1234889884/ |url-status=live }}</ref>
+|-
+|style="text-align:center;" |[[29th Critics' Choice Awards|2024]]
+|"[[What Was I Made For?]]"
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=2024 Critics Choice Awards film nominations: See the full list |url=https://ew.com/2024-critics-choice-awards-nominations-full-list-8415063 |access-date=2023-12-13 |website=EW.com |language=en |archive-date=December 13, 2023 |archive-url=https://web.archive.org/web/20231213145759/https://ew.com/2024-critics-choice-awards-nominations-full-list-8415063 |url-status=live }}</ref>
+|-
+! scope="row" | [[D&AD Awards]]
+|style="text-align:center;" |2022
+|Sound Design & Use of Music <small>(Existing Music)</small>
+|Billie Eilish x [[Beat Saber]]
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=Billie Eilish x Beat Saber {{!}} D&AD Awards 2022 Shortlist {{!}} Existing Music {{!}} D&AD |url=https://www.dandad.org/awards/professional/2022/236480/billie-eilish-x-beat-saber/ |access-date=2023-05-29 |website=www.dandad.org}}</ref>
+|-
+! scope="row" rowspan="2" |[[Danish Music Awards]] {{anchor|D}}
+| style="text-align:center;" | 2019
+| Foreign Album of the Year
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=http://www.ifpi.dk/vindere-til-danish-music-awards-2019|title=Vindere til Danish Music Awards 2019|date=October 17, 2019|publisher=[[IFPI Danmark]]|language=da|access-date=October 17, 2019|archive-date=October 18, 2019|archive-url=https://web.archive.org/web/20191018012427/http://www.ifpi.dk/vindere-til-danish-music-awards-2019|url-status=live}}</ref>
+|-
+| style="text-align:center;" | 2020
+| Foreign Hit of the Year
+| "[[Everything I Wanted]]"
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=http://www.ifpi.dk/dma-2020-de-nominerede-er|title=DMA 2020 - De nominerede er…|publisher=[[IFPI Danmark]]|language=da|date=November 27, 2020|access-date=May 6, 2021|archive-url=https://web.archive.org/web/20201204152348/http://www.ifpi.dk/dma-2020-de-nominerede-er|archive-date=December 4, 2020}}</ref>
+|-
+!scope="row" | Effie Awards (United States)
+| style="text-align:center;" | 2023
+| Brand Integration & Entertainment Partnerships
+| Billie X [[Adobe Inc.|Adobe]]: Create What's True To You <small>([[Adobe Inc.|Adobe]])</small>
+| {{won|place=Gold}}
+| style="text-align:center;" | <ref>{{Cite web |title=Effie |url=https://www.effie.org/case_database/by_category/192?page=2 |access-date=2024-07-28 |website=www.effie.org |archive-date=July 28, 2024 |archive-url=https://web.archive.org/web/20240728113643/https://www.effie.org/case_database/by_category/192?page=2 |url-status=live }}</ref>
+|-
+!scope="row"|[[Environmental Media Awards]]
+|style="text-align:center;" |2022
+|[[Environmental Media Association|EMA]] Missions in Music Award
+|Billie Eilish & [[Maggie Baird]]
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |title=THR: Billie Eilish and Mom Maggie Baird Honored at EMA Awards |url=https://www.green4ema.org/press/billie-eilish-mom-maggie-baird-ema-awards |access-date=2023-03-07 |website=Environmental Media Association |date=October 10, 2022 |language=en-US |archive-date=March 7, 2023 |archive-url=https://web.archive.org/web/20230307160517/https://www.green4ema.org/press/billie-eilish-mom-maggie-baird-ema-awards |url-status=live }}</ref>
+|-
+! scope="row" |[[Emma Gaala]] {{anchor|E}}
+|style="text-align:center;" |2020
+| Best-Selling Album of the Year
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=https://yle.fi/uutiset/3-11198012|title=JVG:lle neljä Emmaa, Lauri Tähkälle kolme, metalli-Emman sai Battle Beast|publisher=[[YleX]]|language=fi|date=February 8, 2020|access-date=May 6, 2021|archive-url=https://web.archive.org/web/20210506013452/https://yle.fi/uutiset/3-11198012|archive-date=May 6, 2021}}</ref>
+|-
+! scope="row" | Excellence In Concessions Awards
+| style="text-align: center;" |2025
+|Best Sustainability Initiative
+|[[Hit Me Hard and Soft: The Tour]]
+| {{won}}
+| style="text-align: center;" |<ref>{{Cite web |last=Pittman |first=Sarah |date=2025-08-20 |title=Best Sustainability Initiative: Billie Eilish's 'Hit Me Hard And Soft: The Tour' (2025 Excellence In Concessions Awards) - Pollstar News |url=https://news.pollstar.com/2025/08/20/best-sustainability-initiative-billie-eilishs-hit-me-hard-and-soft-the-tour-2025-excellence-in-concessions-awards/ |access-date=2026-10-13 |language=en-US}}</ref>
+|-
+! rowspan="7" scope="row" |[[FiFi Awards]] (United States)
+| rowspan="2" style="text-align:center;" |2022
+|Fragrance of the Year - Popular
+| rowspan="2" |Eilish Eau de Parfum
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=2022-06-14 |title=The Fragrance Foundation Reveals 2022 Award Winners |url=https://www.perfumerflavorist.com/events/event-coverage/news/22275811/fragrance-foundation-the-fragrance-foundation-reveals-2022-award-winners |access-date=2023-03-08 |website=Perfumer & Flavorist |language=en-us |archive-date=March 8, 2023 |archive-url=https://web.archive.org/web/20230308160651/https://www.perfumerflavorist.com/events/event-coverage/news/22275811/fragrance-foundation-the-fragrance-foundation-reveals-2022-award-winners |url-status=live }}</ref>
+|-
+| rowspan="2" |Consumer Choice - Women's Popular
+| {{won}}
+|-
+| rowspan="3" style="text-align:center;" |2023
+| rowspan="3" |Eilish No. 2 Eau de Parfum 
+| {{won}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=The 2023 Fragrance Foundation Awards Luncheon — The Fragrance Foundation |url=https://fragrance.org/event/2023-awards-luncheon/ |access-date=2023-06-16 |website=fragrance.org |archive-date=June 16, 2023 |archive-url=https://web.archive.org/web/20230616152855/https://fragrance.org/event/2023-awards-luncheon/ |url-status=live }}</ref>
+|-
+|Fragrance of the Year - Popular
+| {{nom}}
+|-
+|Packaging of the Year -   Prestige / Popular 
+| {{nom}}
+|-
+| rowspan="2" style="text-align:center;" |2024
+| Fragrance of the Year - Popular
+| rowspan="2" |Eilish No. 3 Eau de Parfum
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=The 2024 FRAGRANCE FOUNDATION AWARDS LUNCHEON — The Fragrance Foundation |url=https://fragrance.org/event/the-2024-fragrance-foundation-awards-luncheon/ |access-date=2024-04-13 |website=fragrance.org |archive-date=April 28, 2024 |archive-url=https://web.archive.org/web/20240428082517/https://fragrance.org/event/the-2024-fragrance-foundation-awards-luncheon/ |url-status=live }}</ref>
+|-
+| Consumer Choice - Women's Popular
+| {{won}}
+|-
+! rowspan="3" scope="row" | [[FiFi Awards]] (United Kingdom)
+| rowspan="2" style="text-align:center;" |2023
+| People's Choice Award
+| rowspan="2" |Eilish Eau de Parfum
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=2023-03-28 |title=THE FRAGRANCE FOUNDATION UK |url=https://www.fragrancefoundation.org.uk/tff-awards |archive-url=https://web.archive.org/web/20230406083017/https://www.fragrancefoundation.org.uk/tff-awards |archive-date=2023-04-06 |access-date=2023-04-06 |website=www.fragrancefoundation.org.uk}}</ref>
+|-
+| Best New Fragrance In National Distribution 
+| {{nom}}
+|-
+| style="text-align:center;" |2024
+| Readers' Choice Award
+| Eilish No. 2 Eau de Parfum
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |title=TFF AWARDS |url=https://www.fragrancefoundation.org.uk/tff-awards |access-date=2024-05-13 |website=The Fragrance Foundation UK {{!}} The Artistry of Fragrance |language=en-GB |archive-date=April 6, 2023 |archive-url=https://web.archive.org/web/20230406083017/https://www.fragrancefoundation.org.uk/tff-awards |url-status=live }}</ref>
+|-
+! scope="row" rowspan="2" |[[Hungarian Music Awards|Fonogram - Hungarian Music Awards]]
+| style="text-align:center;" |2020
+| rowspan="2" |International Pop-Rock Album of the Year
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+| style="text-align:center;" |<ref>{{Citation |title=Fonogram 2020: Az év külföldi modern pop-rock albuma vagy hangfelvétele kategória nyertese | date=April 4, 2020 |url=https://www.youtube.com/watch?v=m9qJCjbk5NA |access-date=2023-03-08 |language=en |archive-date=March 8, 2023 |archive-url=https://web.archive.org/web/20230308160655/https://www.youtube.com/watch?v=m9qJCjbk5NA |url-status=live }}</ref>
+|-
+| style="text-align:center;" |2022
+| ''[[Happier Than Ever]]''
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |date=2021-12-19 |title=Jelöltek 2022 |url=https://fonogram.hu/jeloltek-2022 |access-date=2023-03-08 |website=Fonogram |language=hu}}</ref>
+|-
+!rowspan="9" scope="row" |[[Gaffa (magazine)|''GAFFA'' Awards (Denmark)]] {{anchor|G}}
+| rowspan="4" style="text-align:center;" |2020
+|International Album of the Year
+|''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite web |title=GAFFA-Prisen – og vinderne er... |url=https://gaffa.dk/nyheder/2020/februar/gaffa-prisen-og-vinderne-er/ |access-date=2023-02-17 |website=gaffa.dk |date=February 26, 2020 |language=da |archive-date=December 1, 2022 |archive-url=https://web.archive.org/web/20221201002138/https://gaffa.dk/nyheder/2020/februar/gaffa-prisen-og-vinderne-er/ |url-status=live }}</ref>
+|-
+|International Solo Artist of the Year
+| rowspan="2" |Billie Eilish
+| {{won}}
+|-
+|International New Artist of the Year
+| {{won}}
+|-
+|rowspan="2"|International Hit of the Year
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+|-
+|style="text-align:center;" |2021
+|"[[No Time to Die (song)|No Time to Die]]"
+| {{nom}}
+|style="text-align:center;" | <ref>{{Cite web |title=GAFFA-Prisen – og vinderne er… |url=https://gaffa.dk/nyheder/2021/marts/gaffa-prisen-og-vinderne-er/ |access-date=2023-02-17 |website=gaffa.dk |date=May 3, 2021 |language=da |archive-date=February 17, 2023 |archive-url=https://web.archive.org/web/20230217184228/https://gaffa.dk/nyheder/2021/marts/gaffa-prisen-og-vinderne-er/ |url-status=live }}</ref>
+|-
+| rowspan="2" style="text-align:center;" |2022
+|International Solo Artist of the Year
+|Billie Eilish
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web |title=GAFFA-Prisen 2022: Se alle vinderne – og kæmpe fotoserie |url=https://gaffa.dk/nyheder/2022/nyhed_marts/gaffa-prisen-2022-se-alle-vinderne-og-kaempe-fotoserie/ |access-date=2023-02-17 |website=gaffa.dk |date=April 3, 2022 |language=da |archive-date=April 11, 2022 |archive-url=https://archive.today/20220411170023/https://gaffa.dk/nyhed/155465/gaffa-prisen-2022-se-alle-vinderne-og-kaempe-fotoserie |url-status=live }}</ref>
+|-
+| rowspan="2"|International Album of the Year
+|''[[Happier Than Ever]]''
+| {{nom}}
+|-
+| rowspan="2" style="text-align:center;" |2025
+|''[[Hit Me Hard and Soft]]''
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|url=https://gaffa.dk/nyheder-fra-gaffa/2025/marts/her-er-vinderne-af-gaffa-prisen-2025/|title=Her er vinderne af GAFFA-Prisen 2025|trans-title=Here are the winners of the GAFFA Awards 2025|work=[[Gaffa (magazine)|Gaffa]]|language=da|date=April 2, 2025|access-date=April 2, 2025}}</ref>
+|-
+|International Hit of the Year
+|[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]
+| {{won}}
+|-
+! rowspan="8" scope="row" |[[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Sweden)]]
+| style="text-align:center;" | 2019
+| International New Act of the Year
+| Billie Eilish
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|url=https://gaffa.se/nyhet/135591/de-vann-gaffa-priset-2019|title=De vann GAFFA-Priset 2019|date=September 20, 2019|work=GAFFA|access-date=September 20, 2019|location=Sweden|language=sv|archive-date=December 28, 2019|archive-url=https://web.archive.org/web/20191228145105/https://gaffa.se/nyhet/135591/de-vann-gaffa-priset-2019/|url-status=live}}</ref>
+|-
+| rowspan="3"style="text-align:center;" | 2020
+| International Album of the Year
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+| rowspan="3" style="text-align:center;"|<ref>{{Cite web |date=2020-08-06 |title=GAFFA-PRISET '20 {{!}} GAFFA.se |url=https://gaffa.se/priset/r%C3%B6stning |access-date=2023-02-17 |archive-url=https://web.archive.org/web/20200806064658/https://gaffa.se/priset/r%C3%B6stning |archive-date=August 6, 2020 }}</ref>
+|-
+| International Hit of the Year
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+|-
+| International Solo Artist of the Year
+| Billie Eilish
+| {{won}}
+|-
+| style="text-align:center;" | 2021
+| Best Foreign Song
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://gaffa.se/priset/r%C3%B6stning|title=GAFFA-PRISET '21: Vilka är dina favoriter? RÖSTA NU!|work=[[Gaffa (magazine)|Gaffa]]|language=sv|access-date=May 6, 2021|archive-url=https://web.archive.org/web/20210212133348/https://gaffa.se/priset/r%C3%B6stning|archive-date=February 12, 2021}}</ref>
+|-
+| style="text-align:center;" | 2024
+| rowspan="2" | International Song of the Year
+| "[[What Was I Made For?]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |title=GAFFA-Priset - Omröstningen |url=https://gaffa.se/gaffa-priset/gaffa-priset-omrostningen/ |access-date=2024-02-22 |website=gaffa.se |date=March 29, 2022 |language=sv |archive-date=March 24, 2024 |archive-url=https://web.archive.org/web/20240324110103/https://gaffa.se/gaffa-priset/gaffa-priset-omrostningen/ |url-status=live }}</ref>
+|-
+| style="text-align:center;" rowspan="2" | 2025
+| "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{won}}
+| style="text-align:center;" rowspan="2" |<ref>{{Cite web |date=March 26, 2025 |title=GAFFA-PRISET 2025: Och vinnarna är... GAFFA.se |url=https://gaffa-backend.azurewebsites.net/se/nyheter/2025/mars/gaffa-priset-2025-och-vinnarna-ar/ |access-date=May 27, 2025}}</ref>
+|-
+| International Album of the Year
+| "[[Hit Me Hard and Soft]]"
+| {{won}}
+|-
+!scope="row" |[[Gaon Chart Music Awards]]
+|style="text-align:center;" |2020
+|International Rising Star of the Year
+|Billie Eilish
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |date=2020-01-08 |title=Winners Of 9th Gaon Chart Music Awards |url=https://www.soompi.com/article/1375827wpp/winners-of-9th-gaon-chart-music-awards |access-date=2023-03-10 |website=Soompi |language=en |archive-date=September 23, 2020 |archive-url=https://web.archive.org/web/20200923004006/https://www.soompi.com/article/1375827wpp/winners-of-9th-gaon-chart-music-awards |url-status=live }}</ref>
+|-
+!scope="row" |[[Gaygalan Awards]]
+|style="text-align:center;" |2020
+|Song of the Year
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Larsson |first=Ronny |date=November 28, 2019 |title=Nu kan du nominera till QX Gaygala 2020! |url=https://www.qx.se/noje/191125/nu-kan-du-nominera-till-qx-gaygala-2020/ |url-status=live |archive-url=https://web.archive.org/web/20230420152956/https://www.qx.se/noje/191125/nu-kan-du-nominera-till-qx-gaygala-2020/ |archive-date=April 20, 2023 |access-date=April 20, 2023 |website=QX}}</ref>
+|-
+! rowspan="2" scope="row" |[[Georgia Film Critics Association]]
+|style="text-align:center;" |2022
+| rowspan="2" |Best Original Song
+|"[[No Time to Die (song)|No Time to Die]]"
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |title=2021 Awards |url=https://www.georgiafilmcritics.org/p/2021-awards.html |access-date=2023-03-10 |language=en |archive-date=April 6, 2022 |archive-url=https://web.archive.org/web/20220406115446/https://www.georgiafilmcritics.org/p/2021-awards.html |url-status=live }}</ref>
+|-
+|style="text-align:center;" |2024
+|"[[What Was I Made For?]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |date=2023-12-30 |title=Indicados ao Georgia Film Critics Association 2024 |url=https://vhscut.com/2023/12/30/indicados-ao-georgia-film-critics-association-2024/ |access-date=2023-12-30 |website=VHS CUT |language=pt-BR |archive-date=December 30, 2023 |archive-url=https://web.archive.org/web/20231230191322/https://vhscut.com/2023/12/30/indicados-ao-georgia-film-critics-association-2024/ |url-status=live }}</ref>
+|-
+!scope="row" |[[The National German Sustainability Award|German Sustainability Award]]
+|style="text-align:center;" |2021
+|Honorary Award
+|Billie Eilish
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Lohmann |first=Stefan |date=2022-01-20 |title=German Sustainability Award for Billie Eilish, Joss Stone and Chris De Burgh |url=https://stefanlohmann.com/german-sustainability-award-for-billie-eilish-joss-stone-and-chris-de-burgh/?lang=en |access-date=2023-03-10 |website=Live Entertainment - International Artist Relations {{!}} Stefan Lohmann |language=en-US |archive-date=March 10, 2023 |archive-url=https://web.archive.org/web/20230310185540/https://stefanlohmann.com/german-sustainability-award-for-billie-eilish-joss-stone-and-chris-de-burgh/?lang=en |url-status=live }}</ref>
+|-
+! scope="row" rowspan="2" |[[Global Awards]]
+| rowspan="2" style="text-align:center;" |[[2020 Global Awards|2020]]
+| Best Female
+| Billie Eilish
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web|url=https://www.lbc.co.uk/global-awards/nominations-revealed-for-2020-show/|title=Global Awards: Nominations revealed for 2020 show|website=LBC|date=February 5, 2020 |language=en|access-date=February 17, 2020|archive-date=February 13, 2020|archive-url=https://web.archive.org/web/20200213010916/https://www.lbc.co.uk/global-awards/nominations-revealed-for-2020-show/|url-status=live}}</ref>
+|-
+| Best Song
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|-
+! scope="row" | [[Guild of Music Supervisors Awards]]
+| style="text-align:center;" | 2024
+| [[Guild of Music Supervisors Award for Best Song Written and/or Recording Created for a Film|Best Song Written and/or Recording Created for a Film]]
+| "[[What Was I Made For?]]"
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite web |last=Verhoeven |first=Beatrice |date=2024-03-04 |title='Barbie' Wins Big at 2024 Guild of Music Supervisors Awards |url=https://www.hollywoodreporter.com/movies/movie-news/2024-guild-of-music-supervisors-awards-winners-barbie-best-song-1235840665/ |access-date=2024-03-04 |website=The Hollywood Reporter |language=en-US |archive-date=March 4, 2024 |archive-url=https://web.archive.org/web/20240304131031/https://www.hollywoodreporter.com/movies/movie-news/2024-guild-of-music-supervisors-awards-winners-barbie-best-song-1235840665/ |url-status=live }}</ref>
+|-
+!scope="row"| [[Hollywood Creative Alliance|HCA Astra Film Awards]]{{efn|The Hollywood Critics Association Film Awards became the Hollywood Creative Alliance Astra Film Awards in 2023, now operating as a subcategory under the Astra Awards within the Hollywood Creative Alliance.}}
+|style="text-align:center;" |[[5th Hollywood Critics Association Film Awards|2022]]
+| rowspan="3" |Best Original Song
+|"[[No Time to Die (song)|No Time to Die]]"
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=DUNE, CODA, AND BELFAST LEAD THE 5TH ANNUAL HCA FILM AWARDS NOMINATIONS – Hollywood Critics Association |url=https://hollywoodcriticsassociation.com/dune-coda-and-belfast-lead-the-5th-annual-hca-film-awards-nominations/ |access-date=2023-03-11 |language=en-US |archive-date=December 3, 2021 |archive-url=https://web.archive.org/web/20211203023651/https://hollywoodcriticsassociation.com/dune-coda-and-belfast-lead-the-5th-annual-hca-film-awards-nominations/ |url-status=live }}</ref>
+|-
+! scope="row" rowspan="2" |[[Hollywood Creative Alliance|HCA Astra Creative Arts Awards]]{{efn|The Hollywood Critics Association Creative Arts Awards became the Hollywood Creative Alliance Astra Creative Arts Awards in 2023, now operating as a subcategory under the Astra Awards within the Hollywood Creative Alliance.}}
+|style="text-align:center;" |[[1st Hollywood Critics Association Creative Arts Film Awards|2023]]
+|"[[Nobody Like U]]"
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title="Everything Everywhere All At Once" leads 6th Annual HCA Film Awards with seven wins |url=https://hollywoodcreative.org/press-releases/everything-everywhere-all-at-once-leads-6th-annual-hca-film-awards-with-seven-wins/ |access-date=2023-12-07 |language=en |archive-date=December 7, 2023 |archive-url=https://web.archive.org/web/20231207104151/https://hollywoodcreative.org/press-releases/everything-everywhere-all-at-once-leads-6th-annual-hca-film-awards-with-seven-wins/ |url-status=dead }}</ref>
+|-
+|style="text-align:center;" |[[7th Astra Film Awards|2024]]
+|"[[What Was I Made For?]]"
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |date=2023-12-07 |title=The Newly-Rebranded Hollywood Creative Alliance Announce Nominations for the 2024 Astra Awards |url=https://www.awardsdaily.com/2023/12/07/2024-astra-awards/ |access-date=2023-12-07 |website=Awardsdaily |language=en-US |archive-date=December 7, 2023 |archive-url=https://web.archive.org/web/20231207184414/https://www.awardsdaily.com/2023/12/07/2024-astra-awards/ |url-status=live }}</ref>
+|-
+! rowspan="12" scope="row" |Hit FM Music Awards
+| rowspan="5" style="text-align:center;" |2020
+| New Artist of the Year
+| rowspan="3" |Billie Eilish
+| {{won}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |title=微博 |url=https://m.weibo.cn/detail/4462174657349301 |access-date=2023-03-11 |website=m.weibo.cn |archive-date=March 11, 2023 |archive-url=https://web.archive.org/web/20230311155411/https://m.weibo.cn/detail/4462174657349301 |url-status=live }}</ref>
+<ref>{{Cite web |title=Hit FM Music Awards 2020 |url=https://tp.wjx.top/m/53491483.aspx |access-date=2023-03-11 |website=tp.wjx.top |archive-date=March 11, 2023 |archive-url=https://web.archive.org/web/20230311155422/https://tp.wjx.top/m/53491483.aspx |url-status=live }}</ref>
+|-
+| Entertainer of the Year
+| {{nom}}
+|-
+| Female Artist of the Year
+| {{nom}}
+|-
+| rowspan="2" |Top Ten Singles
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+|-
+| "[[Bury a Friend]]"
+| {{nom}}
+|-
+| rowspan="2" style="text-align:center;" |2021
+| Best Original Song of the Year
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |title=微博 |url=https://m.weibo.cn/search?containerid=100103type=1&q=#Hit%20FM%20Music%20Awards%202021##&gid=1&pid=1 |access-date=2023-03-11 |website=m.weibo.cn}}</ref>
+|-
+| rowspan="2" |Live Act of the Year
+| "[[Everything I Wanted]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |title=2021 Hit FM Music Awards |url=https://tp.wjx.top/m/104408966.aspx |access-date=2023-03-11 |website=tp.wjx.top |archive-date=March 11, 2023 |archive-url=https://web.archive.org/web/20230311155411/https://tp.wjx.top/m/104408966.aspx |url-status=live }}</ref>
+|-
+| rowspan="3" style="text-align:center;" |2022
+| rowspan="2" |Billie Eilish
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=2022 HMA |url=https://grajqw.fanqier.cn/f/ikhsimcc/readonly |access-date=2023-03-11 |website=grajqw.fanqier.cn |archive-date=January 24, 2023 |archive-url=https://archive.today/20230124181535/https://grajqw.fanqier.cn/f/ikhsimcc/readonly |url-status=live }}</ref>
+|-
+| Female Artist of the Year
+| {{nom}}
+|-
+| rowspan="2" |Top Ten Singles
+| "[[NDA (song)|NDA]]"
+| {{nom}}
+|-
+| rowspan="2" style="text-align:center;" | 2024
+| "[[What Was I Made For?]]"
+| {{won}} 
+| rowspan="2" style="text-align:center;" | <ref>{{Cite web |title=2024 HMA |url=https://grajqw.fanqier.cn/f/xvraf1nx?fbclid=PAAaZ4yIqphECN0vYLRAmDki2DU2bh09F_GFJyL1qovKqa0XxitWeOyvsbdJg_aem_AWkl5-uBBwuJAVV_kNLRvpiAA0-1_Lr0clmrqDOEcN_in515yXjk4wsOjuxrfR9oeEk |url-status=live |archive-url=https://web.archive.org/web/20240118165400/https://grajqw.fanqier.cn/f/xvraf1nx |archive-date=January 18, 2024 |access-date=2024-01-18 |website=grajqw.fanqier.cn }}</ref>
+|-
+| Collaboration of the Year
+| "[[Never Felt So Alone]]" <small>(with [[Labrinth]])</small>
+| {{nom}}  
+|-
+! rowspan="4" scope="row" |[[Hollywood Music in Media Awards]]
+| style="text-align:center;" rowspan="2" |[[12th Hollywood Music in Media Awards|2021]]
+|[[Hollywood Music in Media Award for Best Original Song in a Feature Film|Best Original Song in a Feature Film]]
+|"[[No Time to Die (song)|No Time to Die]]"
+|{{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=2021 MUSIC IN VISUAL MEDIA NOMINATIONS |url=https://www.hmmawards.com/2021-music-in-visual-media-nominations/ |access-date=2023-03-11 |website=Hollywood Music In Media Awards |language=en-US |archive-date=November 18, 2021 |archive-url=https://archive.today/20211118170800/https://www.hmmawards.com/2021-music-in-visual-media-nominations/ |url-status=live }}</ref>
+|-
+|Live Concert for a Visual Medium 
+|Billie Eilish live at [[Global Citizen Festival]]
+|{{nom}}
+|-
+|style="text-align:center;" |[[13th Hollywood Music in Media Awards|2022]]
+|[[Hollywood Music in Media Award for Best Original Song in an Animated Film|Best Original Song in an Animated Film]]
+|"[[Nobody Like U]]"
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=2022 HMMA Nominations |url=https://www.hmmawards.com/2022-hmma-nominations/ |access-date=2023-03-11 |website=Hollywood Music In Media Awards |language=en-US |archive-date=January 11, 2023 |archive-url=https://web.archive.org/web/20230111194844/https://www.hmmawards.com/2022-hmma-nominations/ |url-status=live }}</ref>
+|-
+|style="text-align:center;" |[[14th Hollywood Music in Media Awards|2023]]
+|[[Hollywood Music in Media Award for Best Original Song in a Feature Film|Best Original Song in a Feature Film]]
+|"[[What Was I Made For?]]"
+| {{won}}
+|style="text-align:center;" | <ref>{{Cite magazine |last=Grein |first=Paul |date=2023-11-16 |title=Billie Eilish's 'Barbie' Song, Robbie Robertson's Scorsese Score Honored at 2023 Hollywood Music in Media Awards |url=https://www.billboard.com/music/awards/2023-hollywood-music-in-media-awards-billie-eilish-robbie-robertson-win-1235473365/ |access-date=2023-11-16 |magazine=Billboard |language=en-US |archive-date=November 16, 2023 |archive-url=https://web.archive.org/web/20231116080412/https://www.billboard.com/music/awards/2023-hollywood-music-in-media-awards-billie-eilish-robbie-robertson-win-1235473365/ |url-status=live }}</ref>
+|-
+! scope="row" | [[Hollywood Music Video Awards]]
+|style="text-align:center;" |2025
+| Best Live Performance{{efn|The winning recipient is for Amazon Music's Songline performance.}}
+|"[[Wildflower (Billie Eilish song)|Wildflower]]"
+| {{won}}
+| style="text-align:center" | <ref>{{Cite web|title=Best Live Performance: "Wildflower" - Billie Eilish|url=https://www.hollywoodmusicvideoawards.com/2025winners?pgid=m97zh8ax9-3c4a15ff-8461-41e6-9919-8ad7cceb19b6|publisher=Hollywood Music Video Awards|date=April 18, 2025|access-date=April 18, 2025}}</ref>
+|-
+! rowspan="2" scope="row" | [[Houston Film Critics Society Awards]]
+| style="text-align:center;" |[[Houston Film Critics Society Awards 2021|2022]]
+| rowspan="2" | Best Original Song
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |date=2022-01-19 |title=Houston Film Critics: 'The Power of the Dog' is Best Picture, 'Mass' wins Supporting Actress and Ensemble |url=https://awardswatch.com/houston-film-critics-the-power-of-the-dog-is-best-picture-mass-wins-supporting-actress-and-ensemble/ |access-date=2023-03-11 |website=AwardsWatch |language=en-US |archive-date=November 29, 2023 |archive-url=https://web.archive.org/web/20231129214948/https://awardswatch.com/houston-film-critics-the-power-of-the-dog-is-best-picture-mass-wins-supporting-actress-and-ensemble/ |url-status=live }}</ref>
+|-
+| style="text-align:center;" | [[Houston Film Critics Society Awards 2023|2024]]
+| "[[What Was I Made For?]]"
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |last=Neglia |first=Matt |date=2024-01-22 |title=The 2023 Houston Film Critics Society (HFCS) Winners |url=https://nextbestpicture.com/the-2023-houston-film-critics-society-hfcs-winners/ |access-date=2024-01-23 |website=Next Best Picture |language=en-US |archive-date=January 22, 2024 |archive-url=https://web.archive.org/web/20240122201324/https://nextbestpicture.com/the-2023-houston-film-critics-society-hfcs-winners/ |url-status=live }}</ref>
+|-
+!scope="row" |[[Huading Awards]]
+|style="text-align:center;" |2022
+|Best Global Original Song
+|"[[No Time to Die (song)|No Time to Die]]"
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |date=2022-11-25 |title=The Nominations of the 34th Huading Awards Were Announced, Five Celebrities Including Will Smith and Nishijima Hidetoshi Competed for the Best Actor in a Leading Role |url=https://www.businesswire.com/news/home/20221124005306/en/The-Nominations-of-the-34th-Huading-Awards-Were-Announced-Five-Celebrities-Including-Will-Smith-and-Nishijima-Hidetoshi-Competed-for-the-Best-Actor-in-a-Leading-Role |access-date=2023-03-11 |website=www.businesswire.com |language=en |archive-date=March 11, 2023 |archive-url=https://web.archive.org/web/20230311155409/https://www.businesswire.com/news/home/20221124005306/en/The-Nominations-of-the-34th-Huading-Awards-Were-Announced-Five-Celebrities-Including-Will-Smith-and-Nishijima-Hidetoshi-Competed-for-the-Best-Actor-in-a-Leading-Role |url-status=live }}</ref>
+|-
+!scope="row" |[[International Federation of the Phonographic Industry|IFPI Awards]]
+|style="text-align:center;" |2020
+|Biggest Global Single of the Year
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Hatton |first=Carl |date=2020-03-10 |title=bad guy by Billie Eilish Named Biggest Global Single of 2019 |url=https://www.ifpi.org/bad-guy-by-billie-eilish-named-biggest-global-single-of-2019/ |access-date=2023-03-15 |website=IFPI |archive-date=November 19, 2020 |archive-url=https://web.archive.org/web/20201119041955/https://www.ifpi.org/bad-guy-by-billie-eilish-named-biggest-global-single-of-2019/ |url-status=live }}</ref>
+|-
+! scope="row" |[[iHeartRadio MMVAs]] {{anchor|I}}
+| style="text-align:center;" |[[2018 iHeartRadio MMVAs|2018]]
+| Fan Fave New Artist
+|Billie Eilish
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.eonline.com/news/963209/iheartradio-mmvas-2018-winners-the-complete-list|title=iHeartRadio MMVAs 2018 Winners: The Complete List|work=[[E! Online]]|last=Aiello|first=McKenna|date=August 26, 2018|access-date=April 15, 2019|archive-date=April 15, 2019|archive-url=https://web.archive.org/web/20190415201906/https://www.eonline.com/news/963209/iheartradio-mmvas-2018-winners-the-complete-list|url-status=live}}</ref>
+|-
+! rowspan="27" scope="row" |[[iHeartRadio Music Awards]]
+| style="text-align:center;" |[[2019 iHeartRadio Music Awards|2019]]
+| Best New Rock/Alternative Artist
+| rowspan="3" |Billie Eilish
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite news |url=https://news.iheart.com/featured/iheartradio-music-awards/content/2019-01-09-2019-iheartradio-music-awards-see-the-full-list-of-nominees/ |title=iHeartRadio Music Award Nominations 2019: Complete List |date=January 9, 2019 |work=iHeartRadio |access-date=January 9, 2019 |archive-url=https://web.archive.org/web/20190109154531/https://news.iheart.com/featured/iheartradio-music-awards/content/2019-01-09-2019-iheartradio-music-awards-see-the-full-list-of-nominees/ |archive-date=January 9, 2019 |url-status=live }}</ref>
+|-
+| rowspan="8" style="text-align:center;" |[[2020 iHeartRadio Music Awards|2020]]
+| [[IHeartRadio Music Award for Female Artist of the Year|Female Artist of the Year]]
+| {{won}}
+| rowspan="8" style="text-align:center;" |<ref>{{Cite web|url=https://news.iheart.com/featured/iheartradio-music-awards/content/2020-01-08-2020-iheartradio-music-awards-nominees-revealed-see-the-full-list/|title=2020 iHeartRadio Music Awards Nominees Revealed: See the Full List {{!}} iHeartRadio Music Awards {{!}} iHeartRadio|website=iHeartRadio Music Awards|access-date=January 14, 2020|archive-date=February 27, 2020|archive-url=https://web.archive.org/web/20200227154902/https://news.iheart.com/featured/iheartradio-music-awards/content/2020-01-08-2020-iheartradio-music-awards-nominees-revealed-see-the-full-list/|url-status=live}}</ref>
+|-
+| Alternative Rock Artist of the Year 
+| {{won}}
+|-
+| Song of the Year
+| rowspan="4" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|-
+| Alternative Rock Song of the Year 
+| {{won}}
+|-
+| Best Lyrics 
+| {{nom}}
+|-
+| [[IHeartRadio Music Award for Best Music Video|Best Music Video]]
+| {{nom}}
+|-
+| Best Remix
+| "Bad Guy (Remix)"<small> (with [[Justin Bieber]])</small>
+| {{nom}}
+|-
+| Alternative Rock Album of the Year
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+|-
+| rowspan="4" style="text-align:center;" |[[2021 iHeartRadio Music Awards|2021]]
+|Female Artist of the Year
+| rowspan="2" |Billie Eilish
+|{{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite web |title=2021 iHeartRadio Music Awards: See The Full List Of Winners |url=https://www.iheart.com/content/2021-05-27-2021-iheartradio-music-awards-see-the-full-list-of-winners/ |access-date=2023-01-26 |website=iHeart |language=en |archive-date=May 28, 2021 |archive-url=https://web.archive.org/web/20210528135646/https://www.iheart.com/content/2021-05-27-2021-iheartradio-music-awards-see-the-full-list-of-winners/ |url-status=live }}</ref>
+|-
+|Alternative Rock Artist of the Year
+| {{nom}}
+|-
+|Alternative Rock Song of the Year
+| rowspan="2"| "[[Everything I Wanted]]"
+| {{nom}}
+|-
+|Best Lyrics
+| {{nom}}
+|-
+| rowspan="4" style="text-align:center;" |[[2022 iHeartRadio Music Awards|2022]]
+|Alternative Album of the Year
+|''[[Happier Than Ever]]''
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |title=2022 iHeartRadio Music Awards: See The Full List Of Winners |url=https://www.iheart.com/content/2022-03-22-2022-iheartradio-music-awards-see-the-full-list-of-winners/ |access-date=2023-01-26 |website=iHeart |language=en |archive-date=April 8, 2022 |archive-url=https://web.archive.org/web/20220408164326/https://www.iheart.com/content/2022-03-22-2022-iheartradio-music-awards-see-the-full-list-of-winners/ |url-status=live }}</ref>
+|-
+| Alternative Artist of the Year
+| Billie Eilish
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=2022-01-27 |title=Justin Bieber Leads 2022 iHeartRadio Music Awards Nominations |url=https://www.billboard.com/music/awards/2022-iheartradio-music-awards-nominations-1235023596/ |access-date=2022-03-16 |magazine=Billboard |language=en-US |archive-date=January 27, 2022 |archive-url=https://web.archive.org/web/20220127141511/https://www.billboard.com/music/awards/2022-iheartradio-music-awards-nominations-1235023596/ |url-status=live }}</ref>
+|-
+| rowspan="3" | Best Lyrics
+| "[[Your Power]]"
+| {{nom}}
+|-
+|“[[Happier Than Ever (song)|Happier Than Ever]]”
+| {{nom}}
+|-
+| rowspan="3" style="text-align:center;" | [[2024 iHeartRadio Music Awards|2024]]
+| rowspan="3" |"[[What Was I Made For?]]"
+| {{nom}} 
+| rowspan="3" style="text-align:center;" | <ref>{{Cite web |title=2024 iHeartRadio Music Awards Nominees Revealed |url=https://www.iheart.com/content/2024-01-17-2024-iheartradio-music-awards-nominees-revealed/ |access-date=2024-01-18 |website=iHeart |language=en |archive-date=January 18, 2024 |archive-url=https://web.archive.org/web/20240118135752/https://www.iheart.com/content/2024-01-17-2024-iheartradio-music-awards-nominees-revealed/ |url-status=live }}</ref>
+|-
+| Best Music Video
+| {{nom}}  
+|-
+| [[TikTok]] Bop of the Year
+| {{nom}} 
+|-
+| rowspan="5" style="text-align:center;" |[[2025 iHeartRadio Music Awards|2025]]
+|Album of the Year
+|''[[Hit Me Hard and Soft]]''
+| {{won}}
+| rowspan="5" |<ref>{{Cite web |title=2025 iHeartRadio Music Awards: See The Full List Of Nominees |url=https://www.iheart.com/content/2025-01-21-2025-iheartradio-music-awards-see-the-full-list-of-nominees/ |access-date=2026-01-17 |website=iHeart |language=en}}</ref>
+|-
+| Artist of the Year
+| rowspan="2" |Billie Eilish
+| {{nom}}
+|-
+| Pop Artist of the Year
+| {{nom}}
+|-
+| Best Lyrics
+| "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{nom}}
+|-
+| rowspan="2" | Favorite Tour Style
+| rowspan="2" |  [[Hit Me Hard and Soft: The Tour]]
+| {{nom}}
+|-
+| rowspan="2" style="text-align: center;" |[[2026 iHeartRadio Music Awards|2026]]
+| {{nom}}
+| rowspan="2" style="text-align: center;" |<ref>{{Cite web |title=2026 iHeartRadio Music Awards: See The Full List Of Nominees |url=https://www.iheart.com/content/2026-01-07-2026-iheartradio-music-awards-see-the-full-list-of-nominees/ |access-date=2026-01-17 |website=iHeart |language=en}}</ref>
+|-
+|Favorite Tour Tradition
+|"[[When the Party's Over (song)|When the Party's Over]]" Loop
+| {{nom}}
+|-
+! scope="row" |[[iHeartRadio]] Titanium Awards
+| style="text-align:center;" | 2021
+|One Billion Total Audience Spins
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite magazine |last=Aniftos |first=Rania |date=2021-01-08 |title=Ariana Grande, Justin Bieber, The Weeknd & More Earn iHeartRadio Titanium Awards for 1 Billion Spins in 2020 |url=https://www.billboard.com/music/pop/ariana-grande-justin-bieber-the-weeknd-iheartradio-titanium-awards-billion-spins-9502016/ |access-date=2023-02-06 |magazine=Billboard |language=en-US |archive-date=February 2, 2023 |archive-url=https://web.archive.org/web/20230202185916/https://www.billboard.com/music/pop/ariana-grande-justin-bieber-the-weeknd-iheartradio-titanium-awards-billion-spins-9502016/ |url-status=live }}</ref>
+|-
+!scope="row" | [[Independent Spirit Awards]]
+| style="text-align:center;" | 2024
+| Best Supporting Performance in a New Scripted Series
+| ''[[Swarm (TV series)|Swarm]]''
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |last1=Moreau |first1=Brent Lang, Jordan |last2=Lang |first2=Brent |last3=Moreau |first3=Jordan |date=2023-12-05 |title=Spirit Awards 2024 Nominations List: 'Past Lives,' 'May December,' 'American Fiction' Lead With 5 Noms Each |url=https://variety.com/2023/film/awards/indie-spirit-awards-2024-nominations-film-tv-1235820700/ |access-date=2023-12-05 |website=Variety |language=en-US |archive-date=December 17, 2023 |archive-url=https://web.archive.org/web/20231217193227/https://variety.com/2023/film/awards/indie-spirit-awards-2024-nominations-film-tv-1235820700/ |url-status=live }}</ref>
+|-
+!scope="row" |[[Joox|Joox Indonesia Music Awards]]
+| style="text-align:center;" |2021
+|International Artist of the Year
+| rowspan="2" |Billie Eilish
+|{{nom}}
+| style="text-align:center;" |<ref>{{Cite web |last=Peters |first=Daniel |date=2021-06-08 |title=BTS, Pamungkas, BLACKPINK and more nominated for 2021 Joox Indonesia Music Awards |url=https://www.nme.com/en_asia/news/music/bts-pamungkas-blackpink-nominees-2021-joox-indonesia-music-awards-2963269 |access-date=2023-04-20 |website=NME |language=en |archive-date=June 10, 2021 |archive-url=https://web.archive.org/web/20210610163842/https://www.nme.com/en_asia/news/music/bts-pamungkas-blackpink-nominees-2021-joox-indonesia-music-awards-2963269 |url-status=live }}</ref>
+|-
+! scope="row" rowspan="2" |[[Joox|Joox Malaysia Music Awards]]
+| rowspan="2"  style="text-align:center;" |2020
+|Top 5 International Artists of the Year
+|{{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |last=Jiji |date=2020-07-24 |title=JOOX gives Malaysian music lovers the power to vote for this year's hottest music at first-ever JOOX Malaysia Top Music Awards! · K-POPPED! |url=https://k-popped.com/2020/07/joox-gives-malaysian-music-lovers-the-power-to-vote-for-this-years-hottest-music-at-first-ever-joox-malaysia-top-music-awards/ |url-status=live |archive-url=https://web.archive.org/web/20230420162441/https://k-popped.com/2020/07/joox-gives-malaysian-music-lovers-the-power-to-vote-for-this-years-hottest-music-at-first-ever-joox-malaysia-top-music-awards/ |archive-date=2023-04-20 |access-date=2023-04-20 |website=K-popped!}}</ref>
+|-
+|Top 5 International Songs of the Year
+|"[[No Time to Die (song)|No Time to Die]]"
+|{{nom}}
+|-
+
+! scope="row" |[[Juno Awards]] {{anchor|J}}
+| style="text-align:center;" |[[Juno Awards of 2020|2020]]
+| International Album of the Year
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=https://junoawards.ca/2020-juno-award-nominees/ |title=2020 Juno Award Nominees |work=[[Canadian Academy of Recording Arts and Sciences]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200408174820/https://junoawards.ca/2020-juno-award-nominees/ |archive-date=April 8, 2020 }}</ref>
+|-
+! rowspan="2" scope="row" |[[Latino Entertainment Journalists Association|Latino Entertainment Journalists Association Film Awards]]
+|style="text-align:center;" |2022
+| rowspan="2" |Best Song Written for a Film
+|"[[No Time to Die (song)|No Time to Die]]"
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |title=Latino Entertainment Journalists Association Film Awards (2022) |url=http://www.imdb.com/event/ev0007090/2022/1/ |access-date=2023-03-15 |website=IMDb |archive-date=November 18, 2022 |archive-url=https://web.archive.org/web/20221118111147/https://www.imdb.com/event/ev0007090/2022/1/ |url-status=live }}</ref>
+|-
+|style="text-align:center;" | 2024
+|"[[What Was I Made For?]]"
+| {{nom}}
+|style="text-align:center;" | <ref>{{Cite web |date=2024-01-15 |title=AwardsWatch - Latino Entertainment Journalists Association (LEJA) Nominations |url=https://awardswatch.com/latino-entertainment-journalists-association-leja-nominations/ |access-date=2024-01-18 |website=AwardsWatch |language=en-US |archive-date=January 15, 2024 |archive-url=https://web.archive.org/web/20240115212929/https://awardswatch.com/latino-entertainment-journalists-association-leja-nominations/ |url-status=live }}</ref>
+|-
+! rowspan="4" scope="row" |[[LOS40 Music Awards]] {{anchor|L}}
+| rowspan="3" style="text-align:center;" |[[LOS40 Music Awards 2019|2019]]
+| [[Premios 40 Principales for Best International New Artist|Best International New Artist]]
+| Billie Eilish
+| {{nom}}
+| rowspan="3" style="text-align:center;" | <ref>{{cite web|url=https://los40.com/los40/2019/09/12/radio/1568271871_802645.html |last=Vicente |first=Juan |title=LOS40 Music Awards: Jonas Brothers, Rosalia, Aitana, Leiva and Manuel Carrasco, Maximum Nominees |date=September 13, 2019 |work=LOS40 |language=es |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20190921222110/https://los40.com/los40/2019/09/12/radio/1568271871_802645.html |archive-date=September 21, 2019 }}</ref>
+|-
+| [[Premios 40 Principales for Best International Album|Best International Album]]
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{won}}
+|-
+| [[Premios 40 Principales for Best International Video|Best International Video]]
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|-
+| style="text-align:center;" | [[Los 40 Music Awards 2024|2024]]
+| [[Premios 40 Principales for Best International Album|Best International Album]]
+|''[[Hit Me Hard and Soft]]''
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |last=LOS40 |date=2024-10-08 |title=Estos son todos los nominados a LOS40 Music Awards Santander 2024 {{!}} LOS40 Music Awards |url=https://los40.com/2024/10/08/estos-son-todos-los-nominados-a-los40-music-awards-santander-2024/ |access-date=2024-10-26 |website=LOS40 |language=es-ES |archive-date=October 9, 2024 |archive-url=https://web.archive.org/web/20241009072810/https://los40.com/2024/10/08/estos-son-todos-los-nominados-a-los40-music-awards-santander-2024/ |url-status=live }}</ref>
+|-
+! rowspan="2" scope="row" |[[The Perfume Shop|Love Perfume Awards]]
+| rowspan="2" style="text-align:center;" |2022
+|Best Celeb Launch 
+| rowspan="2" |Eilish Eau de Parfum
+|{{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=2022-10-22 |title=Love Perfume Awards 2022 |url=https://www.theperfumeshop.com/loveperfumeawards |access-date=2023-03-15 |website=The Perfume Shop |archive-date=March 15, 2023 |archive-url=https://web.archive.org/web/20230315213947/https://www.theperfumeshop.com/loveperfumeawards |url-status=live }}</ref>
+|-
+|Best Design 
+|{{nom}}
+|-
+! scope="row" rowspan="3" |[[Melon Music Awards]] {{anchor|M}}
+| rowspan="3" style="text-align:center;" |[[2019 Melon Music Awards|2019]]
+| Top 10 Artists
+| Billie Eilish
+| {{longlisted}}
+| style="text-align:center;" rowspan="3" |<ref>{{cite web|url=https://www.hankyung.com/entertainment/article/201912014288H|script-title=ko:'MMA 2019' 방탄소년단, 4개 대상 포함 8관왕…공연 열기 꽉 채운 ★들 [종합]|last=Kim|first=Soo-young|date=December 1, 2019|work=Hankyung|language=ko|trans-title='MMA 2019' BTS won 8 awards including 4 grand prizes...full performances|archive-url=https://web.archive.org/web/20191202201600/https://www.hankyung.com/entertainment/article/201912014288H|archive-date=December 2, 2019|url-status=live|access-date=December 2, 2019}}</ref>
+|-
+| Best Pop Song
+| rowspan="2" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+|-
+| Best Song
+| {{nom}}
+|-
+! scope="row" rowspan="3" |[[Meus Prêmios Nick]]
+| rowspan="3" style="text-align:center;" |[[2020 Nickelodeon Meus Prêmios Nick|2020]]
+| Favorite International Artist
+| rowspan="2" |Billie Eilish
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{cite web|url=https://www.trendybynick.com.br/gossip/saiu-confira-os-indicados-do-meus-premios-nick-2020/|title=Saiu! Confira os indicados do Meus Prêmios Nick 2020!|publisher=Trendy By Nick|access-date=July 22, 2020|date=July 22, 2020|language=pt|archive-date=July 22, 2020|archive-url=https://web.archive.org/web/20200722161753/https://www.trendybynick.com.br/gossip/saiu-confira-os-indicados-do-meus-premios-nick-2020/|url-status=live}}</ref>
+|-
+| Fandom of the Year
+| {{nom}}
+|-
+| Favorite International Hit
+| "[[Everything I Wanted]]"
+| {{nom}}
+|-
+!scope="row" |[[King Center for Nonviolent Social Change|MLK, Jr. Beloved Community Awards]]
+| style="text-align: center;" |2026
+|Environmental Justice Award
+| Billie Eilish
+| {{won}}
+| style="text-align: center;" |<ref>{{Cite web |title=King Holiday 2026 |url=https://thekingcenter.org/king-holiday-2026/ |access-date=2026-01-17 |website=The King Center |language=en-US}}</ref>
+|-
+! rowspan="17" scope="row" |[[MTV Europe Music Awards]]
+| rowspan="6" style="text-align:center;" |[[2019 MTV Europe Music Awards|2019]]
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| rowspan="2" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| rowspan="6" style="text-align:center;" |<ref>{{cite web|url=http://www.mtv.com/news/3144137/mtv-ema-2019-winners-list/|title=2019 MTV EMA Winners: See The Full List|last=Roth|first=Madeline|date=November 3, 2019|work=[[MTV]]|archive-url=https://web.archive.org/web/20191103230711/http://www.mtv.com/news/3144137/mtv-ema-2019-winners-list/|archive-date=November 3, 2019|url-status=dead|access-date=November 3, 2019}}</ref><br/><ref>{{cite web|url=https://edition.cnn.com/2019/11/04/entertainment/mtv-emas-winners-trnd/index.html|title=2019 MTV Europe Music Awards: The winners list|last=Respers|first=Lisa|date=November 4, 2019|work=[[CNN]]|archive-url=https://web.archive.org/web/20191105070009/https://edition.cnn.com/2019/11/04/entertainment/mtv-emas-winners-trnd/index.html|archive-date=November 5, 2019|url-status=live|access-date=November 12, 2019}}</ref>
+|-
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best New Act|Best New Act]]
+| rowspan="4" |Billie Eilish
+| {{won}}
+|-
+| [[MTV Europe Music Award for Best Push Act|Best Push Act]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Biggest Fans|Biggest Fans]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{nom}}
+|-
+| style="text-align:center;" |[[2020 MTV Europe Music Awards|2020]]
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| "[[Everything I Wanted]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web|date=October 6, 2020|title=Lady Gaga, BTS, Justin Bieber Lead 2020 MTV EMA Nominations|url=https://variety.com/2020/music/news/mtv-ema-nominations-full-list-lady-gaga-bts-justin-bieber-1234793431/|access-date=October 6, 2020|website=[[Variety (magazine)|Variety]]|archive-date=October 6, 2020|archive-url=https://web.archive.org/web/20201006212009/https://variety.com/2020/music/news/mtv-ema-nominations-full-list-lady-gaga-bts-justin-bieber-1234793431/|url-status=live}}</ref>
+|-
+| style="text-align:center;" |[[2021 MTV Europe Music Awards|2021]]
+| Video for Good
+| "[[Your Power]]"
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite web|last=Grein|first=Paul|title=Justin Bieber Leads 2021 MTV EMA Nominations|url=https://www.billboard.com/music/awards/2021-mtv-ema-nominations-9647596|access-date=October 20, 2021|website=Billboarddate=October 20, 2021|date=October 20, 2021|archive-date=November 17, 2021|archive-url=https://web.archive.org/web/20211117030254/https://www.billboard.com/music/awards/2021-mtv-ema-nominations-9647596/|url-status=live}}</ref>
+|-
+| rowspan="2" style="text-align:center;"|[[2022 MTV Europe Music Awards|2022]]
+|[[MTV Europe Music Award for Best US Act|Best US Act]]
+| rowspan="7" |Billie Eilish
+|{{won}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web |title=Nominees: The Complete List {{!}} MTV Europe Music Awards 2022 |url=https://www.mtvema.com/en-us/winners |access-date=2023-01-26 |website=www.mtvema.com |language=en |archive-date=January 26, 2023 |archive-url=https://web.archive.org/web/20230126194820/https://www.mtvema.com/en-us/winners |url-status=dead }}</ref>
+|-
+| rowspan="2" |[[MTV Europe Music Award for Best Pop|Best Pop]]
+|{{nom}}
+|-
+| rowspan="2" style="text-align:center;" |[[2023 MTV Europe Music Awards|2023]]
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=MTV Recognizes Artists with 2023 MTV EMA Awards |url=https://www.mtvema.com/de-de/articles/zc81dv/mtv-recognizes-artists-with-2023-mtv-ema-awards |access-date=2023-11-05 |website=www.mtvema.com |language=de}}</ref>
+|-
+| [[MTV Europe Music Award for Biggest Fans|Biggest Fans]]
+| {{nom}}
+|-
+| rowspan="5" style="text-align:center;" |[[2024 MTV Europe Music Awards|2024]]
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |title=MTV EMAs 2024 |url=https://www.mtvema.com/de-de |access-date=2024-10-08 |website=www.mtvema.com |language=de |archive-date=December 3, 2024 |archive-url=https://web.archive.org/web/20241203071032/https://www.mtvema.com/de-de |url-status=live }}</ref>
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Biggest Fans|Biggest Fans]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best Collaboration|Best Collaboration]] 
+| "[[Guess featuring Billie Eilish]]"
+| {{nom}}
+|-
+! rowspan="5" scope="row" |[[MTV Millennial Awards]]
+| rowspan="2" style="text-align:center;" |[[2019 MTV Millennial Awards|2019]]
+| Global Instagrammer
+| Billie Eilish
+| {{nom}}
+| rowspan="2" style="text-align:center;" | <ref>{{cite web|url=https://www.clarin.com/espectaculos/nominados-mtv-miaw-2019-premios-millenials_0_TMfn8e9d9.html|title=Todos los nominados a los MTV MIAW 2019, los premios de los millenials|work=[[Clarín (Argentine newspaper)|Clarín]]|language=es|date=May 6, 2019|access-date=July 6, 2019|archive-date=May 6, 2019|archive-url=https://web.archive.org/web/20190506180237/https://www.clarin.com/espectaculos/nominados-mtv-miaw-2019-premios-millenials_0_TMfn8e9d9.html|url-status=live}}</ref><br/><ref>{{Cite news|url=http://www.mtvla.com/mx/mtv-miaw/noticias/estos-son-los-ganadores-de-los-premios-mtv-miaw-2019|title=Estos son los ganadores de los MTV MIAW 2019|work=MTV LA|access-date=June 22, 2019|archive-date=June 22, 2019|archive-url=https://web.archive.org/web/20190622093115/http://www.mtvla.com/mx/mtv-miaw/noticias/estos-son-los-ganadores-de-los-premios-mtv-miaw-2019|url-status=live}}</ref>
+|-
+| Global Hit
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+|-
+| rowspan="2" style="text-align:center;" |[[2021 MTV Millennial Awards|2021]]
+| Celebrity Crush
+| Billie Eilish
+| {{nom}}
+| rowspan="2" style="text-align:center;" | <ref>{{Cite news|url=https://www.unotv.com/entretenimiento/la-lista-completa-de-los-nominados-a-los-premios-mtv-miaw-2021/|title=La lista completa de los nominados a los Premios MTV MIAW 2021|publisher=UnoTV|date=June 7, 2021|access-date=June 8, 2021|archive-date=June 7, 2021|archive-url=https://web.archive.org/web/20210607210401/https://www.unotv.com/entretenimiento/la-lista-completa-de-los-nominados-a-los-premios-mtv-miaw-2021/|url-status=live}}</ref>
+|-
+| Music-Ship of the Year
+| "[[Lo Vas a Olvidar]]" (with [[Rosalía (singer)|Rosalía]])
+| {{nom}}
+|-
+|style="text-align:center;" |[[2022 MTV Millennial Awards|2022]]
+|Global Hit
+|"[[Happier Than Ever (song)|Happier Than Ever]]"
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Fonseca |first=Ana Luiza |date=2022-06-23 |title=MTV MIAW 2022: Exclusivo! Anitta e Gloria Groove lideram indicações; Ludmilla, Pabllo Vittar e Zé Felipe também se destacam! Vem ver a lista completa |url=https://hugogloss.uol.com.br/premiacoes/mtv-miaw-2022-exclusivo-anitta-e-gloria-groove-lideram-indicacoes-ludmilla-pabllo-vittar-e-ze-felipe-tambem-se-destacam-vem-ver-a-lista-completa/ |access-date=2023-04-09 |website=Hugo Gloss |language=pt-BR |archive-date=June 23, 2022 |archive-url=https://web.archive.org/web/20220623151256/https://hugogloss.uol.com.br/premiacoes/mtv-miaw-2022-exclusivo-anitta-e-gloria-groove-lideram-indicacoes-ludmilla-pabllo-vittar-e-ze-felipe-tambem-se-destacam-vem-ver-a-lista-completa/ |url-status=live }}</ref>
+|-
+! scope="row" |[[MTV Millennial Awards Brazil]]
+| style="text-align:center;" |[[2020 MTV Millennial Awards Brazil|2020]]
+| Global Hit
+| "[[Everything I Wanted]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://hugogloss.uol.com.br/premiacoes/exclusivo-mtv-miaw-2020-anitta-emicida-ludmilla-e-luisa-sonza-lideram-indicacoes-vem-ver-a-lista-completa-de-nomeados/|title=Exclusivo! MTV MIAW 2020: Anitta, Emicida, Ludmilla e Luísa Sonza lideram indicações! Vem ver a lista completa de nomeados|trans-title=Exclusive! MTV MIAW 2020: Anitta, Emicida, Ludmilla and Luísa Sonza lead nominations! Come see the full list of nominees|first=Isabella|last=Manfrenato|work=[[Hugo Gloss]]|publisher=[[Universo Online|UOL]]|language=pt|date=August 20, 2020|access-date=August 20, 2020|archive-date=August 20, 2020|archive-url=https://web.archive.org/web/20200820163333/https://hugogloss.uol.com.br/premiacoes/exclusivo-mtv-miaw-2020-anitta-emicida-ludmilla-e-luisa-sonza-lideram-indicacoes-vem-ver-a-lista-completa-de-nomeados/|url-status=live}}</ref>
+|-
+! scope="row" |[[MTV Movie & TV Awards]]
+| style="text-align:center;" |[[2021 MTV Movie & TV Awards|2021]]
+| Best Music Documentary
+| ''[[Billie Eilish: The World's a Little Blurry]]''
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web|last=MTV|title=Vote Now – Nominees for 2021 MTV Movie & TV Awards|url=https://www.mtv.com/movie-and-tv-awards/vote/best-music-documentary|access-date=May 7, 2021|website=www.mtv.com|archive-date=May 7, 2021|archive-url=https://web.archive.org/web/20210507165144/https://www.mtv.com/movie-and-tv-awards/vote/best-music-documentary|url-status=live}}</ref>
+|-
+! rowspan="38" scope="row" |[[MTV Video Music Awards]]
+| rowspan="10" style="text-align:center;" |[[2019 MTV Video Music Awards|2019]]
+| Artist of the Year
+| rowspan="3" |Billie Eilish
+| {{nom}}
+| rowspan="10" style="text-align:center;" | <ref>{{cite magazine|url=https://www.hollywoodreporter.com/lists/mtv-vmas-2019-winners-list-updating-1229669/item/video-year-1229676|title=MTV Video Music Awards: Taylor Swift, Jonas Brothers, Cardi B Among Winners|last=Nordyke|first=Kimberly|magazine=[[The Hollywood Reporter]]|date=August 26, 2019|access-date=August 27, 2019|archive-url=https://web.archive.org/web/20190827082415/https://www.hollywoodreporter.com/lists/mtv-vmas-2019-winners-list-updating-1229669/item/video-year-1229676|archive-date=August 27, 2019|url-status=live}}</ref>
+|-
+| [[MTV Video Music Award for Best New Artist|Best New Artist]]
+| {{won}}
+|-
+| Push Artist of the Year
+| {{won}}
+|-
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| rowspan="5" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|- 
+| [[MTV Video Music Award for Best Pop Video|Best Pop Video]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Direction|Best Direction]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{won}}
+|-
+| [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Visual Effects|Best Visual Effects]]
+| "[[When the Party's Over (song)|When the Party's Over]]"
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Cinematography|Best Cinematography]]
+| "[[Hostage (Billie Eilish song)|Hostage]]"
+| {{nom}}
+|-
+| rowspan="6" style="text-align:center;" |[[2020 MTV Video Music Awards|2020]]
+| Video of the Year
+| rowspan="2" |"[[Everything I Wanted]]"
+| {{nom}}
+| rowspan="6" style="text-align:center;" | <ref>{{cite news|url=http://www.mtv.com/news/3169506/vmas-winners-list-2020/|title=2020 MTV VMA Winners: see the full list|first=Patrick|last=Hosken|date=August 30, 2020|access-date=August 30, 2020|publisher=[[MTV News]]|archive-date=August 31, 2020|archive-url=https://web.archive.org/web/20200831025120/http://www.mtv.com/news/3169506/vmas-winners-list-2020/|url-status=dead}}</ref>
+|-
+| Song of the Year
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Video with a Social Message|Video for Good]]
+| rowspan="3" |"[[All the Good Girls Go to Hell]]"
+| {{nom}}
+|-
+| Best Cinematography
+| {{nom}}
+|- 
+| Best Visual Effects
+| {{nom}}
+|-
+| Best Direction
+| "[[Xanny (song)|Xanny]]"
+| {{nom}}
+|-
+| rowspan="6" style="text-align:center;" |[[2021 MTV Video Music Awards|2021]]
+| Best Pop
+| rowspan="2" |"[[Therefore I Am (song)|Therefore I Am]]"
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{cite magazine|url=https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/|title=2021 MTV VMAs: Justin Bieber, Megan Thee Stallion, Olivia Rodrigo Lead Nominations|magazine=Rolling Stone|last=Martoccio|first=Angie|date=August 11, 2021|access-date=August 11, 2021|archive-date=August 11, 2021|archive-url=https://web.archive.org/web/20210811160219/https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/|url-status=live}}</ref>
+|-
+| Best Cinematography
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Latin|Best Latin]]
+| "[[Lo Vas a Olvidar]]" (with [[Rosalía (singer)|Rosalía]])
+| {{won}}
+|-
+| Video for Good
+| rowspan="2" |"[[Your Power]]"
+| {{won}}
+|-
+| Best Direction
+| {{nom}}
+|-
+| Song of Summer
+| rowspan="5"|"[[Happier Than Ever (song)|Happier Than Ever]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://lakesmedianetwork.com/ac/vote-for-the-mtv-vma-group-of-the-year-and-song-of-the-summer-starting-tomorrow/|title=Vote for the MTV VMA Group of the Year and Song of the Summer starting tomorrow|website=Lakes Media Network|date=September 3, 2021|access-date=September 3, 2021|archive-date=September 4, 2021|archive-url=https://web.archive.org/web/20210904002725/https://lakesmedianetwork.com/ac/vote-for-the-mtv-vma-group-of-the-year-and-song-of-the-summer-starting-tomorrow/|url-status=dead}}</ref>
+|-
+| rowspan="5" style="text-align:center;" |[[2022 MTV Video Music Awards|2022]]
+| Song of the Year
+| {{won}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |date=2022-07-26 |title=MTV VMAs 2022 Nominees Announced: See the Full List Here |url=https://pitchfork.com/news/mtv-vmas-2022-nominees-announced-see-the-full-list-here/ |access-date=2022-07-26 |website=Pitchfork |language=en-US |archive-date=August 2, 2022 |archive-url=https://web.archive.org/web/20220802232034/https://pitchfork.com/news/mtv-vmas-2022-nominees-announced-see-the-full-list-here/ |url-status=live }}</ref>
+|-
+| Best Pop
+| {{nom}}
+|-
+| Best Direction
+| {{nom}}
+|-
+| Best Visual Effects
+| {{nom}}
+|-
+| Best Longform Video
+| ''[[Happier Than Ever: A Love Letter to Los Angeles]]''
+| {{nom}}
+|-
+| style="text-align:center;" |[[2023 MTV Video Music Awards|2023]]
+|Song of Summer 
+| rowspan="2" |"[[What Was I Made For?]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |last1=September 01 |first1=Lester Fabian Brathwaite |last2=EDT |first2=2023 at 08:00 AM |title=MTV VMAs reveal nominees in 4 social categories: Song of the Summer, more |url=https://ew.com/mtv-video-music-awards/2023-mtv-vmas-song-of-the-summer-nominees/ |access-date=2023-09-04 |website=EW.com |language=en |archive-date=September 1, 2023 |archive-url=https://web.archive.org/web/20230901130727/https://ew.com/mtv-video-music-awards/2023-mtv-vmas-song-of-the-summer-nominees/ |url-status=live }}</ref>
+|-
+| rowspan="4" style="text-align:center;" |[[2024 MTV Video Music Awards|2024]]
+| Video for Good
+| {{win}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Taylor Swift Leads 2024 MTV VMA Nominations! |url=https://extratv.com/2024/08/06/taylor-swift-leads-2024-mtv-vma-nominations/ |access-date=2024-08-06 |website=Extra |language=en |archive-date=August 6, 2024 |archive-url=https://web.archive.org/web/20240806162559/https://extratv.com/2024/08/06/taylor-swift-leads-2024-mtv-vma-nominations/ |url-status=live }}</ref>
+|-
+|Video of the Year
+|"[[Lunch (song)|Lunch]]"
+| {{nom}}
+|-
+| rowspan="2" |Song of Summer
+| "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=2024-08-30 |title=2024 VMAs Names Nominees in Social Categories, Including Most Iconic Performance in VMA History |url=https://www.billboard.com/music/awards/2024-vmas-nominees-social-categories-most-iconic-performance-history-1235764453/ |access-date=2024-09-01 |magazine=Billboard |language=en-US |archive-date=August 31, 2024 |archive-url=https://web.archive.org/web/20240831015302/https://www.billboard.com/music/awards/2024-vmas-nominees-social-categories-most-iconic-performance-history-1235764453/ |url-status=live }}</ref>
+|-
+| rowspan="5" | "[[Guess featuring Billie Eilish]]"
+| {{nom}}
+|-
+| rowspan="6" style="text-align: center;" |[[2025 MTV Video Music Awards|2025]]
+|Video for Good
+| {{won}}
+| rowspan="6" style="text-align: center;" | <ref>{{Cite web |last=Nordyke |first=Kimberly |date=2025-09-08 |title=MTV VMAs: Full Winners List |url=https://www.hollywoodreporter.com/lists/mtv-vmas-2025-winners-list/ |access-date=2025-09-08 |website=The Hollywood Reporter |language=en-US}}</ref>
+|-
+|Best Direction
+| {{nom}}
+|-
+|Best Art Direction
+| {{nom}}
+|-
+|Best Editing
+| {{nom}}
+|-
+|Video of the Year
+| rowspan="2" |"[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{nom}}
+|-
+|Song of the Year
+| {{nom}}
+|-
+! rowspan="3" scope="row" |[[MTV Video Music Awards Japan]]
+| rowspan="2" style="text-align:center;" |[[2019 MTV Video Music Awards Japan|2019]]
+| Best New International Artist Video
+| rowspan="2" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|title=VMAJ - Video Music Awards Japan 2019 {{pipe}} MTV Japan|url=http://www.mtvjapan.com/vmaj/2019/winners|website=MTV Japan|access-date=August 6, 2019|language=ja|archive-url=https://web.archive.org/web/20190806083716/http://www.mtvjapan.com/vmaj/2019/winners|archive-date=August 6, 2019|url-status=live}}</ref>
+|-
+| [[MTV Video Music Award Japan for Video of the Year|Video of the Year]]
+| {{nom}}
+|-
+|style="text-align:center;" |[[2021 MTV Video Music Awards Japan|2021]]
+|Best International Solo Artist Video
+|"[[Happier Than Ever (song)|Happier Than Ever]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Ronald |date=2021-10-30 |title=Winners of the MTV VMAJ 2021 Announced |url=https://aramajapan.com/featured/winners-of-the-mtv-vmaj-2021-announced/115726/ |access-date=2023-04-09 |website=ARAMA! JAPAN |language=en-US |archive-date=May 25, 2022 |archive-url=https://web.archive.org/web/20220525034137/https://aramajapan.com/featured/winners-of-the-mtv-vmaj-2021-announced/115726/ |url-status=live }}</ref>
+|-
+! scope="row" |[[MTV International|MTV Video Play Awards]]
+|style="text-align:center;" |2019
+| Winning Video
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.mtv.co.uk/news/whykhr/ed-sheeran-justin-bieber-i-dont-care-was-mtv-most-played-video-of-2019|title=Ed Sheeran & Justin Bieber's 'I Don't Care' Was MTV's Most Played Video Of 2019|publisher=[[MTV (UK and Ireland)|MTV UK]]|date=December 11, 2019|access-date=December 23, 2019|archive-date=December 11, 2019|archive-url=https://web.archive.org/web/20191211195836/http://www.mtv.co.uk/ed-sheeran-justin-bieber/news/ed-sheeran-justin-bieber-i-dont-care-was-mtv-most-played-video-of-2019|url-status=live}}</ref>
+|-
+! scope="row" | [[Music Awards Japan]]
+|style="text-align:center;" |2025
+| Best International Alternative Song in Japan
+|"[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{won}}
+| style="text-align:center" | <ref>{{cite news |title=日本発の国際音楽賞「MUSIC AWARDS JAPAN 2025」21日は40部門発表 ミセス、新しい学校のリーダーズらが受賞 |url=https://news.yahoo.co.jp/articles/ec19ed595ebe8e855b1e1c3c192cc54a3806499f |access-date=21 May 2025 |work=[[Yahoo! News Japan|The Page]] |date=21 May 2025 |language=ja |archive-date=21 May 2025 |archive-url=https://web.archive.org/web/20250521115411/https://news.yahoo.co.jp/articles/ec19ed595ebe8e855b1e1c3c192cc54a3806499f |url-status=live}}</ref>
+|-
+! scope="row" |Music Forward Foundation Awards
+| style="text-align:center;" |2023
+|Tour Honoree
+|[[Happier Than Ever, The World Tour]]
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |url=https://musicforwardfoundation.org/music-forward-brunch/ |access-date=2023-10-03 |website=Music Forward Foundation |title=Music Forward Foundation |archive-date=September 26, 2023 |archive-url=https://web.archive.org/web/20230926001928/https://musicforwardfoundation.org/music-forward-brunch/ |url-status=live }}</ref>
+|-
+! rowspan="6" scope="row" |[[New Music Awards]]
+| rowspan="2" style="text-align:center;" |2020
+| Top 40 / CHR Song of the Year 
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |last=Awards |first=New Music |date=2020-03-23 |title=2020 Winners |url=https://newmusicawards.com/new-music-weekly-magazine-reveals-2020-new-music-awards-winners/ |access-date=2023-04-09 |website=New Music Awards |language=en-US |archive-date=March 26, 2023 |archive-url=https://web.archive.org/web/20230326181954/https://newmusicawards.com/new-music-weekly-magazine-reveals-2020-new-music-awards-winners/ |url-status=live }}</ref>
+|-
+| rowspan="3" |Top 40 / CHR Female Artist of the Year
+| rowspan="5" |Billie Eilish
+| {{won}}
+|-
+| style="text-align:center;" | 2021
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Awards |first=New Music |date=2021-03-25 |title=2021 Winners |url=https://newmusicawards.com/2021-winners/ |access-date=2023-04-09 |website=New Music Awards |language=en-US |archive-date=April 9, 2023 |archive-url=https://web.archive.org/web/20230409210803/https://newmusicawards.com/2021-winners/ |url-status=live }}</ref>
+|-
+| rowspan="2" style="text-align:center;" |2022
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=NMA Winners |url=https://newmusicawards.com/nma-winners/ |access-date=2023-04-09 |website=New Music Awards |language=en-US |archive-date=June 25, 2022 |archive-url=https://web.archive.org/web/20220625231542/https://newmusicawards.com/nma-winners/ |url-status=live }}</ref>
+|-
+| rowspan="2" |AC Female Artist of the Year
+| {{won}}
+|-
+| style="text-align:center;" | 2024
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |title=NMA Ballot |url=https://newmusicawards.com/nma-ballot/ |access-date=2024-02-09 |website=New Music Awards |language=en-US |archive-date=February 9, 2024 |archive-url=https://web.archive.org/web/20240209171821/https://newmusicawards.com/nma-ballot/ |url-status=dead }}</ref>
+|-
+! rowspan="12" scope="row" |[[Nickelodeon Kids' Choice Awards]]
+|style="text-align:center;" |[[2019 Kids' Choice Awards|2019]]
+| Favorite Breakout Artist
+| rowspan="2" |Billie Eilish
+| {{won}}
+| style="text-align:center;" |<ref>{{cite news |url=https://www.hollywoodreporter.com/lists/kids-choice-awards-complete-list-nominees-2019-1190854 |title=Kids' Choice Awards: 'Avengers: Infinity War' Tops Nominees; DJ Khaled to Host |last=Howard |first=Annie |work=[[The Hollywood Reporter]] |date=February 26, 2019 |access-date=February 27, 2019 |url-status=live |archive-url=https://web.archive.org/web/20190227033741/https://www.hollywoodreporter.com/lists/kids-choice-awards-complete-list-nominees-2019-1190854 |archive-date=February 27, 2019 }}</ref>
+|-
+| rowspan="2" style="text-align:center;" |[[2020 Kids' Choice Awards|2020]]
+| [[Kids' Choice Award for Favorite Female Artist|Favorite Female Artist]]
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|last1=Nordyke|first1=Kimberly|url=https://www.hollywoodreporter.com/lists/kids-choice-awards-avengers-endgame-leads-nominees-11-1279205|title=Kids' Choice Awards: Chance the Rapper Set as Host; 'Avengers: Endgame' Leads Nominees|work=The Hollywood Reporter|access-date=February 13, 2020|date=February 13, 2020|archive-date=February 13, 2020|archive-url=https://web.archive.org/web/20200213224526/https://www.hollywoodreporter.com/lists/kids-choice-awards-avengers-endgame-leads-nominees-11-1279205|url-status=live}}</ref>
+|-
+| [[Kids' Choice Award for Favorite Song|Favorite Song]]
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+|-
+| style="text-align:center;" |[[2021 Kids' Choice Awards|2021]]
+| rowspan="2" | [[Kids' Choice Award for Favorite Female Artist|Favorite Female Artist]]
+| rowspan="2" |Billie Eilish
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite magazine|last1=Grein|first1=Paul|url=https://www.billboard.com/articles/news/awards/9519632/2021-kids-choice-awards-nominations-music/|title=Justin Bieber Is Top Music Nominee at 2021 Nickelodeon Kids' Choice Awards|magazine=Billboard|accessdate=February 2, 2021|date=February 2, 2021|archive-date=February 5, 2021|archive-url=https://web.archive.org/web/20210205014131/https://www.billboard.com/articles/news/awards/9519632/2021-kids-choice-awards-nominations-music/|url-status=live}}</ref>
+|-
+| style="text-align:center;" rowspan="3" | [[2022 Kids' Choice Awards|2022]]
+|{{Nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=2022-04-10 |title=Olivia Rodrigo, Billie Eilish, BTS & More Big Winners from 2022 Kids' Choice Awards (Full List) |url=https://www.billboard.com/music/awards/2022-kids-choice-awards-full-winners-list-olivia-rodrigo-bts-1235057448/ |access-date=2023-04-09 |magazine=Billboard |language=en-US |archive-date=April 10, 2022 |archive-url=https://web.archive.org/web/20220410013048/https://www.billboard.com/music/awards/2022-kids-choice-awards-full-winners-list-olivia-rodrigo-bts-1235057448/ |url-status=live }}</ref>
+|-
+|[[Kids' Choice Award for Favorite Song|Favorite Song]]
+|"[[Happier Than Ever (song)|Happier Than Ever]]"
+|{{Won}}
+|-
+|Favorite Album
+|''[[Happier Than Ever]]''
+|{{Won}}
+|-
+| style="text-align:center;"|[[2023 Kids' Choice Awards|2023]]
+| rowspan="2" |[[Kids' Choice Award for Favorite Female Artist|Favorite Female Artist]] 
+| rowspan="2" |Billie Eilish
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=2023-01-31 |title=Taylor Swift Is Top Music Nominee at 2023 Kids' Choice Awards: Here's the Full List of Nods |url=https://www.billboard.com/music/awards/2023-kids-choice-awards-nominees-list-1235208539/ |access-date=2023-02-05 |magazine=Billboard |language=en-US |archive-date=February 1, 2023 |archive-url=https://web.archive.org/web/20230201063754/https://www.billboard.com/music/awards/2023-kids-choice-awards-nominees-list-1235208539/ |url-status=live }}</ref>
+|-
+| style="text-align:center;" rowspan="2" |[[2024 Kids' Choice Awards|2024]]
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{Cite magazine |last=Grein |first=Paul |date=2024-06-04 |title=Taylor Swift, 'Barbie' Lead Nominations for 2024 Kids' Choice Awards (Full List) |url=https://www.billboard.com/music/awards/2024-kids-choice-awards-nominations-1235698356/ |access-date=2024-06-04 |magazine=Billboard |language=en-US |archive-date=June 6, 2024 |archive-url=https://web.archive.org/web/20240606044816/https://www.billboard.com/music/awards/2024-kids-choice-awards-nominations-1235698356/ |url-status=live }}</ref>
+|-
+| [[Kids' Choice Award for Favorite Song|Favorite Song]]
+| "[[What Was I Made For?]]"
+| {{won}}
+|-
+| style="text-align:center;" rowspan="2" |[[2025 Kids' Choice Awards|2025]]
+| [[Kids' Choice Award for Favorite Female Artist|Favorite Female Artist]]
+| Billie Eilish
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite web|url=https://deadline.com/2025/05/kids-choice-awards-nominations-ariana-grande-lady-gaga-1236398184/|title=Ariana Grande, Lady Gaga, Kendrick Lamar & Selena Gomez Lead 2025 Nickelodeon Kids' Choice Awards Nominees; Tyla To Host|work=[[Deadline Hollywood]]|author=Denise Petski|date=May 15, 2025|access-date=May 27, 2025}}</ref>
+|-
+| [[Kids' Choice Award for Favorite Song|Favorite Song]]
+| "[[Wildflower (Billie Eilish song)|Wildflower]]"
+| {{nom}}
+|-
+! scope="row" |[[Nickelodeon Kids' Choice Awards|Nickelodeon Kids’ Choice Awards Abu Dhabi]] {{anchor|N}}
+| style="text-align:center;" |2019
+| Favorite International Star
+|Billie Eilish
+| {{won}}
+| style="text-align:center;" |<ref name=":0">{{cite web|url=https://gulfnews.com/entertainment/arab-celebs/nickelodeon-kids-choice-awards-abu-dhabi-who-won-what-1.66573917|title=Nickelodeon Kids' Choice Awards Abu Dhabi: Who won what|date=September 21, 2019|work=Gulf News|access-date=September 21, 2019|archive-date=September 23, 2019|archive-url=https://web.archive.org/web/20190923212946/https://gulfnews.com/entertainment/arab-celebs/nickelodeon-kids-choice-awards-abu-dhabi-who-won-what-1.66573917|url-status=live}}</ref>
+|-
+! rowspan="5" scope="row" |[[NRJ Music Awards]]
+| rowspan="2" style="text-align:center;" |[[2019 NRJ Music Awards|2019]]
+| International Breakthrough of the Year
+| Billie Eilish
+| {{Won}}
+| rowspan="2" style="text-align:center;"|<ref>{{cite web |title=Nommés NRJ MUSIC AWARDS 2019 |url=http://www.nrj.fr/music-awards/nommes |url-status=live |archive-url=https://web.archive.org/web/20161001200534/http://www.nrj.fr/music-awards/nommes |archive-date=October 1, 2016 |access-date=October 5, 2019 |publisher=NRJ Music Awards |language=fr}}</ref>
+|-
+| Video of the Year
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|-
+| style="text-align:center;" |2020
+| rowspan="3" | International Female Artist of the Year
+| rowspan="3" | Billie Eilish
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|title=NRJ Music Awards 2020 : le tapis rouge et les lauréats|work=[[Paris Match]]|url=https://www.parismatch.com/People/NRJ-Music-Awards-2020-toutes-les-photos-du-tapis-rouge-1715273|language=fr|date=December 5, 2020|access-date=December 5, 2020|archive-url=https://web.archive.org/web/20201206010313/https://www.parismatch.com/People/NRJ-Music-Awards-2020-toutes-les-photos-du-tapis-rouge-1715273|archive-date=December 6, 2020}}</ref>
+|-
+| style="text-align:center;" |2021
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |last= |first= |date=October 25, 2021 |title=NRJ Music Awards 2021 - Tous les nommés par catégorie |url=https://www.nrj.fr/music-awards/actualites/tous-les-nommes-par-categorie-71355541 |access-date=November 25, 2023 |website=www.nrj.fr |archive-date=October 19, 2021 |archive-url=https://web.archive.org/web/20211019163532/https://www.nrj.fr/music-awards/actualites/tous-les-nommes-par-categorie-71355541 |url-status=live }}</ref>
+|-
+| style="text-align:center;" |2024
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |date=2024-09-18 |title=NRJ MUSIC AWARDS 2024 |url=https://www.energy.de/programm/nrj-music-awards-2024 |access-date=2024-09-26 |website=Radio ENERGY |language=de |archive-date=October 13, 2024 |archive-url=https://web.archive.org/web/20241013051240/https://www.energy.de/programm/nrj-music-awards-2024 |url-status=live }}</ref>
+|-
+! rowspan="7" scope="row" |[[NME Awards]]
+| rowspan="3" style="text-align:center;" |2020
+| Best Album in the World
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{cite web|url=https://www.nme.com/news/music/nme-awards-2020-nominations-2598499|title=NME Awards 2020: Full list of nominations revealed|last=Trendell|first=Andrew|date=January 20, 2020|work=[[Entertainment Tonight]]|archive-url=https://archive.today/20200120121748/https://www.nme.com/news/music/nme-awards-2020-nominations-2598499|archive-date=January 20, 2020|url-status=live|access-date=January 20, 2020}}</ref>
+|-
+| Best Song in the World
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+|-
+| Best Solo Act in the World
+| rowspan="2" |Billie Eilish
+| {{nom}}
+|-
+| rowspan="4" style="text-align:center;" |[[NME Awards 2022|2022]]
+| Best Festival Headliner
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{cite news |author=<!--Staff writer(s)/no by-line.--> |date=January 27, 2022 |title=BandLab NME Awards 2022 nominations for Sam Fender and Billie Eilish |url=https://virginradio.co.uk/music/46806/bandlab-nme-awards-2022-nominations-for-sam-fender-and-billie-eilish |url-status=live |work=[[Virgin Radio UK]] |archive-url=https://web.archive.org/web/20220128145255/https://virginradio.co.uk/music/46806/bandlab-nme-awards-2022-nominations-for-sam-fender-and-billie-eilish |archive-date=January 28, 2022 |access-date=January 28, 2022 |quote=Note: complete list of nominees}}
+* {{cite news |last=Green |first=Alex |date=March 2, 2022 |title=All the winners from the NME Awards 2022 |url=https://www.independent.ie/entertainment/music/all-the-winners-from-the-nme-awards-2022-41405219.html |url-status=live |language=en-GB |work=[[The Independent]] |archive-url=https://web.archive.org/web/20220303171731/https://www.independent.ie/entertainment/music/all-the-winners-from-the-nme-awards-2022-41405219.html |archive-date=March 3, 2022 |access-date=March 6, 2022 |quote=Note: list of winners only}}</ref>
+|-
+| Best Music Video 
+| "[[Happier Than Ever (song)|Happier Than Ever]]"
+| {{nom}}
+|-
+|Best Music Film
+|''[[Happier Than Ever: A Love Letter to Los Angeles|Happier Than Ever: A Love Letter To Los Angeles]]''
+| {{nom}}
+|-
+| Best Solo Act in the World
+|Billie Eilish
+| {{nom}}
+|-
+!scope="row"| [[Online Film Critics Society|Online Film Critics Society Awards]] 
+| style="text-align:center;" | [[Online Film Critics Society Awards 2023|2024]]
+| Technical Achievements: Original Song
+| "[[What Was I Made For?]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |last=Neglia |first=Matt |date=2024-01-22 |title=The 2023 Online Film Critics Society (OFCS) Winners |url=https://nextbestpicture.com/the-2023-online-film-critics-society-ofcs-winners/ |access-date=2024-02-22 |website=Next Best Picture |language=en-US |archive-date=January 22, 2024 |archive-url=https://web.archive.org/web/20240122230101/https://nextbestpicture.com/the-2023-online-film-critics-society-ofcs-winners/ |url-status=live }}</ref>
+|-
+!scope="row"| [[Palm Springs International Film Festival]]
+|style="text-align:center;" |2024
+|Chairman's Award
+|"[[What Was I Made For?]]"
+| {{won}}
+|style="text-align:center;" | <ref>{{Cite web |date=December 14, 2023 |title=PALM SPRINGS INTERNATIONAL FILM AWARDS TO HONOR BILLIE EILISH AND FINNEAS O'CONNELL WITH THE CHAIRMAN'S AWARD |url=https://www.psfilmfest.org/news/palm-springs-international-film-awards-to-honor-billie-eilish-and-finneas-oconnell-with-the-chairmans-award |url-status=live |archive-url=https://web.archive.org/web/20231214202108/https://www.psfilmfest.org/news/palm-springs-international-film-awards-to-honor-billie-eilish-and-finneas-oconnell-with-the-chairmans-award |archive-date=December 14, 2023 |access-date=December 14, 2023 |website=www.psfilmfest.org }}</ref>
+|-
+! rowspan="11" scope="row" |[[People's Choice Awards]] {{anchor|P}}
+| style="text-align:center;" rowspan="4" |[[45th People's Choice Awards|2019]]
+| Song of the Year
+| rowspan="2" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{cite magazine|url=https://ew.com/awards/2019/11/11/peoples-choice-awards-2019-full-list-winners/|title=People's Choice Awards 2019 — full list of winners|first=Rachel|last=Yang|magazine=[[Entertainment Weekly]]|date=November 11, 2019|access-date=November 11, 2019|archive-date=November 30, 2019|archive-url=https://web.archive.org/web/20191130052743/https://ew.com/awards/2019/11/11/peoples-choice-awards-2019-full-list-winners/|url-status=live}}</ref>
+|-
+| Music Video of the Year
+| {{nom}}
+|-
+| Album of the Year
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{nom}}
+|-
+| rowspan="3" | Female Artist of the Year
+| rowspan="3" |Billie Eilish
+| {{won}}
+|-
+| style="text-align:center;" |[[46th People's Choice Awards|2020]]
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|last=Nordyke|first=Kimberly|url=https://www.hollywoodreporter.com/news/e-peoples-choice-awards-winners-and-highlights-updating-live|title=E! People's Choice Awards: Tyler Perry, Jennifer Lopez and More Winners Share Inspirational Messages|work=[[The Hollywood Reporter]]|date=November 15, 2020|access-date=December 5, 2020|url-status=live|archive-url=https://web.archive.org/web/20201116141422/https://www.hollywoodreporter.com/news/e-peoples-choice-awards-winners-and-highlights-updating-live|archive-date=November 16, 2020}}</ref>
+|-
+| rowspan="3" style="text-align:center;" |[[47th People's Choice Awards|2021]]
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite magazine|url = https://ew.com/awards/peoples-choice-awards-2021-winners-list/|title = See all the People's Choice Award winners|magazine = [[Entertainment Weekly]]|access-date = December 22, 2021|archive-date = December 8, 2021|archive-url = https://web.archive.org/web/20211208043128/https://ew.com/awards/peoples-choice-awards-2021-winners-list/|url-status = live}}</ref>
+|-
+| Album of the Year
+| ''[[Happier Than Ever]]''
+| {{nom}}
+|-
+| Pop Special of the Year
+| ''[[Billie Eilish: The World's a Little Blurry]]''
+| {{nom}}
+|-
+| style="text-align:center;" |[[48th People's Choice Awards|2022]]
+|Concert Tour of the Year 
+|[[Happier Than Ever, The World Tour]]
+|{{nom}}
+|style="text-align:center;" | <ref>{{Cite web |date=2022-12-07 |title=People's Choice Awards 2022 Winners: The Complete List |url=https://www.eonline.com/news/1357016/peoples-choice-awards-2022-winners-the-complete-list |access-date=2023-05-29 |website=E! Online |archive-date=January 11, 2023 |archive-url=https://web.archive.org/web/20230111160430/https://www.eonline.com/news/1357016/peoples-choice-awards-2022-winners-the-complete-list |url-status=live }}</ref>
+|-
+| rowspan="2" style="text-align:center;" |[[49th People's Choice Awards|2024]]
+| Pop Artist of the Year
+| Billie Eilish
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=2024-01-11 |title=2024 People's Choice Awards: Complete List of Nominees |url=https://www.eonline.com/news/1392489/2024-peoples-choice-awards-complete-list-of-nominees |access-date=2024-01-18 |website=E! Online |archive-date=January 11, 2024 |archive-url=https://web.archive.org/web/20240111232312/https://www.eonline.com/news/1392489/2024-peoples-choice-awards-complete-list-of-nominees |url-status=live }}</ref>
+|-
+| TV Performance of the Year
+| ''[[Swarm (TV series)|Swarm]]''
+| {{won}}
+|-
+! rowspan="8" scope="row" |[[Pollstar|''Pollstar'' Awards]]
+|style="text-align:center;" |2019
+| rowspan="2" |Best New Headliner
+|Billie Eilish
+| {{nom}}
+|style="text-align:center;" | <ref>{{Cite web |date=2018-11-30 |title=30th Annual Pollstar Awards Nominations Announced - Pollstar News |url=https://news.pollstar.com/2018/11/30/30th-annual-pollstar-awards-nominations-announced/ |access-date=2023-02-19 |language=en-US}}</ref>
+|-
+| rowspan="2" style="text-align:center;" |2020
+| Billie Eilish
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|url=https://www.pollstar.com/article/31st-annual-pollstar-awards-to-honor-the-years-best-142726|title=31st Annual Pollstar Awards To Honor The Year's Best|work=Pollstar|date=November 14, 2019|access-date=November 16, 2019|archive-date=November 15, 2019|archive-url=https://web.archive.org/web/20191115211339/https://www.pollstar.com/article/31st-annual-pollstar-awards-to-honor-the-years-best-142726|url-status=live}}</ref>
+|-
+| Best Pop Tour
+|[[When We All Fall Asleep Tour]]
+| {{nom}}
+|-
+|style="text-align:center;" |2021
+|Best Livestream Event/Virtual Festival
+|Where Do We Go?
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |date=2021-04-20 |title=Nominations Announced For 32nd Annual Pollstar Awards, Voting Open Now - Pollstar News |url=https://news.pollstar.com/2021/04/20/nominations-announced-for-32nd-annual-pollstar-awards-voting-open-now/ |access-date=2023-02-19 |language=en-US |archive-date=February 19, 2023 |archive-url=https://web.archive.org/web/20230219151711/https://news.pollstar.com/2021/04/20/nominations-announced-for-32nd-annual-pollstar-awards-voting-open-now/ |url-status=live }}</ref>
+|-
+|style="text-align:center;" |2023
+| rowspan="3" |Pop Tour of the Year
+|[[Happier Than Ever, The World Tour]]
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |date=2023-02-22 |title=Harry Styles, Bad Bunny Among 2023 Pollstar Award Winners; Chappelle, Grohl & Henley Make Surprise Cameos - Pollstar News |url=https://news.pollstar.com/2023/02/22/harry-styles-bad-bunny-among-2023-pollstar-award-winners-chappelle-grohl-henley-make-surprise-cameos/ |access-date=2023-02-23 |language=en-US |archive-date=February 23, 2023 |archive-url=https://archive.today/20230223120045/https://news.pollstar.com/2023/02/22/harry-styles-bad-bunny-among-2023-pollstar-award-winners-chappelle-grohl-henley-make-surprise-cameos/ |url-status=live }}</ref>
+|-
+| style="text-align:center;" |2025
+| rowspan="3" | [[Hit Me Hard and Soft: The Tour]]
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |date=2024-09-06 |title=Save The Date: Pollstar Live! 2025 Set For Feb. 18-20 At LA's Beverly Hilton - Pollstar News |url=https://news.pollstar.com/2024/09/06/save-the-date-pollstar-live-2025-set-for-feb-18-20-at-las-beverly-hilton/#:~:text=Mark%20your%20calendars:%20the%202025,18-20. |access-date=2024-11-10 |language=en-US |archive-date=November 10, 2024 |archive-url=https://web.archive.org/web/20241110162243/https://news.pollstar.com/2024/09/06/save-the-date-pollstar-live-2025-set-for-feb-18-20-at-las-beverly-hilton/#:~:text=Mark%20your%20calendars:%20the%202025,18-20. |url-status=live }}</ref>
+|-
+| rowspan="2" style="text-align: center;" |2026
+| {{nom}}
+| rowspan="2" style="text-align: center;" |<ref>{{Cite web |last=Staff |first=Pollstar |date=2026-01-07 |title=Nominations Announced For 37th Annual Pollstar Awards - Pollstar News |url=https://news.pollstar.com/2026/01/07/nominations-announced-for-37th-annual-pollstar-awards/ |access-date=2026-01-17 |language=en-US}}</ref>
+|-
+| Major Tour of the Year
+| {{nom}}
+|-
+! rowspan="4" scope="row" |[[Musa Awards|Premios MUSA]]
+| style="text-align:center;" |2021
+| rowspan="2" | Anglo International Artist of the Year
+| rowspan="2" | Billie Eilish
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |title=2021 Nominees |url=https://premiosmusa.cl/en/ |access-date=2022-07-26 |website=Premios MUSA |language=es |archive-date=November 3, 2021 |archive-url=https://web.archive.org/web/20211103175318/https://premiosmusa.cl/en/ |url-status=dead }}</ref>
+|-
+| rowspan="3" style="text-align:center;" | 2024
+| {{nom}}
+| rowspan="3" style="text-align:center;" | <ref>{{Cite web |title=Premios MUSA 2024 |url=https://2024.premiosmusa.cl/ |access-date=2024-11-05 |website=Premios MUSA 2024 |language=es |archive-date=November 25, 2024 |archive-url=https://web.archive.org/web/20241125063637/https://2024.premiosmusa.cl/ |url-status=live }}</ref>
+|-
+| Anglo International Song of the Year
+| "[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+| {{nom}}
+|-
+| International Collaboration of the Year
+| "[[Guess featuring Billie Eilish]]"
+| {{nom}}
+|-
+! scope="row" |[[Premios Odeón]]
+| style="text-align:center;"|2022
+| Best International Album
+| ''[[Happier Than Ever]]''
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |title=Ganadores 2022 – Premios Odeón |url=https://www.premiosodeon.com/ganadores-2022/ |access-date=2022-07-26 |language=es |archive-date=September 4, 2022 |archive-url=https://web.archive.org/web/20220904213027/https://www.premiosodeon.com/ganadores-2022/ |url-status=dead }}</ref>
+|-
+! scope="row" rowspan="4" |[[Q Awards]] {{anchor|Q}}
+| rowspan="4" style="text-align:center;" |2019
+| Best Solo Artist
+| rowspan="2" |Billie Eilish
+| {{nom}}
+| style="text-align:center;" rowspan="4"|<ref>{{cite web|url=https://www.standard.co.uk/go/london/music/q-awards-2019-nominations-shortlist-stormzy-dave-ceremony-date-a4235436.html|title=Stormzy, Dave and Little Simz among Londoners nominated for 2019 Q Awards|last=Embley|first=Jochan|date=September 12, 2019|work=Standard|access-date=September 30, 2019|archive-date=September 26, 2019|archive-url=https://web.archive.org/web/20190926180514/https://www.standard.co.uk/go/london/music/q-awards-2019-nominations-shortlist-stormzy-dave-ceremony-date-a4235436.html|url-status=live}}</ref>
+|-
+| Best Act in the World Today
+| {{nom}}
+|-
+| Best Track
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+|-
+| Best Album
+| ''[[When We All Fall Asleep, Where Do We Go?]]''
+| {{nom}}
+|-
+! scope="row" |[[Queerty|Queerty Awards]]
+| style="text-align:center;" |2020
+| Anthem
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.queerty.com/Queerties2020/vote-2014 |title=The Queetties 2020 |work=[[Queerty]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200305193813/https://www.queerty.com/Queerties2020/vote-2014 |archive-date=March 5, 2020 }}</ref>
+|-
+!scope="row" |[[Association of National Advertisers|REGGIE Awards]]
+|style="text-align:center;" |2022
+|Experiential Marketing (Live Events or Installations)
+|''[[Happier Than Ever]]'': The Destination 
+| {{won|place=Silver}}
+|style="text-align:center;" |<ref>{{Cite web |title=REGGIE Awards - 2022 REGGIE Award Winners |url=https://www.reggieawards.org/a/page/winners2022 |access-date=2023-03-24 |website=www.reggieawards.org |archive-date=March 24, 2023 |archive-url=https://web.archive.org/web/20230324204101/https://www.reggieawards.org/a/page/winners2022 |url-status=live }}</ref>
+|-
+! scope="row" |[[Rockbjörnen]] {{anchor|R}}
+| style="text-align:center;" |2019
+| Foreign Song of the Year
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/50O6RK/hov1-kungar-over-rockbjornen |title=Hov1 kings over the Rock Bear |date=August 14, 2019 |work=[[Aftonbladet]] |language=sv |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20191222143646/https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/50O6RK/hov1-kungar-over-rockbjornen |archive-date=December 22, 2019 }}</ref>
+|-
+! rowspan="10" scope="row" | [[RTHK International Pop Poll Awards]]
+| rowspan="3" style="text-align:center;" |2020
+| Top Ten International Gold Songs
+| rowspan="2" |"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| rowspan="3" style="text-align:center;" | <ref>{{cite web |url=https://gbcode.rthk.hk/TuniS/app4.rthk.hk/special/poppoll31/ |title=由香港电台主办「第三十一届国际流行音乐大奖」得奖名单如下，多谢支持！ |work=[[RTHK]] |language=zh |access-date=May 12, 2020 |trans-title=The list of winners of the "31st International Pop Music Awards" hosted by Radio Television Hong Kong is as follows |archive-date=May 14, 2020 |archive-url=https://web.archive.org/web/20200514041253/https://gbcode.rthk.hk/TuniS/app4.rthk.hk/special/poppoll31/ |url-status=live }}</ref>
+|-
+| Super Gold Song
+| {{won}}
+|-
+| rowspan="2" | Top Female Artist
+| rowspan="2" |Billie Eilish
+| {{won|place=gold|Gold}}
+|-
+| rowspan="3" style="text-align:center;" |2021
+| {{won|place=bronze|Bronze}}
+| rowspan="3" style="text-align:center;"| <ref>{{Cite web |title=香港電台網站: 第三十二屆國際流行音樂大獎 The 32nd International Pop Poll |url=https://app7-rthk-hk.translate.goog/special/poppoll32/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp |access-date=2023-02-09 |website=app7-rthk-hk.translate.goog |language=zh-hk |archive-date=October 30, 2023 |archive-url=https://web.archive.org/web/20231030174131/https://app7-rthk-hk.translate.goog/special/poppoll32/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp |url-status=live }}</ref>
+|-
+| rowspan="3" |Top Ten International Gold Songs
+|"[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+|-
+|"[[Therefore I Am (song)|Therefore I Am]]"
+| {{nom}}
+|-
+| rowspan="2" style="text-align:center;"|2022
+|"[[Happier Than Ever (song)|Happier Than Ever]]"
+| {{nom}}
+| rowspan="2"style="text-align:center;" |<ref>{{Cite web |title=香港電台網站: 第三十三屆國際流行音樂大獎 RTHK 33rd International Pop Poll Awards |url=https://app7.rthk.hk/special/poppoll33/ |access-date=2023-02-09 |website=app7.rthk.hk |language=zh-hk |archive-date=December 24, 2022 |archive-url=https://web.archive.org/web/20221224131614/https://app7.rthk.hk/special/poppoll33/ |url-status=live }}</ref>
+|-
+| rowspan="2" |Top Female Artist
+| rowspan="2" |Billie Eilish 
+| {{nom}}
+|-
+| rowspan="2" style="text-align:center;" |2023
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=November 16, 2023 |title=香港電台網站: 第三十四屆國際流行音樂大獎 RTHK 34th International Pop Poll Awards |url=https://app7.rthk.hk/special/poppoll34/ |url-status=live |archive-url=https://web.archive.org/web/20231116080702/https://app7.rthk.hk/special/poppoll34/ |archive-date=November 16, 2023 |access-date=November 16, 2023 |website=app7.rthk.hk}}</ref>
+|-
+|Top Ten International Gold Songs
+|"[[What Was I Made For?]]"
+| {{nom}}
+|-
+! scope="row" |[[Rolling Stone|''Rolling Stone'''s International Music Awards]]
+| style="text-align:center;" |2019
+| Beginner
+| Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{cite magazine|url=https://www.rollingstone.de/international-music-award-2019-die-gewinner-highlights-des-abends-1865893/ |title=International Music Awards 2019: The Winners Highlights of the Evening |date=November 22, 2019 |magazine=[[Rolling Stone]] |language=de |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20191122222228/https://www.rollingstone.de/international-music-award-2019-die-gewinner-highlights-des-abends-1865893/ |archive-date=November 22, 2019 }}</ref>
+|-
+!scope="row" |[[Société des auteurs, compositeurs et éditeurs de musique#Grands Prix Sacem|Sacem Grand Prizes]]
+|style="text-align:center;" |2020
+|International Work of the Year
+|Billie Eilish & [[Finneas O'Connell|Finneas]]
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |title=The Sacem Grand Prizes 2020 |url=https://frenchculture.org/music/12685-sacem-grand-prizes-2020 |access-date=2023-03-10 |website=frenchculture.org |language=en |archive-date=March 10, 2023 |archive-url=https://web.archive.org/web/20230310185558/https://frenchculture.org/music/12685-sacem-grand-prizes-2020 |url-status=dead }}</ref>
+|-
+! scope="row" | [[Tokio Hot 100|Saison Card Tokio Hot 100 Awards]]
+| style="text-align:center;" |2023
+|Best International Performance of the Year
+|Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-03-24 |title=King Gnu、SKY-HI、Adoら受賞！J-WAVEの音楽授賞式「TOKIO HOT 100 AWARD」受賞者発表 ALIとChilli Beans.がパフォーマンスを披露｜J-WAVE（81.3FM）のプレスリリース |url=https://prtimes.jp/main/html/rd/p/000001319.000025404.html |access-date=2023-03-24 |archive-url=https://web.archive.org/web/20230324164307/https://prtimes.jp/main/html/rd/p/000001319.000025404.html |archive-date=March 24, 2023 }}</ref>
+|-
+!scope="row" | [[Santa Barbara International Film Festival]]
+|style="text-align:center;" | [[39th Santa Barbara International Film Festival|2024]]
+|[[Variety (magazine)|Variety's]] Artisans Award
+|"[[What Was I Made For?]]"
+| {{won}}
+|style="text-align:center;" | <ref>{{Cite web |last=Tangcay |first=Jazz |date=2024-01-17 |title=Billie Eilish, Finneas, Ludwig Goransson, Rodrigo Prieto and More to Be Feted With Variety Artisans Awards at Santa Barbara Film Festival |url=https://variety.com/2024/artisans/news/variety-artisans-awards-billie-eilish-ludwig-goransson-rodrigo-prieto-2024-1235875559/ |access-date=2024-01-18 |website=Variety |language=en-US |archive-date=October 9, 2024 |archive-url=https://web.archive.org/web/20241009122644/https://variety.com/2024/artisans/news/variety-artisans-awards-billie-eilish-ludwig-goransson-rodrigo-prieto-2024-1235875559/ |url-status=live }}</ref>
+|-
+! rowspan="2" scope="row" |[[Satellite Awards]] {{anchor|S}}
+| style="text-align:center;" | [[26th Satellite Awards|2022]]
+| rowspan="2" | [[Satellite Award for Best Original Song|Best Original Song]]
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web |url=https://www.pressacademy.com/2021-nominees/ |title=2021 Nominees |publisher=[[International Press Academy]] |access-date=December 1, 2021 |archive-date=December 7, 2021 |archive-url=https://web.archive.org/web/20211207044744/https://www.pressacademy.com/2021-nominees/ |url-status=live }}</ref>
+|-
+| style="text-align:center;" | [[28th Satellite Awards|2024]]
+|"[[What Was I Made For?]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Admin |first=I. P. A. |title=IPA Reveals Nominations for the 28th Satellite™ Awards {{!}} International Press Academy |url=https://www.pressacademy.com/news/ipa-reveals-nominations-for-the-28th-satellite-awards/ |access-date=2023-12-18 |language=en-US |archive-date=December 19, 2023 |archive-url=https://web.archive.org/web/20231219161903/https://www.pressacademy.com/news/ipa-reveals-nominations-for-the-28th-satellite-awards/ |url-status=live }}</ref>
+|-
+! scope="row" | ''Scentbird'' Digital Fragrance Awards
+| style="text-align:center;" | 2024
+| Top New Launch of the Year - Popular
+| Eilish No. 3 Eau de Parfum
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |date=2024-10-30 |title=Scentbird Digital Fragrance Award Winners - Scentbird Blog |url=https://www.scentbird.com/blog/scentbird-digital-fragrance-award-winners/ |access-date=2024-11-01 |website=www.scentbird.com |language=en-US}}</ref>
+|-
+! rowspan="2" scope="row" |[[Society of Composers & Lyricists|Society of Composers & Lyricists Awards]]
+| style="text-align:center;" | 2022
+| Outstanding Original Song for a Dramatic or Documentary Visual Media Production
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |title=Previous Winners |url=https://thescl.com/scl-awards/previous-winners/ |access-date=2023-12-22 |website=The Society of Composers and Lyricists |language=en-US |archive-date=December 22, 2023 |archive-url=https://web.archive.org/web/20231222125706/https://thescl.com/scl-awards/previous-winners/ |url-status=live }}</ref>
+|-
+| style="text-align:center;" | 2024
+| Outstanding Original Song for a Comedy or Musical Visual Media Production
+| "[[What Was I Made For?]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |last=Sgammato |first=Greg |date=2023-12-21 |title=Nominees Announced for 5th Annual SCL Awards |url=https://thescl.com/news/nominees-announced-for-5th-annual-scl-awards/ |access-date=2023-12-22 |website=The Society of Composers and Lyricists |language=en-US |archive-date=December 21, 2023 |archive-url=https://web.archive.org/web/20231221233135/https://thescl.com/news/nominees-announced-for-5th-annual-scl-awards/ |url-status=live }}</ref>
+|-
+! scope="row"|[[Space Shower Music Awards]] 
+| style="text-align:center;" |2019
+| Best International Artist
+|Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=https://awards.spaceshower.jp/2020/winners/ |title=2019 Space Showers Music Awards Winners |date=January 30, 2020 |work=[[Space Shower TV]] |language=ja |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200329075928/https://awards.spaceshower.jp/2020/winners/ |archive-date=March 29, 2020 }}</ref>
+|-
+! scope="row" rowspan="4"|[[Spotify Awards]]
+| rowspan="4" style="text-align:center;" |2019
+| Most-Streamed Female Artist
+| rowspan="4" |Billie Eilish
+| {{nom}}
+| rowspan="4" style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/articles/news/awards/8551485/2020-spotify-awards-finalists-list|title=Bad Bunny Leads List of Finalists For the 2020 Spotify Awards: See Who Else Is Nominated|last=Roiz|first=Jessica|date=February 20, 2020|magazine=[[Billboard (magazine)|Billboard]]|archive-url=https://web.archive.org/web/20200223103758/https://www.billboard.com/articles/news/awards/8551485/2020-spotify-awards-finalists-list|archive-date=February 23, 2020|url-status=live|access-date=February 27, 2020}}</ref><br/><ref>{{cite web|url=https://www.nacionrex.com/musica/spotify-awards-200-nominados-categorias-finalistas-premios-20200219-0007.html|title=Conoce a todos los nominados a los Spotify Awards 2020|last=Reyes|first=Van|date=February 19, 2020|language=es|trans-title=Meet all the nominees for the Spotify Awards 2020|archive-url=https://web.archive.org/web/20200220133355/https://www.nacionrex.com/amp/musica/spotify-awards-200-nominados-categorias-finalistas-premios-20200219-0007.html|archive-date=February 20, 2020|url-status=live|access-date=March 17, 2020}}</ref>
+|-
+| Most-Streamed Female Artist on Consoles
+| {{nom}}
+|-
+| Most-Streamed Female Artist – For Users From 13 to 17 Years Old
+| {{won}}
+|-
+| Most-Streamed Female Artist – For Users From 18 to 29 Years Old
+| {{nom}}
+|-
+!scope="row"| Support + Feed's Fall Fundraiser Event 
+|style="text-align:center;"  |2023
+|Inspiration Award
+|Billie Eilish 
+| {{won}}
+|style="text-align:center;" | <ref>{{Cite web |last=Garcia |first=Thania |date=2023-10-25 |title=Billie Eilish, Finneas, Janelle Monáe Honored With Inspiration Awards From Support + Feed: 'Something to Celebrate in This Moment of Darkness' |url=https://variety.com/2023/music/news/billie-eilish-finneas-janelle-monae-support-feed-1235767754/ |access-date=2023-10-25 |website=Variety |language=en-US}}</ref>
+|-
+! scope="row" rowspan="3" |[[Swiss Music Awards]]
+| rowspan="2" style="text-align:center;" |2019
+| Best International Solo Act
+| rowspan="2" |Billie Eilish
+| {{won}}
+| rowspan="2" style="text-align:center;" | <ref>{{cite web|url=https://www.srf.ch/radio-srf-3/musik/swiss-music-awards/swiss-music-awards-2020-zwei-steine-fuer-patent-ochsner-rekord-fuer-loco-escrito|title=Zwei Steine für Patent Ochsner, Rekord für Loco Escrito|publisher=[[Schweizer Radio und Fernsehen]]|language=de|date=February 28, 2020|access-date=July 30, 2020|archive-date=February 28, 2020|archive-url=https://web.archive.org/web/20200228223217/https://www.srf.ch/radio-srf-3/musik/swiss-music-awards/swiss-music-awards-2020-zwei-steine-fuer-patent-ochsner-rekord-fuer-loco-escrito|url-status=live}}</ref>
+|-
+| Best International Breaking Act
+| {{won}}
+|-
+| style="text-align:center;" |2025
+| Best International Solo Act
+| Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=https://filestore.swissmusicawards.ch/files/pdf-1748334652544.pdf|title=And The Winners Are … |publisher=swissmusicawards.ch|language=de|date=May 28, 2025|access-date=May 28, 2025}}</ref>
+|-
+! rowspan="2" scope="row" | [[TEC Awards]] {{anchor|T}}
+|style="text-align:center;" |2019
+| rowspan="2" | Outstanding Creative Achievement – Record Production/Single or Track
+| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.namm.org/news/press-releases/technical-excellence-creativity-winners-announced |title=Technical Excellence & Creativity Winners Announced at the 35th Annual NAMM TEC Awards |date=January 19, 2020 |work=National Association of Music Merchants (NAMM) |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20200124225155/https://www.namm.org/news/press-releases/technical-excellence-creativity-winners-announced |archive-date=January 24, 2020 }}</ref>
+|-
+|style="text-align:center;" |2022
+|"[[Lost Cause (Billie Eilish song)|Lost Cause]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |date=June 4, 2022 |title=winners announced at the 37th annual technical excellence and creativity awards |url=https://www.tecawards.org/winners-announced-at-the-37th-annual-technical-excellence-and-creativity-awards |access-date=March 23, 2023 |website=TEC Awards Website |archive-date=March 23, 2023 |archive-url=https://web.archive.org/web/20230323190432/https://www.tecawards.org/winners-announced-at-the-37th-annual-technical-excellence-and-creativity-awards |url-status=dead }}</ref>
+|-
+! rowspan="4" scope="row" | [[Teen Choice Awards]]
+| rowspan="4" style="text-align:center;" |[[2019 Teen Choice Awards|2019]]
+| [[Teen Choice Award for Choice Music – Single|Choice Song: Female Artist]]
+|"[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{nom}}
+| rowspan="3" style="text-align:center;" | <ref>{{cite web|title=Teen Choice Awards: Winners List|url=https://www.hollywoodreporter.com/lists/teen-choice-awards-2019-winners-list-updating-live-1229486|work=[[The Hollywood Reporter]]|date=August 11, 2019|access-date=August 11, 2019|archive-date=August 12, 2019|archive-url=https://web.archive.org/web/20190812010111/https://www.hollywoodreporter.com/lists/teen-choice-awards-2019-winners-list-updating-live-1229486|url-status=live}}</ref>
+|-
+| [[Teen Choice Award for Choice Music – Female Artist|Choice Female Artist]]
+| rowspan="2"| Billie Eilish 
+| {{won}}
+|-
+| [[Teen Choice Award for Choice Music – Breakout Artist|Choice Breakout Artist]]
+| {{won}}
+|-
+|[[Teen Choice Award for Choice Music – Tour|Choice Summer Tour]]
+| [[When We All Fall Asleep Tour]]
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |title=Teen Choice Awards 2019: See the full list of winners and nominees |url=https://ew.com/awards/2019/08/11/teen-choice-awards-2019-see-full-list-winners-nominees/ |access-date=2024-08-15 |website=EW.com |language=en |archive-date=March 1, 2021 |archive-url=https://web.archive.org/web/20210301064600/https://ew.com/awards/2019/08/11/teen-choice-awards-2019-see-full-list-winners-nominees/ |url-status=live }}</ref>
+|-
+! scope="row" rowspan="4"| [[Telehit Awards]]
+| rowspan="4" style="text-align:center;" |2019
+| Best Anglo Video
+| rowspan="3"| "[[Bad Guy (Billie Eilish song)|Bad Guy]]"
+| {{won}}
+| rowspan="4" style="text-align:center;" | <ref>{{cite web|url=https://www.telehit.com/premios-telehit/premios-telehit-lista-ganadores-2019|title=Conoce a los ganadores de los Premios Telehit 2019!|last=Solís|first=Erik|date=November 14, 2019|work=Telehit|access-date=November 15, 2019|archive-date=July 26, 2020|archive-url=https://web.archive.org/web/20200726122225/https://www.telehit.com/premios-telehit/premios-telehit-lista-ganadores-2019|url-status=live}}</ref>
+|-
+| Best Anglo Song
+| {{won}}
+|-
+| People's Best Video
+| {{nom}}
+|-
+| Best Solo Female Act
+| Billie Eilish
+| {{won}}
+|-
+! scope="row" |[[The O2 Arena|The O2]]
+| style="text-align:center;" |2022
+| Sustainable First-time Award
+|Billie Eilish
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |title=The O2 Presents Billie Eilish With Sustainable First-Time Award – Pollstar News |date=June 23, 2022 |url=https://news.pollstar.com/2022/06/23/billie-eilish-receives-sustainable-o2-first-time-award/ |access-date=2022-07-26 |language=en-US |archive-date=April 5, 2023 |archive-url=https://web.archive.org/web/20230405150647/https://news.pollstar.com/2022/06/23/billie-eilish-receives-sustainable-o2-first-time-award/ |url-status=live }}</ref>
+|-
+!scope="row" rowspan="3" |[[The One Club|The One Show Awards]]
+| rowspan="3" style="text-align:center;" | 2022
+|Craft / Art Direction
+| rowspan="3" |Billie Eilish x [[Beat Saber]]
+| {{won|place=Bronze}}
+|style="text-align:center;" | <ref>{{Cite web |title=Meta Quest [fka Oculus] {{!}} Billie Eilish x Beat Saber |url=https://www.oneclub.org/awards/theoneshow/-award/44053/billie-eilish-x-beat-saber |access-date=2023-09-17 |website=www.oneclub.org |language=en |archive-date=October 13, 2023 |archive-url=https://web.archive.org/web/20231013182622/https://www.oneclub.org/awards/theoneshow/-award/44053/billie-eilish-x-beat-saber |url-status=live }}</ref>
+|-
+|Brand-Side Initiated & Originated Project
+| {{won|Merit}}
+|style="text-align:center;" | <ref>{{Cite web |title=Meta Quest [fka Oculus] {{!}} Billie Eilish x Beat Saber |url=https://www.oneclub.org/awards/theoneshow/-award/43319/billie-eilish-x-beat-saber |access-date=2023-09-17 |website=www.oneclub.org |language=en |archive-date=October 13, 2023 |archive-url=https://web.archive.org/web/20231013182624/https://www.oneclub.org/awards/theoneshow/-award/43319/billie-eilish-x-beat-saber |url-status=live }}</ref>
+|-
+|Brand Partnerships
+| {{won|Merit}}
+|style="text-align:center;" | <ref>{{Cite web |title=Meta Quest [fka Oculus] {{!}} Billie Eilish x Beat Saber |url=https://www.oneclub.org/awards/theoneshow/-award/43334/billie-eilish-x-beat-saber |access-date=2023-09-17 |website=www.oneclub.org |language=en}}</ref>
+|-
+! rowspan="2" scope="row" |[[Ticketmaster|Ticketmaster Awards (Germany)]]
+| style="text-align:center;" | 2023
+| rowspan="2" |International Live Act of the Year
+| rowspan="2" |Billie Eilish
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Kaulbersch |first=Niklas |date=2023-01-09 |title=Ticketmaster Awards 2023: Stimme jetzt für deine Lieblingsevents ab und gewinne einen Ticketmaster Gutschein {{!}} Ticketmaster Blog |url=https://blog.ticketmaster.de/tipps/ticketmaster-awards-2023-voting-gewinnspiel-12833/ |access-date=2023-04-17 |website=Ticketmaster Deutschland Blog |language=en |archive-date=April 20, 2023 |archive-url=https://web.archive.org/web/20230420185513/https://blog.ticketmaster.de/tipps/ticketmaster-awards-2023-voting-gewinnspiel-12833/ |url-status=live }}</ref>
+|-
+| rowspan="5" style="text-align: center;" |2026
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |date=February 3, 2026 |title=Ticketmaster Awards 2026: The Winner is… |url=https://blog.ticketmaster.de/musik/ticketmaster-awards-2026-voting-18270/ |url-status=live |access-date=September 1, 2026 |website=Ticketmaster}}</ref>
+|-
+! scope="row" | [[Ticketmaster|Ticketmaster Awards (Ireland)]]
+|Arena Show of the Year
+| rowspan="2" |[[Hit Me Hard and Soft: The Tour]]
+| {{nom}}
+|style="text-align:center;" |<ref>{{Cite web |date=February 3, 2026 |title=Ticketmaster Awards 2026 winners revealed |url=https://blog.ticketmaster.ie/entertainment/ticketmaster-awards-2026-winners-revealed-15273 |access-date=September 1, 2026 |website=Ticketmaster}}</ref>
+|-
+! rowspan="3" scope="row" |[[Ticketmaster|Ticketmaster Awards (Italy)]]
+| Best Production Design
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |last=Ticketmaster |date=2026-01-26 |title=Ticketmaster Awards 2026: nomination e come votare {{!}} Ticketmaster |url=https://blog.ticketmaster.it/ticketmaster-news/ticketmaster-awards-2026-e-tempo-di-votare-scopri-categorie-e-nomination-7921/ |access-date=2026-09-01 |website=Ticketmaster Blog Italia |language=en}}</ref>
+|-
+| Best International Artist
+| rowspan="5" |Billie Eilish
+| {{nom}}
+|-
+| Best Fanbase
+| {{nom}}
+|-
+! rowspan="2" scope="row" |[[Ticketmaster|Ticketmaster Awards (Netherlands)]]
+| style="text-align:center;" | 2023
+| International Live Act of the Year
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |last=Ticketmaster |first=Robin van |date=2023-01-20 |title=Winnaars Ticketmaster Awards 2023 bekend |url=https://blog.ticketmaster.nl/win/winnaars-ticketmaster-award-2023-bekend-8560 |access-date=2023-04-17 |website=Ticketmaster Blog |language=en |archive-date=June 2, 2023 |archive-url=https://web.archive.org/web/20230602041347/https://blog.ticketmaster.nl/win/winnaars-ticketmaster-award-2023-bekend-8560 |url-status=live }}</ref>
+|-
+| rowspan="5" style="text-align:center;" |2026
+| Best Fanbase
+| {{won}}
+|style="text-align:center;" | <ref>{{Cite web |date=February 16, 2026 |title=TICKETMASTER AWARDS 2026 |url=https://business.ticketmaster.nl/ticketmaster-awards-2026/ |access-date=September 1, 2026 |website=Ticketmaster}}</ref>
+|-
+! scope="row" |[[Ticketmaster|Ticketmaster Awards (Norway)]]
+| International Live Act of the Year
+| {{nom}}
+|style="text-align:center;" | <ref>{{Cite web |last=Andersen |first=Malene |date=2026-02-03 |title=Vinnerne av Ticketmaster Awards 2026 - Ticketmaster NO |url=https://business.ticketmaster.no/vinnerne-av-ticketmaster-awards-2026/ |access-date=2026-09-01 |language=nb-NO}}</ref>
+|-
+! scope="row" |[[Ticketmaster|Ticketmaster Awards (Poland)]]
+|Best Concert of the Year (Pop/Dance)
+| [[Hit Me Hard and Soft: The Tour]]
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Kłosowska |first=Weronika |date=2026-02-03 |title=Ticketmaster Awards 2026 I Zwycięzcy ogłoszeni {{!}} Ticketmaster PL Blog |url=https://blog.ticketmaster.pl/newsy/ticketmaster-awards-2026-i-zwyciezcy-ogloszeni/ |access-date=2026-09-01 |website=Ticketmaster PL |language=en}}</ref>
+|-
+! rowspan="2" scope="row" |[[Ticketmaster|Ticketmaster Awards (Spain)]]
+| International Live Act of the Year
+| Billie Eilish
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |last=Morales |first=Daniel |date=2026-01-25 |title=Qué son los Ticketmaster Awards (TMAs) |url=https://blog.ticketmaster.es/post/que-son-los-ticketmaster-awards-tmas-38947/ |access-date=2026-09-01 |website=Ticketmaster Blog |language=en}}</ref>
+|-
+| Best Tour of the Year
+| [[Hit Me Hard and Soft: The Tour]]
+| {{nom}}
+|-
+! scope="row" |[[Ticketmaster|Ticketmaster Awards (Switzerland)]]
+| rowspan="2" style="text-align:center;" |2023
+|Entertainment <small>(2nd)</small>
+| rowspan="2" |Billie Eilish
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Ticketmaster |date=2023-01-24 |title=Ticketmaster Awards 2023: Schweizer Fans lieben das Openair Frauenfeld und die Schweizer Fussball-Nati |url=https://blog.ticketmaster.ch/de/ticketmaster-awards/ticketmaster-awards-2023-schweizer-fans-lieben-das-openair-frauenfeld-und-die-schweizer-fussball-nati-3930 |access-date=2023-04-17 |website=Ticketmaster Schweiz Blog |language=en |archive-date=April 21, 2023 |archive-url=https://web.archive.org/web/20230421073004/https://blog.ticketmaster.ch/de/ticketmaster-awards/ticketmaster-awards-2023-schweizer-fans-lieben-das-openair-frauenfeld-und-die-schweizer-fussball-nati-3930 |url-status=live }}</ref>
+|-
+!scope="row" |[[Ticketmaster|Ticketmaster Awards (United Kingdom)]]
+|International Live Act of the Year
+|{{nom}}
+|style="text-align:center;" |<ref>{{Cite web |last=Devlin |first=Caitlin |date=2023-01-18 |title=The winners of the 2023 Ticketmaster Awards |url=https://discover.ticketmaster.co.uk/music/the-winners-of-the-2023-ticketmaster-awards-56167/ |access-date=2023-04-17 |website=Ticketmaster UK |language=en |archive-date=January 21, 2023 |archive-url=https://archive.today/20230121123606/https://discover.ticketmaster.co.uk/music/the-winners-of-the-2023-ticketmaster-awards-56167/ |url-status=live }}</ref>
+|-
+! rowspan="3" scope="row" | [[UK Music Video Awards]] 
+| style="text-align:center;" |2019
+| Best Pop Video – International
+| "[[When the Party's Over (song)|When the Party's Over]]"
+| {{Nom}}
+| style="text-align:center;" | <ref>{{cite web|url=https://www.ukmva.com/130-nominations-2019 |title=2019 United Kingdom Music Video Awards Nominations |work=[[BFI Southbank]] |access-date=May 2, 2020 |url-status=live |archive-url=https://web.archive.org/web/20190414124510/https://www.ukmva.com/ |archive-date=April 14, 2019 }}</ref>
+|-
+| rowspan="2" style="text-align:center;"|2024
+| Best Dance/Electronic Video – UK
+| rowspan="2" |"[[Guess featuring Billie Eilish]]"
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web |title=awards.ukmva.com |url=https://awards.ukmva.com |access-date=2024-09-27 |website=awards.ukmva.com |language=en}}</ref>
+|-
+| Best Production Design in a Video
+| {{nom}}
+|-
+! scope="row"|[[Universal Music Group]] x [[Reverb (non-profit)|REVERB]]
+| style="text-align:center;"| 2023
+|Amplifier Award 
+|Billie Eilish 
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-02-05 |title=UNIVERSAL MUSIC GROUP EXPANDS PARTNERSHIP WITH REVERB DURING MUSIC'S BIGGEST WEEKEND TO RAISE THE BAR FOR ENVIRONMENTAL SUSTAINABILITY FOR MUSIC EVENTS |url=https://www.universalmusic.com/universal-music-group-expands-partnership-with-reverb-during-musics-biggest-weekend-to-raise-the-bar-for-environmental-sustainability-for-music-events/ |access-date=2023-02-06 |website=UMG |language=en-US |archive-date=February 6, 2023 |archive-url=https://web.archive.org/web/20230206141538/https://www.universalmusic.com/universal-music-group-expands-partnership-with-reverb-during-musics-biggest-weekend-to-raise-the-bar-for-environmental-sustainability-for-music-events/ |url-status=live }}</ref>
+|-
+! rowspan="3" scope="row" |[[Variety Hitmakers Awards|''Variety'' Hitmakers Awards]]
+|style="text-align:center;" |2019
+|Hitmaker of the Year
+|Billie Eilish
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Aswad |first=Jem |date=2019-12-08 |title=Read Billie Eilish's Complete Thank You Speech at Variety's Hitmakers Event |url=https://variety.com/2019/music/news/billie-eilish-hitmakers-thank-you-speech-read-1203428623/ |access-date=2023-03-24 |website=Variety |language=en-US}}</ref>
+|-
+|style="text-align:center;" |2021
+| rowspan="2" |Film Song of the Year
+|"[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Earl |first=William |date=2021-11-19 |title=Jack Harlow, Olivia Rodrigo, Lil Nas X, Lana Del Rey and More to Be Honored at Variety's Hitmakers Event |url=https://variety.com/2021/music/news/variety-hitmakers-jack-harlow-olivia-rodrigo-lil-nas-x-lana-del-rey-1235115745/ |access-date=2023-03-24 |website=Variety |language=en-US |archive-date=November 19, 2021 |archive-url=https://web.archive.org/web/20211119174702/https://variety.com/2021/music/news/variety-hitmakers-jack-harlow-olivia-rodrigo-lil-nas-x-lana-del-rey-1235115745/ |url-status=live }}</ref>
+|-
+|style="text-align:center;" |2023
+|"[[What Was I Made For?]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Zee |first=Michaela |date=2023-11-06 |title=SZA Named Variety's 2023 Hitmaker of the Year; Olivia Rodrigo, Metro Boomin and boygenius Among Honorees |url=https://variety.com/2023/music/news/sza-olivia-rodrigo-boygenius-variety-2023-hitmakers-1235780945/ |access-date=2023-11-06 |website=Variety |language=en-US |archive-date=November 6, 2023 |archive-url=https://web.archive.org/web/20231106165848/https://variety.com/2023/music/news/sza-olivia-rodrigo-boygenius-variety-2023-hitmakers-1235780945/ |url-status=live }}</ref>
+|-
+!scope="row" |[[Variety (magazine)|''Variety's'' Power of Women Awards]]
+|style="text-align:center;" |2023
+|Power of Women 
+|Billie Eilish
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |last=Zee |first=Michaela |date=2023-11-07 |title=Billie Eilish, Lily Gladstone, Carey Mulligan, Fantasia Barrino and LuckyChap to Be Honored at Variety's Power of Women Event |url=https://variety.com/2023/biz/news/power-of-women-2023-billie-eilish-lily-gladstone-1235782052/ |access-date=2023-11-07 |website=Variety |language=en-US |archive-date=November 7, 2023 |archive-url=https://web.archive.org/web/20231107194354/https://variety.com/2023/biz/news/power-of-women-2023-billie-eilish-lily-gladstone-1235782052/ |url-status=live }}</ref>
+|-
+!scope="row" |[[SiriusXM|Volume Awards]]
+| style="text-align:center;" | 2018
+| Most Hyped New Artist 
+| Billie Eilish
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |last=Simeone |first=Matt |date=2018-12-11 |title=VOLUME Awards 2018: Find out nominees for best album, tour, comeback & more! |url=https://www.siriusxm.com/blog/volume-awards-2018-find-out-nominees-for-best-album-tour-comeback-more/ |access-date=2024-08-15 |website=SiriusXM |language=en}}</ref>
+|-
+! rowspan="3" scope="row" |[[Webby Awards]]
+| rowspan="2" style="text-align:center;" |2022
+|Trailer <small>(Video) </small> 
+| rowspan="2" |[[Oculus Quest|Meta Quest]] [fka Oculus] - Billie Eilish x [[Beat Saber]]
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=NEW Webby Gallery + Index |url=http://winners.webbyawards.com/2022/video/general-video/trailer/218755/meta-quest-fka-oculus--billie-eilish-x-beat-saber |access-date=2023-04-04 |website=NEW Webby Gallery + Index |language=en |archive-date=April 4, 2023 |archive-url=https://web.archive.org/web/20230404215655/https://winners.webbyawards.com/2022/video/general-video/trailer/218755/meta-quest-fka-oculus--billie-eilish-x-beat-saber |url-status=live }}</ref>
+|-
+|Media & Entertainment (Branded) <small>(Video) </small>
+| {{nom}}
+|-
+| style="text-align:center;" | 2023
+|General Video - Comedy <small>(Video) </small>
+|[[The Simpsons]] - [[When Billie Met Lisa]]
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |title=NEW Webby Gallery + Index |url=http://winners.webbyawards.com/2023/video/general-video/comedy/249367/the-simpsons--when-billie-met-lisa |access-date=2023-04-30 |website=NEW Webby Gallery + Index |language=en}}</ref>
+|-
+! rowspan="2" scope="row" |[[World Soundtrack Awards]]
+| style="text-align:center;" |2022
+| rowspan="2" |[[World Soundtrack Award for Best Original Song Written Directly for a Film|Best Original Song]]
+| "[[No Time to Die (song)|No Time to Die]]"
+| {{won}}
+|style="text-align:center;" |<ref>{{Cite web |title=World Soundtrack Awards 2022 – Winners |url=https://soundtrackfest.com/en/news/world-soundtrack-awards-2022-winners/ |access-date=2023-04-18 |website=SoundTrackFest |language=en-GB}}</ref>
+|-
+| style="text-align:center;" | 2024
+| "[[What Was I Made For?]]"
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |title=Discover the first nominees for the 2024 World Soundtrack Awards! |url=https://www.worldsoundtrackawards.com/news/discover-the-first-nominees-for-the-2024-world-soundtrack-awards |access-date=2024-08-14 |website=World Soundtrack Awards |language=en |archive-date=August 14, 2024 |archive-url=https://web.archive.org/web/20240814181303/https://www.worldsoundtrackawards.com/news/discover-the-first-nominees-for-the-2024-world-soundtrack-awards |url-status=live }}</ref>
+|-
+!scope="row"|Worldwide Radio Summit Industry Awards
+|style="text-align:center;" |2020
+|Major Artist of the Year
+|Billie Eilish
+|{{won}}
+|style="text-align:center;" |<ref>{{Cite web |title=Worldwide Radio Summit 2020 |url=https://clients.allaccess.com/mail/W/WWRS2020/wwrs2020-09-07w1nn3r5.html |access-date=2023-03-13 |website=clients.allaccess.com |archive-date=August 30, 2023 |archive-url=https://web.archive.org/web/20230830202305/https://clients.allaccess.com/mail/W/WWRS2020/wwrs2020-09-07w1nn3r5.html |url-status=live }}</ref>
+|-
+! scope="row" rowspan="2" |[[The WOW Report|Wowie Awards]]
+|style="text-align:center;"|2020
+|Outstanding Songwriter
+|"[[No Time to Die (song)|No Time to Die]]"
+|{{nom}}
+|style="text-align:center;"|<ref>{{Cite web |date=2020-11-13 |title=World of Wonder's 2020 WOWIE Awards: Cast Your Votes Now! - The WOW Report |url=https://worldofwonder.net/world-of-wonders-2020-wowie-award-nominees-cast-your-votes-now/ |access-date=2023-04-18 |website=worldofwonder.net |language=en-US |archive-date=November 27, 2020 |archive-url=https://web.archive.org/web/20201127225550/https://worldofwonder.net/world-of-wonders-2020-wowie-award-nominees-cast-your-votes-now/ |url-status=live }}</ref>
+|-
+|style="text-align:center;" |2022
+|Best Documentary
+|''[[Billie Eilish: The World's a Little Blurry]]''
+|{{nom}}
+|style="text-align:center;"|<ref>{{Cite web |date=2022-05-02 |title=World of Wonder's 2022 WOWIE Awards at DragCon: Cast Your Votes Now! - The WOW Report |url=https://worldofwonder.net/world-of-wonders-2022-wowie-awards-at-dragcon-cast-your-votes-now/ |access-date=2023-04-18 |website=worldofwonder.net |language=en-US |archive-date=May 2, 2022 |archive-url=https://web.archive.org/web/20220502220931/https://worldofwonder.net/world-of-wonders-2022-wowie-awards-at-dragcon-cast-your-votes-now/ |url-status=live }}</ref>
+|-
+! scope="row" |[[The Wall Street Journal|WSJ. Innovator Awards]]
+| style="text-align: center;" |2025
+| Music Innovator
+| Billie Eilish
+| {{won}}
+| style="text-align: center;" |<ref>{{Cite web |last=Wong |first=Ashley |date=2025-10-30 |title=Inside WSJ. Magazine's 2025 Innovator Awards |url=https://www.wsj.com/style/fashion/wsj-magazine-innovator-awards-2025-a5181972 |access-date=2025-10-30 |website=The Wall Street Journal |language=en-US}}</ref>
+|-
+! rowspan="6" scope="row" |[[Žebřík Music Awards]]
+| style="text-align:center;" rowspan="3"|2022
+| Best International Singer
+| Billie Eilish
+| {{won|2nd Place}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web |title=Výsledky – Anketa Žebřík |url=https://www.anketazebrik.cz/vysledky/ |access-date=2022-06-28 |language=cs |archive-date=April 13, 2023 |archive-url=https://web.archive.org/web/20230413181720/https://www.anketazebrik.cz/vysledky/ |url-status=live }}
+* {{Cite web |last=iReport.cz |title=Zahraniční nominační tipy Žebříku (III.): O Skladbu roku bojují Måneskin, Billie Eilish i Adele, o videoklip Iron Maiden nebo Coldplay |url=https://www.ireport.cz/clanky/style/zahranicni-nominacni-tipy-zebriku-iii-o-skladbu-roku-bojuji-mneskin-billie-eilish-i-adele-o-videoklip-iron-maiden-nebo-coldplay |access-date=2022-06-29 |website=iREPORT – music&style magazine |language=cs |archive-date=September 29, 2022 |archive-url=https://web.archive.org/web/20220929094918/https://www.ireport.cz/clanky/style/zahranicni-nominacni-tipy-zebriku-iii-o-skladbu-roku-bojuji-mneskin-billie-eilish-i-adele-o-videoklip-iron-maiden-nebo-coldplay |url-status=live }}</ref>
+|-
+| Best International Video Clip
+| rowspan="2"|''[[Happier Than Ever (song)|Happier Than Ever]]''
+| {{won|2nd Place}}
+|-
+| Best International Composition
+| {{won|3rd Place}}
+|-
+| style="text-align:center;" rowspan="3" |2024
+| Best International Female Singer
+| Billie Eilish
+| {{won|1st Place}}
+| style="text-align:center;" rowspan="3" |<ref>{{Cite web |title=Výsledky – Anketa Žebřík |url=https://www.anketazebrik.cz/vysledky/ |access-date=2024-05-03 |language=cs |archive-date=April 13, 2023 |archive-url=https://web.archive.org/web/20230413181720/https://www.anketazebrik.cz/vysledky/ |url-status=live }}</ref>
+|-
+| Best International Composition
+| rowspan="2" |"[[What Was I Made For?]]"
+| {{won|3rd Place}}
+|-
+| Best International Video Clip
+| {{won|2nd Place}}
+|}
+
+== Other accolades ==
+=== ''Guinness World Records'' ===
+As of April 2024, Eilish has acquired 19 ''[[Guinness World Records]]''.
+{| class="wikitable" style="font-size:90%;"
+|+Key
+| style="background-color:#CCF6FF" |{{dagger|alt=Indicates a record that was eventually broken}}<!-- Do not remove the dagger; this is a requirement per Wikipedia's guidelines on color. -->
+| Indicates a former world-record holder
+|}
+{| class="wikitable sortable plainrowheaders"
+|+Name of publication, year the record was awarded, name of the record, and the name of the record holder
+! scope="col" | Publication
+! scope="col" | Year
+! scope="col" | World record
+! scope="col" | Record holder
+! scope="col" | {{Abbr|R. Status|Record Status}}
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! scope="row" rowspan="26"| ''[[Guinness World Records]]''
+| rowspan="5" style="text-align:center;"| 2019
+| Youngest female artist at No.1 on [[UK Albums Chart|UK albums chart]]
+| rowspan="13"| Billie Eilish
+| {{won|Record}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.guinnessworldrecords.com/world-records/youngest-female-at-no1-on-uk-albums-chart|title=Youngest female at No.1 on UK albums chart|date=April 5, 2019|work=[[Guinness World Records]]|access-date=May 2, 2020|archive-date=February 5, 2021|archive-url=https://web.archive.org/web/20210205014137/https://www.guinnessworldrecords.com/world-records/youngest-female-at-no1-on-uk-albums-chart|url-status=live}}</ref>
+|-
+| Most simultaneous [[US Hot 100]] entries by a female 
+| {{Eliminated}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.guinnessworldrecords.com/world-records/most-simultaneous-us-hot-100-hits-by-a-female|title=Most simultaneous US Hot 100 entries by a female|date=April 13, 2019|work=[[Guinness World Records]]|access-date=May 2, 2020|archive-date=January 9, 2020|archive-url=https://web.archive.org/web/20200109124043/https://www.guinnessworldrecords.com/world-records/most-simultaneous-us-hot-100-hits-by-a-female/|url-status=live}}</ref>
+|-
+| Youngest artist to win Billboard's Women of the Year
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-02-17 |title=Youngest artist to be nominated in all four Grammy Award general field categories {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/607148-youngest-artist-to-be-nominated-in-all-four-grammy-award-general-field-categories |access-date=2023-02-17 |archive-url=https://web.archive.org/web/20230217211708/https://www.guinnessworldrecords.com/world-records/607148-youngest-artist-to-be-nominated-in-all-four-grammy-award-general-field-categories |archive-date=February 17, 2023 }}</ref>
+|-
+| Youngest artist to be nominated in all four Grammy Award general field categories
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-02-17 |title=Youngest artist to be nominated in all four Grammy Award general field categories {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/607148-youngest-artist-to-be-nominated-in-all-four-grammy-award-general-field-categories |access-date=2023-02-17 |archive-url=https://web.archive.org/web/20230217211708/https://www.guinnessworldrecords.com/world-records/607148-youngest-artist-to-be-nominated-in-all-four-grammy-award-general-field-categories |archive-date=February 17, 2023 }}</ref>
+|-
+| Most streams on [[Spotify]] in one year (female)
+| {{won|Record}}
+|style="text-align:center;" | <ref>{{Cite web |date=2023-03-11 |title=Most streams on Spotify in one year (female) {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/412502-most-streams-on-spotify-in-one-year-for-a-female-musician |access-date=2023-03-11 |archive-url=https://web.archive.org/web/20230311162403/https://www.guinnessworldrecords.com/world-records/412502-most-streams-on-spotify-in-one-year-for-a-female-musician |archive-date=March 11, 2023 }}</ref>
+|-
+| rowspan="6" style="text-align:center;"| 2020
+| Youngest [[Grammy Award for Album of the Year|Album of the Year]] winner at the Grammy Awards
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-03-11 |title=Youngest Album of the Year winner at the Grammy Awards {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/609214-youngest-album-of-the-year-winner-at-the-grammy-awards |access-date=2023-03-11 |archive-url=https://web.archive.org/web/20230311162603/https://www.guinnessworldrecords.com/world-records/609214-youngest-album-of-the-year-winner-at-the-grammy-awards |archive-date=March 11, 2023 }}</ref>
+|-
+| Youngest [[Grammy Award for Record of the Year|Record of the Year]] winner at the Grammy Awards
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-03-11 |title=Youngest Record of the Year winner at the Grammy Awards {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/609211-youngest-record-of-the-year-winner-at-the-grammy-awards |access-date=2023-03-11 |archive-url=https://web.archive.org/web/20230311162748/https://www.guinnessworldrecords.com/world-records/609211-youngest-record-of-the-year-winner-at-the-grammy-awards |archive-date=March 11, 2023 }}</ref>
+|-
+| Youngest artist to win all four Grammy Award general field categories
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-03-11 |title=Youngest artist to win all four Grammy Award general field categories {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/607269-youngest-artist-to-win-all-four-grammy-award-general-field-categories |access-date=2023-03-11 |archive-url=https://web.archive.org/web/20230311162947/https://www.guinnessworldrecords.com/world-records/607269-youngest-artist-to-win-all-four-grammy-award-general-field-categories |archive-date=March 11, 2023 }}</ref>
+|-
+| Youngest solo artist to win [[Grammy Award for Album of the Year|Album of the Year]] at the Grammy Awards
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-03-11 |title=Youngest solo artist to win Album of the Year at the Grammy Awards {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/607151-youngest-solo-artist-to-win-album-of-the-year-at-the-grammy-awards |access-date=2023-03-11 |archive-url=https://web.archive.org/web/20230311163237/https://www.guinnessworldrecords.com/world-records/607151-youngest-solo-artist-to-win-album-of-the-year-at-the-grammy-awards |archive-date=March 11, 2023 }}</ref>
+|-
+| First female artist to win all four Grammy Award general field categories at a single ceremony
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=First female artist to win all four Grammy Award general field categories at a single ceremony |url=https://www.guinnessworldrecords.com/world-records/609225-first-female-artist-to-win-all-four-grammy-award-general-field-categories-at-a-si |access-date=2023-02-17 |website=Guinness World Records |language=en-gb |archive-date=January 24, 2025 |archive-url=https://web.archive.org/web/20250124093516/https://www.guinnessworldrecords.com/world-records/609225-first-female-artist-to-win-all-four-grammy-award-general-field-categories-at-a-si |url-status=live }}</ref>
+|-
+| Youngest musician to write and record a [[No Time to Die (song)|James Bond theme song]]
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=Youngest musician to write and record a James Bond theme song |url=https://www.guinnessworldrecords.com/world-records/615801-youngest-musician-to-write-and-record-a-james-bond-theme-song |access-date=2023-02-17 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+| rowspan="5" style="text-align:center;"| 2021
+| style="background-color:#CCF6FF"| {{dagger}} Most consecutive [[Grammy Award for Record of the Year|Record of the Year]] awards won at the Grammys
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=Most consecutive Record of the Year awards won at the Grammys |url=https://www.guinnessworldrecords.com/world-records/652268-most-consecutive-record-of-the-year-awards-won-at-the-grammys |access-date=2023-02-17 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+| Most viewed [[Billie Eilish|Wikipedia page]] for a “post-millennial” (“Generation Z”)
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-03-11 |title=Most viewed Wikipedia page for a "post-millennial" ("Generation Z") {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/436121-most-viewed-wikipedia-page-for-a-millennial |access-date=2023-03-11 |archive-url=https://web.archive.org/web/20230311163727/https://www.guinnessworldrecords.com/world-records/436121-most-viewed-wikipedia-page-for-a-millennial |archive-date=March 11, 2023 }}</ref>
+|-
+| Most pre-added album on [[Apple Music]]
+| ''[[Happier Than Ever]]''
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |date=2023-03-11 |title=Most pre-added album on Apple Music {{!}} Guinness World Records |url=https://www.guinnessworldrecords.com/world-records/674181-most-pre-added-album-on-apple-music |access-date=2023-03-11 |archive-url=https://web.archive.org/web/20230311163444/https://www.guinnessworldrecords.com/world-records/674181-most-pre-added-album-on-apple-music |archive-date=March 11, 2023 }}</ref>
+|-
+| style="background-color:#CCF6FF"| {{dagger}} Most consecutive Grammy nominations for [[Grammy Award for Record of the Year|Record of the Year]] (female)
+| rowspan="12"| Billie Eilish
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=Most consecutive Grammy nominations for Record of the Year (female) |url=https://www.guinnessworldrecords.com/world-records/697064-most-consecutive-grammy-nominations-for-record-of-the-year-female |access-date=2023-02-17 |website=Guinness World Records |language=en-gb |archive-date=February 17, 2023 |archive-url=https://web.archive.org/web/20230217222237/https://www.guinnessworldrecords.com/world-records/697064-most-consecutive-grammy-nominations-for-record-of-the-year-female |url-status=live }}</ref>
+|-
+| style="background-color:#CCF6FF"| {{dagger}} Most consecutive Grammy nominations for [[Grammy Award for Song of the Year|Song of the Year]]
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=Most consecutive Grammy nominations for Song of the Year |url=https://www.guinnessworldrecords.com/world-records/697067-most-consecutive-grammy-nominations-for-song-of-the-year |access-date=2023-02-17 |website=Guinness World Records |language=en-gb |archive-date=February 17, 2023 |archive-url=https://web.archive.org/web/20230217215225/https://www.guinnessworldrecords.com/world-records/697067-most-consecutive-grammy-nominations-for-song-of-the-year |url-status=live }}</ref>
+|-
+| rowspan="2" style="text-align:center;"| 2022
+| Youngest winner of [[Brit Award for International Artist|Best International Artist of the Year]] at the BRIT Awards
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=Youngest winner of Best International Artist of the Year at the BRIT Awards |url=https://www.guinnessworldrecords.com/world-records/692026-youngest-winner-of-best-international-artist-of-the-year-at-the-brit-awards |access-date=2023-02-17 |website=Guinness World Records |language=en-gb |archive-date=February 17, 2023 |archive-url=https://web.archive.org/web/20230217220734/https://www.guinnessworldrecords.com/world-records/692026-youngest-winner-of-best-international-artist-of-the-year-at-the-brit-awards |url-status=live }}</ref>
+|-
+| Youngest person to win the film music awards “triple crown”
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=Youngest person to win the film music awards "triple crown" |url=https://www.guinnessworldrecords.com/world-records/696965-youngest-person-to-win-the-film-music-awards-%E2%80%9Ctriple-crown%E2%80%9D |access-date=2023-02-17 |website=Guinness World Records |language=en-gb |archive-date=April 4, 2023 |archive-url=https://web.archive.org/web/20230404171438/https://www.guinnessworldrecords.com/world-records/696965-youngest-person-to-win-the-film-music-awards-%E2%80%9Ctriple-crown%E2%80%9D |url-status=live }}</ref>
+|-
+| rowspan="2" style="text-align:center;"| 2024
+| style="background-color:#CCF6FF"| {{dagger}} Most Grammys won for [[Grammy Award for Song of the Year|Song of the Year]]
+| {{won|Record}}
+| style="text-align:center;" | <ref>{{Cite web |title=Most Grammys won for Song of the Year |url=https://www.guinnessworldrecords.com/world-records/764391-most-grammys-won-for-song-of-the-year |access-date=2024-02-10 |website=www.guinnessworldrecords.com |archive-date=May 22, 2024 |archive-url=https://web.archive.org/web/20240522095654/https://www.guinnessworldrecords.com/world-records/764391-most-grammys-won-for-song-of-the-year |url-status=live }}</ref>
+|-
+| Youngest double [[Academy Award for Best Original Song|Oscar]] winner
+| {{won|Record}}
+| style="text-align:center;" |<ref>{{Cite web |title=Youngest double Oscar winner |url=https://www.guinnessworldrecords.com/world-records/767847-youngest-double-oscar-winner |access-date=2024-05-03 |website=www.guinnessworldrecords.com |archive-date=May 3, 2024 |archive-url=https://web.archive.org/web/20240503181322/https://www.guinnessworldrecords.com/world-records/767847-youngest-double-oscar-winner |url-status=live }}</ref>
+|}
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Billie Eilish}}
+
+[[Category:Billie Eilish|Awards]]
+[[Category:Lists of awards received by American musician|Eilish, Billie]]

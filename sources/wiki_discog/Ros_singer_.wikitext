@@ -1,0 +1,599 @@
+{{Short description|none}}
+{{Use dmy dates|date=November 2024}}
+{{Infobox artist discography
+| Artist        = Rosé
+| Image         = 221120 Rosé “Hard to Love” during Born Pink World Tour (cropped 2).jpg
+| Caption       = Rosé performing in 2022
+| Studio        = 1
+| EP            = 
+| Music videos  = 8
+| Singles       = 8
+| Option        = 1
+| Option name   = Single albums
+| 2Option       = 
+| 2Option name  = Soundtrack appearances
+}}
+
+New Zealand and South Korean singer and songwriter [[Rosé (singer)|Rosé]] has released one [[studio album]], one [[single album]], and eight [[Single (music)|singles]].
+
+Rosé began her career as a member of girl group [[Blackpink]] in August 2016. She released her debut solo single album ''[[R (single album)|R]]'' through [[YG Entertainment]] and [[Interscope Records]] in March 2021. It debuted at number two on the [[Circle Album Chart]] in South Korea and was certified triple platinum for surpassing 750,000 copies sold. The album's lead single "[[On the Ground]]" was the first song by a K-pop solo artist to reach number one on the [[Billboard Global 200|''Billboard'' Global 200]] and [[Billboard Global Excl. US|Global Excl. US]] charts. It peaked at number four on South Korea's [[Circle Digital Chart]], topped the charts in Malaysia and Singapore, and became the highest-charting song at the time by a female K-pop soloist on the US [[Billboard Hot 100|''Billboard'' Hot 100]], the [[Canadian Hot 100]], and the [[UK Singles Chart]] and is certified gold in New Zealand. The second single from ''R'', "[[Gone (Rosé song)|Gone]]", peaked at number six on the Circle Digital Chart and number one in Malaysia.
+
+In 2024, Rosé signed with [[The Black Label]] and [[Atlantic Records]] and released "[[APT. (song)|APT.]]", a collaboration with [[Bruno Mars]] and the lead single of her debut studio album, ''[[Rosie (Rosé album)|Rosie]]'' (2024). It became her second number-one single on the ''Billboard'' Global 200 and Global Excl. US and topped charts in numerous countries including New Zealand, Malaysia, Singapore, and South Korea. It became the first song by a female K-pop soloist to reach number one on Australia's [[ARIA Singles Chart]] and the top ten on the [[UK Singles Chart]] at number two. It was also the first song by a female K-pop act to enter the top five of the US ''Billboard'' Hot 100, peaking at number three. ''Rosie'' debuted at number two on the Circle Album Chart and was certified double platinum for surpassing 500,000 copies sold in South Korea as well as gold in New Zealand. It also debuted at number three on the US [[Billboard 200|''Billboard'' 200]] and number four on the [[UK Albums Chart]], becoming the highest-ranked album by a female K-pop soloist on both charts.
+
+==Albums==
+===Studio albums===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ List of studio albums, with selected details, selected chart positions, sales, and certifications
+! scope="col" rowspan="2" style="width:4em"| Title
+! scope="col" rowspan="2" style="width:18em"| Details
+! scope="col" colspan="10"| Peak chart positions
+! scope="col" rowspan="2" style="width:10em"| Sales
+! scope="col" rowspan="2" | [[List of music recording certifications#Albums|Certifications]]
+|-
+! scope="col" style="width:2.75em;font-size:90%"|[[Circle Album Chart|KOR]]<br /><ref>Peaks on the Circle Album Chart:
+* ''Rosie'': {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=49&hitYear=2024&termGbn=week&yearTime=3|title=2024 Week 49 Album Chart|date=1–7 December 2024|publisher=[[Circle Chart]]|language=ko|access-date=12 December 2024|archive-date=12 December 2024|archive-url=https://web.archive.org/web/20241212021047/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=49&hitYear=2024&termGbn=week&yearTime=3|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Official Aotearoa Music Charts|NZ]]<br /><ref name="NZAlbums">{{cite web|url=https://aotearoamusiccharts.co.nz/artists/rose/stajhbgcycxe/albums|title=Rosé Albums|publisher=[[Official Aotearoa Music Charts]]|access-date=January 15, 2025|archive-date=January 15, 2025|archive-url=https://web.archive.org/web/20250115230708/https://aotearoamusiccharts.co.nz/artists/rose/stajhbgcycxe/albums|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[ARIA Charts|AUS]]<br /><ref>Peaks on the ARIA Top 100 Albums Chart:
+* ''Rosie'': {{cite web|url=https://www.aria.com.au/charts/albums-chart/2024-12-16|title=ARIA Top 50 Albums Chart|publisher=[[Australian Recording Industry Association]]|date=16 December 2024|access-date=13 December 2024|archive-date=13 December 2024|archive-url=https://web.archive.org/web/20241213115554/https://www.aria.com.au/charts/albums-chart/2024-12-16|url-status=live}}</ref>
+! scope="col" style="width:2.5em;font-size:90%"|[[Canadian Albums Chart|CAN]]<br /><ref>{{Cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/cna/|title=Rosé of Blackpink Chart History (Billboard Canadian Albums)|magazine=[[Billboard (magazine)|Billboard]]|access-date=17 December 2024|archive-date=17 December 2024|archive-url=https://web.archive.org/web/20241217025847/https://www.billboard.com/artist/rose-blackpink/chart-history/cna/|url-status=live}}</ref>
+! scope="col" style="width:2.5em;font-size:90%"|[[SNEP|FRA]]<br /><ref>Peaks on the SNEP Top Albums Chart:
+* ''Rosie'': {{cite web|url=https://snepmusique.com/les-tops/le-top-de-la-semaine/top-albums/?semaine=50&annee=2024|title=Top Albums (Week 50, 2024)|publisher=[[SNEP]]|language=fr|access-date=16 December 2024|archive-date=16 December 2024|archive-url=https://web.archive.org/web/20241216141224/https://snepmusique.com/les-tops/le-top-de-la-semaine/top-albums/?semaine=50&annee=2024|url-status=live}}</ref>
+! scope="col" style="width:2.5em;font-size:90%"|[[GfK Entertainment charts|GER]]<br /><ref>{{cite web|url=https://www.offiziellecharts.de/suche?artist_search=Rosé&do_search=do|title=Suchen nach 'Rosé'|trans-title=Search for 'Rosé'|publisher=[[GfK Entertainment Charts]]|language=de|archive-date=13 December 2024|archive-url=https://web.archive.org/web/20241213155219/https://www.offiziellecharts.de/suche?artist_search=Ros%C3%A9&do_search=do|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Oricon Albums Chart|JPN]]<br /><ref>{{cite web|url=https://www.oricon.co.jp/prof/933830/rank/album/|script-title=ja:ROSEのランキング情報 - アルバム売上TOP1作品|trans-title=ROSE's ranking information - Top selling album|website=Oricon News|access-date=12 December 2024|language=ja|archive-date=13 December 2024|archive-url=https://web.archive.org/web/20241213034351/https://www.oricon.co.jp/prof/933830/rank/album/|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Swiss Hitparade|SWI]]<br /><ref>{{cite web|url=https://hitparade.ch/showinterpret.asp?interpret=Ros%E9#charts|title=Discographie Rosé|publisher=[[Swiss Hitparade]]|access-date=19 December 2024|archive-date=19 December 2024|archive-url=https://web.archive.org/web/20241219160841/https://hitparade.ch/showinterpret.asp?interpret=Ros%E9#charts|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[UK Albums Chart|UK]]<br /><ref name="UK">{{cite web|url=https://www.officialcharts.com/artist/59728/rose/|title=ROSE songs and albums {{!}} full Official Chart history|publisher=[[Official Charts Company]]|access-date=30 September 2026|archive-date=30 September 2026|archive-url=https://web.archive.org/web/20260930020512/https://www.officialcharts.com/artist/59728/rose/|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Billboard 200|US]]<br /><ref>{{Cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/tlp/|title=Rosé of Blackpink Chart History (Billboard 200)|magazine=[[Billboard (magazine)|Billboard]]|access-date=17 December 2024|archive-date=17 December 2024|archive-url=https://web.archive.org/web/20241217025848/https://www.billboard.com/artist/rose-blackpink/chart-history/tlp/|url-status=live}}</ref>
+|-
+! scope="row" | ''[[Rosie (Rosé album)|Rosie]]''
+|
+* Released: 6 December 2024
+* Label: [[The Black Label]], [[Atlantic Records|Atlantic]]
+* Formats: [[Compact disc|CD]], [[LP record|LP]], [[Cassette tape|cassette]], [[Music download|digital download]], [[Streaming media|streaming]]
+| 2 || 3 || 2 || 4 || 16 || 8 || 10 || 8 || 4 || 3
+|
+* KOR: 654,747<ref>Korean physical sales of ''Rosie'': 627,037<!--484,339 (2024) + 113,596 (2025) + 29,102 (2026)--> (CD) + 7,110 (LP) + 20,600<!--19,723 + 877--> (Vampirehollie edition LP)
+* {{cite web|title=2024 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2024&hitYear=2024&termGbn=year&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20250110025146/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=2024&hitYear=2024&termGbn=year&yearTime=3|archive-date=10 January 2025|access-date=10 January 2025|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+<!--LP and Vampirehollie edition LP-->* {{cite web|title=April 2025 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=04&hitYear=2025&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20260417025733/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=04&hitYear=2025&termGbn=month&yearTime=3|archive-date=17 April 2026|access-date=9 April 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+* {{cite web|title=December 2025 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2025&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20260108093047/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2025&termGbn=month&yearTime=3|archive-date=8 January 2026|access-date=8 January 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+<!--Vampirehollie edition LP-->* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=05&hitYear=2026&termGbn=week&yearTime=3|title=Circle Album Chart – Week 05, 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association|access-date=12 February 2026|archive-date=12 February 2026|archive-url=https://web.archive.org/web/20260212031152/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=05&hitYear=2026&termGbn=week&yearTime=3|url-status=live}}
+* {{cite web|title=February 2026 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=02&hitYear=2026&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20260923122355/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=02&hitYear=2026&termGbn=month&yearTime=3|archive-date=23 September 2026|access-date=23 September 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association}}</ref>
+* JPN: 25,278{{efn-ua|Japanese sales of ''Rosie'':
+* Physical sales: 22,294<!-- 17,255 + 4,273 + 766--><ref>
+* {{cite web|script-title=ja:月間 アルバムランキング 2024年12月度|trans-title=Monthly Album Ranking December 2024|url=https://www.oricon.co.jp/rank/ja/m/2024-12/p/3/|publisher=[[Oricon]]|page=3|access-date=January 9, 2025|archive-url=https://web.archive.org/web/20250109030805/https://www.oricon.co.jp/rank/ja/m/2024-12/p/3/|archive-date=January 9, 2025|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:月間 アルバムランキング 2025年01月度|trans-title=Monthly Album Ranking January 2025|url=https://www.oricon.co.jp/rank/ja/m/2025-01/p/5/|publisher=[[Oricon]]|page=5|access-date=February 5, 2025|archive-url=https://web.archive.org/web/20250314192946/https://www.oricon.co.jp/rank/ja/m/2025-01/p/5/|archive-date=March 14, 2025|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 アルバムランキング 2025年02月17日付|trans-title=Weekly Album Ranking 17 February 2025|url=https://www.oricon.co.jp/rank/ja/w/2025-02-17/p/5/|publisher=[[Oricon]]|page=5|language=ja|access-date=February 18, 2025|archive-date=February 18, 2025|archive-url=https://web.archive.org/web/20250218084936/https://www.oricon.co.jp/rank/ja/w/2025-02-17/p/5/}}</ref>
+* Digital sales: 2,984<!-- 1,048 + 608 + 239 + 205 + 155 + 147 + 167 + 120 + 123 + 84 + 88--><ref>
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2024年12月16日付|trans-title=Weekly Digital Album Ranking 16 December 2024|url=https://www.oricon.co.jp/rank/dia/w/2024-12-16/|archive-url=https://web.archive.org/web/20241212020303/https://www.oricon.co.jp/rank/dia/w/2024-12-16/|archive-date=12 December 2024|access-date=11 December 2024|publisher=[[Oricon]]|page=1|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2024年12月23日付|trans-title=Weekly Digital Album Ranking 23 December 2024|url=https://www.oricon.co.jp/rank/dia/w/2024-12-23/|archive-url=https://web.archive.org/web/20241218115815/https://www.oricon.co.jp/rank/dia/w/2024-12-23/|archive-date=18 December 2024|access-date=18 December 2024|publisher=[[Oricon]]|page=1|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年01月13日付|trans-title=Weekly Digital Album Ranking 13 January 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-01-13/p/2/|archive-url=https://web.archive.org/web/20250108125053/https://www.oricon.co.jp/rank/dia/w/2025-01-13/p/2/|archive-date=8 January 2025|access-date=8 January 2025|publisher=[[Oricon]]|page=2|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年01月20日付|trans-title=Weekly Digital Album Ranking 20 January 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-01-20/p/2/|archive-url=https://web.archive.org/web/20250115085204/https://www.oricon.co.jp/rank/dia/w/2025-01-20/p/2/|archive-date=15 January 2025|access-date=23 January 2025|publisher=[[Oricon]]|page=2|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年01月27日付|trans-title=Weekly Digital Album Ranking 27 January 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-01-27/p/2/|archive-url=https://web.archive.org/web/20250123093357/https://www.oricon.co.jp/rank/dia/w/2025-01-27/p/2/|archive-date=23 January 2025|access-date=23 January 2025|publisher=[[Oricon]]|page=2|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年02月03日付|trans-title=Weekly Digital Album Ranking 3 February 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-02-03/p/2/|archive-url=https://web.archive.org/web/20250130045644/https://www.oricon.co.jp/rank/dia/w/2025-02-03/p/2/|archive-date=30 January 2025|access-date=30 January 2025|publisher=[[Oricon]]|page=2|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年02月10日付|trans-title=Weekly Digital Album Ranking 10 February 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-02-10/p/3/|archive-url=https://web.archive.org/web/20250207045859/https://www.oricon.co.jp/rank/dia/w/2025-02-10/p/3/|archive-date=7 February 2025|access-date=7 February 2025|publisher=[[Oricon]]|page=3|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年02月17日付|trans-title=Weekly Digital Album Ranking 17 February 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-02-17/p/3/|archive-url=https://web.archive.org/web/20250212122237/https://www.oricon.co.jp/rank/dia/w/2025-02-17/p/3/|archive-date=12 February 2025|access-date=12 February 2025|publisher=[[Oricon]]|page=3|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年02月24日付|trans-title=Weekly Digital Album Ranking 24 February 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-02-24/p/3/|archive-url=https://web.archive.org/web/20250220083452/https://www.oricon.co.jp/rank/dia/w/2025-02-24/p/3/|archive-date=20 February 2025|access-date=20 February 2025|publisher=[[Oricon]]|page=3|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年03月03日付|trans-title=Weekly Digital Album Ranking 3 March 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-03-03/p/4/|archive-url=https://web.archive.org/web/20250226025844/https://www.oricon.co.jp/rank/dia/w/2025-03-03/p/4/|archive-date=26 February 2025|access-date=26 February 2025|publisher=[[Oricon]]|page=4|language=ja|url-status=dead}}
+* {{cite web|script-title=ja:週間 デジタルアルバムランキング 2025年03月17日付|trans-title=Weekly Digital Album Ranking 17 March 2025|url=https://www.oricon.co.jp/rank/dia/w/2025-03-17/p/5/|archive-url=https://web.archive.org/web/20250314191715/https://www.oricon.co.jp/rank/dia/w/2025-03-17/p/5/|archive-date=14 March 2025|access-date=14 March 2025|publisher=[[Oricon]]|page=4|language=ja|url-status=dead}}</ref>}}
+* US: 82,000<!-- 70,000 + 12,000 --><ref>US sales of ''Rosie'':
+* {{cite magazine|url=https://www.billboard.com/music/chart-beat/taylor-swift-tortured-poets-department-17th-week-number-one-billboard-200-chart-1235857250/|title=Taylor Swift's ''The Tortured Poets Department'' Logs 17th Week at No. 1 on ''Billboard'' 200|magazine=[[Billboard (magazine)|Billboard]]|last=Caulfield|first=Keith|date=15 December 2024|access-date=15 December 2024|archive-date=15 December 2024|archive-url=https://web.archive.org/web/20241215200213/https://www.billboard.com/music/chart-beat/taylor-swift-tortured-poets-department-17th-week-number-one-billboard-200-chart-1235857250/|url-status=live}}
+* {{cite magazine|url=https://www.billboard.com/music/chart-beat/stray-kids-hop-number-1-top-album-sales-chart-third-week-1235873091/|title=Stray Kids' 'HOP' Notches Third Week at No. 1 on Top Album Sales|magazine=[[Billboard (magazine)|Billboard]]|last=Caulfield|first=Keith|date=9 January 2025|access-date=9 January 2025|archive-date=9 January 2025|archive-url=https://web.archive.org/web/20250109223139/https://www.billboard.com/music/chart-beat/stray-kids-hop-number-1-top-album-sales-chart-third-week-1235873091/|url-status=live}}</ref>
+|
+* [[Circle Chart#Certification|{{abbr|KMCA|Korean certification}}]]: 2× Platinum{{Certification Cite Ref|region=South Korea|type=album|access-date=6 February 2025|refname="KMCAalbum"}}
+* [[Recorded Music NZ|{{abbr|RMNZ|New Zealand certification}}]]: Platinum{{Certification Cite Ref|region=New Zealand|artist=Rosé|type=album|source=radioscope|access-date=7 December 2025|refname="Radioscope-albums"}}
+* [[British Phonographic Industry|{{abbr|BPI|British certification}}]]: Silver{{Certification Cite Ref|region=United Kingdom|artist=Rosé|access-date=17 July 2026|refname="BPI"}}
+* [[Music Canada|{{abbr|MC|Canadian certification}}]]: Gold{{Certification Cite Ref|region=Canada|artist=Rosé|access-date=14 April 2026|refname="MC"}}
+* [[SNEP|{{abbr|SNEP|French certification}}]]: Gold{{Certification Cite Ref|region=France|type=album|title=Rosie|artist=Rosé|access-date=3 June 2025}}
+|}
+
+==Single albums==
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ List of single albums, with selected details, selected chart positions, sales, and certifications
+! scope="col" rowspan="2" style="width:4em"| Title
+! scope="col" rowspan="2" style="width:18em"| Details
+! scope="col" colspan="4"| Peak chart positions
+! scope="col" rowspan="2"| Sales
+! scope="col" rowspan="2" | [[List of music recording certifications#Albums|Certifications]]
+|-
+! scope="col" style="width:2.75em;font-size:90%" | [[Circle Album Chart|KOR]]<br /><ref>Peaks on the Circle Album Chart (formerly Gaon Album Chart):
+* ''R'': {{cite web|url=http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=12&hitYear=2021&termGbn=week|script-title=ko:2021년 12주차 Album Chart|trans-title=2021 Week 12 Album Chart|date=14–20 March 2021|publisher=[[Gaon Music Chart]]|language=ko|access-date=25 March 2021|archive-date=25 March 2021|archive-url=https://web.archive.org/web/20210325020832/http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&targetTime=12&hitYear=2021&termGbn=week|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%" | [[Top of the Shops|CRO]]<br /><ref>Peaks on the TOTS Top 40 Foreign Albums Chart:
+* {{cite web|url=http://www.top-lista.hr/www/lista-prodaje-strano-20-tjedan-2021/|title=R|date=24 May 2021|publisher=[[Top of the Shops|HDU]]|language=Croatian|access-date=15 June 2021|archive-date=24 May 2021|archive-url=https://web.archive.org/web/20210524124950/http://www.top-lista.hr/www/lista-prodaje-strano-20-tjedan-2021/|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%" | [[Oricon Combined Singles Chart|JPN<br />Cmb.]]<br /><ref>Peaks on the Oricon Combined Singles Chart:
+* {{cite web|script-title=ja:週間 合算シングルランキング 2021年03月29日付|trans-title=Weekly Combined Single Ranking March 29, 2021|url=https://www.oricon.co.jp/rank/cos/w/2021-03-29/p/4/|archive-url=https://web.archive.org/web/20210327070154/https://www.oricon.co.jp/rank/cos/w/2021-03-29/p/4/|archive-date=27 March 2021|access-date=27 March 2021|publisher=[[Oricon]]|page=4|language=ja|url-status=dead}}</ref>
+! scope="col" style="width:2.75em;font-size:90%" | [[Official Physical Singles Chart|UK<br />Phy.]]<br /><ref>Peaks on the Official Physical Singles Chart:
+*{{cite web|title=R|url=https://www.officialcharts.com/charts/physical-singles-chart/20230414/1/|publisher=[[Official Charts Company]]|access-date=20 April 2023|archive-date=29 April 2023|archive-url=https://web.archive.org/web/20230429180827/https://www.officialcharts.com/charts/physical-singles-chart/20230414/1/|url-status=live}}</ref>
+|-
+! scope="row" | ''[[R (single album)|R]]''
+|
+* Released: 12 March 2021
+* Label: [[YG Entertainment|YG]], [[Interscope Records|Interscope]]
+* Formats: CD, LP, digital download, streaming
+| 2 || 10 || 40 || 4
+|
+* KOR: 1,031,970<ref>Korean physical sales of ''R'': 921,129 (CD)<!--516,915 (2021) + 71,583 (2022) + 176,592 (2023) + 98,120 (2024) + 40,075 (2025) + 17,844 (2026)--> + 57,499 (Kit) + 53,342<!--52,828 + 514--> (LP)
+* {{cite web|script-title=ko:2021년 Album Chart|trans-title=2021 Album Chart|url=http://www.gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2021&year_time=3|url-status=live|archive-url=https://web.archive.org/web/20220107021228/http://gaonchart.co.kr/main/section/chart/album.gaon?nationGbn=T&serviceGbn=&termGbn=year&hitYear=2021&year_time=3|archive-date=7 January 2022|access-date=7 January 2022|website=Gaon Music Chart|publisher=Korea Music Content Association|language=ko}}
+<!--Kit-->* {{cite web|title=March 2021 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=03&hitYear=2021&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20260423213114/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=03&hitYear=2021&termGbn=month&yearTime=3|archive-date=23 April 2026|access-date=9 April 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+<!--LP-->* {{cite web|title=May 2021 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=05&hitYear=2021&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20260424130150/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=05&hitYear=2021&termGbn=month&yearTime=3|archive-date=24 April 2026|access-date=9 April 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+* {{cite web|title=December 2022 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2022&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20230112022900/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2022&termGbn=month&yearTime=3|archive-date=12 January 2023|access-date=12 January 2023|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+<!--LP-->* {{cite web|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=04&hitYear=2023&termGbn=week&yearTime=3|title=Circle Album Chart – Week 04, 2023|website=[[Circle Chart]]|publisher=Korea Music Content Association|access-date=2 February 2023|archive-date=12 February 2023|archive-url=https://web.archive.org/web/20230212230622/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=04&hitYear=2023&termGbn=week&yearTime=3|url-status=live}}
+* {{cite web|title=December 2023 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2023&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20240111042659/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2023&termGbn=month&yearTime=3|archive-date=11 January 2024|access-date=11 January 2024|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+* {{cite web|title=December 2024 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2024&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20250109024929/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=12&hitYear=2024&termGbn=month&yearTime=3|archive-date=9 January 2025|access-date=9 January 2025|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+* {{cite web|title=April 2025 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=04&hitYear=2025&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20260417025733/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=04&hitYear=2025&termGbn=month&yearTime=3|archive-date=17 April 2026|access-date=9 April 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association}}
+* {{cite web|title=January 2026 Album Chart|url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=01&hitYear=2026&termGbn=month&yearTime=3|url-status=live|archive-url=https://web.archive.org/web/20260925012633/https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=01&hitYear=2026&termGbn=month&yearTime=3|archive-date=25 September 2026|access-date=25 September 2026|website=[[Circle Chart]]|publisher=Korea Music Content Association}}</ref>
+|
+* KMCA: 3× Platinum<ref name="KMCAalbum"/>
+|}
+
+==Singles==
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ List of singles, with year released, selected chart positions, sales, certifications, and album name
+! scope="col" rowspan="2" | Title
+! scope="col" rowspan="2" style="width:2em" | Year
+! scope="col" colspan="10"| Peak chart positions
+! scope="col" rowspan="2" style="width:10em" | Sales
+! scope="col" rowspan="2" | [[List of music recording certifications#Singles|Certifications]]
+! scope="col" rowspan="2" style="width:7em" | Album
+|-
+! scope="col" style="width:2.75em;font-size:90%"|[[Circle Digital Chart|KOR]]<br /><ref name=":0">Peaks on the Circle Digital Chart (formerly Gaon Digital Chart):
+* "On the Ground" and "Gone": {{cite web|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=ALL&targetTime=12&hitYear=2021&termGbn=week|script-title=ko:2021년 12주차 Digital Chart|trans-title=2021 Week 12 Digital Chart|date=14–20 March 2021|publisher=[[Gaon Music Chart]]|language=ko|access-date=25 March 2021|archive-date=25 March 2021|archive-url=https://web.archive.org/web/20210325020735/http://www.gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=ALL&targetTime=12&hitYear=2021&termGbn=week|url-status=live}}
+* "APT.": {{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=43&hitYear=2024&termGbn=week&yearTime=3|title=2024 Week 43 Digital Chart|date=20–26 October 2024|publisher=[[Circle Chart]]|language=ko|access-date=31 October 2024|archive-date=31 October 2024|archive-url=https://archive.today/20241031034638/https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=43&hitYear=2024&termGbn=week&yearTime=3|url-status=live}}
+* "Number One Girl" and "Toxic Till the End": {{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=50&hitYear=2024&termGbn=week&yearTime=3|title=2024 Week 50 Digital Chart|date=8–14 December 2024|publisher=[[Circle Chart]]|language=ko|access-date=19 December 2024|archive-date=19 December 2024|archive-url=https://web.archive.org/web/20241219044721/https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=50&hitYear=2024&termGbn=week&yearTime=3|url-status=live}}
+* "Messy": {{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=32&hitYear=2025&termGbn=week&yearTime=3|title=2025 Week 32 Digital Chart|date=3–9 August 2025|publisher=[[Circle Chart]]|language=ko|access-date=14 August 2025|archive-date=18 August 2025|archive-url=https://web.archive.org/web/20250818013013/https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=32&hitYear=2025&termGbn=week&yearTime=3|url-status=live}}
+* "New Trick": {{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=39&hitYear=2026&termGbn=week&yearTime=3|title=2026 Week 39 Digital Chart|date=20–26 September 2025|publisher=[[Circle Chart]]|language=ko|access-date=1 October 2026|archive-date=1 October 2026|archive-url=https://web.archive.org/web/20261001135718/https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=39&hitYear=2026&termGbn=week&yearTime=3|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Official Aotearoa Music Charts|NZ]]<br /><ref name="NZSingles">Peaks on the Official Aotearoa Music Charts:
+* All except noted: {{cite web|url=https://aotearoamusiccharts.co.nz/artists/rose/stajhbgcycxe/singles|title=Rosé Singles|publisher=[[Official Aotearoa Music Charts]]|access-date=25 September 2026|archive-date=30 September 2026|archive-url=https://web.archive.org/web/20260930025452/https://aotearoamusiccharts.co.nz/artists/rose/stajhbgcycxe/singles|url-status=live}}
+* "APT.": {{cite web|url=https://aotearoamusiccharts.co.nz/artists/rose-and-bruno-mars/vxnknbauigza/singles|title=ROSÉ And Bruno Mars Singles|publisher=[[Official Aotearoa Music Charts]]|access-date=January 15, 2025|archive-date=January 15, 2025|archive-url=https://web.archive.org/web/20250115231536/https://aotearoamusiccharts.co.nz/artists/rose-and-bruno-mars/vxnknbauigza/singles|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[ARIA Charts|AUS]]<br /><ref>Peaks on the ARIA Top 100 Singles Chart:
+* "On the Ground" and "Gone": {{cite magazine|title=The ARIA Report: Week Commencing 22 March 2021|magazine=The ARIA Report|publisher=[[Australian Recording Industry Association]]|issue=1620|page=4|date=22 March 2021}}
+* "APT.": {{cite web|title=ARIA Top 50 Singles Chart|url=https://www.aria.com.au/charts/singles-chart/2024-10-28|publisher=[[Australian Recording Industry Association]]|date=28 October 2024|access-date=25 October 2024}}
+* "Number One Girl": {{cite web|url=https://www.aria.com.au/charts/news/kendrick-wins-another-battle|title=Kendrick wins another battle|publisher=[[Australian Recording Industry Association]]|date=29 November 2024|access-date=3 December 2024}}
+* "Toxic Till the End": {{cite web|url=https://www.aria.com.au/charts/singles-chart/2024-12-16|title=ARIA Top 50 Singles Chart|publisher=[[Australian Recording Industry Association]]|date=16 December 2024|access-date=13 December 2024}}
+* "Messy": {{cite magazine|title=The ARIA Report: Week Commencing 19 May 2025|magazine=The ARIA Report|publisher=[[Australian Recording Industry Association]]|issue=1837|page=4|date=19 May 2025}}
+* "On My Mind": {{cite magazine|title=The ARIA Report: Week Commencing 7 July 2025|magazine=The ARIA Report|publisher=[[Australian Recording Industry Association]]|issue=1844|page=4|date=7 July 2025}}</ref> 
+! scope="col" style="width:2.75em;font-size:90%"|[[Canadian Hot 100|CAN]]<br /><ref name="CAN">Peaks on the ''Billboard'' Canadian Hot 100:
+* All except noted: {{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/can/|title=Rosé of Blackpink Chart History (Billboard Canadian Hot 100)|magazine=[[Billboard (magazine)|Billboard]]|access-date=8 July 2025|archive-date=8 July 2025|archive-url=https://web.archive.org/web/20250708034640/https://www.billboard.com/artist/rose-blackpink/chart-history/can/|url-status=live}}
+* "Hard to Love": {{cite magazine|url=https://www.billboard.com/artist/blackpink/chart-history/can/|title=Blackpink Chart History (Billboard Canadian Hot 100)|magazine=[[Billboard (magazine)|Billboard]]|access-date=12 March 2026|archive-date=12 March 2026|archive-url=https://web.archive.org/web/20260312021821/https://www.billboard.com/artist/blackpink/chart-history/can/|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Recording Industry Association of Malaysia|MLY]]<br /><ref>Peaks on the RIM Charts:
+* "On the Ground": {{cite web|title=Top 20: Most Streamed International & Domestic Singles Week 12 of Mar 19, 2021|url=https://rim.org.my/rim-chart-view/?id=42&type=int|publisher=[[Recording Industry Association of Malaysia]]|date=19-25 March 2021|access-date=2 April 2021|archive-date=21 May 2021|archive-url=https://web.archive.org/web/20210521113459/http://rim.org.my/rim-chart-view/?id=42&type=int|url-status=live}}
+* "Gone": {{cite web|title=Top 20: Most Streamed International & Domestic Singles Week 11 of Mar 12, 2021|url=https://rim.org.my/rim-chart-view/?id=41&type=int|publisher=[[Recording Industry Association of Malaysia]]|date=12-18 March 2021|access-date=2 April 2021|archive-date=17 April 2021|archive-url=https://web.archive.org/web/20210417091553/https://rim.org.my/rim-chart-view/?id=41&type=int|url-status=live}}
+* "APT.": {{cite web|title=TOP 20 Most Streamed International Singles in Malaysia Week 42 (11/10/2024-17/10/2024).|url=https://www.facebook.com/RecordingIndustryMalaysia/posts/pfbid02vimyhy3ZHDBG25sn82TMyf3cFpP2C85mP7bxLNWSqCiFwXqgCntYBrazVX5f6RNol|date=26 October 2024|access-date=2 November 2024|publisher=[[Recording Industry Association of Malaysia]]|archive-date=2 November 2024|archive-url=https://archive.today/20241102195343/https://www.facebook.com/RecordingIndustryMalaysia/posts/pfbid02h1HzGrK5bJKmGa37SwAf9nfanpKbg9rUCRaC1bnuk7SgYRKb3LwHwEDoym7qT4VAl|url-status=live}}
+* "Number One Girl": {{cite web|title=TOP 20 Most Streamed International Singles in Malaysia Week 48 (22/11/2024-28/11/2024)|url=https://www.facebook.com/RecordingIndustryMalaysia/posts/pfbid02Wi9pYiV9ixv3ekRP782n6fP9m5VS3UvxTrp6HRwwTn7VuBa1WWxyuU3gFRLkVgxUl|publisher=[[Recording Industry Association of Malaysia]]|date=7 December 2024|access-date=8 December 2024|archive-date=8 December 2024|archive-url=https://web.archive.org/web/20241208223100/https://www.facebook.com/RecordingIndustryMalaysia/posts/pfbid02Wi9pYiV9ixv3ekRP782n6fP9m5VS3UvxTrp6HRwwTn7VuBa1WWxyuU3gFRLkVgxUl|url-status=live}}
+* "Toxic Till the End": {{cite web|title=TOP 20 Most Streamed International Singles In Malaysia Week 50 (06/12/2024-12/12/2024)|url=https://www.facebook.com/RecordingIndustryMalaysia/posts/pfbid0QNLm8MK5gTNSBpURimkCFff2GfNP6ueYAqwYyg4bzEGHDj8y5ZtVy3vrb2hPdnuxl|publisher=[[Recording Industry Association of Malaysia]]|date=21 December 2024|access-date=21 December 2024|archive-date=21 December 2024|archive-url=https://web.archive.org/web/20241221173536/https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRecordingIndustryMalaysia%2Fposts%2Fpfbid0QNLm8MK5gTNSBpURimkCFff2GfNP6ueYAqwYyg4bzEGHDj8y5ZtVy3vrb2hPdnuxl|url-status=live}}
+* "Messy": {{cite web|url=https://www.officialseacharts.com/weeklychart|title=The Official Southeast Asia Charts|publisher=[[International Federation of the Phonographic Industry]]|access-date=20 May 2025}} [Choose "The Official Malaysia Chart" and enter "Rosé" into the search field]</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Recording Industry Association Singapore|SGP]]<br /><ref>Peaks on the RIAS Top Streaming Chart:
+* "On the Ground" and "Gone": {{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=RIAS Top Charts Week 11 (12 - 18 Mar 2021)|publisher=[[Recording Industry Association Singapore]]|access-date=26 March 2021|archive-date=25 March 2021|archive-url=https://web.archive.org/web/20210325230000/https://www.rias.org.sg/rias-top-charts/#1562208279199-5ec9aa23-80dc|url-status=live}}
+* "APT.": {{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=RIAS Top Charts Week 43 (18 - 24 Oct 2024)|publisher=[[Recording Industry Association Singapore]]|access-date=29 October 2024|archive-date=29 October 2024|archive-url=https://archive.today/20241029045408/https://www.rias.org.sg/rias-top-charts/|url-status=live}}
+* "Number One Girl": {{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=RIAS Top Charts Week 48 (22 - 28 Nov 2024)|publisher=[[Recording Industry Association Singapore]]|access-date=3 December 2024|archive-date=3 December 2024|archive-url=https://archive.today/20241203114557/https://www.rias.org.sg/rias-top-charts/}}
+* "Toxic Till the End": {{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=RIAS Top Charts Week 50 (6 - 12 Dec 2024)|publisher=[[Recording Industry Association Singapore]]|access-date=17 December 2024|archive-date=17 December 2024|archive-url=https://archive.today/20241217065658/https://www.rias.org.sg/rias-top-charts/}}
+* "Messy": {{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=The Official Singapore Charts Week 20 (9 - 15 May 2025)|publisher=[[Recording Industry Association Singapore|RIAS]]|access-date=20 May 2025|archive-date=20 May 2025|archive-url=https://archive.today/20250520064853/https://www.rias.org.sg/the-official-singapore-charts/}}
+* "New Trick": {{cite web|url=https://www.rias.org.sg/the-official-singapore-charts/|title=The Official Singapore Charts Week 39 (18 - 24 Sep 2026)|publisher=[[Recording Industry Association Singapore]]|access-date=29 September 2026|archive-date=29 September 2026|archive-url=https://ghostarchive.org/archive/0aYYv}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Taiwan Songs|TWN]]<br /><ref name="TWN">Peaks on ''Billboard'' Taiwan Songs:
+* All except noted: {{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/i44/|title=Rosé of Blackpink Chart History (Taiwan Songs)|magazine=[[Billboard (magazine)|Billboard]]|access-date=29 September 2026|archive-date=29 September 2026|archive-url=https://web.archive.org/web/20260929114424/https://www.billboard.com/artist/rose-blackpink/chart-history/i44/|url-status=live}}
+* "Hard to Love": {{cite magazine|url=https://www.billboard.com/artist/blackpink/chart-history/i44/|title=Blackpink Chart History (Taiwan Songs)|magazine=[[Billboard (magazine)|Billboard]]|access-date=12 March 2026|archive-date=12 March 2026|archive-url=https://web.archive.org/web/20260312023136/https://www.billboard.com/artist/blackpink/chart-history/i44/|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[UK Singles Chart|UK]]<br /><ref name="UK"/>
+! scope="col" style="width:2.75em;font-size:90%"|[[Billboard Hot 100|US]]<br /><ref name="US">{{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/hsi/|title=Rosé of Blackpink Chart History (Billboard Hot 100)|magazine=[[Billboard (magazine)|Billboard]]|access-date=8 July 2025|archive-date=8 July 2025|archive-url=https://web.archive.org/web/20250708034747/https://www.billboard.com/artist/rose-blackpink/chart-history/hsi/|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Billboard Global 200|WW]]<br /><ref name="WW">Peaks on the ''Billboard'' Global 200:
+* All except noted: {{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/glo/|title=Rosé of Blackpink Chart History (Billboard Global 200)|magazine=[[Billboard (magazine)|Billboard]]|access-date=29 September 2026|archive-date=30 September 2026|archive-url=https://web.archive.org/web/20260930020354/https://www.billboard.com/artist/rose-blackpink/chart-history/glo/|url-status=live}}
+* "Hard to Love": {{cite magazine|url=https://www.billboard.com/artist/blackpink/chart-history/glo/|title=Blackpink Chart History (Billboard Global 200)|magazine=[[Billboard (magazine)|Billboard]]|access-date=12 March 2026|archive-date=12 March 2026|archive-url=https://web.archive.org/web/20260312021725/https://www.billboard.com/artist/blackpink/chart-history/glo/|url-status=live}}</ref>
+|-
+! scope="row" | "[[On the Ground]]"
+| rowspan="2" | 2021
+| 4 || —{{efn-ua|"On the Ground" did not enter the NZ Top 40 Singles Chart, but peaked at number 15 on the [[Official Aotearoa Music Charts#Aotearoa charts|NZ Top 20 Aotearoa Singles Chart]].<ref name="NZSingles"/>}} || 31 || 35 || 1 || 1 || — || 43 || 70 || 1
+|
+* US: 7,500<ref name="OTG BB">{{cite magazine|last=Frankenberg|first=Eric|url=https://www.billboard.com/articles/business/chart-beat/9546075/how-rose-on-the-ground-dominated-internationally/|title=How Rose's 'On the Ground' Dominated Internationally to Debut Atop Billboard's Global Charts|magazine=Billboard|date=25 March 2021|access-date=27 March 2021|archive-date=26 March 2021|archive-url=https://web.archive.org/web/20210326120747/https://www.billboard.com/articles/business/chart-beat/9546075/how-rose-on-the-ground-dominated-internationally|url-status=live}}</ref>
+* WW: 29,000<ref name="OTG BB"/>
+|
+* RMNZ: Gold{{Certification Cite Ref|region=New Zealand|artist=Rosé|type=single|source=radioscope|access-date=9 July 2026|refname="Radioscope-singles"}}
+| rowspan="2" | ''R''
+|-
+! scope="row" | "[[Gone (Rosé song)|Gone]]"
+| 6 || —{{efn-ua|"Gone" did not enter the NZ Top 40 Singles Chart, but peaked at number 18 on the NZ Top 20 Aotearoa Singles Chart.<ref name="NZSingles"/>}} || 63 || 77 || 1 || 2 || — || —{{efn-ua|"Gone" did not enter the UK Singles Chart, but peaked at number 41 on the [[UK Singles Sales Chart]].<ref name="UK"/>}} || —{{efn-ua|"Gone" did not enter the ''Billboard'' Hot 100, but peaked at number 15 on the [[Digital Song Sales]] chart.<ref>{{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/hds/|title=Rosé of Blackpink Chart History (Digital Song Sales)|magazine=[[Billboard (magazine)|Billboard]]|access-date=23 November 2024}}</ref>}} || 29
+|
+* WW: 25,000<ref name="On the Ground Global 200">{{cite magazine|last1=Trust|first1=Gary|title=Rose's 'On the Ground' Blasts In Atop Both Billboard Global Charts|url=https://www.billboard.com/articles/news/9544420/rose-on-the-ground-debuts-number-one-global-charts/|magazine=Billboard|date=22 March 2021|access-date=23 March 2021|archive-date=22 March 2021|archive-url=https://web.archive.org/web/20210322222014/https://www.billboard.com/articles/news/9544420/rose-on-the-ground-debuts-number-one-global-charts/|url-status=live}}</ref>
+|-
+! scope="row" | "[[APT. (song)|APT.]]"<br/>{{small|(with [[Bruno Mars]])}}
+| rowspan="3" | 2024
+| 1 || 1 || 1 || 1 || 1 || 1 || 1 || 2 || 3 || 1
+|
+* US: 29,100<!--14,000 + 6,000 + 6,000 + 3,100--><ref>US sales of "APT.":
+* {{cite magazine|url=https://www.billboard.com/lists/morgan-wallen-love-somebody-hot-100-number-one-debut/|title=Morgan Wallen's "Love Somebody" Launches at No. 1 on Billboard Hot 100|last=Trust|first=Gary|magazine=Billboard|date=28 October 2024|access-date=28 October 2024|archive-date=28 October 2024|archive-url=https://archive.today/20241028175947/https://www.billboard.com/lists/morgan-wallen-love-somebody-hot-100-number-one-debut/love-somebody-streams-airplay-sales/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/lists/lady-gaga-bruno-mars-die-with-a-smile-number-one-hot-100/|title=Lady Gaga & Bruno Mars' 'Die With a Smile' Hits No. 1 on Billboard Hot 100|magazine=Billboard|date=6 January 2025|access-date=6 January 2025|archive-date=6 January 2025|archive-url=https://web.archive.org/web/20250106204721/https://www.billboard.com/lists/lady-gaga-bruno-mars-die-with-a-smile-number-one-hot-100/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/lists/lady-gaga-bruno-mars-die-with-a-smile-hot-100-number-one-third-week|title=Lady Gaga & Bruno Mars' 'Die With a Smile' Scores Third Week at No. 1 on Billboard Hot 100|magazine=Billboard|date=21 January 2025|access-date=21 January 2025|archive-date=21 January 2025|archive-url=https://web.archive.org/web/20250121161145/https://www.billboard.com/lists/lady-gaga-bruno-mars-die-with-a-smile-hot-100-number-one-third-week/|url-status=live}}
+* {{cite magazine|last=McIntyre|first=Hugh|url=https://www.forbes.com/sites/hughmcintyre/2026/02/11/ross-biggest-solo-single-surges-more-than-300-in-sales-post-grammys/|title=Rosé's Biggest Solo Single Surges More Than 300% In Sales Post-Grammys|magazine=[[Forbes]]|date=11 February 2026|access-date=11 February 2026|archive-date=24 February 2026|archive-url=https://web.archive.org/web/20260224172959/https://www.forbes.com/sites/hughmcintyre/2026/02/11/ross-biggest-solo-single-surges-more-than-300-in-sales-post-grammys/|url-status=live}}</ref>
+* WW: 272,000<!--29,000 + 17,000 + 14,000 + 14,000 + 13,000 + 20,000 + 18,000 + 18,000 + 18,000 + 19,000 + 17,000 + 11,000 + 10,000 + 17,000 + 11,000 + 8,000 + 7,000 + 6,000 + 5,000--><ref>Global sales of "APT.":
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-1-global-charts-debut-1235812991/|title=Penthouse 'APT.': ROSÉ & Bruno Mars Debut at No. 1 on Billboard Global Charts|magazine=Billboard|date=28 October 2024|access-date=28 October 2024|archive-date=28 October 2024|archive-url=https://archive.today/20241028185047/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-1-global-charts-debut-1235812991/|url-status=live}}
+* {{Cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-1-global-charts-second-week-1235819774/|title=ROSÉ & Bruno Mars' 'APT.' Adds Second Week at No. 1 on Billboard Global Charts, Sets Record Streaming Streak|magazine=Billboard|date=4 November 2024|access-date=4 November 2024|archive-date=4 November 2024|archive-url=https://archive.today/20241104193528/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-1-global-charts-second-week-1235819774/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-global-charts-third-week-1235825809/|title=ROSÉ & Bruno Mars' 'APT.' Leases Third Week at No. 1 on Billboard Global Charts|magazine=Billboard|date=11 November 2024|access-date=11 November 2024|archive-date=11 November 2024|archive-url=https://archive.today/20241111203811/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-global-charts-third-week-1235825809/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-fourth-week-1235832221|title=ROSÉ & Bruno Mars' 'APT.' Rents Fourth Week at No. 1 on Billboard Global Charts|magazine=Billboard|date=18 November 2024|access-date=18 November 2024|archive-date=18 November 2024|archive-url=https://web.archive.org/web/20241118221059/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-fourth-week-1235832221/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-global-charts-fifth-week-1235838427/|title=ROSÉ & Bruno Mars' 'APT.' No. 1 on Billboard Global Charts for Fifth Week|magazine=Billboard|date=25 November 2024|access-date=25 November 2024|archive-date=25 November 2024|archive-url=https://web.archive.org/web/20241125203946/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-global-charts-fifth-week-1235838427/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-sixth-week-1235842262/|title=ROSÉ & Bruno Mars' 'APT.' Cozies Up to Sixth Week at No. 1 on Billboard Global Charts|magazine=Billboard|date=2 December 2024|access-date=2 December 2024|archive-date=2 December 2024|archive-url=https://web.archive.org/web/20241202213441/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-sixth-week-1235842262/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-seventh-week-1235848752/|title=ROSÉ & Bruno Mars' 'APT.' Scores Seventh Week at No. 1 on Billboard Global Charts|magazine=Billboard|date=9 December 2024|access-date=9 December 2024|archive-date=9 December 2024|archive-url=https://web.archive.org/web/20241209204316/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-seventh-week-1235848752/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-eight-weeks-1235858038/|title=ROSÉ & Bruno Mars' 'APT.' Adds Eighth Week at No. 1 on Billboard Global Charts|magazine=Billboard|date=16 December 2024|access-date=16 December 2024|archive-date=16 December 2024|archive-url=https://web.archive.org/web/20241216194004/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-eight-weeks-1235858038/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-global-charts-ninth-week-1235864742/|title=ROSÉ & Bruno Mars' 'APT.' Notches Ninth Week at No. 1 on Billboard Global Charts|magazine=Billboard|date=23 December 2024|access-date=23 December 2024|archive-date=23 December 2024|archive-url=https://web.archive.org/web/20241223195529/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-global-charts-ninth-week-1235864742/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-10th-week-1235870263/|title=ROSÉ & Bruno Mars' 'APT.' Returns to No. 1 for 10th Week Atop Billboard Global Charts|magazine=Billboard|date=6 January 2025|access-date=6 January 2025|archive-date=6 January 2025|archive-url=https://web.archive.org/web/20250106213615/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-10th-week-1235870263/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-11th-week-1235874998/|title=ROSÉ & Bruno Mars' 'APT.' Tops Billboard Global Charts for 11th Week|magazine=Billboard|date=13 January 2025|access-date=13 January 2025|archive-date=13 January 2025|archive-url=https://web.archive.org/web/20250113213456/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-11th-week-1235874998/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-excl-us-number-one-12th-week-1235879549/|title=ROSÉ & Bruno Mars' 'APT.' No. 1 on Billboard Global Excl. U.S. Chart for 12th Week|magazine=Billboard|date=21 January 2025|access-date=21 January 2025|archive-date=21 January 2025|archive-url=https://web.archive.org/web/20250121201146/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-excl-us-number-one-12th-week-1235879549/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-excl-us-chart-number-one-13th-week-1235885058/|title=ROSÉ & Bruno Mars' 'APT.' No. 1 on Billboard Global Excl. U.S. Chart for 13th Week
+|magazine=Billboard|date=27 January 2025|access-date=27 January 2025|archive-date=27 January 2025|archive-url=https://web.archive.org/web/20250127195505/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-excl-us-chart-number-one-13th-week-1235885058/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-record-14th-week-number-one-global-excl-us-chart-1235891562/|title=ROSÉ & Bruno Mars' 'APT.' Spends Record-Tying 14th Week No. 1 on Billboard Global Excl. U.S. Chart
+|magazine=Billboard|date=3 February 2025|access-date=3 February 2025|archive-date=3 February 2025|archive-url=https://web.archive.org/web/20250203220015/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-record-14th-week-number-one-global-excl-us-chart-1235891562/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-record-15th-week-number-one-global-excl-us-chart-1235897470/|title=ROSÉ & Bruno Mars' 'APT.' Breaks Record With 15th Week at No. 1 on Billboard Global Excl. U.S. Chart|magazine=Billboard|date=10 February 2025|access-date=10 February 2025|archive-date=10 February 2025|archive-url=https://web.archive.org/web/20250210202918/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-record-15th-week-number-one-global-excl-us-chart-1235897470/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-excl-us-16th-week-number-one-1235913953/|title=ROSÉ & Bruno Mars' 'APT.' Adds Record-Extending 16th Week at No. 1 on Billboard Global Excl. U.S. Chart|magazine=Billboard|date=3 March 2025|access-date=3 March 2025|archive-date=3 March 2025|archive-url=https://web.archive.org/web/20250303191913/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-excl-us-16th-week-number-one-1235913953/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-17th-week-number-one-global-excl-us-chart-1235919088/|title=ROSÉ & Bruno Mars' 'APT.' Leases Record-Extending 17th Week at No. 1 on Billboard Global Excl. U.S. Chart|magazine=Billboard|date=10 March 2025|access-date=10 March 2025|archive-date=10 March 2025|archive-url=https://web.archive.org/web/20250310182848/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-17th-week-number-one-global-excl-us-chart-1235919088/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-18-weeks-global-excl-us-1235930139/|title=ROSÉ & Bruno Mars' 'APT.' Adds Record-Extending 18th Week at No. 1 on Billboard Global Excl. U.S. Chart|magazine=Billboard|date=24 March 2025|access-date=24 March 2025|archive-date=28 March 2025|archive-url=https://web.archive.org/web/20250328195926/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-number-one-18-weeks-global-excl-us-1235930139/|url-status=live}}
+* {{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-19th-week-number-one-global-excl-us-1235935891/|title=ROSÉ & Bruno Mars' 'APT.' Notches Record-Extending 19th Week at No. 1 on Billboard Global Excl. U.S. Chart|magazine=Billboard|date=31 March 2025|access-date=31 March 2025|archive-date=31 March 2025|archive-url=https://web.archive.org/web/20250331192921/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-19th-week-number-one-global-excl-us-1235935891/|url-status=live}}
+</ref>
+|
+* KMCA: Platinum{{Certification Cite Ref|region=South Korea|type=single|streaming=true|access-date=5 August 2026|refname="KMCAStreaming"}}
+* RMNZ: 5× Platinum<ref name="Radioscope-singles"/>
+* [[Australian Recording Industry Association|{{abbr|ARIA|Australian certification}}]]: 8× Platinum<ref name="ARIA25s">{{cite certification|region=Australia|type=single|certyear=2025|access-date=8 July 2025}}</ref>
+* BPI: 3× Platinum<ref name="BPI"/>
+* MC: 9× Platinum<ref name="MC"/>
+* [[Recording Industry Association of America|{{abbr|RIAA|American certification}}]]: 5× Platinum{{Certification Cite Ref|region=United States|type=single|title=APT.|artist=Rosé & Bruno Mars|access-date=2 June 2026}}
+| rowspan="3" | ''Rosie''
+|-
+! scope="row" | "[[Number One Girl]]"
+| 12 || —{{efn-ua|"Number One Girl" did not enter the NZ Top 40 Singles Chart, but peaked at number 3 on the NZ Top 20 Aotearoa Singles Chart.<ref name="NZSingles"/>}} || 61 || 63 || 3 || 4 || 2 || 84 || —{{efn-ua|"Number One Girl" did not enter the ''Billboard'' Hot 100 but peaked at number 1 on the [[Bubbling Under Hot 100]] chart.<ref name="Bubbling">{{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/hbu/|title=Rosé of Blackpink Chart History (Bubbling Under Hot 100)|magazine=[[Billboard (magazine)|Billboard]]|access-date=29 September 2026|archive-date=30 September 2026|archive-url=https://web.archive.org/web/20260930020447/https://www.billboard.com/artist/rose-blackpink/chart-history/hbu/|url-status=live}}</ref>}} || 29
+|
+|
+* ARIA: Gold<ref name="ARIA25s"/>
+|-
+! scope="row" | "[[Toxic Till the End]]"
+| 4 || —{{efn-ua|"Toxic Till the End did not enter the NZ Top 40 Singles Chart, but peaked at number 3 on the NZ Top 20 Aotearoa Singles Chart.<ref name="NZSingles"/>}} || 31 || 54 || 3 || 2 || 2 || 72 || 90 || 15
+|
+* WW: 4,000<ref>{{cite magazine|last=Trust|first=Gary|url=https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-eight-weeks-1235858038/|title=ROSÉ & Bruno Mars' 'APT.' Adds Eighth Week at No. 1 on Billboard Global Charts|magazine=Billboard|date=16 December 2024|access-date=16 December 2024|archive-date=16 December 2024|archive-url=https://web.archive.org/web/20241216194004/https://www.billboard.com/music/chart-beat/rose-bruno-mars-apt-global-charts-number-one-eight-weeks-1235858038/|url-status=live}}</ref>
+|
+* KMCA: Platinum<ref name="KMCAStreaming"/>
+* RMNZ: Gold<ref name="Radioscope-singles"/>
+* ARIA: Platinum<ref name="ARIA26s">{{cite web|url=https://www.dropbox.com/scl/fo/orr9fphn3kyhykimwm11l/ANe116WrpfRhJZ3IqexrVeQ/July%20Single%20Accreds%202026.pdf?rlkey=b5et6u9n5p7f3gkxgmqhivbyf&st=yvoxlbdn&dl=0|title=ARIA Charts – Accreditations – 2026 Singles|publisher=[[Australian Recording Industry Association]]|access-date=7 August 2026}}</ref>
+* MC: Gold<ref name="MC"/>
+|-
+! scope="row" | "[[Messy (Rosé song)|Messy]]"
+| rowspan="2" | 2025
+| 96 || —{{efn-ua|"Messy" did not enter the NZ Top 40 Singles Chart, but peaked at number 5 on the NZ Top 20 Aotearoa Singles Chart.<ref name="NZSingles"/>}} || 84 || 71 || 6 || 6 || 2 || 100 || —{{efn-ua|"Messy" did not enter the ''Billboard'' Hot 100 but peaked at number 9 on the Bubbling Under Hot 100 chart.<ref name="Bubbling"/>}} || 34
+|
+|
+| ''[[F1 the Album]]''
+|-
+! scope="row" | "[[On My Mind (Alex Warren and Rosé song)|On My Mind]]"<br/>{{small|(with [[Alex Warren]])}}
+| —{{Efn-ua|"On My Mind" did not enter the Circle Digital Chart, but peaked at number 38 on the Circle Download Chart.<ref>{{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=S1020&targetTime=26&hitYear=2025&termGbn=week&yearTime=3|title=2025 Week 26 Download Chart|date=22–28 June 2025|publisher=[[Circle Chart]]|language=ko|access-date=4 July 2025|archive-date=4 July 2025|archive-url=https://web.archive.org/web/20250704130755/https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=S1020&targetTime=26&hitYear=2025&termGbn=week&yearTime=3|url-status=live}}</ref>}} || —{{efn|group=upper-alpha|"On My Mind" did not enter the NZ Top 40 Singles Chart, but peaked at number 10 on the [[Official Aotearoa Music Charts#Hot Singles chart|NZ Hot 40 Singles Chart]].<ref>{{cite web|url=https://aotearoamusiccharts.co.nz/artists/alex-warren-and-rose/gqwstonbbtas/singles|title=Alex Warren And ROSÉ Singles|publisher=[[Official Aotearoa Music Charts]]|access-date=4 July 2025|archive-date=4 July 2025|archive-url=https://web.archive.org/web/20250704130359/https://aotearoamusiccharts.co.nz/artists/alex-warren-and-rose/gqwstonbbtas/singles|url-status=live}}</ref>}} || 91 || 60 || — || — || — || 37 || 60 || 57
+| 
+|
+* MC: Gold<ref name="MC"/>
+| ''[[You'll Be Alright, Kid]]''
+|-
+! scope="row" | "[[New Trick]]"
+| 2026
+| 82 || —{{efn-ua|"New Trick" did not enter the NZ Top 40 Singles Chart, but peaked at number 11 on the NZ Top 20 Aotearoa Singles Chart.<ref name="NZSingles"/>}} || — || — || — || 10 || 3 || —{{efn-ua|"New Trick" did not enter the UK Singles Chart, but peaked at number 21 on the [[UK Singles Sales Chart]].<ref name="UK"/>}} || —{{efn-ua|"New Trick" did not enter the ''Billboard'' Hot 100 but peaked at number 10 on the Bubbling Under Hot 100 chart.<ref name="Bubbling"/>}} || 179
+|
+|
+| {{Non-album single}}
+|-
+| colspan="15" style="font-size:90%" | "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+==Other charted songs==
+{| class="wikitable plainrowheaders" style="text-align:center"
+|+ List of other charted songs, with year released, selected chart positions, sales, and album name
+! scope="col" rowspan="2" style="width:12em"| Title
+! scope="col" rowspan="2" style="width:2em"| Year
+! scope="col" colspan="10"| Peak chart positions
+! scope="col" rowspan="2" style="width:10em"| Sales
+! scope="col" rowspan="2" style="width:7em" | Album
+|-
+! scope="col" style="width:2.75em;font-size:90%"|[[Circle Digital Chart|KOR]]<br/ ><ref>Peaks on the Circle Digital Chart (formerly Gaon Digital Chart):
+* "Without You": {{cite web|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=ALL&targetTime=39&hitYear=2012&termGbn=week|script-title=ko:2012년 39주차 Digital Chart|trans-title=2012 Week 39 Digital Chart|date=16–22 September 2012|publisher=[[Gaon Music Chart]]|access-date=28 May 2019|language=ko|archive-date=25 November 2016|archive-url=https://web.archive.org/web/20161125050200/http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&serviceGbn=ALL&targetTime=39&hitYear=2012&termGbn=week|url-status=live}}
+* "Hard to Love": {{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=39&hitYear=2022&termGbn=week&yearTime=3|title=2022 Week 39 Digital Chart|date=18-24 September 2022|publisher=[[Circle Chart]]|access-date=29 September 2022|language=ko|archive-date=29 September 2022|archive-url=https://web.archive.org/web/20220929022213/https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=39&hitYear=2022&termGbn=week&yearTime=3|url-status=live}}
+* Songs from ''Rosie'': {{cite web|url=https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=50&hitYear=2024&termGbn=week&yearTime=3|title=2024 Week 50 Digital Chart|date=8–14 December 2024|publisher=[[Circle Chart]]|language=ko|access-date=19 December 2024|archive-date=19 December 2024|archive-url=https://web.archive.org/web/20241219044721/https://circlechart.kr/page_chart/onoff.circle?nationGbn=T&serviceGbn=ALL&targetTime=50&hitYear=2024&termGbn=week&yearTime=3|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Official Aotearoa Music Charts#Aotearoa charts|NZ<br />Aot.]]<br /><ref name="NZSingles"/> 
+! scope="col" style="width:2.75em;font-size:90%"|[[ARIA Charts|AUS]]<br /><ref>Peaks on the ARIA Top 100 Singles Chart:
+* "Hard to Love": {{cite magazine|title=The ARIA Report: Week Commencing 26 September 2022|magazine=The ARIA Report|publisher=[[Australian Recording Industry Association]]|issue=1699|page=4|date=26 September 2022}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Canadian Hot 100|CAN]]<br /><ref name="CAN"/>
+! scope="col" style="width:2.75em;font-size:90%"|[[Hong Kong Songs|HK]]<br /><ref>Peaks on ''Billboard'' Hong Kong Songs:
+* All except noted: {{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/i45/|title=Rosé of Blackpink Chart History (Hong Kong Songs)|magazine=[[Billboard (magazine)|Billboard]]|access-date=29 September 2026|archive-date=30 September 2026|archive-url=https://web.archive.org/web/20260930025703/https://www.billboard.com/artist/rose-blackpink/chart-history/i45/|url-status=live}}
+* "Hard to Love": {{cite magazine|url=https://www.billboard.com/artist/blackpink/chart-history/i45/|title=Blackpink Chart History (Hong Kong Songs)|magazine=[[Billboard (magazine)|Billboard]]|access-date=12 March 2026|archive-date=12 March 2026|archive-url=https://web.archive.org/web/20260312022724/https://www.billboard.com/artist/blackpink/chart-history/i45/|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Recording Industry Association of Malaysia|MLY]]<br /><ref>Peaks on the RIM Charts:
+* Songs from ''Rosie'': {{cite web|title=TOP 20 Most Streamed International Singles In Malaysia Week 50 (06/12/2024-12/12/2024)|url=https://www.facebook.com/RecordingIndustryMalaysia/posts/pfbid0QNLm8MK5gTNSBpURimkCFff2GfNP6ueYAqwYyg4bzEGHDj8y5ZtVy3vrb2hPdnuxl|publisher=[[Recording Industry Association of Malaysia]]|date=21 December 2024|access-date=21 December 2024|archive-date=21 December 2024|archive-url=https://web.archive.org/web/20241221173536/https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FRecordingIndustryMalaysia%2Fposts%2Fpfbid0QNLm8MK5gTNSBpURimkCFff2GfNP6ueYAqwYyg4bzEGHDj8y5ZtVy3vrb2hPdnuxl|url-status=live}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Philippines Hot 100|PHL<br />Hot]]<br />{{Efn-ua|Includes ''Billboard'' [[Philippines Songs]] (discontinued since June 29, 2024) and the subsequent ''Billboard'' [[Philippines Hot 100]] (relaunched in July 6, 2024).<ref>Peaks on ''Billboard'' Philippines Songs and Philippines Hot 100:
+* All except noted: {{cite magazine|url=https://www.billboard.com/artist/rose-blackpink/chart-history/phs/|title=Rosé of Blackpink Chart History (Billboard Philippines Hot 100)|magazine=[[Billboard (magazine)|Billboard]]|access-date=1 January 2025|archive-date=2 January 2025|archive-url=https://web.archive.org/web/20250102033055/https://www.billboard.com/artist/rose-blackpink/chart-history/phs/|url-status=live}}
+* "Hard to Love": {{cite magazine|url=https://www.billboard.com/artist/blackpink/chart-history/i42/|title=Blackpink Chart History (Philippines Songs)|magazine=[[Billboard (magazine)|Billboard]]|access-date=26 September 2022|archive-date=12 December 2023|archive-url=https://web.archive.org/web/20231212184810/https://www.billboard.com/artist/blackpink/chart-history/i42/|url-status=live}}</ref>}}
+! scope="col" style="width:2.75em;font-size:90%"|[[Recording Industry Association Singapore|SGP]]<br /><ref>Peaks on the RIAS Top Streaming Chart:
+* "Hard to Love": {{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=RIAS Top Charts Week 38 (16 - 22 Sep 2022)|publisher=[[Recording Industry Association Singapore]]|access-date=27 September 2022|archive-date=27 September 2022|archive-url=https://web.archive.org/web/20220927073718/http://www.rias.org.sg/rias-top-charts/}}
+* Songs from ''Rosie'': {{cite web|url=https://www.rias.org.sg/rias-top-charts/|title=RIAS Top Charts Week 50 (6 - 12 Dec 2024)|publisher=[[Recording Industry Association Singapore]]|access-date=17 December 2024|archive-date=17 December 2024|archive-url=https://archive.today/20241217065658/https://www.rias.org.sg/rias-top-charts/}}</ref>
+! scope="col" style="width:2.75em;font-size:90%"|[[Taiwan Songs|TWN]]<br /><ref name="TWN"/>
+! scope="col" style="width:2.75em;font-size:90%"|[[Billboard Global 200|WW]]<br /><ref name="WW"/>
+|-
+! scope="row" | "Without You" ({{korean|hangul=결국|labels=no}})<br />{{small|([[G-Dragon]] featuring Rosé)}}{{Efn-ua|Credited as "? of YG New Girl Group" at the time of the release.<ref name="wy dl year"/>}}
+| 2012
+| 10 || — || — || — || — || — || — || — || — || — 
+|
+* KOR: 646,074<ref name="wy dl year">{{cite web|archive-url=https://web.archive.org/web/20160819003852/http://gaonchart.co.kr/main/section/chart/online.gaon?pageNo=3&serviceGbn=S1020&termGbn=year&hitYear=2012&targetTime=12&nationGbn=K|url=http://gaonchart.co.kr/main/section/chart/online.gaon?nationGbn=T&pageNo=3&serviceGbn=S1020&targetTime=2012&hitYear=2012&termGbn=year|title=Gaon Download Chart of 2012|archive-date=19 August 2016|access-date=29 May 2019}}</ref>
+| ''[[One of a Kind (G-Dragon EP)|One of a Kind]]''
+|-
+! scope="row" | "[[Hard to Love (Blackpink song)|Hard to Love]]"{{Efn-ua|Credited under Blackpink but is a solo track performed by Rosé.}}
+| 2022
+| 87 || —{{efn-ua|"Hard to Love" did not enter the NZ Top 20 Aotearoa Singles Chart, but peaked at number 6 on the [[Official Aotearoa Music Charts#Hot Singles chart|NZ Hot 40 Singles Chart]].<ref>{{cite web|url=https://aotearoamusiccharts.co.nz/artists/blackpink/ymhmpoobamof/singles|title=BLACKPINK Singles|publisher=[[Official Aotearoa Music Charts]]|access-date=6 March 2026|archive-date=6 March 2026|archive-url=https://web.archive.org/web/20260306035616/https://aotearoamusiccharts.co.nz/artists/blackpink/ymhmpoobamof/singles|url-status=live}}</ref>}} || 65 || 68 || 12 || — || 7 || 5 || 13 || 27
+|
+| ''[[Born Pink]]''
+|-
+! scope="row" | "3am"
+| rowspan="9" | 2024
+| 79 || 13 || — || — || 18 || 11 || 84 || 14 || 19 || 165
+|
+| rowspan="9" | ''Rosie''
+|-
+! scope="row" | "Two Years"
+| 84 || 17 || — || — || 17 || 9 || 95 || 13 || 21 || 183
+|
+|-
+! scope="row" | "Drinks or Coffee"
+| 83 || 11 || — || — || 15 || 10 || 73 || 12 || 20 || 151
+|
+|-
+! scope="row" | "Gameboy"
+| 77 || 18 || — || — || 19 || 15 || — || 20 || 25 || 177
+|
+|-
+! scope="row" | "Stay a Little Longer"
+| 88 || 20 || — || — || 20 || 13 || 94 || 18 || — || 198
+|
+|-
+! scope="row" | "Not the Same"
+| 116 || — || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Call It the End"
+| 107 || — || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Too Bad for Us"
+| 115 || — || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Dance All Night"
+| 114 || — || — || — || — || — || — || — || — || —
+|
+|-
+| colspan="14" style="font-size:90%" | "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+==Songwriting credits==
+All song credits are adapted from the [[Korea Music Copyright Association]] and [[American Society of Composers, Authors and Publishers]] databases, unless otherwise noted.<ref>{{cite web|title=Songs Registered Under ROSÉ/로제|url=https://www.komca.or.kr/srch2/srch_01_popup_mem_right.jsp?S_MB_CD=10030226|publisher=[[Korea Music Copyright Association]] (KOMCA)|access-date=12 May 2025|archive-date=3 June 2021|archive-url=https://web.archive.org/web/20210603091713/https://www.komca.or.kr/srch2/srch_01_popup_mem_right.jsp?S_MB_CD=10030226|url-status=live}}</ref><ref>{{cite web|title=Songs Registered Under Park Chae Young|url=https://www.ascap.com/repertory#/ace/writer/1094986798/PARK%20CHAE%20YOUNG|publisher=[[American Society of Composers, Authors and Publishers]] (ASCAP)|access-date=29 May 2026|archive-date=29 May 2025|archive-url=https://web.archive.org/web/20250529164500/https://www.ascap.com/repertory#/ace/writer/1094986798/PARK%20CHAE%20YOUNG|url-status=live}}</ref>
+
+{| class="wikitable sortable plainrowheaders" 
+|+ List of songs, with year released, artist name, and album name
+! scope="col" rowspan="2" | Year
+! scope="col" rowspan="2" | Artist
+! scope="col" rowspan="2" | Song
+! scope="col" rowspan="2" | Album
+! scope="col" colspan="2" | [[Lyricist]]
+! scope="col" colspan="2" | [[Musical composition|Composition]] 
+|-
+! Credited
+! style="width:17em"| With
+!Credited
+! style="width:17em"| With 
+|-
+! scope="row" rowspan="2" | 2021
+| rowspan="2" | Rosé 
+| "On the Ground"
+| rowspan="2" | ''R''
+| {{Ya}}
+| style="text-align:center"| {{small|[[Amy Allen (songwriter)|Amy Allen]], [[Jon Bellion]], Jorgen Odegard, Raul Cubina, [[Teddy Park|Teddy]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Jon Bellion, Jorgen Odegard, Raul Cubina, Teddy}}
+|-
+| "Gone"
+| {{Ya}}
+| style="text-align:center"| {{small|[[Brian Lee (songwriter)|Brian Lee]], J. Lauryn, Teddy}}
+| {{Ya}}
+| style="text-align:center"| {{small|Brian Lee, J. Lauryn, Teddy}}
+|-
+! scope="row" | 2022
+| rowspan="2" | Blackpink
+| "[[Yeah Yeah Yeah (Blackpink song)|Yeah Yeah Yeah]]"
+| ''Born Pink''
+| {{Ya}}
+| style="text-align:center"| {{small|VVN, [[Stony Skunk|Kush]], [[Jisoo]]}}
+| {{Na}}
+| {{N/A|N/A}}
+|-
+! scope="row" | 2023
+| "[[The Girls (Blackpink song)|The Girls]]"
+| {{Non-album single}}
+| {{Ya}}
+| style="text-align:center"| {{small|Danny Chung, [[Jennie (singer)|Jennie]], [[Madison Love]], [[Melanie Fontana]], Michel Schulz, [[Ryan Tedder]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Danny Chung, Jennie, Madison Love, Melanie Fontana, Michel Schulz, Ryan Tedder}}
+|-
+! scope="row" rowspan="13" | 2024
+| rowspan="5" | Rosé
+| "Number One Girl"
+| rowspan="13" | ''Rosie''
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Bruno Mars, [[D'Mile|Dernst Emile II]], [[Carter Lang]], Dylan Wiggins, Omer Fedi}}
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Bruno Mars, Dernst Emile II, Carter Lang, Dylan Wiggins, Omer Fedi}}
+|-
+| "3AM"
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Jacob Weinberg, [[Raul Cubina]], [[Ojivolta|Mark Williams]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Jacob Weinberg, Raul Cubina, Mark Williams}}
+|-
+| "Two Years"
+| {{Ya}}
+| style="text-align:center"| {{small|[[Aldae|Gregory Aldae Hein]], [[Michael Pollack (songwriter)|Michael Pollack]], Isaiah Tejada, [[Jordan K. Johnson]], [[Stefan Johnson]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Gregory Aldae Hein, Michael Pollack, Isaiah Tejada, Jordan K. Johnson, Stefan Johnson}}
+|-
+| "Toxic Till the End"
+| {{Ya}}
+| style="text-align:center"| {{small|Michael Pollack, [[Emily Warren]], Evan Blair}}
+| {{Ya}}
+| style="text-align:center"| {{small|Michael Pollack, Emily Warren, Evan Blair}}
+|-
+| "Drinks or Coffee"
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Omer Fedi, Carter Lang, Dylan Wiggins, [[Blake Slatkin]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Omer Fedi, Carter Lang, Dylan Wiggins, Blake Slatkin}}
+|-
+| Rosé and Bruno Mars
+| "APT."
+| {{Ya}}
+| style="text-align:center"| {{small|Bruno Mars, Amy Allen, [[Brody Brown|Christopher Brody Brown]], [[Cirkut|Henry Walter]], [[Mike Chapman|Michael Chapman]], [[Nicky Chinn|Nicholas Chinn]], [[Omer Fedi]], [[Philip Lawrence (songwriter)|Phillip Lawrence]], [[Rogét Chahayed]], [[Theron Thomas]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Bruno Mars, Amy Allen, Christopher Brody Brown, Henry Walter, Michael Chapman, Nicholas Chinn, Omer Fedi, Phillip Lawrence, Rogét Chahayed, Theron Thomas}}
+|-
+| rowspan="8" | Rosé
+| "Gameboy"
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, [[Rob Bisel]], Raul Cubina, Gregory Aldae Hein, Mark Williams}}
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Rob Bisel, Raul Cubina, Gregory Aldae Hein, Mark Williams}}
+|-
+| "Stay a Little Longer"
+| {{Ya}}
+| style="text-align:center"| {{small|[[Sarah Aarons]], Andrew Wells}}
+| {{Ya}}
+| style="text-align:center"| {{small|Sarah Aarons, Andrew Wells}}
+|-
+| "Not the Same"
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Rob Bisel, Raul Cubina, Mark Williams}}
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Rob Bisel, Raul Cubina, Mark Williams}}
+|-
+| "Call It the End"
+| {{Ya}}
+| style="text-align:center"| {{small|Elof Loelv, Michael Pollack, Emily Warren, Griff Clawson}}
+| {{Ya}}
+| style="text-align:center"| {{small|Elof Loelv, Michael Pollack, Emily Warren, Griff Clawson}}
+|-
+| "Too Bad for Us"
+| {{Ya}}
+| style="text-align:center"| {{small|[[Jason Evigan]], [[Wayne Hector]], [[Gian Stone]], [[Freddy Wexler]], [[Ben Fielding]], Dean Ussher}}
+| {{Ya}}
+| style="text-align:center"| {{small|Jason Evigan, Wayne Hector, Gian Stone, Freddy Wexler, Ben Fielding, Dean Ussher}}
+|-
+| "Dance All Night"
+| {{Ya}}
+| style="text-align:center"| {{small|[[Mozella|Maureen MacDonald]], [[Greg Kurstin]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Maureen MacDonald, Greg Kurstin}}
+|-
+| "Vampirehollie"
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Henry Walter, Omer Fedi}}
+| {{Ya}}
+| style="text-align:center"| {{small|Amy Allen, Henry Walter, Omer Fedi}}
+|-
+! scope="row" rowspan="2" | 2025
+| "Messy"
+| ''F1 the Album''
+| {{Ya}}
+| style="text-align:center"| {{small|Cleo Tighe, [[Delacey]], [[Peter Rycroft]], [[Burns (musician)|Matthew James Burns]]}}
+| {{Ya}}
+| style="text-align:center"| {{small| Cleo Tighe, Delacey, Peter Rycroft, Matthew James Burns}}
+|-
+| Alex Warren and Rosé
+| "On My Mind"
+| ''You'll Be Alright, Kid''
+| {{Ya}}
+| style="text-align:center"| {{small|[[Alex Warren]], [[Eskeerdo|Alexander Izquierdo]], [[John Ryan (musician)|John Ryan]], [[Ammo (record producer)|Joshua Coleman]]}}
+| {{Ya}}
+| style="text-align:center"| {{small|Alex Warren, Alexander Izquierdo, John Ryan, Joshua Coleman}}
+|-
+! scope="row" rowspan="2" | 2026
+| Blackpink
+| "[[Go (Blackpink song)|Go]]"
+| ''[[Deadline (EP)|Deadline]]''
+| {{Ya}}
+| style="text-align:center"| {{small|Jennie, Jisoo, [[Lisa (rapper)|Lisa]], [[Chris Martin]], Henry Walter, Danny Chung}}
+| {{Ya}}
+| style="text-align:center"| {{small|Chris Martin, Henry Walter}}
+|-
+| Rosé
+| "New Trick"
+| {{N/A|Non-album single}}
+| {{Ya}}
+| style="text-align:center"| {{small|Andrew Wells, Amy Allen}}
+| {{Ya}}
+| style="text-align:center"| {{small|Andrew Wells, Amy Allen}}
+|}
+
+==Music videos==
+{| class="wikitable plainrowheaders" style="text-align:center"
+! scope="col" | Title
+! scope="col" | Year
+! scope="col" style="width:8em" | Director(s)
+! scope="col" | Length 
+! scope="col" style="width:1em"| {{abbr|Ref.|Reference}}
+|-
+! scope="row" | "On the Ground"
+| rowspan="2" | 2021
+| Han Sa-min
+| 3:09
+| style="text-align:center" | <ref>{{cite web|url=https://vimeo.com/523546256|title=ROSÉ – On The Ground|date=15 March 2021|publisher=Sa Min Han|via=Vimeo|access-date=16 March 2020|language=ko|archive-url=https://web.archive.org/web/20210324160513/https://vimeo.com/523546256|archive-date=24 March 2021|url-status=live}}</ref>
+|-
+! scope="row" | "Gone"
+| Kwon Yong-soo
+| 3:41
+| style="text-align:center" | <ref>{{cite web|url=https://www.instagram.com/p/CNRKcQHJTUv/|title=ROSÉ 'GONE' MV'|via=[[Instagram]]|author=KWON YONG SOO|date=5 April 2021|access-date=4 May 2021|archive-date=26 August 2021|archive-url=https://web.archive.org/web/20210826062018/https://www.instagram.com/accounts/login/|url-status=live}}</ref>
+|-
+! scope="row" | "APT."<br/>{{small|(with Bruno Mars)}}
+| rowspan="3" | 2024
+| Daniel Ramos and Bruno Mars
+| 2:53
+| style="text-align:center" | <ref>{{cite web|last=Ziwei|first=Puah|title=Watch BLACKPINK's Rosé and Bruno Mars rock it out in new music video for 'APT.'|url=https://www.nme.com/news/music/blackpink-rose-bruno-mars-music-video-for-apt-3803950|website=[[NME]]|date=18 October 2024|access-date=18 October 2024|archive-date=18 October 2024|archive-url=https://archive.today/20241018175804/https://www.nme.com/news/music/blackpink-rose-bruno-mars-music-video-for-apt-3803950|url-status=live}}</ref>
+|-
+! scope="row" | "Number One Girl"
+| Rosé
+| 3:38
+| style="text-align:center" | <ref>{{cite magazine|last=Delgado|first=Sara|date=22 November 2024|title=BLACKPINK's Rosé Directed the Video for 'Number One Girl' Herself |url=https://www.teenvogue.com/story/blackpink-rose-number-one-girl-music-video|url-status=live|archive-url=https://archive.today/20241122191955/https://www.teenvogue.com/story/blackpink-rose-number-one-girl-music-video|archive-date=22 November 2024|access-date=22 November 2024|magazine=[[Teen Vogue]]}}</ref>
+|-
+! scope="row" | "Toxic Till the End"
+| Ramez Silyan
+| 3:54
+| style="text-align:center" | <ref>{{cite magazine|last=Kaufman|first=Gil|title=Rosé Deals With an Intense Break Up/Make-Up Cycle in 'Toxic Till the End' Video: Watch|url=https://www.billboard.com/music/pop/rose-toxic-till-the-end-video-evan-mock-watch-1235846513/|magazine=[[Billboard (magazine)|Billboard]]|date=6 December 2024|access-date=6 December 2024|archive-date=6 December 2024|archive-url=https://web.archive.org/web/20241206174927/https://www.billboard.com/music/pop/rose-toxic-till-the-end-video-evan-mock-watch-1235846513/|url-status=live}}</ref>
+|-
+! scope="row" | "Messy"
+| rowspan="2" | 2025
+| rowspan="2" | [[Colin Tilley]]
+| 3:05
+| style="text-align:center" | <ref>{{cite magazine|last=Dailey|first=Hannah|title=ROSÉ of BLACKPINK Gets 'Messy' on New Single for 'F1' Film Soundtrack: Watch the Video|url=https://www.billboard.com/music/music-news/blackpink-rose-new-single-messy-f1-film-music-video-1235965905/|magazine=[[Billboard (magazine)|Billboard]]|date=8 May 2025|access-date=8 May 2025|archive-date=8 May 2025|archive-url=https://web.archive.org/web/20250508171235/https://www.billboard.com/music/music-news/blackpink-rose-new-single-messy-f1-film-music-video-1235965905/|url-status=live}}</ref>
+|-
+! scope="row" | "On My Mind"<br/>{{small|(with Alex Warren)}}
+| 3:41
+| style="text-align:center" | <ref>{{cite news|last=Hicap|first=Jonathan|title=Alex Warren collaborates with Rosé for new single 'On My Mind'|url=https://mb.com.ph/2025/06/30/alex-warren-collaborates-with-rose-for-new-single-on-my-mind|date=June 30, 2025|access-date=June 30, 2025|newspaper=[[The Manila Bulletin]]}}</ref> 
+|-
+! scope="row" | "New Trick"
+| 2026
+| [[Dave Meyers (director)|Dave Meyers]]
+| 3:01
+| <ref>{{cite magazine|last=Urrea|first=Alicia|url=https://www.billboard.com/music/music-news/rose-new-trick-song-music-video-teaser-release-date-1236336778/|title=Watch This! ROSÉ Teases 'New Trick' Song & Music Video: Here’s When It Arrives|date=9 September 2026|magazine=[[Billboard (magazine)|Billboard]]|access-date=9 September 2026|archive-date=10 September 2026|archive-url=https://web.archive.org/web/20260910044517/https://www.billboard.com/music/music-news/rose-new-trick-song-music-video-teaser-release-date-1236336778/|url-status=live}}</ref>
+|-
+|}
+
+==See also==
+* [[Blackpink discography]]
+* [[List of artists who reached number one on the Australian singles chart]]
+* [[List of artists who reached number one on the Canadian Hot 100]]
+* [[List of artists who reached number one on the Japan Hot 100]]
+* [[List of artists who reached number one on the UK Singles Downloads Chart]]
+* [[List of artists who reached number one on the U.S. Pop Airplay chart]]
+* [[List of K-pop on the Billboard charts|List of K-pop on the ''Billboard'' charts]]
+
+==Notes==
+{{notelist-ua|30em}}
+
+==References==
+{{reflist}}
+
+{{Rosé (singer)}}
+
+[[Category:Rosé (singer)|Discography]]
+[[Category:Discographies of New Zealand artists]]
+[[Category:Discographies of South Korean artists]]
+[[Category:K-pop discographies]]

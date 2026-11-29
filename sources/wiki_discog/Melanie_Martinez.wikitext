@@ -1,0 +1,657 @@
+{{Short description|Recordings by American singer-songwriter}}
+{{Use mdy dates|date=January 2026}}
+{{Infobox artist discography
+| Artist          = [[Melanie Martinez]]
+| Image           = Melanie Martinez (K-12).jpg
+| Caption         = Melanie Martinez at All Things Go. Washington, DC. (2019)
+| Studio          = 4
+| EP              = 4
+| Singles         = 16
+| Option          = 11
+| Option name     = Promotional singles
+| 1Option         = 32
+| 1Option name    = Music videos
+}}
+
+American singer-songwriter [[Melanie Martinez]] has released four [[studio album]]s, four [[extended play]]s, sixteen [[single (music)|singles]], two [[promotional single]]s and thirty two [[music video]]s. After her long journey on ''[[The Voice (American season 3)|The Voice]]'', Martinez signed a recording contract with [[Atlantic Records]] in 2014.
+
+Her debut EP, ''[[Dollhouse (Melanie Martinez EP)|Dollhouse]]'', was released in the same year and included her two first singles, "[[Dollhouse (Melanie Martinez song)|Dollhouse]]" and "[[Carousel (Melanie Martinez song)|Carousel]]". Her debut album, ''[[Cry Baby (Melanie Martinez album)|Cry Baby]]'', was released in 2015. It peaked at number six on the US [[Billboard 200|''Billboard'' 200]] and was certified platinum by the [[Recording Industry Association of America|RIAA]]. Three singles, "[[Pity Party (Melanie Martinez song)|Pity Party]]", "[[Soap (Melanie Martinez song)|Soap]]", and "[[Sippy Cup (song)|Sippy Cup]]", promoted the album.
+
+Martinez's second studio album, ''[[K–12 (album)|K–12]]'', was released in 2019. It peaked at number three on the ''Billboard'' 200 and reached the top ten in Australia, Canada, Ireland, New Zealand, and the United Kingdom. Martinez released the EP ''[[After School (EP)|After School]]'' in September 2020, featuring "[[The Bakery (song)|The Bakery]]", its lead single. Her third studio album, ''[[Portals (Melanie Martinez album)|Portals]]'' was released in 2023. This was followed by her fourth studio album, ''[[Hades (album)|Hades]]'', released in 2026.
+
+==Studio albums==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|-
+! scope="col" rowspan="2" style="width:8em;" | Title
+! scope="col" rowspan="2" style="width:18em;"| Details
+! scope="col" colspan="10" | Peak chart positions
+! scope="col" rowspan="2" style="width:9em;" | Sales
+! scope="col" rowspan="2" style="width:12em;"| Certifications
+|-
+! scope="col" style="width:2.5em;font-size:85%;"| [[Billboard 200|US]]<br><ref name="BB200">{{cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/tlp/ |title=Melanie Martinez Chart History: Billboard 200 |magazine=[[Billboard (magazine)|Billboard]] |access-date=April 7, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Alternative Albums|US<br>Alt.]]<br><ref>{{Cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/alt/ |title=Melanie Martinez Chart History: Alternative Albums |magazine=[[Billboard (magazine)|Billboard]] |access-date=April 7, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[ARIA Charts|AUS]]<br /><ref>{{Cite web |url=https://australian-charts.com/showinterpret.asp?interpret=Melanie+Martinez |title=Discography Melanie Martinez |website=australian-charts.com |access-date=April 8, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Canadian Albums Chart|CAN]]<br><ref>{{cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/cna/ |title=Melanie Martinez Chart History: Canadian Albums |magazine=[[Billboard (magazine)|Billboard]] |access-date=April 7, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Irish Albums Chart|IRE]]<br><ref name="IRE">{{Cite web |url=http://irish-charts.com/showinterpret.asp?interpret=Melanie+Martinez |archive-url=https://web.archive.org/web/20200527164434/http://irish-charts.com/showinterpret.asp?interpret=Melanie+Martinez |url-status=dead |archive-date=May 27, 2020 |title=Discography Melanie Martinez |website=irish-charts.com |access-date=March 1, 2020}}
+* ''Hades'': {{cite web |url=http://www.officialcharts.com/artist/48224/melanie-martinez/ |title=Melanie Martinez {{!}} full Official Chart History |publisher=[[Official Charts Company]] |access-date=April 4, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Dutch Album Top 100|NLD]]<br><ref>{{Cite web |url=https://dutchcharts.nl/showinterpret.asp?interpret=Melanie+Martinez |title=Discografie Melanie Martinez |website=dutchcharts.nl |access-date=April 4, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Official New Zealand Music Chart|NZ]]<br /><ref>{{Cite web |url=https://charts.nz/showinterpret.asp?interpret=Melanie+Martinez |title=Discography Melanie Martinez |website=charts.nz |access-date=March 1, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Scottish Singles and Albums Charts|SCO]]<br/><ref name="UK"/>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Productores de Música de España|SPA]]<br><ref>{{cite web |url=https://spanishcharts.com/search.asp?cat=a&search=Melanie%20Martinez |title=Melanie Martinez – Albums |publisher=Hung Medien. [[Productores de Música de España]] |accessdate=May 5, 2019}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[UK Albums Chart|UK]]<br><ref name="UK">{{cite web |url=http://www.officialcharts.com/artist/48224/melanie-martinez/ |title=Melanie Martinez {{!}} full Official Chart History |publisher=[[Official Charts Company]]}}</ref>
+|-
+! scope="row"| ''[[Cry Baby (Melanie Martinez album)|Cry Baby]]''
+|
+* Released: August 14, 2015
+* Label: [[Atlantic Records|Atlantic]]
+* Formats: [[Music cassette|Cassette]], [[CD]], [[Music download|digital download]], [[LP record|LP]], [[streaming]]
+| 6 || 1 || 27 || 10 || 35 || 65 || 21 || 40 || 6 || 32
+|
+* US: 988,000<ref>{{Cite magazine |url=https://www.billboard.com/music/pop/melanie-martinez-interview-cry-baby-second-album-7904990/ |title=Melanie Martinez Celebrates 'Cry Baby' Chart Success, Looks Ahead To Elaborate Album/Film Project |magazine=[[Billboard (magazine)|Billboard]] |access-date=February 23, 2020}}</ref>
+|
+* [[Recording Industry Association of America|RIAA]]: 2× Platinum<ref name="RIAA">{{cite certification |region=United States |artist=Melanie Martinez |access-date=September 23, 2022}}</ref>
+* [[British Phonographic Industry|BPI]]: Platinum<ref name="BPI">{{cite certification |artist=Melanie Martinez |region=United Kingdom |access-date=July 3, 2026}}</ref>
+* [[Federazione Industria Musicale Italiana|FIMI]]: Gold<ref name="FIMI">{{cite certification |region=Italy |artist=Melanie Martinez |access-date=December 4, 2022}}</ref>
+* [[Music Canada|MC]]: Platinum<ref name="MC">{{cite certification |region=Canada |artist=Melanie Martinez |access-date=May 30, 2026}}</ref>
+* [[Recorded Music NZ|RMNZ]]: 2× Platinum<ref name="RMNZ">{{cite certification|region=New Zealand|artist=Melanie Martinez|type=album|access-date=May 29, 2026|source=radioscope}}</ref>
+|-
+! scope="row"| ''[[K–12 (album)|K–12]]''
+|
+* Released: September 6, 2019
+* Label: Atlantic
+* Formats: Cassette, CD, digital download, LP, streaming
+| 3 || 1 || 6 || 10 || 7 || 8 || 8 || 8 || 6 || 8
+|
+|
+* RIAA: Platinum<ref name="RIAA"/>
+* BPI: Gold<ref name="BPI" />
+* MC: Platinum<ref name="MC"/>
+* RMNZ: Gold<ref name="RMNZ" /> 
+|-
+! scope="row"|''[[Portals (Melanie Martinez album)|Portals]]''
+|
+* Released: March 31, 2023
+* Label: Atlantic
+* Formats: Cassette, CD, digital download, LP, streaming
+| 2 || 1 || 1 || 3 || 3 || 8 || 1 || 3 || 8 || 2
+|
+|
+* BPI: Gold<ref name="BPI" />
+|-
+! scope="row"| ''[[Hades (album)|Hades]]''
+|
+* Released: March 27, 2026
+* Label: Atlantic
+* Formats: Cassette, CD, digital download, LP, streaming
+| 3 || 1 || 4 || 13 || 8 || 7 || 7<br /><ref>{{cite web|url=https://aotearoamusiccharts.co.nz/archive/albums/2026-04-03|title=Official Top 40 Albums|publisher=[[Recorded Music NZ]]|date=April 3, 2026|access-date=April 3, 2026}}</ref> || 2 || 12<br /><ref>{{cite web|url=https://www.elportaldemusica.es/lists/top-100-albums/2026/14|title=Top 100 Álbumes Semanal-semana 14-2026|publisher=[[Productores de Música de España]]|access-date=April 8, 2026}}</ref> || 5
+|
+* US: 84,000<ref name="BB200 Hades">{{cite magazine|url=https://www.billboard.com/music/chart-beat/bts-arirang-second-week-number-one-billboard-200-chart-1236215482/|title=BTS' 'Arirang' Spends Second Week Atop Billboard 200|magazine=[[Billboard Magazine|Billboard]]|last=Caulfield|first=Keith|date=April 5, 2026|access-date=April 7, 2026}}</ref>
+|
+|-
+!scope="row"|''Elysium''
+|
+* Scheduled: TBA<ref>{{Cite web |date=2026-06-26 |title=EXCLUSIVE: Melanie Martinez Reveals Name of Next Album |url=https://www.today.com/popculture/music/melanie-martinez-next-album-elysium-rcna351904 |access-date=2026-06-26 |website=TODAY.com |language=en}}</ref>
+* Label: Atlantic
+| colspan="12" {{TBA|To be released}}
+|}
+
+==Extended plays==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|-
+! rowspan="2" style="width:8em;" | Title
+! rowspan="2" style="width:18em;" | Details
+! scope="col" colspan="3" | Peak chart positions
+|-
+! scope="col" style="width:2.5em;font-size:85%;"| [[Billboard 200|US]]<br><ref name="BB200" />
+! scope="col" style="width:2.5em;font-size:85%;"| [[ARIA Charts|AUS]]<br><ref>{{cite magazine |title=The ARIA Report: Week Commencing 5 October 2020 |magazine=The ARIA Report |publisher=[[Australian Recording Industry Association]] |issue=1596 |page=6 |date=October 5, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[UK Albums Chart|UK]]<br><ref name="UK"/>
+|-
+! scope="row"| ''[[Dollhouse (EP)|Dollhouse]]''
+| 
+* Released: May 19, 2014
+* Label: Atlantic
+* Format: CD,<ref>{{cite web |url=https://store.melaniemartinezmusic.com/music-1/dollhouse-cd-ep.html |title=Dollhouse (CD EP) |website=melaniemartinezmusic.com |accessdate=July 23, 2019}}</ref> digital download, LP<ref>{{cite web |url=http://store.melaniemartinezmusic.com/dollhouse-vinyl-ep.html |title=Dollhouse Vinyl EP |website=melaniemartinezmusic.com |archive-url=https://web.archive.org/web/20150613005648/http://store.melaniemartinezmusic.com/dollhouse-vinyl-ep.html |archive-date=June 13, 2015 |url-status=dead |access-date=August 15, 2019}}</ref>
+| —{{efn|group=upper-alpha|''Dollhouse'' did not enter the Billboard 200, but did peak at number 4 on the Billboard [[Heatseekers Albums]] chart.<ref>{{Cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/tln/ |title=Melanie Martinez Chart History: Heatseekers Albums |magazine=[[Billboard (magazine)|Billboard]] |access-date=October 5, 2020}}</ref>}} || — || —
+|-
+! scope="row"| ''[[Pity Party (song)#Pity Party EP|Pity Party]]''
+| 
+* Released: May 6, 2016
+* Label: Atlantic
+* Format: Digital download
+| — || — || —
+|-
+! scope="row"| ''[[Cry Baby (Melanie Martinez album)#Cry Baby's Extra Clutter EP|Cry Baby's Extra Clutter]]''
+| 
+* Released: November 25, 2016
+* Label: Atlantic
+* Format: LP
+| — || — || —
+|-
+! scope="row"| ''[[After School (EP)|After School]]''
+| 
+* Released: September 25, 2020
+* Label: Atlantic
+* Format: CD, digital download, LP
+| 74 || 63 || 70
+|-
+| colspan="16" | {{small|"—" denotes single that did not chart or was not released.}}
+|}
+
+==Singles==
+===As lead artist===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|-
+! scope="col" rowspan="2" style="width:12em;"| Title
+! scope="col" rowspan="2" style="width:1em;" | Year
+! scope="col" colspan="8" | Peak chart positions
+! scope="col" rowspan="2" style="width:12em;"| Certifications
+! scope="col" rowspan="2" style="width:12em;"| Album
+|-
+! scope="col" style="width:2.5em;font-size:85%;"| [[Billboard Hot 100|US]]<br /><ref name="Hot 100">{{cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/hsi/ |title=Melanie Martinez Chart History: Hot 100 |magazine=[[Billboard (magazine)|Billboard]] |access-date=March 28, 2023}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Pop Digital Songs|US<br>Pop<br />Dig.]]<br /><ref name="Billboard-3">{{Cite magazine |url=https://www.billboard.com/music/melanie-martinez/chart-history/pop-digital-song-sales |archive-url=https://web.archive.org/web/20200301100247/https://www.billboard.com/music/melanie-martinez/chart-history/pop-digital-song-sales |archive-date=March 1, 2020 |title=Melanie Martinez Chart History: Pop Digital Song Sales |magazine=[[Billboard (magazine)|Billboard]] |url-status=dead |access-date=March 1, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Hot Rock & Alternative Songs|US<br/>Rock]]<br /><ref name="US Rock/Alternative">{{cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/ark/ |title=Melanie Martinez – Hot Rock & Alternative Songs Chart History |magazine=[[Billboard (magazine)|Billboard]] |accessdate=April 7, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Canadian Hot 100|CAN]]<br /><ref name="Canadian Hot 100">{{Cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/can/ |title=Melanie Martinez Chart History: Canadian Hot 100 |magazine=[[Billboard (magazine)|Billboard]] |access-date=April 11, 2023}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"|[[Irish Singles Chart|IRE]]<br /><ref name="IRE"/>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Official New Zealand Music Chart|NZ<br />Hot]]<br /><ref>
+* "Fire Drill": {{cite web |url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2020-07-03 |title=NZ Hot Singles Chart |publisher=[[Recorded Music NZ]] |date=July 6, 2020 |access-date=July 3, 2020}}
+* "The Bakery": {{cite web |url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2020-10-02 |title=NZ Hot Singles Chart |publisher=[[Recorded Music NZ]] |date=October 5, 2020 |access-date=October 2, 2020}}
+* "Death": {{cite web |url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2023-03-24 |title=NZ Hot Singles Chart |publisher=Recorded Music NZ |date=March 27, 2023 |access-date=March 25, 2023}}
+* "Void" and "Evil": {{cite web |url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2023-04-07 |title=NZ Hot Singles Chart |publisher=Recorded Music NZ |date=April 10, 2023 |access-date=June 15, 2024}}
+* "Possession": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2026-02-06|title=Hot 40 Singles|publisher=[[Recorded Music NZ]]|date=February 6, 2026|access-date=February 6, 2026}}
+* "Uncanny Valley": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2026-04-03|title=Hot 40 Singles|publisher=[[Recorded Music NZ]]|date=April 3, 2026|access-date=April 3, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[UK Singles Chart|UK]]<br /><ref>{{cite web |url=http://www.zobbel.de/cluk/160604cluk.txt |title=CHART: CLUK Update 4.06.2016 (wk22) |website=zobbel.de |accessdate=July 24, 2019}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Billboard Global 200|WW]]<br /><ref>{{Cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/glo/ |title=Melanie Martinez Chart History: Billboard Global 200 |magazine=[[Billboard (magazine)|Billboard]] |access-date=April 11, 2023}}</ref>
+|-<!-- Keep Martinez's Voice singles in their own section below. Other Voice contestants' discographies do NOT include them as part of an artist's main chronology. It's debatable they're even full singles anyway. -->
+! scope="row" | "[[Dollhouse (Melanie Martinez song)|Dollhouse]]"{{efn-ua|"Dollhouse" is also included in the EP ''Pity Party EP''.}}
+| rowspan="2" | 2014
+| — || — || — || — || — || — || — || —
+|
+* RIAA: 2× Platinum<ref name="RIAA"/>
+* BPI: Gold<ref name=BPI/>
+* MC: Platinum<ref name="MC" />
+* RMNZ: Gold<ref name="Radioscope">{{cite certification|region=New Zealand|title=Melanie Martinez|artist=|type=single|access-date=March 27, 2026|source=radioscope}}</ref>
+| rowspan="2"| ''Dollhouse'' and ''Cry Baby''
+|-
+! scope="row" | "[[Carousel (Melanie Martinez song)|Carousel]]"
+| — || 38 || —{{efn-ua|"Carosoul" did not enter the ''Billboard'' Hot Rock & Alternative Songs, but peaked at number nine on the ''Billboard'' [[Alternative Songs|Alternative Digital Songs]] Charts.<ref name="Billboard-2">{{Cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/ald/ |title=Melanie Martinez Chart History: Alternative Digital Song Sales |magazine=[[Billboard (magazine)|Billboard]] |access-date=March 1, 2020}}</ref>}} || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA"/>
+* BPI: Silver<ref name="BPI"/>
+* MC: Gold<ref name="MC" />
+|-
+! scope="row" | "[[Pity Party (song)|Pity Party]]"{{efn-ua|"Pity Party" is also included on the EP ''Pity Party EP''.}}
+| rowspan="3" | 2015
+| —{{efn-ua|"Pity Party" did not enter the ''Billboard'' Hot 100, but peaked at number four on the [[Bubbling Under Hot 100 Singles]] chart.<ref name="Billboard">{{Cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/hbu/ |title=Melanie Martinez Chart History: Bubbling Under Hot 100 |magazine=[[Billboard (magazine)|Billboard]] |access-date=February 11, 2026}}</ref>}} || 40 || —{{efn-ua|"Pity Party" did not enter the ''Billboard'' Hot Rock & Alternative Songs, but peaked at number 13 on the ''Billboard'' Alternative Digital Songs Charts.<ref name="Billboard-2"/>}} || — || — || — || 175 || —
+|
+* RIAA: 2× Platinum<ref name="RIAA"/>
+* BPI: Silver<ref name=BPI/>
+* MC: Platinum<ref name="MC" />
+* RMNZ: Gold<ref name="Radioscope" />
+| rowspan="3" | ''Cry Baby''
+|-
+! scope="row" | "[[Soap (Melanie Martinez song)|Soap]]"
+| — || 16 || —{{efn-ua|"Soap" did not enter the ''Billboard'' Hot Rock & Alternative Songs, but peaked at number 12 on the ''Billboard'' Alternative Digital Songs Charts.<ref name="Billboard-2"/>}} || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA"/>
+* BPI: Silver<ref name=BPI/>
+* MC: Gold<ref name="MC" />
+* RMNZ: Gold<ref name="Radioscope" />
+|-
+! scope="row" | "[[Sippy Cup (song)|Sippy Cup]]"
+| — || — || —{{efn-ua|"Sippy Cup" did not enter the ''Billboard'' Hot Rock & Alternative Songs, but peaked at number 18 on the ''Billboard'' Alternative Digital Songs Charts.<ref name="Billboard-2"/>}} || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+* BPI: Silver<ref name=BPI/>
+* RMNZ: Gold<ref name="Radioscope" />
+|-
+! scope="row" | "Gingerbread Man"
+| 2016 
+| — || — || — || — || — || — || — || —
+|
+| ''Cry Baby's Extra Clutter''
+|-
+! scope="row" | "Copy Cat"<br />{{small|(featuring [[Tierra Whack]])}}
+| rowspan="3" | 2020
+| — || — || — || — || — || — || — || —
+|
+| rowspan="2" {{Non-album singles}}
+|-
+! scope="row"| "Fire Drill"
+| — || — || — || — || — || 35 || — || —
+|
+|-
+! scope="row"| "[[The Bakery (song)|The Bakery]]"{{efn-ua|"The Bakery" is also included on the deluxe edition of ''K–12''.<ref>{{cite web |url=https://music.apple.com/nz/album/k-12-after-school-deluxe-edition/1532798590 |title=K-12 (After School – Deluxe Edition) by Melanie Martinez on Apple Music |website=Apple Music |accessdate=September 24, 2020}}</ref>}}
+| — || — || 25 || — || — || 23 || — || —
+|
+|''After School''
+|-
+! scope="row" | "[[Death (Melanie Martinez song)|Death]]"
+| rowspan="3"| 2023
+| 95 || — || 9 || — || 66 || 7 || 67 || 161
+|
+| rowspan="3"| ''Portals''
+|-
+! scope="row"| "[[Void (song)|Void]]"
+| 61 || — || 5 || 51 || 51 || 8 || 44 || 87
+|
+|-
+! scope="row"| "Evil"
+| —{{efn-ua|"Evil" did not enter the ''Billboard'' Hot 100, but peaked at number seven on the Bubbling Under Hot 100 chart.<ref name="Billboard"/>}} || — || 12 || — || — || 14 || — || —
+|
+|-
+! scope="row"| "[[Possession (Melanie Martinez song)|Possession]]"
+| rowspan="4" |2026
+| —{{efn-ua|"Possession" did not enter the ''Billboard'' Hot 100, but peaked at number one on the Bubbling Under Hot 100 chart.<ref name="Billboard"/>}} || — || 11 || — || — || 15 || — || —
+|
+| rowspan="4" |''Hades''
+|-
+! scope="row"| "[[Disney Princess (song)|Disney Princess]]"
+| — || — || 39 || — || — || — || — || —
+|
+|-
+! scope="row"| "Uncanny Valley"
+| — || — || 37 || — || — || 35 || — || —
+|
+|-
+!scope="row"|"The Vatican"
+|—
+|—
+|—
+|—
+|—
+|—
+|—
+|—
+|
+|-
+| colspan="15" style="font-size:90%"| "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+===Promotional singles===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|-
+! scope="col" rowspan="2"| Title
+! scope="col" rowspan="2"| Year
+! scope="col" colspan="5"| Peaks
+! scope="col" rowspan="2"| Album
+|-
+! scope="col" style="width:3rm;font-size:90%;" | [[Billboard Hot 100|US]]<br /><ref name="Hot 100"/>
+! scope="col" style="width:3em;font-size:90%;" | [[Alternative Songs|US<br />Alt.<br />Dig.]]<br /><ref name="Billboard-2" />
+! scope="col" style="width:3em;font-size:90%;" | [[Pop Digital Songs|US<br>Pop<br />Dig.]]<br /><ref name="Billboard-3" />
+! scope="col" style="width:3rm;font-size:90%;" | [[Hot Rock Songs|US<br />Rock]]<br /><ref name="US Rock/Alternative"/>
+! scope="col" style="width:3rm;font-size:90%;" | [[Canadian Hot 100|CAN]]<br /><ref name="Canadian Hot 100"/>
+|-
+! scope="row" | "[[Toxic (song)|Toxic]]" {{small|(''[[The Voice (American season 3)|The Voice]]'' Performance)}}
+| rowspan="9" | 2012
+| — || — || 39 || — || —
+| rowspan="9" {{Non-album singles}}
+|-
+! scope="row" | "[[Lights (Ellie Goulding song)|Lights]]" {{small|(''The Voice'' Performance)}}
+| — || — || 39 || — || —
+|-
+! scope="row" | "[[Bulletproof (La Roux song)|Bulletproof]]" {{small|(''The Voice'' Performance)}}
+| — || — || — || — || —
+|-
+! scope="row" | "[[Hit the Road Jack]]" {{small|(''The Voice'' Performance)}}
+| — || — || — || — || —
+|-
+! scope="row" | "[[Cough Syrup (song)|Cough Syrup]]" {{small|(''The Voice'' Performance)}}
+| — || 15 || — || —{{efn-ua|"Cough Syrup" did not enter the ''Billboard'' [[Hot Rock Songs]] chart, but reached number 19 on the Rock Digital Songs chart.<ref>{{cite web |url=https://www.billboard.com/biz/charts/2012-12-01/rock-digital-songs |magazine=[[Billboard (magazine)|Billboard]] |title=Billboard Bubbling Under Hot 100 Singles chart |accessdate=June 25, 2019}}</ref>}} || —
+|-
+! scope="row" | "[[Seven Nation Army]]" {{small|(''The Voice'' Performance)}}
+| 86 || 3 || — || 10 || 55
+|-
+! scope="row" | "[[Too Close (Alex Clare song)|Too Close]]" {{small|(''The Voice'' Performance)}}
+| 94 || — || — || 11 || 76
+|-
+! scope="row" | "[[Crazy (Gnarls Barkley song)|Crazy]]" {{small|(''The Voice'' Performance)}}
+| —{{efn-ua|"Crazy" did not enter the ''Billboard'' Hot 100, but reached number 18 on the [[Bubbling Under Hot 100]] extension chart.<ref>{{cite web |url=https://www.billboard.com/biz/charts/2012-12-22/bubbling-under-hot-100-singles |magazine=[[Billboard (magazine)|Billboard]] |title=Billboard Bubbling Under Hot 100 Singles chart |accessdate=June 25, 2019}}</ref>}} || — || 30 || — || 99
+|-
+! scope="row" | "[[The Show (Lenka song)|The Show]]" {{small|(''The Voice'' Performance)}}
+| —{{efn-ua|"The Show" did not enter the ''Billboard'' Hot 100, but reached number 23 on the [[Heatseekers Songs]] chart.<ref>{{cite web |url=https://www.billboard.com/artist/melanie-martinez/chart-history/hts/ |magazine=[[Billboard (magazine)|Billboard]] |title=Melanie Martinez: Chart History - Heatseekers Songs |accessdate=September 17, 2019}}</ref>}} || — || 35 || — || —
+|-
+! scope="row" | "High School Sweethearts"<ref name="HSS&SS">{{cite AV media notes |others=[[Melanie Martinez]] |url=https://www.amazon.sg/School-Sweethearts-Strawberry-Shortcake-Shaped/dp/B07XZJTRY2 |title=High School Sweethearts / Strawberry Shortcake |type=[[7" vinyl]] |publisher=[[Atlantic Records]] |via=[[Amazon (company)|Amazon]] |asin=B07XZJTRY2 |access-date=January 30, 2026}}</ref>
+| rowspan=2|2019
+| — || — || — || — || —
+| rowspan=2| ''K–12''
+|-
+! scope="row" | "Strawberry Shortcake"<ref name="HSS&SS" />
+| — || — || — || — || —
+|-
+| colspan="15" style="font-size:90%"| "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+==Other charted and certified songs==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|-
+! scope="col" rowspan="2"| Title
+! scope="col" rowspan="2"| Year
+! scope="col" colspan="10"| Peak chart positions
+! scope="col" rowspan="2"| Certifications
+! scope="col" rowspan="2"| Album
+|-
+! scope="col" style="width:2.5em;font-size:85%;"| [[Bubbling Under Hot 100|US<br>Bub.]]<br><ref name="Billboard" />
+! scope="col" style="width:2.5em;font-size:85%;"| [[Hot Rock & Alternative Songs|US<br>Rock]]<br><ref name="US Rock/Alternative" />
+! scope="col" style="width:2.5em;font-size:85%;"| [[ARIA Charts|AUS]]<br><ref>{{cite magazine |title=The ARIA Report: Week Commencing 18 May 2020 |publisher=[[Australian Recording Industry Association]] |magazine=The ARIA Report |issue=1576 |date=May 18, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Syndicat National de l'Édition Phonographique|FRA]]<br><ref>{{cite web |url=https://lescharts.com/search.asp?search=Melanie+Martinez&cat=s |title=Melanie Martinez |language=French |work=lescharts.com |accessdate=July 26, 2024}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Irish Singles Chart|IRE]]<br><ref name="IRE"/>
+! scope="col" style="width:2.5em;font-size:85%;"| [[VG-lista|NOR]]<br><ref>{{cite web |url=https://norwegiancharts.com/search.asp?search=Melanie+Martinez&cat=s |title=Melanie Martinez |work=norwegiancharts.com |accessdate=July 26, 2024}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Official New Zealand Music Chart|NZ<br>Hot]]<br><ref>
+* Songs from ''K–12'': {{cite web |url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2019-09-13 |title=NZ Hot Singles Chart |publisher=[[Recorded Music NZ]] |date=September 16, 2019 |access-date=September 14, 2019}}
+* Songs from ''Portals'': {{cite web |url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2023-04-07 |title=NZ Hot Singles Chart |publisher=Recorded Music NZ |date=April 10, 2023 |access-date=April 8, 2023}}
+* Songs from ''Hades'': {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2026-04-03|title=Hot 40 Singles|publisher=[[Recorded Music NZ]]|date=April 3, 2026|access-date=April 3, 2026}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Sverigetopplistan|SWE<br>Heat.]]<br/><ref>
+* "Play Date": {{cite web |url=https://www.sverigetopplistan.se/chart/215?dspy=2020&dspp=22 |title=Veckolista Heatseeker, vecka 22 |publisher=[[Sverigetopplistan]] |language=Swedish |accessdate=May 29, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[Swiss Hitparade|SWI]]<br><ref>{{cite web |url=http://swisscharts.com/artist/Melanie_Martinez |title=Melanie Martinez |website=swisscharts.com |accessdate=May 20, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:85%;"| [[UK Albums Chart|UK]]<br><ref name="UK"/>
+|-
+! scope="row" |"[[Cry Baby (Melanie Martinez song)|Cry Baby]]"
+| rowspan="11" | 2015
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+* BPI: Silver<ref name="BPI" />
+* MC: Gold<ref name="MC" />
+| rowspan="8" | ''Cry Baby''
+|-
+! scope="row" | "[[Alphabet Boy]]"
+| 24 || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+|-
+! scope="row" | "[[Pacify Her]]"
+| 15 || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA"/>
+* BPI: Silver<ref name="BPI" />
+* RMNZ: Gold<ref name="Radioscope" />
+|-
+! scope="row" | "[[Mrs. Potato Head (song)|Mrs. Potato Head]]"
+| 5 || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+* BPI: Silver<ref name="BPI" />
+* MC: Gold<ref name="MC" />
+* RMNZ: Gold<ref name="Radioscope" />
+|-
+! scope="row" | "[[Mad Hatter (Melanie Martinez song)|Mad Hatter]]"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA"/> 
+* BPI: Silver<ref name="BPI"/>
+* MC: Gold<ref name="MC"/>
+* RMNZ: Gold<ref name="Radioscope" />
+|-
+! scope="row" | "Tag, You're It"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name="Radioscope" />
+|-
+! scope="row" | "Milk & Cookies"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+|-
+! scope="row" | "Training Wheels"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA"/> 
+* BPI: Silver<ref name="BPI" /> 
+* RMNZ: Gold<ref name="Radioscope" /> 
+|-
+! scope="row" | "Cake"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name="Radioscope" />
+| rowspan="3"| ''Cry Baby (Deluxe Edition)''
+|-
+! scope="row" | "[[Play Date (song)|Play Date]]"
+| — || — || 76 || 138 || 45 || 23 || — || 1 || 78 || 78
+|
+* RIAA: 2× Platinum<ref name="RIAA"/>
+* BPI: Gold<ref name="BPI" />
+* MC: Gold<ref name="MC"/>
+* RMNZ: Platinum<ref name="Radioscope" />
+|-
+! scope="row" | "Teddy Bear"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+|-
+! scope="row" | "Wheels on the Bus"
+| rowspan="5" | 2019
+| —  || — || — || — || — || — || 24 || — || — || —
+|
+| rowspan="5" | ''K–12''
+|-
+! scope="row" | "Show & Tell"
+| 14 || —{{efn-ua|"Show & Tell" did not enter the [[Hot Rock & Alternative Songs]] chart, but peaked at number 21 on the Rock Digital Song Sales chart.<ref>{{cite magazine |url=https://www.billboard.com/artist/melanie-martinez/chart-history/rkt/ |title=Melanie Martinez Chart History: Rock Digital Song Sales |magazine=[[Billboard (magazine)|Billboard]] |accessdate=September 17, 2019}}</ref>}} || — || — || — || — || 21 || — || — || —
+|
+|-
+! scope="row" | "Nurse's Office"
+| — || — || — || — || — || — || 28 || — || — || —
+|
+|-
+! scope="row" | "Lunchbox Friends"
+| — || — || — || — || — || — || 25 || — || — || —
+|
+* MC: Gold<ref name="MC" />
+|-
+! scope="row" | "Teacher's Pet"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA"/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name="Radioscope" />
+|-
+! scope="row" | "Tunnel Vision"
+| rowspan="11" | 2023
+| 9 || 13 || — || — || — || — || 16 || — || — || —
+|
+| rowspan="11" | ''Portals''
+|-
+! scope="row" | "Faerie Soirée"
+| — || 19 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Light Shower"
+| — || 18 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Spider Web"
+| — || 17 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Leeches"
+| — || 28 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Battle of the Larynx"
+| — || 20 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "The Contortionist"
+| 3 || 10 || — || — || — || — || 12 || — || — || —
+|
+|-
+! scope="row" | "Moon Cycle"
+| — || 27 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Nymphology"
+| 19 || 15 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Womb"
+| — || 30 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Milk of the Siren"
+| — || 37 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Garbage"
+| rowspan="5" | 2026
+| — || 38 || — || — || — || — || 32 || — || — || —
+|
+| rowspan="5" | ''Hades''
+|-
+! scope="row" | "Is This a Cult?"
+| — || 45 || — || — || — || — || 37 || — || — || —
+|
+|-
+! scope="row" | "White Boy with a Gun"
+| — || 48 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Grudges"
+| — || 42 || — || — || — || — || — || — || — || —
+|
+|-
+! scope="row" | "Monopoly Man"
+| — || 44 || — || — || — || — || 29 || — || — || —
+|
+|-
+| colspan="15" st—yle="font-size:90%"| "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+==Music videos==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+ List of music videos, showing year released and directors.
+! scope="col"| Title
+! scope="col"| Year
+! scope="col"| Director(s)
+! scope="col"| Album
+! scope="col"| {{abbr|Ref.|Reference}}
+|-
+! scope="row"| "Dollhouse"
+| rowspan="2"| 2014
+| Nathan Scialom<br>Tom McNamara
+| rowspan="2"|''Dollhouse''
+| <ref>{{cite AV media |url=https://www.youtube.com/watch?v=HcVv9R1ZR84 |title="Dollhouse" by Melanie Martinez |date=February 9, 2014 |last=Martinez |first=Melanie |via=[[YouTube]]}}</ref>
+|-
+! scope="row"| "Carousel"
+| Adam Donald
+| <ref>{{cite AV media |url=https://www.youtube.com/watch?v=zAB5AC9yhY0 |title="Carousel" by Melanie Martinez |date=October 15, 2014 |last=Martinez |first=Melanie |via=[[YouTube]]}}</ref>
+|-
+! scope="row"| "Pity Party"
+| rowspan="3" | 2015
+| rowspan="30" | Melanie Martinez
+| rowspan="9" |''Cry Baby''
+| <ref>{{cite web |last1=Ware |first1=Corey |title=Review: Melanie Martinez's 'Pity Party' |url=http://populove.net/review-melanie-martinezs-pity-party |website=Populove |date=June 2, 2015 |accessdate=August 28, 2016}}</ref>
+|-
+! scope="row"| "Sippy Cup"
+| <ref>{{cite web |last1=Carley |first1=Brennan |title=Melanie Martinez Slips Into Surrealist Mayhem in Arresting 'Sippy Cup' Video |url=http://www.spin.com/2015/07/melanie-martinez-sippy-cup-music-video-premiere-watch/ |website=[[Spin (magazine)|Spin]] |date=July 30, 2015 |accessdate=August 28, 2016}}</ref>
+|-
+! scope="row"| "Soap" / "Training Wheels"
+| <ref>{{cite web |last1=Carley |first1=Brennan |title=Melanie Martinez Captivates in Shimmering, Self-Directed 'Soap/Training Wheels' Video |url=http://www.spin.com/2015/11/melanie-martinez-soap-training-wheels-music-video-watch/ |website=[[Spin (magazine)|Spin]] |date=November 18, 2015 |accessdate=August 28, 2016}}</ref>
+|-
+! scope="row"| "Cry Baby"
+| rowspan="5"| 2016
+| <ref>{{cite web |last1=Carley |first1=Brennan |title=Melanie Martinez's New 'Cry Baby' Video Is a Mesmerizing Work of Art |url=http://www.spin.com/2016/03/melanie-martinez-cry-baby-music-video-watch/ |website=[[Spin (magazine)|Spin]] |date=March 14, 2016 |accessdate=August 28, 2016}}</ref> 
+|-
+! scope="row"| "Alphabet Boy"
+| <ref>{{cite web |last1=Gaca |first1=Anna |title=Melanie Martinez's 'Cry Baby' Fright Fest Continues With 'Alphabet Boy' Video |url=http://www.spin.com/2016/06/melanie-martinez-alphabet-boy-video-is-scary-watch/ |website=[[Spin (magazine)|Spin]] |date=June 2, 2016 |accessdate=August 28, 2016}}</ref>
+|-
+! scope="row"| "Tag, You're It" / "Milk and Cookies"
+| <ref>{{cite web |last1=GaGaca |first1=Anna |title=Melanie Martinez Battles the Big Bad Wolf in 'Tag You're It' and 'Milk and Cookies' Videos |url=http://www.spin.com/2016/08/melanie-martinez-tag-youre-it-milk-and-cookies-video/ |website=[[Spin (magazine)|Spin]] |date=August 24, 2016 |accessdate=August 28, 2016}}</ref> 
+|-
+! scope="row"| "Pacify Her"
+| <ref>{{cite web |last=Wass |first=Mike |title=Melanie Martinez's Visual LP Nears Completion With "Pacify Her" Video |url=http://www.idolator.com/7651179/melanie-martinezs-visual-album-pacify-her-video |archive-url=https://archive.today/20161213233245/http://www.idolator.com/7651179/melanie-martinezs-visual-album-pacify-her-video |url-status=dead |archive-date=December 13, 2016 |website=Idolator |date=November 15, 2016 |accessdate=November 16, 2016}}</ref>
+|-
+! scope="row"| "Mrs. Potato Head"
+| <ref>{{cite web |last=Dickman |first=Maggie |title=Melanie Martinez releases new music video for "Mrs. Potato Head" |url=http://www.altpress.com/news/entry/melanie_martinez_releases_new_music_video_for_mrs._potato_headwatch |website=Alternative Press |date=December 1, 2016 |accessdate=December 1, 2016}}</ref>
+|-
+! scope="row"| "Mad Hatter"
+| 2017
+|<ref>{{cite web |last=Paxton |first=Whitney |title=Melanie Martinez releases creatively adventurous 'Mad Hatter' music video |url=http://www.altpress.com/news/entry/melanie_martinez_releases_creatively_adventurous_mad_hatter_music_video |website=Alternative Press |date=September 23, 2017 |accessdate=September 23, 2017}}</ref>
+|-
+! scope="row"| "Show & Tell"*
+| rowspan="7" | 2019
+| rowspan="13" |''K–12''
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=8cXPoQ5WalM |title="Show & Tell" by Melanie Martinez |date=October 3, 2019 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=October 19, 2019}}</ref>
+|-
+! scope="row"| "Wheels on the Bus"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=5Q_q9cq3B5A |title="Wheels On the Bus" by Melanie Martinez |date=October 10, 2019 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=October 19, 2019}}</ref>
+|-
+! scope="row" | "Class Fight"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=XAVFWtus75k |title="Class Fight" by Melanie Martinez |date=October 17, 2019 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=October 19, 2019}}</ref>
+|-
+! scope="row" | "The Principal"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=plJCH77VMoI |title="The Principal" by Melanie Martinez |date=October 24, 2019 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" | "Nurse's Office"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=R2YM5zSapNg |title="Nurse's Office" by Melanie Martinez |date=November 7, 2019 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" | "Drama Club"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=3DTOwbYHc-0 |title="Drama Club" by Melanie Martinez |date=November 21, 2019 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" |"Strawberry Shortcake"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=0EQ-NNM8l64 |title="Strawberry Shortcake" by Melanie Martinez |date=December 12, 2019 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" |"Lunchbox Friends"*
+| rowspan="7" |2020
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=rYd92fTkg7k |title="Lunchbox Friends" by Melanie Martinez |date=January 10, 2020 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" |"Orange Juice"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=GDKyZRZEt70 |title="Orange Juice" by Melanie Martinez |date=February 3, 2020 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" |"Detention"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=q6IW2aul43A |title="Detention" by Melanie Martinez |date=February 4, 2020 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" |"Teacher's Pet"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=0kgIJ85whKw |title="Teacher's Pet" by Melanie Martinez |date=February 5, 2020 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" |"High School Sweethearts"*
+|<ref>{{cite AV media |url=https://www.youtube.com/watch?v=dn5rSbHGsHY |title="High School Sweethearts" by Melanie Martinez |date=February 6, 2020 |last=Martinez |first=Melanie |via=[[YouTube]] |accessdate=February 13, 2020}}</ref>
+|-
+! scope="row" |"Recess"*
+|<ref>{{cite AV media |title=Melanie Martinez – Recess [Official Music Video] |url=https://www.youtube.com/watch?v=NWuvOQtzuGE |access-date=June 20, 2023 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"The Bakery"
+|''After School''
+|<ref>{{cite AV media |title=Melanie Martinez - The Bakery [Official Music Video] |url=https://www.youtube.com/watch?v=ziotSaBtqGk |access-date=June 20, 2023 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"Death"
+| rowspan="3" | 2023
+| rowspan="7" |''Portals''
+|<ref>{{cite AV media |title=Melanie Martinez – DEATH (Official Music Video) |url=https://www.youtube.com/watch?v=Nhx9QDuqpDM |access-date=March 25, 2023 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"Void"
+|<ref>{{cite AV media |title=Melanie Martinez - VOID (Official Music Video) |url=https://www.youtube.com/watch?v=fzAyZ1Lh-zI |access-date=June 20, 2023 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"Tunnel Vision"
+|<ref>{{cite AV media |title=Melanie Martinez - TUNNEL VISION (Official Video) |url=https://www.youtube.com/watch?v=rwGpzW8xz-U |access-date=December 19, 2023 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"Faerie Soirée"
+| rowspan="3" | 2024
+|<ref>{{cite AV media |title=Melanie Martinez - FAERIE SOIRÉE (Official Music Video) |url=https://www.youtube.com/watch?v=jzQ8YrQxvrU |access-date=February 24, 2024 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"Light Shower"
+|<ref>{{cite AV media |title=Melanie Martinez - LIGHT SHOWER (Official Music Video) |url=https://www.youtube.com/watch?v=3mtEQZoDo08 |access-date=May 13, 2024 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"Spider Web"
+|<ref>{{cite AV media |title=Melanie Martinez - SPIDER WEB (Official Music Video) |url=https://youtube.com/watch?v=Qc1vonVAfmk |access-date=December 4, 2024 |via=[[YouTube]]}}</ref>
+|-
+! scope="row" |"Leeches"
+| 2025
+|<ref>{{cite AV media |title=Melanie Martinez - LEECHES (Official Music Video) |url=https://www.youtube.com/watch?v=SinDUMJmsCU |access-date=March 28, 2025 |via=[[YouTube]]}}</ref>
+|-
+| colspan="5" | {{small|"*" denotes that the music video was originally featured in the ''K–12'' film.}}
+|}
+
+==Notes==
+{{notelist-ua}}
+
+==References==
+{{Reflist}}
+
+{{Melanie Martinez}}
+
+{{DEFAULTSORT:Martinez, Melanie}}
+[[Category:Discographies of American artists]]
+[[Category:Melanie Martinez|Discography]]

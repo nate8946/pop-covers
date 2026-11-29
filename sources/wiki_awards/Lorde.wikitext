@@ -1,0 +1,834 @@
+{{Short description|None}}
+{{Featured list}}
+{{Use dmy dates|date=November 2015}}
+{{Use New Zealand English|date=July 2014}}
+{{Infobox awards list
+| name         = [[Lorde]]
+| image        = Lorde (14993251748).jpg
+| image_size   = 
+| alt          = Lorde is wearing a black dress as she faces the camera
+| caption      = Lorde at the [[Boston Calling Music Festival|Boston Calling]] festival in 2014
+| wins         = 47
+| nominations  = 91
+| awards=
+{{Custom award|[[American Music Awards]]|0|4}}
+{{Custom award|[[Aotearoa Music Awards]]|22|33}}
+{{Custom award|[[APRA Awards (Australia)]]|1|1}}
+{{Custom award|[[ARIA Music Awards]]|0|2}}
+{{Custom award|[[Billboard Music Awards|''Billboard'' Music Awards]]|2|13}}
+{{Custom award|[[Brit Awards]]|2|2}}
+{{Custom award|[[Echo Awards]]|0|1}}
+{{Custom award|[[Glamour Awards]]|0|1}}
+{{Custom award|[[Golden Globe Awards]]|0|1}}
+{{Custom award|[[Grammy Awards]]|2|5}}
+{{Custom award|[[iHeartRadio Music Awards]]|1|2}}
+{{Custom award|[[MTV Europe Music Awards]]|2|6}}
+{{Custom award|[[MTV Video Music Awards]]|1|5}}
+{{Custom award|[[MTV Video Music Awards Japan]]|0|1}}
+{{Custom award|[[MTV Millennial Awards]]|0|1}}
+{{Custom award|[[Much Music Video Awards]]|2|5}}
+{{Custom award|[[Myx Music Awards]]|0|1}}
+{{Custom award|[[Nickelodeon Australian Kids' Choice Awards]]|0|2}}
+{{Custom award|[[NME Awards]]|2|6}}
+{{Custom award|[[People's Choice Awards]]|0|1}}
+{{Custom award|[[Q Awards]]|0|2}}
+{{Custom award|[[Top Ten Chinese Gold Songs Award#International Pop Poll Awards|RTHK International Pop Poll Awards]]|2|2}}
+{{Custom award|[[Teen Choice Awards]]|0|4}}
+{{Custom award|[[World Music Awards]]|3|15}}
+}}
+
+[[Lorde]] (born 1996) is a New Zealand singer-songwriter. She released her debut [[extended play|EP]], ''[[The Love Club EP|The Love Club]]'',<ref>{{cite web|url=https://www.allmusic.com/album/mw0002512787|title=The Love Club&nbsp;– Lorde|work=[[AllMusic]]|access-date=25 May 2014|archive-date=14 February 2015|archive-url=https://web.archive.org/web/20150214090038/http://www.allmusic.com/album/mw0002512787|url-status=live}}</ref> and her debut [[studio album]], ''[[Pure Heroine]]'', in 2013.<ref>{{cite web|url=http://www.getmusic.com.au/lorde/store/detail?id=190673|archive-url=https://web.archive.org/web/20140108133713/http://getmusic.com.au/lorde/store/detail?id=190673|title=Lorde – Pure Heroine|publisher=[[Universal Music Australia]]|archive-date=8 January 2014}}</ref> Lorde won a [[Aotearoa Music Awards|New Zealand Music Award]] for the former in 2013 and a [[Taite Music Prize]] for the latter in 2014. Her debut single "[[Royals (Lorde song)|Royals]]" earned multiple awards and nominations from 2013 to 2014, including one [[APRA Awards (New Zealand)|APRA Award]], one [[Billboard Music Award|''Billboard'' Music Award]] and one [[MTV Video Music Awards|MTV Video Music Award]]. The single won [[Grammy Award for Song of the Year|Song of the Year]] and [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]] at the [[56th Annual Grammy Awards|2014 Grammy Awards]]. At age 17, Lorde is the [[Grammy Award records#Youngest artist to win Song of the Year|youngest]] artist to ever win a Grammy Award for Song of the Year.
+
+Lorde contributed four songs to [[The Hunger Games: Mockingjay, Part 1&nbsp;– Original Motion Picture Soundtrack|the soundtrack]] for ''[[The Hunger Games: Mockingjay – Part 1|The Hunger Games: Mockingjay, Part 1]]'',<ref>{{cite magazine|url=https://www.billboard.com/articles/6289238/lorde-hunger-games-soundtrack-kanye-west|title=See the Track List for Lorde's Starry 'Hunger Games' Soundtrack|magazine=[[Billboard (magazine)|Billboard]]|first=Zach|last=Dionne|date=21 October 2014|access-date=6 January 2015|archive-date=24 October 2014|archive-url=https://web.archive.org/web/20141024030255/http://www.billboard.com/articles/6289238/lorde-hunger-games-soundtrack-kanye-west|url-status=live}}</ref> including the single "[[Yellow Flicker Beat]]".<ref>{{cite web|url=http://www.radioairplay.fm/RadioDate/PublicDetails/72431/LORDE-Yellow-Flicker-Beat-Universal|title=Lorde – Yellow Flicker Beat (Universal)|publisher=Radio Airplay SRL|language=Italian|first=Giorgia|last=Aldi|access-date=6 January 2015|url-status=dead|archive-url=https://web.archive.org/web/20141006094306/http://www.radioairplay.fm/RadioDate/PublicDetails/72431/LORDE-Yellow-Flicker-Beat-Universal|archive-date=6 October 2014|df=dmy-all}}</ref> With the latter track, the singer earned nominations for [[Golden Globe Award for Best Original Song|Best Original Song]] at the [[72nd Golden Globe Awards|Golden Globe Awards]] and [[Broadcast Film Critics Association Award for Best Song|Best Song]] at the [[20th Critics' Choice Awards|Critics' Choice Awards]] in 2015. Her second album ''[[Melodrama (Lorde album)|Melodrama]]'', released in 2017, won a [[Aotearoa Music Awards|New Zealand Music Award]] and earned a nomination for [[Grammy Award for Album of the Year|Album of the Year]] at the [[60th Annual Grammy Awards|2018 Grammy Awards]] ceremony.<ref name="60thgrammynominations">{{cite web|url=https://www.grammy.com/awards/60th-annual-grammy-awards-2017|title=Grammys 2018: Nominees list|publisher=[[Grammys]]|date=28 November 2017|access-date=28 November 2017|archive-date=28 November 2017|archive-url=https://web.archive.org/web/20171128172753/https://www.grammy.com/grammys/awards/60th-annual-grammy-awards|url-status=live}}</ref> Overall, she has received 45 awards and 86 nominations {{as of|July 2018|lc=y}}.
+{{clear}}
+
+==Awards and nominations==
+
+{| class="wikitable sortable plainrowheaders" 
+|+
+|-
+! scope="col" | Award
+! scope="col" | Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Recipient(s) and nominee(s)
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" |{{Abbr|Ref.|References}}
+|-
+! rowspan="3" scope="row" | [[American Music Awards]]
+| rowspan="3"| [[American Music Awards of 2014|2014]]
+| rowspan="2"| Lorde
+| [[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+| {{nominated}}
+| rowspan="3" align="center"|<ref>{{cite web|url=http://www.theamas.com/nominees/2014-nominees/ |title=The AMAs {{!}} 2014 Winners |publisher=American Music Awards. Dick Clark Productions, Inc. |archive-url=https://web.archive.org/web/20141125025601/http://www.theamas.com/nominees/2014-nominees/ |archive-date=25 November 2014 |url-status=dead }}</ref>
+|-
+| [[American Music Award for Favorite Alternative Artist|Favorite Alternative Artist]]
+| {{nominated}}
+|-
+| ''[[Pure Heroine]]''
+| [[American Music Award for Favorite Pop/Rock Album|Favorite Pop/Rock Album]]
+| {{nominated}}
+|-
+! scope="row" rowspan="34" |[[Aotearoa Music Awards]]
+|-
+| rowspan="4" |[[2013 New Zealand Music Awards|2013]]
+| rowspan="1" | "Royals"
+| rowspan="1" | [[New Zealand Music Award for Single of the Year|Single of the Year]]
+| {{won}}
+| rowspan="4" style="text-align:center;"|<ref>{{cite news|title=Lorde wins big at 2013 NZ Music Awards|url=http://www.3news.co.nz/entertainment/lorde-wins-big-at-2013-nz-music-awards-2013112117#axzz3N9fiEZNa|access-date=21 November 2013|work=[[3 News]]|date=21 November 2013|archive-url=https://web.archive.org/web/20141031014810/http://www.3news.co.nz/entertainment/lorde-wins-big-at-2013-nz-music-awards-2013112117#axzz3N9fiEZNa|archive-date=31 October 2014|url-status=dead|df=dmy-all}}</ref>
+|-
+| ''[[The Love Club EP]]''
+| [[New Zealand Music Award for Breakthrough Artist of the Year|Breakthrough Artist of the Year]]
+| {{won}}
+|-
+| rowspan="2" |Lorde
+| [[New Zealand Music People's Choice Award|People's Choice Award]]
+| {{won}}
+|-
+| [[New Zealand Music Award for International Achievement|International Achievement Award]]{{#tag:ref|No nominees were announced for this award.|name="nonom"|group="note"}}
+| {{won}}
+|-
+| rowspan="7" | [[2014 New Zealand Music Awards|2014]]
+| "Team"
+| [[New Zealand Music Award for Single of the Year|Single of the Year]]
+| {{won}}
+| rowspan="7" style="text-align:center;" | <ref>{{cite news |url=http://www.nzherald.co.nz/entertainment/news/article.cfm?c_id=1501119&objectid=11361733 |title=Lorde wins all the Tuis |work=The New Zealand Herald |date=20 November 2014 |access-date=20 November 2014 |archive-date=18 April 2021 |archive-url=https://web.archive.org/web/20210418085125/https://www.nzherald.co.nz/entertainment/holy-crap-thank-you-lorde-wins-all-the-tuis-at-new-zealand-music-awards/CZAHVL4TS6Z5VJEB5P4OWG2NWU/ |url-status=live }}</ref>
+|-
+| "Royals"
+| [[New Zealand Music Awards for Highest Selling New Zealand Album and Single|Highest Selling New Zealand Single]]
+| {{won}}
+|-
+| rowspan="3"|''Pure Heroine''
+| [[New Zealand Music Award for Album of the Year|Album of the Year]]
+| {{won}}
+|-
+| Best Female Solo Artist
+| {{won}}
+|-
+| [[Aotearoa Music Award for Best Pop Artist|Best Pop Album]]
+| {{won}}
+|-
+| rowspan="2" | Lorde
+| [[New Zealand Music People's Choice Award|People's Choice Award]]
+| {{nom}}
+|-
+| International Achievement Award{{#tag:ref|No nominees were announced for this award.|name="nonom"|group="note"}}
+| {{won}}
+|-
+| rowspan="5" | [[2015 New Zealand Music Awards|2015]]
+| rowspan="3"| "Yellow Flicker Beat"
+| Single of the Year
+| {{won}}
+| rowspan="5" align="center"|<ref>{{cite news |url=http://www.nzherald.co.nz/entertainment/news/article.cfm?c_id=1501119&objectid=11548028 |title=Broods clean up at the Vodafone New Zealand Music Awards |work=[[The New Zealand Herald]] |date=20 November 2015 |access-date=26 June 2017 |archive-date=7 October 2017 |archive-url=https://web.archive.org/web/20171007220644/http://www.nzherald.co.nz/entertainment/news/article.cfm?c_id=1501119&objectid=11548028 |url-status=live }}</ref>
+|-
+| Highest Selling New Zealand Single
+| {{nom}}
+|-
+| [[New Zealand Music Award for Radio Airplay Record of the Year|Radio Airplay Record of the Year]]
+| {{nom}}
+|-
+| ''Pure Heroine''
+| [[New Zealand Music Awards for Highest Selling New Zealand Album and Single|Highest Selling New Zealand Album]]
+| {{nom}}
+|-
+| Lorde
+| International Achievement Award{{#tag:ref|No nominees were announced for this award.|name="nonom"|group="note"}}
+| {{won}}
+|-
+| rowspan="6" | [[2017 New Zealand Music Awards|2017]]
+| rowspan="1"| ''Melodrama''
+| Album of the Year
+| {{won}}
+| rowspan="6" align="center"|<ref>{{cite web |title=Lorde wins six Tuis at the New Zealand Music Awards |url=https://www.radionz.co.nz/national/programmes/nat-music/audio/2018621917/lorde-wins-six-tuis-at-the-new-zealand-music-awards |website=Radio NZ |access-date=16 November 2017 |date=2017-11-16 |archive-url=https://web.archive.org/web/20171119041817/http://www.radionz.co.nz/national/programmes/nat-music/audio/2018621917/lorde-wins-six-tuis-at-the-new-zealand-music-awards |archive-date=19 November 2017 |url-status=dead }}</ref>
+|-
+| rowspan="1"| "Green Light"
+| Single of the Year
+| {{won}}
+|-
+| rowspan="4"| Lorde
+| [[New Zealand Music Award for Best Solo Artist|Best Solo Artist]]
+| {{won}}
+|-
+| Best Pop Artist
+| {{won}}
+|-
+| People Choice Awards
+| {{won}}
+|-
+| International Achievement Award{{#tag:ref|No nominees were announced for this award.|name="nonom"|group="note"}}
+| {{won}}
+|-
+| [[2021 Aotearoa Music Awards|2021]]
+| "[[Solar Power (song)|Solar Power]]"
+| Single of the Year
+| {{nom}}
+| align="center"|<ref>{{Cite web|url=https://aotearoamusicawards.nz/aotearoa-music-awards-announce-2021-finalists/|title=Aotearoa Music Awards announce 2021 finalists|website=Aotearoamusicawards.nz|access-date=7 February 2022}}</ref>
+|-
+| rowspan="4" | [[2022 Aotearoa Music Awards|2022]]
+| rowspan="1" | ''[[Solar Power (album)|Solar Power]]''
+| Album of the Year
+| {{nom}}
+| rowspan="3" align="center"|<ref>{{cite web |title=Lorde, Rob Ruha, and L.A.B. among 2022 Aotearoa Music Awards nominees |url=https://www.stuff.co.nz/entertainment/music/300705006/lorde-rob-ruha-and-lab-among-2022-aotearoa-music-awards-nominees |website=www.stuff.co.nz |date=6 October 2022 |access-date=8 October 2022 |archive-url=https://web.archive.org/web/20221006014616/https://www.stuff.co.nz/entertainment/music/300705006/lorde-rob-ruha-and-lab-among-2022-aotearoa-music-awards-nominees |archive-date=6 October 2022 |url-status=live }}</ref>
+|-
+| rowspan="2"| Lorde
+| Best Solo Artist
+| {{nom}}
+|-
+| Best Pop Artist
+| {{nom}}
+|-
+| "Secrets from a Girl (Who's Seen It All)"
+| Best Music Video Content
+| {{won}}
+| align="center"|<ref>{{cite news |title=L.A.B secures spot in history at 2022 Aotearoa Music Awards |url=https://www.rnz.co.nz/news/national/478417/l-a-b-secures-spot-in-history-at-2022-aotearoa-music-awards |access-date=13 November 2022 |work=Radio New Zealand |date=10 November 2022}}</ref>
+|-
+| [[2025 Aotearoa Music Awards|2025]]
+| "[[Girl, So Confusing#Lorde remix|Girl, So Confusing featuring Lorde"]] <small>(with [[Charli XCX]])</small>
+| Single of the Year
+| {{won}}
+| align="center"|<ref>{{Cite magazine |last=Lochrie |first=Conor |date=2025-05-29 |title=Stan Waker, Fazerdaze, Lorde & More Win at 2025 Aotearoa Music Awards |url=https://au.rollingstone.com/music/music-news/aotearoa-music-awards-2025-winners-revealed-fazerdaze-lorde-77494/l/2025-aotearoa-music-awards-winners-in-bold/ |access-date=2025-05-29 |magazine=Rolling Stone Australia |language=en-US}}</ref>
+|-
+| rowspan="5" | [[2026 Aotearoa Music Awards|2026]]
+| rowspan="2"|''[[Virgin (Lorde album)|Virgin]]''
+| Album of the Year
+| {{nom}}
+| align="center"|<ref name="aotearoa-noms-2026">{{cite news |title=Marlon Williams, Lorde, Tami Neilson: Aotearoa Music Awards 2026 finalists revealed |url=https://www.rnz.co.nz/life/music/marlon-williams-lorde-tami-neilson-aotearoa-music-awards-2026-finalists-revealed |work=RNZ |access-date=16 April 2026 |date=16 April 2026}}</ref>
+|-
+| Best Pop Artist
+| {{won}}
+| align="center"|<ref name="aotearoa-winners-2026">{{Cite magazine |title=2026 Aotearoa Music Awards: Check Out the Full Winners List |magazine=Rolling Stone Australia |first1=Conor |last1=Lochrie |date=2026-05-28 |access-date=2026-05-28 |url=https://au.rollingstone.com/music/music-news/2026-aotearoa-music-awards-full-winners-list-95821/}}</ref>
+|-
+| "[[What Was That]]"
+| Single of the Year
+| {{nom}}
+| rowspan="2" align="center"|<ref name="aotearoa-noms-2026"/>
+|-
+| rowspan="2" | Lorde
+| Best Solo Artist
+| {{nom}}
+|-
+| International Achievement
+| {{won}}
+| align="center"|<ref name="aotearoa-winners-2026"/>
+|-
+!scope="row" |[[APRA Awards (Australia)|Australian APRA Awards]]
+| 2014
+| Lorde
+| Outstanding International Achievement Award
+| {{won}}
+|style="text-align:center;"| <ref>{{cite news|title=2014 APRA Music Award winners announced|url=http://www.abc.net.au/triplej/musicnews/s4031403.htm|publisher=[[ABC Online]]|access-date=26 June 2014|date=23 June 2014|archive-date=3 March 2016|archive-url=https://web.archive.org/web/20160303190602/http://www.abc.net.au/triplej/musicnews/s4031403.htm|url-status=live}}</ref>
+|-
+! scope="row" rowspan="2" | [[ARIA Music Awards]]
+| [[ARIA Music Awards of 2014|2014]]
+| ''Pure Heroine''
+| rowspan="2"|[[ARIA Award for Best International Artist|Best International Artist]]
+| {{nom}}
+| align="center"|<ref>{{Cite web|url=http://www.ariaawards.com.au/nominees/2014/ARIA-Awards/Best-International-Artist |title=ARIA Awards: Best International Artist |publisher=ARIA Music Awards |archive-date=8 December 2014 |archive-url=https://web.archive.org/web/20141208182957/http://www.ariaawards.com.au/nominees/2014/aria-awards/best-international-artist |url-status=dead }}</ref>
+|-
+| [[ARIA Music Awards of 2017|2017]]
+| ''[[Melodrama (Lorde album)|Melodrama]]''
+| {{nom}}
+| align="center"|<ref>{{cite news |url=https://www.smh.com.au/entertainment/music/female-artists-shine-in-2017-aria-nominations-20171009-gyxmlk.html |title=Female artists shine in 2017 ARIA nominations |newspaper=[[The Sydney Morning Herald|Sydney Morning Herald]] |date=10 October 2017 |access-date=15 October 2017 |archive-date=15 October 2017 |archive-url=https://web.archive.org/web/20171015203547/http://www.smh.com.au/entertainment/music/female-artists-shine-in-2017-aria-nominations-20171009-gyxmlk.html |url-status=live }}</ref>
+|-
+! scope="row" | [[American Society of Composers, Authors and Publishers|ASCAP Pop Music Awards]]
+| 2014
+|"[[Royals (Lorde song)|Royals]]"
+| Most Performed Songs
+| {{won}}
+|style="text-align:center;"| <ref name=ascap2014>{{cite news|title=Most Performed Songs|url=http://www.ascap.com/eventsawards/awards/popawards/2014/most_peformed_songs.aspx|publisher=[[ASCAP]] |access-date=24 April 2014|archive-url=https://web.archive.org/web/20140424234635/http://www.ascap.com/eventsawards/awards/popawards/2014/most_peformed_songs.aspx|archive-date=24 April 2014}}</ref>
+|-
+! scope="row" rowspan="3" | [[BBC Music Awards]]
+| rowspan="2"| [[2014 BBC Music Awards|2014]]
+| Lorde
+| Best International Artist
+| {{nom}}
+| align="center" rowspan="2"|<ref>{{cite web|url=https://www.bbc.co.uk/newsround/30433279|title=BBC Music Awards: Newsround reports from the red carpet|publisher=British Broadcasting Corporation (BBC)|date=11 December 2014|access-date=13 December 2014|archive-date=21 August 2018|archive-url=https://web.archive.org/web/20180821235948/https://www.bbc.co.uk/newsround/30433279|url-status=live}}</ref>
+|-
+| "Royals"
+| Song of the Year
+| {{nom}}
+|-
+| 2017
+| Lorde
+| Artist of the Year
+| {{nom}}
+| align="center"|<ref>{{cite news|last1=Loughrey|first1=Clarisse|title=Ed Sheeran and Stormzy nominated for BBC Music Awards|url=https://www.independent.co.uk/arts-entertainment/music/news/bbc-music-awards-nominations-full-list-ed-sheeran-stormzy-one-love-manchester-concert-a8068856.html|access-date=24 December 2017|work=The Independent|date=22 November 2017|archive-date=24 December 2017|archive-url=https://web.archive.org/web/20171224213651/http://www.independent.co.uk/arts-entertainment/music/news/bbc-music-awards-nominations-full-list-ed-sheeran-stormzy-one-love-manchester-concert-a8068856.html|url-status=live}}</ref>
+|-
+! scope="row" rowspan="15" | [[Billboard Music Award|''Billboard'' Music Awards]]
+|-
+| rowspan="12"|[[2014 Billboard Music Awards|2014]]
+| rowspan="6"|Lorde
+| [[Billboard Music Award for Top New Artist|New Artist of the Year]]
+|{{won}}
+|rowspan="12" align="center"|<ref>{{cite magazine|url=https://www.billboard.com/articles/events/bbma-2014/6092028/billboard-music-awards-winners-list-complete-full |title=Billboard Music Awards 2014: Full Winners List |magazine=Billboard |date=18 May 2014 |access-date=25 May 2014 |archive-url=https://web.archive.org/web/20140521204159/http://www.billboard.com/articles/events/bbma-2014/6092028/billboard-music-awards-winners-list-complete-full |archive-date=21 May 2014 |url-status=dead }}</ref>
+|-
+|[[Billboard Music Award for Top Female Artist|Top Female Artist]]
+|{{nominated}}
+|-
+|[[Billboard Music Award for Top Hot 100 Artist|Top Hot 100 Artist]]
+|{{nominated}}
+|-
+|Top Digital Songs Artist
+|{{nominated}}
+|-
+|[[Billboard Music Award for Top Radio Songs Artist|Top Radio Songs Artist]]
+|{{nominated}}
+|-
+|[[Billboard Music Award for Top Rock Artist|Top Rock Artist]]
+|{{nominated}}
+|-
+| rowspan="5"|"Royals"
+|[[Billboard Music Award for Top Hot 100 Song|Top Hot 100 Song]]
+|{{nominated}}
+|-
+|Top Digital Song
+|{{nominated}}
+|-
+|[[Billboard Music Award for Top Radio Song|Top Radio Song]]
+|{{nominated}}
+|-
+|[[Billboard Music Award for Top Streaming Song (Audio)|Top Streaming Song (Audio)]]
+|{{nominated}}
+|-
+|[[Billboard Music Award for Top Rock Song|Top Rock Song]]
+|{{won}}
+|-
+| rowspan="2" | ''Pure Heroine''
+| rowspan="2" | [[Billboard Music Award for Top Rock Album|Top Rock Album]]
+|{{nominated}}
+|-
+| rowspan="2"|[[2015 Billboard Music Awards|2015]]
+| {{nom}}
+| rowspan="2" align="center"|<ref>{{cite magazine|url=https://www.billboard.com/articles/news/bbma/6568580/billboard-music-awards-2015-winners-list|title=Billboard Music Awards 2015: See the Full Winners List|magazine=Billboard|date=17 May 2015|access-date=17 May 2015|archive-date=29 July 2015|archive-url=https://web.archive.org/web/20150729213850/http://www.billboard.com/articles/news/bbma/6568580/billboard-music-awards-2015-winners-list|url-status=live}}</ref>
+|-
+| Lorde
+| Top Rock Artist
+|{{nominated}}
+|-
+! scope="row" rowspan="2"| [[Brit Awards]]
+| [[2014 BRIT Awards|2014]]
+| rowspan=2|Lorde
+| rowspan=2|[[Brit Award for International Female Solo Artist|International Female Solo Artist]]
+| {{won}}
+| style="text-align:center;"| <ref>{{cite news |url=https://www.theguardian.com/music/2014/feb/19/lorde-wins-international-solo-female-artist-2014-brits |title=Lorde wins international female solo artist award at 2014 Brits |work=[[The Guardian]] |first=Tshepo |last=Mokoena |date=19 February 2014 |access-date=19 February 2014 |archive-date=27 February 2014 |archive-url=https://web.archive.org/web/20140227164421/http://www.theguardian.com/music/2014/feb/19/lorde-wins-international-solo-female-artist-2014-brits |url-status=live }}</ref>
+|-
+| [[2018 Brit Awards|2018]]
+| {{won}}
+| style="text-align:center;"|<ref>{{cite news|last1=Beaumont-Thomas|first1=Ben|title=Brit awards nominations 2018: Dua Lipa beats Ed Sheeran with five|url=https://www.theguardian.com/music/2018/jan/13/brit-awards-nominations-2018-dua-lipa-ed-sheeran|access-date=13 January 2018|work=The Guardian|date=13 January 2018|archive-date=13 January 2018|archive-url=https://web.archive.org/web/20180113211652/https://www.theguardian.com/music/2018/jan/13/brit-awards-nominations-2018-dua-lipa-ed-sheeran|url-status=live}}</ref>
+|-
+! scope="row" | [[Critics' Choice Movie Awards]]
+| [[20th Critics' Choice Awards|2015]]
+| "[[Yellow Flicker Beat]]"
+| [[Broadcast Film Critics Association Award for Best Song|Best Song]] 
+| {{nom}} 
+| align="center"|<ref>{{cite web|last=Moraski|first=Lauren|title=2015 Critics' Choice Movie Awards nominations announced|url=https://www.cbsnews.com/news/2015-critics-choice-movie-awards-nominations-announced/|access-date=15 December 2014|publisher=[[CBS News]]|date=15 December 2014|archive-date=16 December 2014|archive-url=https://web.archive.org/web/20141216030819/http://www.cbsnews.com/news/2015-critics-choice-movie-awards-nominations-announced/|url-status=live}}</ref>
+|-
+! scope="row" rowspan=2| [[Echo (music award)|Echo Music Awards]]
+| [[:de:Echoverleihung 2014|2014]]
+| rowspan=2|Lorde
+| Best International Female 
+| {{nom}}
+|style="text-align:center;"| <ref>{{cite web|url=http://www.echopop.de/pop-kuenstlerin-international/ |title=Künstlerin Rock/Pop International |language=German |publisher=Echopop.de |access-date=25 May 2014 |archive-url=https://web.archive.org/web/20140527151650/http://www.echopop.de/pop-kuenstlerin-international/ |archive-date=27 May 2014 |url-status=dead }}</ref>
+|-
+| [[:de:Echoverleihung 2015|2015]]
+| Best International Newcomer
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web | title=Nominierte und Gewinner &#124; ECHO | url=https://echopop-archiv.de/nominierte-und-gewinner/ }}</ref>
+|-
+! scope="row" | [[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Sweden)]]
+| 2018
+|Lorde
+|Best Foreign Solo Act
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite news|url=https://gaffa.se/nyhet/124897/gaffa-priset-2018-och-de-nominerade-aer/|title=GAFFA-Priset 2018 – och de nominerade är ...|work=GAFFA|access-date=September 3, 2019|location=Sweden|language=Swedish|archive-date=2 September 2019|archive-url=https://web.archive.org/web/20190902231402/https://gaffa.se/nyhet/124897/gaffa-priset-2018-och-de-nominerade-aer/|url-status=live}}</ref>
+|-
+! scope="row" | [[Glamour Awards]]
+| 2014
+| ''Pure Heroine''
+| Next Breakthrough
+| {{nom}}
+|style="text-align:center;"|<ref>{{cite web|title=Glamour Awards 2014: Winners & Speeches Live|url=http://www.glamourmagazine.co.uk/news/celebrity/2014/01/31/glamour-awards-winners-news-nominees|work=Glamour|date=4 June 2014|access-date=25 July 2014|archive-url=https://web.archive.org/web/20140802131419/http://www.glamourmagazine.co.uk/news/celebrity/2014/01/31/glamour-awards-winners-news-nominees|archive-date=2 August 2014|url-status=dead|df=dmy-all}}</ref>
+|-
+! scope="row" |[[Golden Globe Awards]]
+| [[2015 Golden Globes|2015]]
+| "Yellow Flicker Beat" 
+| rowspan="1"| [[Golden Globe Award for Best Original Song|Best Original Song]]
+| {{nom}}
+| align="center"|<ref name="Golden Globes">{{cite magazine|last=Lynch|first=Joe|title=2015 Golden Globe Nominees: Lorde, Lana Del Rey, Trent Reznor & More|url=https://www.billboard.com/articles/news/6405535/2015-golden-globe-nominees-lorde-lana-del-rey-trent-reznor|access-date=13 December 2014|magazine=Billboard|date=11 December 2014|archive-date=6 January 2015|archive-url=https://web.archive.org/web/20150106203138/http://www.billboard.com/articles/news/6405535/2015-golden-globe-nominees-lorde-lana-del-rey-trent-reznor|url-status=live}}</ref>
+|-
+! scope="row" rowspan="5"| [[Grammy Awards]]
+| rowspan="4" | [[56th Annual Grammy Awards|2014]]
+| rowspan="3" | "Royals"
+| [[Grammy Award for Record of the Year|Record of the Year]]
+| {{nominated}} 
+| rowspan="4" style="text-align:center;"|<ref name="auto">{{cite web|url=https://www.grammy.com/artists/lorde/17976|title=Lorde|date=19 May 2020 |publisher=[[National Academy of Recording Arts and Sciences]]|access-date=10 June 2020|archive-date=14 July 2020|archive-url=https://web.archive.org/web/20200714075641/https://www.grammy.com/grammys/artists/lorde|url-status=live}}</ref>
+|-
+| [[Grammy Award for Song of the Year|Song of the Year]]
+| {{won}}
+|-
+| [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+| {{won}}
+|-
+| ''Pure Heroine''
+| [[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]
+| {{nominated}}
+|-
+| [[60th Annual Grammy Awards|2018]]
+| ''Melodrama''
+| [[Grammy Award for Album of the Year|Album of the Year]]
+| {{Nominated}} 
+| style="text-align:center;"|<ref name="auto"/>
+|-
+! scope="row" rowspan="4"|[[iHeartRadio Music Awards]]
+| rowspan="2" | [[2014 iHeartRadio Music Awards|2014]]
+| Lorde
+| Best New Artist
+| {{Won}} 
+| rowspan="2" style="text-align:center;"|<ref>{{cite web|url=http://www.hiphopdx.com/index/news/id.28582/title.iheartradio-music-awards-2014-list-of-winners- |title=iHeartRadio Music Awards 2014 List of Winners |publisher=HiphopDX |first=Andres |last=Tardio |date=2 May 2014 |access-date=25 May 2014 |archive-url=https://web.archive.org/web/20140507075830/http://www.hiphopdx.com/index/news/id.28582/title.iheartradio-music-awards-2014-list-of-winners- |archive-date=7 May 2014 |url-status=dead }}</ref>
+|-
+| "Royals"
+| Alternative Rock Song of the Year
+| {{nominated}} 
+|-
+| [[2018 iHeartRadio Music Awards|2018]]
+| "[[Homemade Dynamite]]"
+| Best Remix
+| {{nominated}}
+|rowspan style="text-align:center;"|<ref>{{cite news|title=2018 iHeartRadio Music Awards: See The Full List of Nominees|url=https://www.iheart.com/content/2018-01-10-2018-iheartradio-music-awards-see-the-full-list-of-nominees/|access-date=11 January 2018|publisher=iHeartRadio|date=10 January 2018|archive-date=10 January 2018|archive-url=https://web.archive.org/web/20180110170115/https://www.iheart.com/content/2018-01-10-2018-iheartradio-music-awards-see-the-full-list-of-nominees/|url-status=live}}</ref>
+|-
+| 2022
+| ''[[Solar Power (album)|Solar Power]]''
+| Best Comeback Album
+| {{Nominated}}
+|style="text-align:center;"| <ref>{{Cite web|url=https://www.iheart.com/content/2022-01-26-2022-iheartradio-music-awards-see-the-full-list-of-nominees/|title=2022 iHeartRadio Music Awards: See The Full List of Nominees|website=iHeart.com|access-date=7 February 2022}}</ref>
+|-
+! scope="row" rowspan="3"| [[International Dance Music Award]]
+|-
+| rowspan="2" | 2014
+| Lorde
+| Best Breakthrough Artist (Solo)
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite news|title=IDMA Winners for the year 2013 presented in 2014|url=http://wintermusicconference.com/events/idmas/index.php?wmcyear=2014|access-date=24 December 2017|publisher=Winter Music Conference|archive-url=https://web.archive.org/web/20171107014846/http://wintermusicconference.com/events/idmas/index.php?wmcyear=2014|archive-date=7 November 2017|url-status=dead|df=dmy-all}}</ref>
+|-
+| "Royals"
+| Best Commercial / Pop Dance Track
+| {{nom}}
+|-
+! scope="row" | MPG Awards
+| 2018
+| Lorde
+| International Producer of the Year
+| {{nominated}}
+|style="text-align:center;"| <ref>{{cite web |title=Music Producers Guild Reveals the Winners of its 2018 Awards |url=https://www.mpg.org.uk/news/mpg-awards-winners-2018/ |website=[[Music Producers Guild]] |access-date=1 July 2018 |date=2 March 2018 |archive-date=1 July 2018 |archive-url=https://web.archive.org/web/20180701054835/https://www.mpg.org.uk/news/mpg-awards-winners-2018/ |url-status=live }}</ref>
+|-
+! rowspan="10" scope="row" | [[MTV Europe Music Awards]]
+| rowspan="2" |[[2013 MTV Europe Music Awards|2013]]
+| rowspan="10" | Lorde
+| [[MTV Europe Music Award for Best New Zealand Act|Best New Zealand Act]]
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|title=Meet the Local 2013 MTV EMA Winners!|url=http://uk.mtvema.com/blog/meet-the-local-2013-mtv-ema-winners/j42pc6|publisher=[[MTV]]|access-date=10 November 2013|archive-url=https://web.archive.org/web/20131027203701/http://uk.mtvema.com/blog/meet-the-local-2013-mtv-ema-winners/j42pc6|archive-date=27 October 2013|location=United Kingdom}}</ref>
+|-
+| Artist on the Rise
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web |url=https://www.mtv.com |title=Artist on the Rise |publisher=MTV |access-date=8 January 2014|url-status=live |archive-url=https://web.archive.org/web/20131111010951/http://artistontherise.mtv.com/|archive-date=11 November 2013}}</ref>
+|-
+| rowspan="3" |[[2014 MTV Europe Music Awards|2014]]
+| [[MTV Europe Music Award for Best Push Act|Best Push Act]]
+| {{nom}}
+| style="text-align:center;" rowspan="3"| <ref>{{cite web|title=MTV EMA 2014: Lorde|url=http://tv.mtvema.com/artists/lorde/c0vykc|publisher=MTV|access-date=4 April 2014|url-status=dead|archive-url=https://web.archive.org/web/20141111221851/http://tv.mtvema.com/artists/lorde/c0vykc|archive-date=11 November 2014|df=dmy-all}}</ref>
+|-
+| Best New Zealand Act
+| {{won}}
+|-
+| rowspan="3"| [[MTV Europe Music Award for Best Alternative|Best Alternative]]
+| {{nom}}
+|- 
+| [[2015 MTV Europe Music Awards|2015]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |url=http://tv.mtvema.com/vote?category=best-alternative |title=Best Alternative |publisher=MTV |access-date=6 November 2015 |url-status=dead |archive-url=https://web.archive.org/web/20151106224941/http://tv.mtvema.com/vote?category=best-alternative |archive-date=6 November 2015 |df=dmy-all }}</ref>
+|- 
+| rowspan="2"|[[2017 MTV Europe Music Awards|2017]]
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web |url=http://www.mtvema.com/news/qb7afb/2017-mtv-ema-nominees |title=Breaking: The 2017 MTV EMA Nominations Are Here! |publisher=MTV |date=2 October 2017 |access-date=6 October 2017 |archive-url=https://web.archive.org/web/20180920222942/http://www.mtvema.com/news/qb7afb/2017-mtv-ema-nominees |archive-date=20 September 2018 |url-status=dead }}</ref> 
+|-
+| Best New Zealand Act
+| {{nom}}
+|-
+| [[2021 MTV Europe Music Awards|2021]]
+| Best Alternative
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite magazine |last1=Grein |first1=Paul |title=BTS & Ed Sheeran Are Top Winners at 2021 MTV EMAs: Full Winners List |url=https://www.billboard.com/music/awards/2021-mtv-emas-winners-list-ed-sheeran-bts-9659830/ |access-date=14 November 2022 |magazine=Billboard |date=14 November 2021}}</ref>
+|-
+| [[2022 MTV Europe Music Awards|2022]]
+| Best New Zealand Act
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web |title=Winners {{!}} 2022 MTV EMAs |url=https://www.mtvema.com/winners |access-date=2022-11-13 |website=www.mtvema.com |language=en |archive-date=13 November 2022 |archive-url=https://web.archive.org/web/20221113201101/https://www.mtvema.com/winners |url-status=dead }}</ref>
+|-
+! scope="row" | [[MTV Millennial Awards]]
+| [[2017 MTV Millennial Awards|2017]]
+| "[[Green Light (Lorde song)|Green Light]]"
+| International Hit of the Year
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|title=2017 MTV Millennial Winners!|url=http://miaw.mtvla.com|publisher=[[MTV]]|access-date=9 August 2017|archive-date=9 July 2016|archive-url=https://web.archive.org/web/20160709153651/http://miaw.mtvla.com/|url-status=live}}</ref>
+|-
+! scope="row" rowspan="8" |[[MTV Video Music Awards]]
+| rowspan="2" |[[2014 MTV Video Music Awards|2014]]
+| rowspan="2" |"Royals"
+| [[MTV Video Music Award for Best Female Video|Best Female Video]]
+| {{nominated}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite web|url=http://www.mtv.com/news/1910671/2014-vma-winners-full-list/|title=Here's Your Full List Of 014 VMA Winners|first=Adam|last=Fleischer|work=MTV News|date=25 August 2014|access-date=15 November 2014|archive-date=19 November 2014|archive-url=https://web.archive.org/web/20141119083627/http://www.mtv.com/news/1910671/2014-vma-winners-full-list/|url-status=dead}}</ref>
+|-
+| [[MTV Video Music Award for Best Rock Video|Best Rock Video]]
+| {{won}}
+|-
+| rowspan="2"|[[2017 MTV Video Music Awards|2017]]
+| [[Lorde]]
+| [[MTV Video Music Award for Artist of the Year|Artist of the Year]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref name="MTV">{{cite web|url=https://www.mtv.com/vma/vote/|title=VMA 2017 Winners|website=[[MTV]]|access-date=17 December 2017|archive-date=2 December 2017|archive-url=https://web.archive.org/web/20171202012643/http://www.mtv.com/vma/winners|url-status=live}}</ref>
+|-
+| "Green Light"
+| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+|-
+| [[2021 MTV Video Music Awards|2021]]
+| "[[Solar Power (song)|Solar Power]]"
+| [[MTV Video Music Award for Best Cinematography|Best Cinematography]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite magazine|url=https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/|title=2021 MTV VMAs: Justin Bieber, Megan Thee Stallion, Olivia Rodrigo Lead Nominations|magazine=Rolling Stone|last=Martoccio|first=Angie|date=August 11, 2021|access-date=August 11, 2021|archive-date=11 August 2021|archive-url=https://web.archive.org/web/20210811160219/https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/|url-status=live}}</ref>
+|-
+| rowspan="3" |[[2025 MTV Video Music Awards|2025]]
+| "[[What Was That]]"
+| [[MTV Video Music Award for Song of the Year|Song of the Year]]
+| {{nom}}
+| rowspan="3" style="text-align:center;"| <ref>{{cite news|author=<!-- not stated -->|date=5 August 2025 |title=MTV announces 2025 Video Music Award nominees. See the full list. |url=https://www.cbsnews.com/news/mtv-video-music-award-nominees-2025-list/ |publisher=[[CBS News]] |archive-url=https://web.archive.org/web/20250805234340/https://www.cbsnews.com/news/mtv-video-music-award-nominees-2025-list/ |archive-date=5 August 2025 |access-date=6 September 2025 |url-status=live}}</ref>
+|-
+| Lorde 
+| Best Pop Artist
+| {{nom}}
+|-
+| "[[Man of the Year (Lorde song)|Man of the Year]]"
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{nom}}
+|-
+! scope="row" |[[MTV Video Music Awards Japan]]
+| [[2014 MTV Video Music Awards Japan|2014]]
+| "Royals"
+| [[MTV Video Music Award Japan for Best New Artist|Best New Artist Video]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|url=http://music.mtvasia.com/news/mtv-japan-unveils-mtv-vmaj-2014-nominations|title=MTV Japan Unveils 'MTV VMAJ 2014' Nominations|publisher=MTV|location=Asia|access-date=2 April 2014|date=30 March 2014|archive-date=3 March 2016|archive-url=https://web.archive.org/web/20160303172519/http://music.mtvasia.com/news/mtv-japan-unveils-mtv-vmaj-2014-nominations|url-status=live}}</ref>
+|-
+!scope="row" rowspan=2|[[MTV Woodies|mtvU Woodie Awards]]
+| 2014
+| Lorde
+| Woodie of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite magazine | title=Arcade Fire Nominated for Three mtvU Woodie Awards | magazine=[[Billboard (magazine)|Billboard]] | url=https://www.billboard.com/music/music-news/arcade-fire-nominated-for-three-mtvu-woodie-awards-5908259/ }}</ref>
+|-
+| 2015
+| "[[Don't Tell 'Em]]"
+| Cover Woodie
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web | title=Sam Smith, Charli XCX nominated for mtvU Woodie Awards | url=https://www.business-standard.com/article/pti-stories/sam-smith-charli-xcx-nominated-for-mtvu-woodie-awards-115021900848_1.html }}</ref>
+|-
+! scope="row" |[[Myx Music Awards]]
+| [[Myx Music Awards 2014|2014]]
+| "Royals"
+| [[Myx Music Award for Favorite International Video|Favorite International Video]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|title=MYX Music Awards 2014 nominees revealed|url=http://asianjournal.com/entertainment/myx-music-awards-2014-nominees-revealed/|work=Asian Journal|publisher=The Filipino-American Community Newspaper|date=19 February 2014|access-date=1 March 2014|url-status=dead|archive-url=https://web.archive.org/web/20160304102445/http://asianjournal.com/entertainment/myx-music-awards-2014-nominees-revealed/|archive-date=4 March 2016|df=dmy-all}}</ref>
+|-
+! scope="row" rowspan="5" |[[Much Music Video Awards]]
+| rowspan="2" |[[2014 Much Music Video Awards|2014]]
+| Lorde
+| Favorite International Artist/Group
+| {{nom}} 
+| rowspan="2" align="center"|<ref>{{cite news |url=http://www.huffingtonpost.ca/2014/06/15/mmvas-2014-winners-performers-photos_n_5497420.html |title=MMVAs: Lorde (and Her Lamp) Rule The 2014 MuchMusic Video Awards |first=Joshua |last=Ostroff |work=[[The Huffington Post Canada]] |date=15 June 2014 |access-date=17 June 2014 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304065946/http://www.huffingtonpost.ca/2014/06/15/mmvas-2014-winners-performers-photos_n_5497420.html |url-status=live }}</ref>
+|-
+| "Royals"
+| [[MuchMusic Video Award for Best International Artist Video|Best International Artist Video]]
+| {{won}} 
+|-
+| rowspan="3" |[[2017 iHeartRadio Much Music Video Awards|2017]]
+| rowspan="3" | Lorde
+| [[MuchMusic Video Award for Best International Group Video|Most Buzzworthy International Artist or Group]]
+| {{nom}}
+| rowspan="3" align="center"|<ref>{{cite news |url=http://www.ctvnews.ca/entertainment/mmvas-2017-a-list-of-the-winners-1.3465681 |title=MMVAs 2017: A list of the winners |author=[[The Canadian Press]] |publisher=[[CTV News]] |date=19 June 2017 |access-date=26 June 2017 |archive-date=23 June 2017 |archive-url=https://web.archive.org/web/20170623222147/http://www.ctvnews.ca/entertainment/mmvas-2017-a-list-of-the-winners-1.3465681 |url-status=dead }}</ref>
+|-
+| International Artist of the Year
+| {{won}}
+|-
+| [[MuchMusic Video Award for Peoples Choice: Favourite International Video|Fan Fave International Artist or Group]]
+| {{nom}}
+|-
+!scope="row" rowspan="5" | [[APRA Awards (New Zealand)|New Zealand APRA Awards]]
+| [[2013 APRA Silver Scroll Awards|2013]]
+| rowspan="2" | "Royals"
+| Silver Scroll Award
+| {{won}}
+|style="text-align:center;"| <ref name=silver>{{cite news|last=Jenkins|first=Lydia|title=Lorde's Royals wins APRA Silver Scroll award|url=http://www.nzherald.co.nz/entertainment/news/article.cfm?c_id=1501119&objectid=11140589|work=The New Zealand Herald|access-date=15 October 2013|date=16 October 2013|archive-date=24 October 2013|archive-url=https://web.archive.org/web/20131024055717/http://www.nzherald.co.nz/entertainment/news/article.cfm?c_id=1501119&objectid=11140589|url-status=live}}</ref>
+|-
+| rowspan="2" | [[2014 APRA Silver Scroll Awards|2014]]
+| Most Performed Work Overseas
+| {{won}}
+| style="text-align:center;" rowspan="2" | <ref>{{cite news|title=Tami and Joshua Neilson win Silver Scroll |url=http://www.stuff.co.nz/entertainment/music/62807272/tami-and-joshua-neilson-win-silver-scroll.html |archive-url=https://web.archive.org/web/20150109155833/http://www.stuff.co.nz/entertainment/music/62807272/tami-and-joshua-neilson-win-silver-scroll.html |archive-date=9 January 2015 |work=[[Stuff.co.nz]] |date=30 October 2014 |url-status=dead }}</ref>
+|-
+| "[[Team (Lorde song)|Team]]"
+| Most Performed Work in New Zealand
+| {{won}}
+|- 
+| [[2015 APRA Silver Scroll Awards|2015]]
+| "Yellow Flicker Beat"
+| rowspan="2" | Silver Scroll Award
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite news|title='Diverse, original and assured' – Silver Scroll finalists announced|url=https://www.tvnz.co.nz/one-news/entertainment/-diverse-original-and-assured-silver-scroll-finalists-announced-q06542|newspaper=Tvnz|access-date=23 August 2015|archive-date=20 February 2021|archive-url=https://web.archive.org/web/20210220040458/https://www.tvnz.co.nz/one-news/entertainment/-diverse-original-and-assured-silver-scroll-finalists-announced-q06542|url-status=live}}</ref>
+|- 
+| [[2017 APRA Silver Scroll Awards|2017]]
+| "Green Light"
+| {{won}}
+| style="text-align:center;" | <ref>{{cite web|title=Top 5 Finalists Announced For 2017 APRA Silver Scroll Awards|url=http://apraamcos.co.nz/news/2017/august/top-5-scroll-finalists-announced/|website=APRA AMCOS|access-date=25 September 2017|archive-date=20 February 2021|archive-url=https://web.archive.org/web/20210220040505/https://apraamcos.co.nz/news/2017/august/top-5-scroll-finalists-announced/|url-status=live}}</ref>
+|-
+! scope="row" |[[New Zealand Radio Awards]]
+| 2018
+| Lorde: The Babysitter
+| Best Video
+| {{won}}
+|style="text-align:center;"|<ref>{{cite web|title=2018 Winners and Finalists|url=https://www.radioawards.co.nz/uploads/Winner_and_Finalists_2018.pdf|website=New Zealand Radio Awards|access-date=19 May 2018|archive-date=20 May 2018|archive-url=https://web.archive.org/web/20180520054659/https://www.radioawards.co.nz/uploads/Winner_and_Finalists_2018.pdf|url-status=live}}</ref>
+|-
+! scope="row" rowspan="2" |[[Nickelodeon Australian Kids' Choice Awards]]
+| 2014
+| rowspan="2" | Lorde
+| Hot New Talent
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|url=http://kca.nickelodeon.com.au/news/who-is-nominated-for-2014-kca/ipzlix |title=Kid's Choice Awards 2014: nominees |publisher=[[Nickelodeon (TV channel)|Nickelodeon]] |access-date=26 May 2014 |archive-url=https://web.archive.org/web/20140527214755/http://kca.nickelodeon.com.au/news/who-is-nominated-for-2014-kca/ipzlix |archive-date=27 May 2014 |location=Australia |url-status=dead }}</ref><br /><ref>{{cite web|url=http://kca.nickelodeon.com.au/winners |title=2014 Nickelodeon Kids' Choice Awards |publisher=Nickelodeon |access-date=26 May 2014 |archive-date=12 July 2014 |archive-url=https://web.archive.org/web/20140712164057/http://kca.nickelodeon.com.au/winners |location=Australia |url-status=dead }}</ref>
+|-
+| 2015
+| Favourite Aussie/Kiwi Music Act 
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web |url=http://kca.nickelodeon.com.au/vote?category=Favorite-Aussie-Kiwi-Music-Act#cat=Favorite-Aussie-Kiwi-Music-Act |title=2015 Nominees for Nickelodeon kids' Choice Awards |access-date=7 March 2015 |archive-date=6 November 2015 |archive-url=https://web.archive.org/web/20151106062433/http://kca.nickelodeon.com.au/vote?category=Favorite-Aussie-Kiwi-Music-Act#cat=Favorite-Aussie-Kiwi-Music-Act |url-status=live }}</ref>
+|-
+! scope="row" rowspan="6" | [[NME Awards|''NME'' Awards]]
+| 2014
+| rowspan="3" | Lorde
+| Best Solo Artist
+| {{nom}}
+| style="text-align:center;"| <ref name="NME">{{cite web|url=https://www.independent.co.uk/arts-entertainment/music/news/nme-awards-2014-winners-list-in-full-9155199.html|title=NME Awards 2014: Winners in full|first=Jess|last=Denham|work=[[The Independent]]|date=26 February 2014|access-date=28 February 2014|archive-date=22 December 2014|archive-url=https://web.archive.org/web/20141222184827/http://www.independent.co.uk/arts-entertainment/music/news/nme-awards-2014-winners-list-in-full-9155199.html|url-status=live}}</ref>
+|-
+| rowspan="4" | 2018
+| Best International Solo Artist 
+| {{won}}
+| rowspan="4" style="text-align:center;"| <ref name="NMEAwards2018">{{cite news|last1=Daly|first1=Rhian|title=Here's all the winners from the VO5 NME Awards 2018|url=https://www.nme.com/news/music/winners-vo5-nme-awards-2018-2241619|access-date=14 February 2018|work=NME|date=14 February 2018|archive-date=9 May 2018|archive-url=https://web.archive.org/web/20180509174638/http://www.nme.com/news/music/winners-vo5-nme-awards-2018-2241619|url-status=live}}</ref>
+|-
+| Best Live Artist 
+| {{nom}}
+|-
+| ''Melodrama''
+| Best Album
+| {{nom}}
+|-
+| "Green Light"
+| Best Track
+| {{nom}}
+|-
+| 2022
+| "[[Solar Power (song)|Solar Power]]"
+| Best Song in the World
+| {{won}}
+|style="text-align:center;"| <ref>{{Cite web|url=https://www.nme.com/awards/nominees|title=BandLab NME Awards 2022: Nominees|website=Nme.com|access-date=7 February 2022}}</ref>
+|-
+! scope="row" |[[People's Choice Awards]]
+| [[40th People's Choice Awards|2014]]
+| Lorde
+| [[People's Choice Award for Favorite Breakout Artist|Favorite Breakout Artist]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite news |url=http://www.mtv.com/news/1720133/peoples-choice-awards-2014-winners-list/ |title=2014 People's Choice Awards: The Complete Winners List |publisher=MTV News |date=8 January 2014 |access-date=31 January 2014 |archive-date=7 January 2015 |archive-url=https://web.archive.org/web/20150107230536/http://www.mtv.com/news/1720133/peoples-choice-awards-2014-winners-list/ |url-status=dead }}</ref>
+|-
+! scope="row" | [[Los Premios 40 Principales|Premios 40 Principales]]
+| [[Los Premios 40 Principales 2014|2014]]
+| Lorde
+| [[Premios 40 Principales for Best International New Artist|Best International New Artist]]
+| {{nom}}
+| align="center"|<ref>{{cite web|url=http://los40.com/especiales/2014/conciertos-40/premios-40-principales/2014/nominados/|title=Top 40 Awards|publisher=Los40.com|language=Spanish|access-date=13 November 2014|archive-url=https://web.archive.org/web/20150709153332/http://los40.com/especiales/2014/conciertos-40/premios-40-principales/2014/nominados/|archive-date=9 July 2015|url-status=dead|df=dmy-all}}</ref>
+|-
+! scope="row" rowspan="3" | [[Q Awards]]
+| 2014
+| "Royals"
+| rowspan="2"|Best Track 
+| {{nom}}
+| align="center"|<ref>{{cite web|url=http://www.qthemusic.com/6168/xperia-access-q-awards-all-the-2014-winners/|title=Xperia Access Q Awards – all the 2014 winners|date=22 October 2014|work=qthemusic.com|access-date=1 January 2015|url-status=dead|archive-url=https://web.archive.org/web/20150101052037/http://www.qthemusic.com/6168/xperia-access-q-awards-all-the-2014-winners/|archive-date=1 January 2015}}</ref>
+|-
+| rowspan="2" | 2017
+| "Green Light"
+| {{nom}}
+| align="center" rowspan="2"|<ref>{{cite magazine|url=http://www.qthemusic.com/q-awards/all-the-winners-from-the-2017-q-awards|title=All the Winners from the 2017 Q Awards|magazine=Q Magazine|date=19 October 2017|access-date=21 October 2017|url-status=dead|archive-url=https://web.archive.org/web/20171021163730/http://www.qthemusic.com/q-awards/all-the-winners-from-the-2017-q-awards|archive-date=21 October 2017|df=dmy-all}}</ref>
+|-
+| Lorde
+| Best Live Act
+| {{nom}}
+|-
+! scope="row" rowspan="2" | [[Rolling Stone Australia Awards|''Rolling Stone Australia'' Awards]]
+| rowspan="2"| 2014
+| ''Pure Heroine''
+| Album of the Year 
+| {{won}}
+| rowspan="2" align="center"|<ref>{{cite web|url=https://somethingyousaid.com/2014/02/06/5th-annual-rolling-stone-awards/ |title=The 5th annual Rolling Stone Awards |date=6 February 2014 |access-date=13 August 2022 |archive-url=https://web.archive.org/web/20140209025600/http://somethingyousaid.com/2014/02/06/5th-annual-rolling-stone-awards/ |archive-date=9 February 2014 |url-status=live }}</ref>
+|-
+| Lorde
+| Best New Talent
+| {{won}}
+|-
+! scope="row" rowspan="2" | ''Rolling Stone New Zealand'' Awards
+| rowspan="2"| 2022
+| "Solar Power"
+| Best Single
+| {{nom}}
+| rowspan="2" align="center"|<ref>{{cite magazine|url=https://www.billboard.com/music/awards/lorde-six60-rolling-stone-new-zealand-awards-1235134274/ |title=Lorde, Six60 Lead Inaugural Rolling Stone New Zealand Awards |magazine=Billboard|date=4 September 2022 |access-date=5 September 2022 }}</ref>
+|-
+| Lorde
+| Rolling Stone Global Award
+| {{won}}
+|-
+! scope="row" rowspan="2" | [[Top Ten Chinese Gold Songs Award#International Pop Poll Awards|RTHK International Pop Poll Awards]]
+| rowspan="2" | 2014
+| "Royals"
+| Top Ten International Songs
+| {{won}}
+| rowspan="2" align="center" | <ref>{{cite web|url=http://rthk.hk/special/poppoll25/index.htm|title=第二十五屆國際流行音樂大獎 25th International Pop Poll Awards|date=17 October 2015|access-date=5 June 2017|url-status=dead|archive-url=https://web.archive.org/web/20151017053309/http://rthk.hk/special/poppoll25/index.htm|archive-date=17 October 2015}}</ref>
+|-
+| Lorde
+| Top New Act
+| {{won|place=Gold}}
+|-
+! scope="row" | [[Taite Music Prize]]
+| 2014
+| ''Pure Heroine''
+| Taite Music Prize
+| {{won}}
+| style="text-align:center;"| <ref name="Taite2014">{{cite news |url=http://www.nzherald.co.nz/entertainment/news/article.cfm?c_id=1501119&objectid=11239442 |title=Taite Prize: Lorde giveth back |work=The New Zealand Herald |date=16 April 2014 |access-date=16 April 2014 |archive-date=22 June 2021 |archive-url=https://web.archive.org/web/20210622092441/https://www.nzherald.co.nz/entertainment/taite-prize-lorde-taketh-and-then-giveth-back-10k/ULVSYCBN33M3IPP2S4MV666LYE/ |url-status=live }}</ref>
+|-
+! scope="row" rowspan="4" | [[Teen Choice Awards]]
+| rowspan="2" | [[2014 Teen Choice Awards|2014]]
+| Lorde
+| [[Teen Choice Award for Choice Music – Female Artist|Choice Female Artist]]
+| {{nom}}
+| rowspan="2" align="center"|<ref>{{cite web|url=http://abcnewsradioonline.com/music-news/2014/6/17/jt-ariana-pharrell-ed-taylor-katy-lorde-more-get-teen-choice.html|title=JT, Ariana, Pharrell, Ed, Taylor, Katy, Lorde & More Get Teen Choice Award Nominations|publisher=[[ABC News Radio]]|date=17 June 2014|access-date=25 July 2014|archive-date=8 August 2014|archive-url=https://web.archive.org/web/20140808222438/http://abcnewsradioonline.com/music-news/2014/6/17/jt-ariana-pharrell-ed-taylor-katy-lorde-more-get-teen-choice.html|url-status=live}}</ref>
+|-
+| "Team" 
+| [[Teen Choice Award for Choice Music – Single|Choice Single by a Female Artist]]
+| {{nom}}
+|-
+| rowspan="2" | [[2017 Teen Choice Awards|2017]]
+| "Green Light"
+| [[Teen Choice Award for Choice Music – Rock Song|Choice Music: Rock/Alternative Song]]
+| {{nom}}
+| rowspan="2" align="center"|<ref>{{cite news|last1=Nordyke|first1=Kimberly|title=Teen Choice Awards: Complete Winners List|url=https://www.hollywoodreporter.com/lists/teen-choice-awards-winners-full-list-1029104|access-date=28 December 2017|work=The Hollywood Reporter|date=13 August 2017|archive-date=8 March 2021|archive-url=https://web.archive.org/web/20210308160758/https://www.hollywoodreporter.com/lists/teen-choice-awards-winners-full-list-1029104|url-status=live}}</ref>
+|-
+| Lorde
+| [[Teen Choice Award for Choice Summer Music Star: Female|Choice Summer Female Artist]]
+| {{nom}}
+|-
+! scope="row" rowspan="3"| [[UK Music Video Awards]]
+| [[2016 UK Music Video Awards|2016]]
+| "[[Magnets (Disclosure song)|Magnets]]" <small>(with [[Disclosure (band)|Disclosure]])</small>
+| Best Dance Video – UK
+| {{nom}}
+| align="center"|<ref>{{cite web|url=https://www.promonews.tv/news/2016/09/21/uk-music-video-awards-2016-here-are-nominations/43673|title=UK Music Video Awards 2016: here are the nominations...|website=UK Video Music Awards|access-date=5 December 2020|archive-date=19 November 2020|archive-url=https://web.archive.org/web/20201119050755/https://www.promonews.tv/news/2016/09/21/uk-music-video-awards-2016-here-are-nominations/43673|url-status=live}}</ref>
+|-
+| [[2017 UK Music Video Awards|2017]]
+| "Green Light"
+| Best Pop Video – International
+| {{nom}}
+| align="center"|<ref>{{cite web|url=https://www.promonews.tv/news/2017/09/21/uk-music-video-awards-2017-here-are-nominations/49742|title=UK Music Video Awards 2017: here are the nominations...|website=Promo News|access-date=5 December 2020|archive-date=27 November 2020|archive-url=https://web.archive.org/web/20201127103824/https://www.promonews.tv/news/2017/09/21/uk-music-video-awards-2017-here-are-nominations/49742|url-status=live}}</ref>
+|-
+| [[2025 UK Music Video Awards|2025]]
+| "Hammer"
+| Best Alternative Video – International
+| {{nom}}
+| align="center"| <ref>{{cite web|url=https://www.music-news.com/news/Underground/184577/UK-Music-Video-Awards-2025-nominations-announced-awards-ceremony|title=UK Music Video Awards 2025 nominations announced awards ceremony|website=Music News|date=30 September 2025|accessdate=30 September 2025|archive-date=19 October 2025|archive-url=https://web.archive.org/web/20251019115516/https://www.music-news.com/news/Underground/184577/UK-Music-Video-Awards-2025-nominations-announced-awards-ceremony|url-status=live}}</ref>
+|-
+! scope="row"|''[[Variety (magazine)|Variety]]'s'' Power of Women
+| 2021
+| rowspan="7" |Lorde
+| Power of Women Award
+| {{won}}
+|style="text-align:center;"| <ref>{{Cite web|url=https://variety.com/2021/film/news/power-of-women-variety-lorde-katy-perry-rita-moreno-1235056219/|title=Rita Moreno, Channing Dungey, Katy Perry, Amanda Gorman, Lorde to Be Honored at Variety's Power of Women Event|first=Selome|last=Hailu|website=Variety.com|date=7 September 2021|access-date=7 February 2022}}</ref>
+|-
+! scope="row" rowspan="15" | [[World Music Awards]]
+| rowspan="15" |[[2014 World Music Awards|2014]]
+| Best Female Artist
+| {{nom}}
+| align="center" rowspan="15"|<ref>{{cite web|title= World Music Awards 2014: Full list of winners |url=http://www.viasat1.com.gh/vone/news/entertainment.php?postId=2114|publisher=[[Viasat 1]]|access-date=8 August 2014|archive-url=https://web.archive.org/web/20140603175624/http://viasat1.com.gh/vone/news/entertainment.php?postId=2114|archive-date=3 June 2014}}</ref>
+|-
+| Best New Artist 
+| {{won}}
+|- 
+| Best Live Act
+| {{nominated}}
+|- 
+| Entertainer of the Year 
+| {{nom}}
+|- 
+| Best Alternative Act
+| {{won}}
+|- 
+| Best-selling Australasian Artist 
+| {{won}}
+|-
+| "Royals"
+| rowspan="4"|Best Song
+| {{nom}}
+|- 
+| "Team"
+| {{nom}}
+|- 
+| "[[Tennis Court (song)|Tennis Court]]"
+| {{nom}}
+|-
+| "[[The Love Club (song)|The Love Club]]"
+| {{nom}}
+|-
+| ''The Love Club EP''
+| rowspan="2"|Best Album
+| {{nom}}
+|- 
+| ''Pure Heroine''
+| {{nom}}
+|- 
+| "Royals"
+| rowspan="3"|Best Video
+| {{nom}}
+|- 
+| "Team"
+| {{nom}}
+|-
+| "Tennis Court"
+| {{nom}}
+|-
+!scope="row" rowspan=3|[[Žebřík Music Awards]]
+| 2013
+| rowspan=2|Lorde
+| Best International Discovery
+| {{won}}
+|style="text-align:center;" rowspan=3| <ref>{{Cite web|url=https://www.anketazebrik.cz/historie/|title=Historie – Anketa Žebřík|access-date=1 August 2021|archive-date=11 June 2021|archive-url=https://web.archive.org/web/20210611013903/https://www.anketazebrik.cz/historie|url-status=live}}</ref>
+|-
+| rowspan=2|2017
+| Best International Female
+| {{nom}}
+|-
+| ''Melodrama''
+| Best International Album
+| {{nom}}
+|}
+
+==Notes==
+{{notelist}}
+{{Reflist|group="note"}}
+
+==References==
+{{Reflist|30em}}
+
+{{Lorde}}
+
+{{DEFAULTSORT:Awards and nominations received by Lorde}}
+[[Category:Lists of awards received by musician|Lorde]]
+[[Category:Lorde]]
+[[Category:New Zealand music-related lists|Lorde, awards]]

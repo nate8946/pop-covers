@@ -1,0 +1,3161 @@
+{{Short description|none}}
+{{Use mdy dates|date=November 2022}}
+{{Infobox awards list
+| name = [[Rihanna]]
+| image = Rihanna Cologne 2013 03.jpg
+| image_size = 230px
+| caption = Rihanna performing during the [[Diamonds World Tour]] in 2013
+| wins = <!--Please, do not inflate the number-->185<!--All Wins to count the number of articles "Won"-->
+| nominations = 480
+| AcademyW = 0
+| AcademyN = 1
+| AmericanW = 13
+| AmericanN = 26
+| BillboardW = 12
+| BillboardN = 66
+| GoldenGlobeW = 0
+| GoldenGlobeN = 1
+| GrammyW = 9
+| GrammyN = 34
+| MTVEuropeW = 4
+| MTVEuropeN = 25
+| MTVVideoW = 7
+| MTVVideoN = 31
+| MuchMusicW = 3
+| MuchMusicN = 18
+| NRJW = 2
+| NRJN = 16
+| PeoplesW = 4
+| PeoplesN = 18
+| SoulW = 3
+| SoulN = 19
+| TeenW = 4
+| TeenN = 55
+| EmmyW = 0
+| EmmyN = 1
+}}
+[[Barbadian people|Barbadian]] singer [[Rihanna]] has received multiple awards and nominations for her works in music, film, and fashion. Her music awards are predominantly in pop, R&B, and hip-hop genre categories.
+
+Rihanna's first single, "[[Pon de Replay]]" led her to win five awards, following her achieving further accolades for both herself and her debut album, ''[[Music of the Sun]]'' (2005). Her second album, ''[[A Girl like Me (Rihanna album)|A Girl Like Me]]'' (2006), earned the singer more awards and nominations. Rihanna's third studio album, ''[[Good Girl Gone Bad]]'' (2007), became Rihanna's breakout album, with the singer receiving a string of awards and nominations in newer categories such as pop and R&B genres. The lead single, "[[Umbrella (song)|Umbrella]]" earned Rihanna her first [[Grammy Awards|Grammy Award]] in 2008, while the album's singles and DVD earned a further eight nominations throughout 2008 and 2009. It was named 'Song of the Decade' at the Barbados Music Awards in 2010. ''[[Rated R (Rihanna album)|Rated R]]'' (2009), Rihanna's fourth studio effort, produced the single "[[Rude Boy (Rihanna song)|Rude Boy]]" which became the main provider of awards and nominations from the album. It was nominated for 'Song of the Year' at the [[MTV Europe Music Awards]].
+
+In 2010, Rihanna's collaboration with [[Jay-Z]] and [[Kanye West]], "[[Run This Town]]" won Rihanna her second and third Grammy Awards for [[Best Rap Song]] and [[Best Rap/Sung Collaboration]]. Rihanna released her fifth studio album, ''[[Loud (Rihanna album)|Loud]]'' in 2010. It received many nominations including two Grammys for Album of the Year and Best Pop Vocal Album. Furthermore, its lead single, "[[Only Girl (In the World)]]" won [[Best Dance Recording]], while the second single "[[What's My Name? (Rihanna song)|What's My Name?]]" received a nomination in the same category. Also in 2011, Rihanna collaborated on the worldwide hit single "[[Love the Way You Lie]]" with [[Eminem]]. The song earned a string of nominations and awards including being nominated for six [[Billboard Music Awards|''Billboard'' Music Awards]] and three Grammy Awards. Kanye West's single "[[All of the Lights]]", released in 2011 and featuring Rihanna as a credited artist, was nominated for three awards at the [[2012 Grammy Awards]], ultimately winning Best Rap Song and Best Rap/Sung Collaboration. Rihanna released her sixth studio album, ''[[Talk That Talk (Rihanna album)|Talk That Talk]]'' in 2011, earning the singer an [[American Music Awards|American Music Award]]. Its lead single, "[[We Found Love]]" was nominated for many awards, most notably winning the [[MTV Video Music Award for Video of the Year]] in 2012 and [[Best Short Form Music Video]] at the [[55th Grammy Awards]] in 2013. Two further releases from the album, the [[talk That Talk (Rihanna song)|title track]] featuring Jay-Z and "[[Where Have You Been]]" also received Grammy nominations. ''[[Unapologetic]]'' (2012), Rihanna's seventh studio album, produced the lead single "[[Diamonds (Rihanna song)|Diamonds]]" which gained the singer several awards and nominations.
+
+Rihanna has won 9 [[Grammy Awards]], 12 [[Billboard Music Awards|''Billboard'' Music Awards]], 13 [[American Music Awards]] (including the [[American Music Award for Icon|Icon Award]]), and 7 [[MTV Video Music Awards]] (including the [[Michael Jackson Video Vanguard Award]]).
+
+==Awards and nominations==
+{{Compact TOC|center=yes|name=no|v=[[#V2|V]]|k=|x=|z=|allowtoc=yes}}
+{| class="wikitable sortable plainrowheaders" style="width: 100%;"
+|+ Name of the award ceremony, year presented, award category, the nominee of the award, and the result of the nomination
+! scope="col" | Award ceremony
+! scope="col" | Year
+! scope="col" | Nominee(s) / Work(s)
+! scope="col" | Category
+! scope="col" width=9% | Result
+! scope="col" class="unsortable" scope="col" |{{abbr|Ref.|Reference(s)}}
+|-
+! scope="row" |[[Academy Awards]]
+|[[95th Academy Awards|2023]]
+|"[[Lift Me Up (Rihanna song)|Lift Me Up]]"
+|[[Academy Award for Best Original Song|Best Original Song]]
+| {{nominated}}
+|<ref>{{cite magazine |date=January 24, 2023 |title=Rihanna Earns Her First Oscar Nomination for 'Black Panther: Wakanda Forever' Original Song |url=https://www.rollingstone.com/music/music-news/rihanna-oscars-2023-best-song-nomination-1234667207/ |magazine=Rolling Stone}}</ref>
+|-
+! rowspan="28" scope="row" |[[American Music Awards]]
+|[[American Music Awards of 2007|2007]]
+| rowspan="4" |Rihanna
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{won}}
+|<ref>{{cite news |date=December 12, 2012 |title=2007 American Music Awards Nominees and Winners |url=https://www.latimes.com/env-ama-nom9oct09,0,7891403.htmlstory |work=Los Angeles Times}}</ref>
+|-
+| rowspan="2" |[[American Music Awards of 2008|2008]]
+|[[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+|{{won}}
+| rowspan="2" |<ref>{{cite news |date=November 24, 2008 |title=2008 American Music Awards Winners |url=http://www.nydailynews.com/entertainment/2008-american-music-awards-winners-article-1.338264 |work=New York Daily News}}</ref>
+|-
+| rowspan="2" |[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{won}}
+|-
+|[[American Music Awards of 2010|2010]]
+|{{won}}
+|<ref>{{cite web |date=November 22, 2010 |title=In Full: American Music Awards – Winners |url=http://www.digitalspy.co.uk/music/news/a289062/in-full-american-music-awards-winners.html |work=Digital Spy}}</ref>
+|-
+| rowspan="3" |[[American Music Awards of 2011|2011]]
+| rowspan="2" |''[[Loud (Rihanna album)|Loud]]''
+|[[American Music Award for Favorite Pop/Rock Album|Favorite Pop/Rock Album]]
+|{{nom}}
+| rowspan="3" |<ref>{{cite web |date=November 21, 2011 |title=American Music Awards 2011 – Full list of winners |url=http://www.digitalspy.co.uk/music/news/a351879/american-music-awards-2011-full-list-of-winners.html |work=Digital Spy}}</ref>
+|-
+|[[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]]
+|{{won}}
+|-
+| rowspan="4" |Rihanna
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{nom}}
+|-
+| rowspan="4" |[[American Music Awards of 2012|2012]]
+|[[American Music Award for Artist of the Year|Artist of the Year]]
+|{{nom}}
+| rowspan="4" |<ref>{{cite web |date=November 19, 2012 |title=American Music Awards 2012 – The winners and nominees in full |url=http://www.digitalspy.co.uk/music/news/a437355/american-music-awards-2012-the-winners-and-nominees-in-full.html |work=Digital Spy}}</ref>
+|-
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{nom}}
+|-
+|[[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+|{{nom}}
+|-
+| rowspan="1" |''[[Talk That Talk]]''
+|[[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]]
+|{{won}}
+|-
+| rowspan="5" |[[American Music Awards of 2013|2013]]
+| rowspan="4" |Rihanna
+|Icon Award
+|{{won}}
+| rowspan="5" |<ref>https://www.billboard.com/articles/news/5755250/american-music-awards-2013-full-nominations-list http://www.usmagazine.com/entertainment/news/american-music-awards-2013-nominations-announced-list-of-nominees-20131010</ref>
+|-
+|[[American Music Award for Artist of the Year|Artist of the Year]]
+|{{nominated}}
+|-
+|[[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+|{{nominated}}
+|-
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{won}}
+|-
+|''[[Unapologetic]]''
+|[[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]]
+|{{nominated}}
+|-
+| rowspan="2" |[[American Music Awards of 2015|2015]]
+|Rihanna
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{won}}
+| rowspan="2" |<ref>https://www.billboard.com/articles/events/amas/6770317/american-music-awards-2015-winners-list-amas AMAs Winners</ref>
+|-
+| rowspan="1" |"[[FourFiveSeconds]]" <small>(with [[Kanye West]] and [[Paul McCartney]])</small>
+|[[American Music Award for Collaboration of the Year|Collaboration of the Year]]
+|{{nom}}
+|-
+| rowspan="7" |[[American Music Awards of 2016|2016]]
+| rowspan="3" |Rihanna
+|[[American Music Award for Artist of the Year|Artist of the Year]]
+|{{nom}}
+| rowspan="7" |<ref>http://www.theamas.com/nominees/2016-nominees/ 2016 Nominees</ref>
+|-
+|[[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+|{{nom}}
+|-
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{won}}
+|-
+| rowspan="3" |"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+|[[American Music Award for Collaboration of the Year|Collaboration of the Year]]
+|{{nom}}
+|-
+|[[American Music Award for Favorite Music Video|Video of the Year]]
+|{{nom}}
+|-
+|[[American Music Award for Favorite Soul/R&B Song|Favorite Soul/R&B Song]]
+|{{won}}
+|-
+|''[[Anti (album)|Anti]]''
+|[[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]]
+|{{won}}
+|-
+| rowspan="2" |[[American Music Awards of 2017|2017]]
+| rowspan="3" |Rihanna
+|[[American Music Award for Favorite Pop/Rock Female Artist|Favorite Pop/Rock Female Artist]]
+|{{nom}}
+| rowspan="2" |<ref>{{Cite magazine |date=12 October 2017 |title=Here is the Full List of 2017 AMAs Nominations |url=https://www.billboard.com/articles/events/amas/7997612/ama-nominations-2017-full-list |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|[[American Music Award for Favorite Soul/R&B Female Artist|Favorite Soul/R&B Female Artist]]
+|{{nom}}
+|-
+|[[American Music Awards of 2018|2018]]
+|Favorite Female Artist – Soul/R&B
+|{{won}}
+| <ref>{{Cite web |date=12 September 2018 |title=American Music Awards 2018: See the Complete List of Nominations |url=https://www.eonline.com/news/967603/american-music-awards-2018-see-the-complete-list-of-nominations}}</ref>
+|-
+! scope="row" |[[ARIA Music Awards]]
+|[[ARIA Music Awards of 2011|2011]]
+|Rihanna
+|Most Popular International Artist
+| {{nom}}
+|<ref>{{cite web |date=December 12, 2012 |title=ARIA Awards 2011: Nominees and early winners |url=http://www.novafm.com.au/article/aria-awards-2011-nominees-and-early-winners |url-status=dead |archive-url=https://web.archive.org/web/20131020163307/http://www.novafm.com.au/article/aria-awards-2011-nominees-and-early-winners |archive-date=October 20, 2013 |access-date=December 12, 2012 |work=Nova FM}}</ref>
+|-
+! rowspan="30" scope="row" |[[BET Awards]]
+|2006
+| rowspan="2" |Rihanna
+|[[BET Award for Best New Artist|Best New Artist]]
+| {{nom}}
+|
+|-
+|2008
+|[[BET Award for Best R&B Artists|Best Female R&B Artist]]
+| {{nom}}
+|<ref>{{cite web |date=May 28, 2013 |title=BET Awards Nominees and Winners 2008 |url=http://www.musicloversgroup.com/bet-awards-nominees-and-winners-2008/ |work=Music Lovers Group}}</ref>
+|-
+| rowspan="3" |2009
+| rowspan="3" |"Live Your Life" <small>(with [[T.I.]])</small>
+|[[BET Award for Video of the Year|Video of the Year]]
+| {{nom}}
+|
+|-
+|[[BET Award for Best Collaboration|Best Collaboration]]
+| {{nom}}
+|
+|-
+|[[BET Award for Viewer's Choice|Viewer's Choice Award]]
+| {{won}}
+|
+|-
+| rowspan="3" |2010
+|"Run This Town" <small>(with [[Jay-Z]] & [[Kanye West]])</small>
+|Video of the Year
+| {{nom}}
+| rowspan="3" |<ref>{{cite web |date=May 28, 2013 |title=BET Awards 2010 Winners, Nominations List: Red Carpet Photos, Video |url=http://www.shallownation.com/2010/06/26/bet-awards-2010-winners-nominations-list-red-carpet-photos-video/ |work=Shallow Nation}}</ref>
+|-
+|Rihanna
+|Best Female R&B Artist
+| {{nom}}
+|-
+|"Hard" <small>(ft. [[Young Jeezy]])</small>
+|Viewer's Choice Award
+|{{won}}
+|-
+| rowspan="4" |2011
+|Rihanna
+|Best Female R&B Artist
+|{{won}}
+|
+|-
+| rowspan="2" |"What's My Name?" <small>(ft. [[Drake (Canadian rapper)|Drake]])</small>
+|Viewer's Choice Award
+|{{nom}}
+|
+|-
+| rowspan="2" |Best Collaboration
+|{{nom}}
+|
+|-
+|"All of the Lights" <small>(with Kanye West)</small>
+|{{nom}}
+|
+|-
+|2012
+|Rihanna
+|Best Female R&B Artist
+|{{nom}}
+|
+|-
+| rowspan="3" |2013
+| rowspan="2" |"Diamonds"
+|Video of the Year
+|{{nom}}
+| rowspan="3" |<ref>{{cite web |date=May 28, 2013 |title=BET Awards 2013 Nominations: The Complete List |url=http://www.mtv.com/news/articles/1707339/bet-awards-2013-nominations.jhtml |archive-url=https://web.archive.org/web/20130607073814/http://www.mtv.com/news/articles/1707339/bet-awards-2013-nominations.jhtml |url-status=dead |archive-date=June 7, 2013 |work=MTV}}</ref>
+|-
+|Coca-Cola Viewers Choice Award
+|{{nom}}
+|-
+| rowspan="3" |Rihanna
+| rowspan="3" |Best Female R&B Artist
+|{{won}}
+|-
+|2014
+|{{nom}}
+|<ref>{{cite magazine |date=2014-01-26 |title=Beyonce & Jay Z Lead 2014 BET Awards |url=https://www.billboard.com/music/rb-hip-hop/beyonce-jay-z-lead-2014-bet-awards-6084917/ |access-date=2014-05-14 |magazine=Billboard}}</ref>
+|-
+|2015
+|{{nom}}
+|<ref>{{cite web |title=Best Female R&B/Pop Artist |url=http://www.bet.com/shows/bet-awards/2015/bet-awards-international/nominees/best-female-r-b-pop-artist.html |url-status=dead |archive-url=https://web.archive.org/web/20150622110742/http://www.bet.com/shows/bet-awards/2015/bet-awards-international/nominees/best-female-r-b-pop-artist.html |archive-date=June 22, 2015 |access-date=June 21, 2015 |website=BET Awards 2015 |publisher=BET Networks}}</ref>
+|-
+| rowspan="5" |2016
+|Rihanna
+|Best Female R&B/Pop Artist
+|{{nom}}
+| rowspan="5" |<ref>{{cite web |date=May 20, 2016 |title=2016 BET Awards Nominations |url=http://www.rap-up.com/2016/05/20/bet-awards-2016-nominations/ |archive-url=https://web.archive.org/web/20160521121950/http://www.rap-up.com/2016/05/20/bet-awards-2016-nominations/ |url-status=dead |archive-date=May 21, 2016 |work=Rap-Up.com}}</ref>
+|-
+| rowspan="3" |"Work" <small>(ft. Drake)</small>
+|Viewer's Choice Award
+|{{nom}}
+|-
+|Best Collaboration
+|{{won}}
+|-
+|Video of the Year
+|{{nom}}
+|-
+|"Bitch Better Have My Money"
+|Centric Award
+|{{nom}}
+|-
+|2017
+| rowspan="2" |Rihanna
+| rowspan="2" |Best Female R&B/Pop Artist
+|{{nom}}
+|
+|-
+| rowspan="5" |2018
+|{{nominated}}
+| rowspan="5" |<ref>{{cite web |title=BET Awards 2018 Nominations |url=https://www.bet.com/shows/bet-awards/2018/nominees/album-of-the-year.html |archive-url=https://web.archive.org/web/20180518054458/https://www.bet.com/shows/bet-awards/2018/nominees/album-of-the-year.html |url-status=dead |archive-date=May 18, 2018 |access-date=May 17, 2018 |publisher=[[BET]]}}</ref>
+|-
+| rowspan="3" |"Wild Thoughts" <small>(with DJ Khaled & Bryson Tiller)</small>
+|Video of the Year
+|{{nominated}}
+|-
+|Viewer's Choice
+|{{nominated}}
+|-
+| rowspan="2" |Best Collaboration
+|{{won}}
+|-
+|"Loyalty" <small>(with Kendrick Lamar)</small>
+|{{nominated}}
+|-
+|2023
+|"Lift Me Up"
+|Bet her Award
+|{{Nominated}}
+|<ref>{{Cite web |title=Nominees and Winners: The Complete List |url=https://www.bet.com/bet-awards/winners |access-date=2023-12-23 |website=[[BET]] |language=en}}</ref>
+|-
+! rowspan="11" scope="row" |[[BET Hip Hop Awards|BET Hip-Hop Awards]]
+| rowspan="3" |[[2009 BET Hip Hop Awards|2009]]
+| rowspan="3" |"Live Your Life" <small>(with [[T.I.]])</small>
+|Track of the Year
+| {{nom}}
+|
+|-
+|Best Hip-Hop Collaboration
+|{{won}}
+|
+|-
+| rowspan="4" |Best Hip-Hop Video
+|{{won}}
+|
+|-
+|[[2010 BET Hip Hop Awards|2010]]
+|"Run This Town" <small>(with [[Jay-Z]] & [[Kanye West]])</small>
+| {{nom}}
+|<ref>{{cite web |date=May 28, 2013 |title=2010 BET Hip Hop Awards Complete Winners List |url=http://www.mtv.com/news/articles/1649842/2010-bet-hip-hop-awards-complete-winners-list.jhtml |archive-url=https://web.archive.org/web/20110213043138/http://www.mtv.com/news/articles/1649842/2010-bet-hip-hop-awards-complete-winners-list.jhtml |url-status=dead |archive-date=February 13, 2011 |work=MTV}}</ref>
+|-
+| rowspan="3" |[[2011 BET Hip Hop Awards|2011]]
+|"All of the Lights" <small>(with [[Kanye West]])</small>
+| {{nom}}
+| rowspan="3" |<ref>{{cite web |date=May 28, 2013 |title=Nominations and winners for the BET Hip Hop Awards 2011 have been revealed! |url=http://www.madetobenow.com/2011/09/nominees-winners-bet-hip-hop-awards.html |url-status=dead |archive-url=https://web.archive.org/web/20160531190929/http://www.madetobenow.com/2011/09/nominees-winners-bet-hip-hop-awards.html |archive-date=May 31, 2016 |access-date=May 28, 2013 |work=Made To Be Now}}</ref>
+|-
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+| {{nom}}
+|-
+|"All of the Lights" <small>(with [[Kanye West]])</small>
+|Verizon People's Champ Award (Viewers' Choice)
+| {{nom}}
+|-
+| rowspan="3" |[[2017 BET Hip Hop Awards|2017]]
+| rowspan="3" |"[[Wild Thoughts]]" <small>(with [[DJ Khaled]] & [[Bryson Tiller]])</small>
+|Single of the Year
+| {{nom}}
+| rowspan="3" |<ref>{{cite web |date=September 14, 2017 |title=Nominations and winners for the BET Hip Hop Awards 2017 |url=http://www.xxlmag.com/news/2017/09/jay-z-kendrick-lamar-more-nominated-2017-bet-hip-hop-awards/ |work=Jay-Z, Kendrick Lamar and More Nominated for 2017 BET Hip Hop Awards}}</ref>
+|-
+|Best Hip-Hop Video
+| {{nom}}
+|-
+|Best Collabo, Duo or Group
+| {{won}}
+|-
+| rowspan="1" |[[2018 BET Hip Hop Awards|2018]]
+|"[[Loyalty (Kendrick Lamar song)|Loyalty]]" <small>(with [[Kendrick Lamar]] )</small>
+|Best Hip Hop Video
+| {{nom}}
+|
+|-
+! scope="row" |[[Berlin Music Video Awards]]
+|2016
+|"Bitch Better Have My Money"
+|Best Narrative
+|{{Nominated}}
+|
+|-
+! rowspan="70" scope="row" |[[Billboard Music Awards|''Billboard'' Music Awards]]
+| rowspan="3" |2006
+| rowspan="13" |Rihanna
+|Female Artist of the Year
+|{{won}}
+| rowspan="3" |<ref>{{cite magazine |date=4 December 2006 |title=The 2006 Billboard Music Award Winners |url=https://www.billboard.com/articles/news/56513/the-2006-billboard-music-award-winners |magazine=Billboard}}</ref>
+|-
+|Pop 100 Artist of the Year
+|{{won}}
+|-
+|Female Hot 100 Artist of the Year
+|{{won}}
+|-
+| rowspan="18" |[[2011 Billboard Music Awards|2011]]
+|Top Artist
+|{{nom}}
+| rowspan="18" |<ref>{{cite web |date=May 22, 2011 |title=2011 Billboard Music Awards Winners [Full List] |url=http://www.inquisitr.com/107858/2011-billboard-music-awards-winners-full-list/ |work=Inquisitr}}</ref>
+|-
+|Top Female Artist
+|{{won}}
+|-
+|Top R&B Artist
+|{{nom}}
+|-
+|Top Hot 100 Artist
+|{{nom}}
+|-
+|Top Dance Artist
+|{{nom}}
+|-
+|Top Social Artist
+|{{nom}}
+|-
+|Top Digital Songs Artist
+|{{nom}}
+|-
+|Top Radio Songs Artist
+|{{won}}
+|-
+|Top Streaming Artist
+|{{nom}}
+|-
+|Top Digital Media Artist
+|{{nom}}
+|-
+|''Loud''
+|Top R&B Album
+|{{nom}}
+|-
+|"What's My Name?" <small>(ft. [[Drake (Canadian rapper)|Drake]])</small>
+|Top R&B Song
+|{{nom}}
+|-
+| rowspan="6" |"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Top Hot 100 Song
+|{{nom}}
+|-
+|Top Rap Song
+|{{won}}
+|-
+|Top Digital Song
+|{{nom}}
+|-
+|Top Radio Song
+|{{nom}}
+|-
+|Top Streaming Song (Audio)
+|{{nom}}
+|-
+|Top Streaming Song (Video)
+|{{nom}}
+|-
+| rowspan="13" |[[2012 Billboard Music Awards|2012]]
+| rowspan="11" |Rihanna
+|Top Artist
+|{{nom}}
+| rowspan="13" |<ref>{{cite magazine |date=December 12, 2012 |title=2012 BBMA WINNERS |url=https://www.billboard.com/bbma/winners |magazine=Billboard}}</ref>
+|-
+|Top Female Artist
+|{{nom}}
+|-
+|Top R&B Artist
+|{{nom}}
+|-
+|Top Pop Artist
+|{{nom}}
+|-
+|Top Hot 100 Artist
+|{{nom}}
+|-
+|Top Dance Artist
+|{{nom}}
+|-
+|Top Social Artist
+|{{nom}}
+|-
+|Top Digital Songs Artist
+|{{nom}}
+|-
+|Top Radio Songs Artist
+|{{nom}}
+|-
+|Top Streaming Artist
+|{{won}}
+|-
+|Top Digital Media Artist
+|{{nom}}
+|-
+|''Talk That Talk''
+|Top R&B Album
+|{{nom}}
+|-
+|"We Found Love" <small>(ft. [[Calvin Harris]])</small>
+|Top Radio Song
+|{{nom}}
+|-
+| rowspan="10" |[[2013 Billboard Music Awards|2013]]
+| rowspan="7" |Rihanna
+|Top Artist
+|{{nom}}
+| rowspan="10" |<ref>{{cite web |last=Grossberg |first=Josh |date=22 April 2013 |title=Nominees for 2013 Billboard Music Awards |url=http://uk.eonline.com/news/410381/taylor-swift-maroon-5-fun-lead-nominees-for-2013-billboard-music-awards |access-date=23 April 2013 |work=E! Online}}</ref>
+|-
+|Top Female Artist
+|{{nom}}
+|-
+|Top R&B Artist
+|{{won}}
+|-
+|Top Hot 100 Artist
+|{{nom}}
+|-
+|Top Social Artist
+|{{nom}}
+|-
+|Top Radio Songs Artist
+|{{won}}
+|-
+|Top Streaming Artist
+|{{nom}}
+|-
+|''Unapologetic''
+|Top R&B Album
+|{{won}}
+|-
+|"Diamonds"
+|Top R&B Song
+|{{won}}
+|-
+|"Where Have You Been"
+|Top Dance Song
+|{{nom}}
+|-
+| rowspan="5" |2014
+| rowspan="4" |Rihanna
+|Top Female Artist
+|{{nom}}
+| rowspan="5" | <ref>{{cite magazine |author=Billboard Staff |date=9 April 2014 |title=Imagine Dragons, Lorde, Justin Timberlake Lead 2014 Billboard Music Awards Finalists |url=https://www.billboard.com/articles/events/bbma-2014/6042208/billboard-music-awards-finalists-2014-bbmas |access-date=9 April 2014 |magazine=Billboard}}</ref>
+|-
+|Top Touring Artist
+|{{nom}}
+|-
+|Top R&B Artist
+|{{nom}}
+|-
+|Top Social Artist
+|{{nom}}
+|-
+|"The Monster" <small>(with [[Eminem]])</small>
+|Top Rap Song
+|{{nom}}
+|-
+| rowspan="4" |2016
+| rowspan="3" |Rihanna
+|Top Female Artist
+|{{nominated}}
+| rowspan="4" |<ref>{{cite magazine |title=2016 Finalists |url=http://www.billboardmusicawards.com/2016-finalists/ |access-date=11 April 2016 |magazine=Billboard}}</ref>
+|-
+|Top R&B Artist
+|{{nominated}}
+|-
+|Billboard Chart Achievement Award
+|{{won}}
+|-
+| rowspan="3" |''[[Anti (album)|Anti]]''
+|Top R&B Album
+|{{nominated}}
+|-
+| rowspan="13" |2017
+|Top Billboard 200 Album
+|{{nominated}}
+| rowspan="13" |<ref>{{Cite web |title=2017 Nominees & Winners |url=https://www.billboardmusicawards.com/nominees/ |url-status=dead |archive-url=https://web.archive.org/web/20180415203738/https://www.billboardmusicawards.com/nominees/ |archive-date=2018-04-15 |access-date=2017-04-10 |website=Billboard Music Awards}}</ref>
+|-
+|Top R&B Album
+|{{nominated}}
+|-
+| rowspan="7" |Rihanna
+|Top Artist
+|{{nominated}}
+|-
+|Top Female Artist
+|{{nominated}}
+|-
+|Top Hot 100 Artist
+|{{nominated}}
+|-
+|Top Radio Songs Artist
+|{{nominated}}
+|-
+|Top Streaming Songs Artist
+|{{nominated}}
+|-
+|Top R&B Artist
+|{{nominated}}
+|-
+|Top R&B Tour
+|{{nominated}}
+|-
+| rowspan="2" |"Needed Me"
+|Top Streaming Song (Audio)
+|{{nominated}}
+|-
+|Top R&B Song
+|{{nominated}}
+|-
+|"Work" <small>(ft. [[Drake (musician)|Drake]])</small>
+|Top R&B Collaboration
+|{{nominated}}
+|-
+|"This Is What You Came For" <small>(with [[Calvin Harris]])</small>
+|Top Dance/Electronic Song
+|{{nominated}}
+|-
+| rowspan="2" |[[2018 Billboard Music Awards|2018]]
+|Rihanna
+|Top R&B Female Artist
+|{{nom}}
+|
+|-
+|Wild Thoughts
+|Top R&B Song
+|{{nom}}
+|
+|-
+| rowspan="2" |[[2023 Billboard Music Awards|2023]]
+| rowspan="2" |Rihanna
+|Top R&B Artist
+|{{nominated}}
+|
+|-
+|Top R&B Female Artist
+|{{nominated}}
+|
+|-
+! rowspan="5" scope="row" |[[Billboard Latin Music Awards|''Billboard'' Latin Music Awards]]
+|2011
+| rowspan="5" |Rihanna
+| rowspan="5" |Crossover Artist of the Year
+| {{nom}}
+| <ref>{{cite magazine |date=10 February 2011 |title=Enrique Iglesias, Shakira Lead Billboard Latin Music Award Nominations |url=https://www.billboard.com/articles/news/473130/enrique-iglesias-shakira-lead-billboard-latin-music-award-nominations |access-date=February 10, 2011 |magazine=Billboard}}</ref>
+|-
+|[[2012 Latin Billboard Music Awards|2012]]
+| {{nom}}
+| <ref>{{cite web |title=2012 Billboard Latin Music Award Nominations |url=http://www.allvoices.com/contributed-news/11642816-2012-billboard-latin-music-award-nominations |url-status=dead |archive-url=https://web.archive.org/web/20120402214436/http://www.allvoices.com/contributed-news/11642816-2012-billboard-latin-music-award-nominations |archive-date=April 2, 2012 |access-date=March 4, 2012 |work=All Voices}}</ref>
+|-
+|2013
+| {{won}}
+| <ref>{{cite magazine |title=Billboard Latin Music Awards 2013: Winners List |url=https://www.billboard.com/music/music-news/billboard-latin-music-awards-2013-winners-list-1559645/ |access-date=April 25, 2013 |magazine=Billboard}}</ref>
+|-
+|2016
+| {{nom}}
+| 
+|-
+|2017
+|{{nom}}
+| 
+|-
+! scope="row" |[[Billboard Live Music Awards|''Billboard'' Touring Awards]]
+|2011
+|Rihanna
+|Breakthrough
+| {{nom}}
+| <ref>{{cite magazine |title=Billboard Touring Awards: U2, Bon Jovi, Take That Are Top Finalists |url=https://www.billboard.com/articles/photos/live/465316/billboard-touring-awards-u2-bon-jovi-take-that-are-top-finalists |access-date=November 4, 2011 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+! rowspan="2" scope="row" |[[BMI Awards|BMI London Awards]]
+|2007
+|"Break It Off" <small>(ft. [[Sean Paul]])</small>
+| rowspan="2" |Award-winning songs
+| {{won}}
+| <ref>{{cite web |date=16 October 2007 |title=Peter Gabriel Receives Top Honor at BMI London Awards |url=http://www.bmi.com/news/entry/peter_gabriel_receives_top_honor_at_bmi_london_awards |access-date=October 16, 2007 |publisher=BMI}}</ref>
+|-
+|2010
+|"Run This Town" <small>(with [[Jay-Z]] & [[Kanye West]])</small>
+| {{won}}
+| <ref>{{cite web |date=5 October 2010 |title=2010 BMI London Award Winners |url=http://www.bmi.com/news/entry/2010_bmi_london_award_winners |access-date=October 5, 2010 |publisher=BMI}}</ref>
+|-
+! rowspan="3" scope="row" |[[BMI Awards|BMI Pop Awards]]
+|2008
+|"Break It Off" <small>(ft. [[Sean Paul]])</small>
+| rowspan="3" |Award-winning songs
+| {{won}}
+| <ref>{{cite web |title=2008 BMI Pop Awards – Award Winning Songs |url=http://www.bmi.com/news/entry/2008_bmi_pop_awards_award_winning_songs |access-date=May 20, 2008 |publisher=BMI}}</ref>
+|-
+|2012
+|"Rude Boy"
+| {{won}}
+|<ref>{{cite web |date=16 May 2012 |title=Carole King Named BMI Icon at 60th Annual BMI Pop Awards |url=http://www.bmi.com/news/entry/557040 |access-date=May 16, 2012 |publisher=BMI}}</ref>
+|-
+|2018
+|"Love on the Brain"
+|{{won}}
+|
+|-
+! rowspan="10" scope="row" |[[BMI Awards|BMI R&B/Hip-Hop Awards]]
+| rowspan="2" |2014
+|"The Monster"
+| rowspan="4" |R&B/Hip-Hop Award Songs
+| {{won}}
+| rowspan="2" |<ref>{{cite web |date=23 August 2014 |title=Christopher 'Ludacris' Bridges and Top Songwriters Honored at the 2014 BMI R&B/Hip-Hop Awards |url=https://www.bmi.com/news/entry/christopher_ludacris_bridges_and_top_songwriters_honored_at_the_2014_bmi_rb |access-date=September 6, 2017 |publisher=BMI}}</ref>
+|-
+|"Pour It Up"
+| {{won}}
+|-
+| rowspan="2" |2016
+|"Bitch Better Have My Money"
+| {{won}}
+| rowspan="2" |<ref>{{cite web |date=2 September 2016 |title=BMI Honors Toni Braxton With President's Award at 2016 BMI R&B/Hip-Hop Awards |url=https://www.bmi.com/news/entry/2016_bmi_rb_hip_hop_awards |access-date=September 6, 2017 |publisher=BMI}}</ref>
+|-
+|"FourFiveSeconds"
+| {{won}}
+|-
+| rowspan="5" |2017
+|Rihanna
+|Songwriter of the Year‡
+| {{won}}
+| rowspan="5" |<ref>{{cite news |date=September 2017 |title=Patti LaBelle Named BMI Icon at the 2017 BMI R&B/Hip-Hop Awards |url=https://www.bmi.com/news/entry/2017-rb-hip-hop-awards |access-date=September 6, 2017 |newspaper=Bmi.com |publisher=BMI}}</ref>
+|-
+|"[[Needed Me]]"
+| rowspan="5" |Most Performed R&B/Hip-Hop Songs
+| {{won}}
+|-
+|"[[Love on the Brain]]"
+| {{won}}
+|-
+|"[[Work (Rihanna song)|Work]]" <small>(ft. Drake)</small>
+| {{won}}
+|-
+|"[[Too Good]]"
+| {{won}}
+|-
+|2019
+|"Lemon"
+| {{won}}
+| <ref>{{cite web |date=30 August 2019 |title=Brandy Honored with the BMI President's Award at the 2019 BMI R&B/Hip-Hop Awards |url=https://www.bmi.com/news/entry/2019-bmi-rb-hip-hop-awards |access-date=September 4, 2019 |publisher=BMI}}</ref>
+|-
+! rowspan="2" scope="row" |[[BMI Awards|BMI Urban Awards]]
+|2010
+|"Run This Town" <small>(with [[Jay-Z]] & [[Kanye West]])</small>
+| rowspan="2" |Award-winning songs
+| {{won}}
+| <ref>{{cite web |date=11 September 2010 |title=2010 BMI Urban Music Awards Winners |url=http://www.bmi.com/news/entry/2010_bmi_urban_music_awards_winners |access-date=September 11, 2010 |publisher=BMI}}</ref>
+|-
+|2011
+|"Rude Boy"
+| {{won}}
+| <ref>{{cite web |title=Snoop Dog Honored At BMI Urban Awards |url=http://www.urbanhotradio.com/2011/08/29/snoop-dog-honored-at-bmi-urban-awards/ |url-status=dead |archive-url=https://web.archive.org/web/20130621235157/http://www.urbanhotradio.com/2011/08/29/snoop-dog-honored-at-bmi-urban-awards/ |archive-date=June 21, 2013 |access-date=August 29, 2011 |publisher=Urban Hot Radio}}</ref>
+|-
+! rowspan="3" scope="row" |[[Bravo Otto|Bravo Otto Awards]]
+|2011
+| rowspan="3" |Rihanna
+| rowspan="2" |Super Singer – Female
+|{{won}}
+| 
+|-
+|2012
+|{{won}}
+| 
+|-
+|2013
+|Rapporteur of the Year – Foreign Woman
+|{{won}}
+|
+|-
+! rowspan="8" scope="row" |[[Brit Awards]]
+|[[2008 BRIT Awards|2008]]
+| rowspan="5" |Rihanna
+| rowspan="5" |[[Brit Award for International Female Solo Artist|International Female Solo Artist]]
+| {{nom}}
+| rowspan="4" |<ref name="Brits2">{{cite web |date=December 12, 2012 |title=RIHANNA WINS BRITS 2012 INTERNATIONAL FEMALE ARTIST |url=http://www.brits.co.uk/news/2012/rihanna-wins-brits-2012-international-female-artist |url-status=dead |archive-url=https://web.archive.org/web/20120422180938/http://www.brits.co.uk/news/2012/rihanna-wins-brits-2012-international-female-artist |archive-date=April 22, 2012 |work=Brits}}</ref>
+|-
+|[[2010 BRIT Awards|2010]]
+| {{nom}}
+|-
+|[[2011 BRIT Awards|2011]]
+| {{won}}
+|-
+|[[2012 BRIT Awards|2012]]
+| {{won}}
+|-
+| rowspan="2" |[[2013 BRIT Awards|2013]]
+| {{nom}}
+| rowspan="2" |<ref>{{cite news |last=Wyatt |first=Daisy |date=February 20, 2013 |title=Brit Awards 2013: Nominations in full |url=https://www.independent.co.uk/arts-entertainment/music/news/brit-awards-2013-nominations-in-full-8502661.html |access-date=17 April 2013 |work=The Independent |location=London}}</ref>
+|-
+|"[[Princess of China]]" <small>(with [[Coldplay]])</small>
+|British Single of the Year
+| {{nom}}
+|-
+| rowspan="2" |[[2017 BRIT Awards|2017]]
+|Rihanna
+|International Female Solo Artist
+| {{nom}}
+| rowspan="2" | <ref>{{Cite web |last=Haigh |first=Joshua |date=February 22, 2017 |title=Who is nominated for Brit Awards 2017? Full nominations list as Little Mix and Rihanna score most nods |url=https://www.mirror.co.uk/3am/celebrity-news/who-nominated-2017-brit-awards-9623810 |website=[[Daily Mirror]]}}</ref>
+|-
+|"[[This Is What You Came For]]" <small>(with [[Calvin Harris]])</small>
+|British Single of the Year
+| {{nom}}
+|-
+! rowspan="3" scope="row" |[[BT Digital Music Awards]]
+| rowspan="2" |2010
+| rowspan="3" |Rihanna
+|Best Event/Nokia Present Rihanna Live
+| {{won}}
+| rowspan="2" | <ref>{{cite web |date=October 1, 2010 |title=BT Digital Music Awards winners |url=http://www.musicweek.com/news/read/bt-digital-music-awards-winners/043757 |work=Musicweek}}</ref>
+|-
+| rowspan="2" |Best International Artist
+| {{nom}}
+|-
+|2011
+| {{nom}}
+| <ref>{{cite web |date=August 31, 2011 |title=BT Digital Music Awards 2011: Nominees in full |url=http://www.digitalspy.co.uk/music/news/a338046/bt-digital-music-awards-2011-nominees-in-full.html |work=[[Digital Spy]]}}</ref>
+|-
+! scope="row" |[[Canadian Radio Music Awards]]
+|2013
+| rowspan="2" |Rihanna
+|International Solo Artist of the Year
+| {{won}}
+| <ref>{{cite news |date=March 20, 2013 |title=Carly Rae Jepsen, Marianas Trench nab Canadian Radio Music Awards |url=http://www.torontosun.com/2013/03/20/carly-rae-jepsen-marianas-trench-nab-canadian-radio-music-awards |newspaper=Toronto Sun}}</ref>
+|-
+! scope="row" |[[Council of Fashion Designers of America|CFDA Fashion Awards]]
+|2014
+|Fashion Icon Award
+| {{won}}
+| <ref>{{cite web |date=3 June 2014 |title=Rihanna Wore a Naked Dress to the CFDA Fashion Awards (NSFW) |url=http://www.elle.com/fashion/news/a14944/rihanna-naked-fashion-speech-cfda/ |access-date=4 November 2016}}</ref>
+|-
+! rowspan="2" scope="row" |[[Clio Awards]]
+| rowspan="2" |2016
+| rowspan="2" |ANTIdiaRy
+|Best commercial
+|{{nom}}
+| rowspan="2" | <ref>{{cite web |title=Rihanna ANTIdiaRy / Album Partnership Launch |url=http://clios.com/music/winner/12703 |access-date=26 September 2016}}</ref><ref>{{cite web |title=Rihanna ANTIdiaRY / Album Partnership Launch |url=http://clios.com/music/winner/12654 |access-date=26 September 2016}}</ref>
+|-
+|Best partnership
+|{{nom}}
+|-
+! scope="row" |[[Critics' Choice Movie Awards|Critics' Choice Awards]]
+|[[28th Critics' Choice Awards|2023]]
+|"Lift Me Up"
+|[[Critics' Choice Movie Award for Best Song|Best Song]]
+| {{nom}}
+|
+|-
+! rowspan="6" scope="row" |[[Danish Music Awards]]
+| rowspan="2" |[[Danish Music Awards|2011]]
+|"Only Girl (In the World)"
+| rowspan="3" |International Hit of the Year
+|{{won}}
+| rowspan="2" |<ref>{{Cite news |title=Se alle nominerede til DMA 2011 |url=http://www.musikeren.dk/nyheder/nyhed/artikel/se_alle_nominerede_til_dma_2011/ |access-date=2018-10-01 |work=MUSIKEREN |language=da |archive-date=October 1, 2018 |archive-url=https://web.archive.org/web/20181001104134/http://www.musikeren.dk/nyheder/nyhed/artikel/se_alle_nominerede_til_dma_2011/ |url-status=dead }}</ref>
+|-
+|"Love the Way You Lie" {{small|(ft. Eminem)}}
+|{{nom}}
+|-
+|[[Danish Music Awards|2012]]
+|"We Found Love" {{small|(ft. Calvin Harris)}}
+|{{nom}}
+|<ref>{{Cite news |date=2012-10-02 |title=Danish Music Awards 2012 – De nominerede er |url=https://digitalt.tv/danish-music-awards-2012-de-nominerede-er/ |access-date=2018-10-01 |work=DIGITALT.TV |language=da-DK}}</ref>
+|-
+| rowspan="2" |[[Danish Music Awards|2013]]
+|"Unapologetic"
+|International Album of the Year
+|{{won}}
+| rowspan="2" |<ref>{{Cite news |title=Her er de nominerede til Danish Music Awards |url=http://gaffa.dk/nyhed/76413/her-er-de-nominerede-til-danish-music-awards |access-date=2018-10-01 |work=gaffa.dk |language=da}}</ref>
+|-
+|"Diamonds"
+| rowspan="2" |International Hit of the Year
+|{{nom}}
+|-
+|[[Danish Music Awards|2014]]
+|"The Monster" {{small|(ft. Eminem)}}
+|{{nom}}
+|<ref>{{Cite news |title=Danish Music Awards: Og de nominerede er... |url=https://www.bt.dk/musik/danish-music-awards-og-de-nominerede-er |access-date=2018-10-01 |work=www.bt.dk |language=da}}</ref>
+|-
+! rowspan="4" scope="row" |[[Echo Music Prize]]
+| rowspan="2" |2008
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Hit of the Year
+| {{nom}}
+| 
+|-
+| rowspan="2" |Rihanna
+| rowspan="2" |International Female Artist of the Year
+| {{nom}}
+| 
+|-
+|2011
+| {{nom}}
+| <ref>{{cite magazine |date=10 March 2011 |title=Adele, Bruno Mars, Black Eyed Peas Among Nominees for Germany's Echo Awards |url=https://www.billboard.com/biz/articles/news/global/1178902/adele-bruno-mars-black-eyed-peas-among-nominees-for-germanys-echo |magazine=Billboard}}</ref>
+|-
+|[[2013 Echo Awards|2013]]
+|"Diamonds"
+|Hit of the Year
+|{{nom}}
+| <ref>{{cite web |title=Die Nominees |url=http://www.echopop.de/fileadmin/pop/upload/presse-news/downloads/2013/ECHO_2013_Nominee_Liste_FINAL.pdf |url-status=dead |archive-url=https://web.archive.org/web/20130424125708/http://www.echopop.de/fileadmin/pop/upload/presse-news/downloads/2013/ECHO_2013_Nominee_Liste_FINAL.pdf |archive-date=2013-04-24 |access-date=2013-05-29 |work=Echo Pop}}</ref>
+|-
+! rowspan="2" scope="row" |[[The Fashion Awards]]
+|2017
+|Fenty x Puma by Rihanna
+|Urban Luxe
+|{{nom}}
+| 
+|-
+|2019
+|[[Fenty (fashion house)|Fenty]]
+|Urban Luxe
+|{{won}}
+| 
+|-
+! scope="row" |[[FiFi Awards]]
+|2014
+|Nude by Rihanna
+|Best Celebrity Fragrance
+|{{won}}
+| <ref>{{cite web |title=Rihanna's Nude By Rihanna Wins Best Celebrity Fragrance At FIFI Awards |url=http://styleblazer.com/282179/nude-by-rihanna-wins/ |url-status=dead |archive-url=https://web.archive.org/web/20161127154229/http://styleblazer.com/282179/nude-by-rihanna-wins/ |archive-date=27 November 2016 |access-date=27 November 2016}}</ref>
+|-
+! scope="row" |[[Footwear News|Footwear News Achievement Awards]]
+|2016
+|Fenty Puma Creeper
+|Shoe of the Year
+|{{won}}
+| <ref>{{cite web |date=4 November 2016 |title=Rihanna Dethrones Kanye West to Become 'Queen of Shoes' |url=http://footwearnews.com/2016/fashion/designers/rihanna-wins-shoe-of-the-year-fenty-puma-creepers-footwear-news-achievement-awards-fnaa-2016-272599/ |access-date=6 November 2016}}</ref>
+|-
+! rowspan="4" scope="row" |[[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Denmark)]]
+|2011
+|"[[We Found Love (music video)|We Found Love]]"
+|International Video of the Year
+|{{nom}}
+|
+|-
+|2015
+|"[[FourFiveSeconds]]" <small>(with [[Kanye West]] and [[Paul McCartney]])</small>
+|International Hit of the Year
+|{{nom}}
+|
+|-
+|2016
+|Rihanna
+|International Female Artist of the Year
+|{{nom}}
+|
+|-
+|2018
+|"[[Wild Thoughts]]" <small>([[DJ Khaled]] featuring [[Rihanna]] and [[Bryson Tiller]])</small>
+|International Hit of the Year
+|{{nom}}
+|
+|-
+! rowspan="2" scope="row" |[[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Sweden)]]
+|2010
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+| rowspan="2" |International Hit of the Year
+|{{won}}
+|
+|-
+|2015
+|"Bitch Better Have My Money"
+|{{won}}
+|
+|-
+! scope="row" |[[Gaygalan Awards]]
+|2018
+|"[[Wild Thoughts]]" <small>([[DJ Khaled]] featuring [[Rihanna]] and [[Bryson Tiller]])</small>
+|International Song of the Year
+|{{nom}}
+|<ref>{{cite web |date=1 December 2017 |title=Dags att nominera till QX Gaygala 2018! – QX |url=https://www.qx.se/noje/gaygala/153771/dags-att-nominera-till-qx-gaygala-2018/ |work=QX}}</ref>
+|-
+! scope="row" |[[Glamour Awards|''Glamour'' Awards]]
+|2009
+|Rihanna
+|Woman of the Year
+|{{won}}
+| 
+|-
+! rowspan="3" scope="row" |[[Golden Raspberry Awards]]
+| rowspan="2" |[[33rd Golden Raspberry Awards|2013]]
+| rowspan="2" |''[[Battleship (film)|Battleship]]''
+|[[Golden Raspberry Award for Worst Supporting Actress|Worst Supporting Actress]]
+|{{won}}
+| <ref>{{cite web |last=Daniels |first=Colin |date=February 24, 2013 |title=Twilight Breaking Dawn – Part 2, Kristen Stewart, Rihanna win Razzies |url=http://www.digitalspy.co.uk/movies/news/a461205/twilight-breaking-dawn-part-2-kristen-stewart-rihanna-win-razzies.html |access-date=February 24, 2013 |work=[[Digital Spy]]}}</ref>
+|-
+|[[Golden Raspberry Award for Worst Screen Couple/Ensemble|Worst Screen Ensemble]]
+|{{nom}}
+| <ref>{{cite web |last=Bibbiani |first=William |date=January 8, 2013 |title=The 33rd Annual Razzies (Dis)-Honor Twilight: Breaking Dawn: Part 2 |url=http://www.craveonline.com/film/articles/202737-the-33rd-annual-razzie-nominations-dishonors-twilight-saga-breaking-dawn-part-2 |access-date=January 9, 2013 |publisher=CraveOnline.com}}</ref>
+|-
+| [[46th Golden Raspberry Awards|2026]]
+| ''[[Smurfs (film)|Smurfs]]''
+|[[Golden Raspberry Award for Worst Screen Combo|Worst Screen Combo]]{{efn|shared with [[James Corden]]}}
+| {{nom}}
+| <ref>{{cite web |url=https://variety.com/2026/film/news/razzie-nominations-2026-snow-white-the-weeknd-ice-cube-war-of-the-worlds-1236635371/ |title=Razzie Nominations 2026: 'Snow White' and Ice Cube's 'War of the Worlds' Lead with Six Nods, The Weeknd is Worst Actor Contender |last=Zee |first=Michaela |work=[[Variety (magazine)|Variety]] |date=January 21, 2026 |access-date=January 21, 2026}}</ref>
+|-
+! rowspan="34" scope="row" |[[Grammy Awards]]
+| rowspan="4" |[[50th Grammy Awards|2008]]
+| rowspan="2" |"[[Umbrella (song)|Umbrella]]" <small>(ft. [[Jay-Z]])</small>
+|[[Grammy Award for Record of the Year|Record of the Year]]|| {{nom}}
+| 
+|-
+|Best Rap/Sung Collaboration|| {{won}}
+| 
+|-
+|"[[Don't Stop the Music (Rihanna song)|Don't Stop the Music]]"
+|[[Grammy Award for Best Dance Recording|Best Dance Recording]]|| {{nom}}
+| 
+|-
+|"[[Hate That I Love You]]" <small>(ft. [[Ne-Yo]])</small>
+|[[Grammy Award for Best R&B Performance by a Duo or Group with Vocals|Best R&B Performance by a Duo or Group with Vocals]]|| {{nom}}
+| 
+|-
+| rowspan="3" |[[51st Grammy Awards|2009]]
+|"[[If I Never See Your Face Again]]" <small>(with [[Maroon 5]])</small>
+|[[Grammy Award for Best Pop Collaboration with Vocals|Best Pop Collaboration with Vocals]]|| {{nom}}
+| 
+|-
+|"[[Disturbia (song)|Disturbia]]"
+|Best Dance Recording|| {{nom}}
+| 
+|-
+|''[[Good Girl Gone Bad Live]]''
+|[[Grammy Award for Best Long Form Music Video|Best Long Form Music Video]]|| {{nom}}
+|
+|-
+| rowspan="2" |[[52nd Grammy Awards|2010]]
+| rowspan="2" |"[[Run This Town]]" <small>(with [[Jay-Z]] & [[Kanye West]])</small>
+|[[Grammy Award for Best Rap Song|Best Rap Song]]|| {{won}}
+|
+|-
+| rowspan="2" |Best Rap/Sung Collaboration|| {{won}}
+|
+|-
+| rowspan="5" |[[53rd Grammy Awards|2011]]
+| rowspan="3" |"[[Love the Way You Lie]]" <small>(with [[Eminem]])</small>||{{nom}}
+|
+|-
+|Record of the Year||{{nom}}
+|
+|-
+|[[Grammy Award for Best Short Form Music Video|Best Short Form Music Video]]|| {{nom}}
+|
+|-
+|"[[Only Girl (In the World)]]"
+|Best Dance Recording|| {{won}}
+|
+|-
+|''[[Recovery (Eminem album)|Recovery]]'' <small>(as featured artist)</small>
+| rowspan="2" |[[Grammy Award for Album of the Year|Album of the Year]]|| {{nom}}
+| 
+|-
+| rowspan="4" |[[54th Grammy Awards|2012]]
+| rowspan="2" |''[[Loud (Rihanna album)|Loud]]''|| {{nom}}
+| 
+|-
+|[[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]|| {{nom}}
+| 
+|-
+|"[[What's My Name? (Rihanna song)|What's My Name?]]" <small>(ft. [[Drake (entertainer)|Drake]])</small>
+| rowspan="3" |Best Rap/Sung Collaboration|| {{nom}}
+| 
+|-
+|"[[All of the Lights]]" <small>(with [[Kanye West]], [[Kid Cudi]] & [[Fergie (singer)|Fergie]])</small>|| {{won}}
+| 
+|-
+| rowspan="3" |[[55th Grammy Awards|2013]]
+|"[[Talk That Talk (Rihanna song)|Talk That Talk]]" <small>(ft. [[Jay-Z]])</small>|| {{nom}}
+| 
+|-
+|"[[Where Have You Been]]"
+|[[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]|| {{nom}}
+| 
+|-
+|"[[We Found Love (music video)|We Found Love]]" <small>(ft. [[Calvin Harris]])</small>
+|Best Short Form Music Video|| {{won}}
+| 
+|-
+| rowspan="2" |[[56th Grammy Awards|2014]]
+|"[[Stay (Rihanna song)|Stay]]" <small>(ft. [[Mikky Ekko]])</small>
+|[[Grammy Award for Best Pop Duo/Group Performance|Best Pop Duo/Group Performance]]|| {{nom}}
+| 
+|-
+|''[[Unapologetic]]'' 
+|[[Grammy Award for Best Urban Contemporary Album|Best Urban Contemporary Album]]|| {{won}}
+|
+|-
+| rowspan="1" |[[57th Grammy Awards|2015]]
+|"[[The Monster (song)|The Monster]]" <small>(with [[Eminem]])</small>
+|Best Rap/Sung Collaboration|| {{won}}
+|
+|-
+| rowspan="8" |[[59th Annual Grammy Awards|2017]]
+| rowspan="2" |"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+|Record of the Year
+| {{Nom}}
+|
+|-
+|Best Pop Duo/Group Performance
+| {{Nom}}
+|
+|-
+|"[[Needed Me]]"
+|[[Best R&B Performance]]
+| {{Nom}}
+|
+|-
+|"[[Kiss It Better (Rihanna song)|Kiss It Better]]"
+|[[Best R&B Song]]
+| {{Nom}}
+|
+|-
+| rowspan="2" |''[[Anti (album)|Anti]]''
+|Best Urban Contemporary Album|| {{nom}}
+|
+|-
+|[[Grammy Award for Best Recording Package|Best Recording Package]]
+| {{Nom}}
+| 
+|-
+|''[[Views (album)|Views]]'' <small>(as featured artist)</small> 
+|Album of the Year
+| {{Nom}}
+| 
+|-
+|"[[Famous (Kanye West song)|Famous]]" <small>(with [[Kanye West]] & [[Swizz Beatz]])</small>
+| rowspan="2" |Best Rap/Sung Performance
+| {{Nom}}
+| 
+|-
+|[[60th Annual Grammy Awards|2018]]
+|"[[Loyalty (Kendrick Lamar song)|Loyalty]]" <small>(with [[Kendrick Lamar]])</small>
+| {{won}}
+| 
+|-
+|[[66th Annual Grammy Awards|2024]]
+|"[[Lift Me Up (Rihanna song)|Lift Me Up]]"
+|[[Grammy Award for Best Song Written for Visual Media|Best Song Written for Visual Media]]
+| {{nom}}
+| 
+|-
+! scope="row" |[[Golden Globe Awards]]
+|[[80th Golden Globe Awards|2023]]
+|"Lift Me Up"
+|[[Golden Globe Award for Best Original Song|Best Original Song]]
+| {{Nominated}}
+| 
+|-
+! scope="row" |[[The Headies]]
+|2013
+|"Orezi"
+|Best Reggae/Dancehall Single
+| {{Nominated}}
+| 
+|-
+! scope="row" |[[Hollywood Creative Alliance|Hollywood Critics Association Creative Arts Awards]]
+|[[27th Satellite Awards|2023]]
+|"Lift Me Up"
+|Best Original Song
+| {{nom}}
+| 
+|-
+! rowspan="3" scope="row" |[[Hollywood Music in Media Awards]]
+|2015
+|"[[Dancing in the Dark (Rihanna song)|Dancing in the Dark]]"
+|Best Song – Animated Film
+| {{won}}
+| <ref>{{cite web |title=2015 HMMA WINNERS |date=November 11, 2015 |url=http://www.hmmawards.com/2015-hmma-winners/ |publisher=[[HMMA]]}}</ref>
+|-
+|2016
+|"[[Sledgehammer (Rihanna song)|Sledgehammer]]"
+|Best Song – SciFi/Fantasy Film
+|{{Nominated}}
+|
+|-
+|2022
+|"[[Lift Me Up (Rihanna song)|Lift Me Up]]"
+|Best Original Song in a Feature Film
+|{{won}}
+|
+|-
+! scope="row" |IFPI Hong Kong Top Sales Music Awards
+|2006
+|''A Girl Like Me''
+|Ten Best Sales Releases, Foreign
+| {{won}}
+|<ref>{{cite web |title=List of Ten Best Sales Releases, Foreign |url=http://www.ifpihk.org/hong-kong-top-sales-music-award-presented-01-11/hong-kong-top-sales-music-award-presented/2006 |publisher=[[IFPI]] |access-date=May 29, 2013 |archive-date=January 21, 2016 |archive-url=https://web.archive.org/web/20160121183050/http://www.ifpihk.org/hong-kong-top-sales-music-award-presented-01-11/hong-kong-top-sales-music-award-presented/2006 |url-status=dead }}</ref>
+|-
+! rowspan="27" scope="row" |[[iHeartRadio Music Awards]]
+| rowspan="8" |[[2014 iHeartRadio Music Awards|2014]]
+| rowspan="2" |Rihanna
+|[[IHeartRadio Music Award for Artist of the Year|Artist of the Year]]
+| {{Won}}
+| rowspan="8" |<ref>{{cite web |title=Justin Timberlake, Rihanna, Imagine Dragons Lead iHeartRadio Music Awards Nominations |url=https://www.thewrap.com/iheartradio-music-awards-justin-timberlake-rihanna-imagine-dragons |access-date=5 April 2014 |archive-date=April 7, 2014 |archive-url=https://web.archive.org/web/20140407102410/http://www.thewrap.com/iheartradio-music-awards-justin-timberlake-rihanna-imagine-dragons |url-status=dead }}</ref>
+|-
+|Instagram Award
+| {{nom}}
+|-
+| rowspan="2" |"Stay" <small>(ft. [[Mikky Ekko]])</small>
+|Song of the Year
+| {{won}}
+|-
+|Best Collaboration
+| {{nom}}
+|-
+| rowspan="2" |"The Monster" <small>(with [[Eminem]])</small>
+|Song of the Year
+| {{nom}}
+|-
+|Best Collaboration
+| {{nom}}
+|-
+|"Pour It Up"
+|Hip Hop/R&B Song of the Year
+| {{won}}
+|-
+|Rihanna Navy
+|Best Fan Army
+| {{won}}
+|-
+|[[2016 iHeartRadio Music Awards|2016]]
+|"[[Bitch Better Have My Money]]"
+|R&B Song of the Year
+|{{nom}}
+| 
+|-
+| rowspan="11" |[[2017 iHeartRadio Music Awards|2017]]
+| rowspan="3" |Rihanna
+|[[IHeartRadio Music Award for Female Artist of the Year|Female Artist of the Year]]
+| {{nom}}
+| rowspan="11" | <ref>{{Cite news |date=January 3, 2017 |title=2017 iHeartRadio Music Awards: Complete List of Nominations |url=http://www.eonline.com/news/819406/2017-iheartradio-music-awards-complete-list-of-nominations |work=E! Online}}</ref>
+|-
+|R&B Artist of the Year
+| {{nom}}
+|-
+|Best Fan Army
+| {{nom}}
+|-
+| rowspan="1" |''[[Anti (album)|Anti]]''
+|R&B Album of the Year
+|{{won}}
+|-
+|"Too Good" <small>(with [[Drake (musician)|Drake]])</small>
+|Best Lyrics
+| {{nom}}
+|-
+|"Needed Me"
+| rowspan="2" |R&B Song of the Year
+| {{nom}}
+|-
+| rowspan="3" |"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+| {{won}}
+|-
+|Best Collaboration
+| {{won}}
+|-
+| rowspan="2" |[[IHeartRadio Music Award for Best Music Video|Best Music Video]]
+| {{nom}}
+|-
+| rowspan="2" |"[[This Is What You Came For]]" <small>(with [[Calvin Harris]])</small>
+| {{nom}}
+|-
+| rowspan="2" |Best Collaboration
+| {{nom}}
+|-
+| rowspan="5" |[[2018 iHeartRadio Music Awards|2018]]
+| rowspan="3" |"[[Wild Thoughts]]" <small>(with [[DJ Khaled]] & [[Bryson Tiller]])</small>
+| {{nominated}}
+| rowspan="5" | <ref>{{Cite magazine |date=10 January 2018 |title=Rihanna, ed Sheeran & Bruno Mars Lead iHeartRadio Music Awards 2018 Nominees |url=https://www.billboard.com/articles/news/awards/8093669/iheartradio-music-awards-2018-nominees-full-list |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+|Song of the Year
+| {{nominated}}
+|-
+|Hip-Hop Song of the Year
+| {{Won}}
+|-
+| rowspan="2" |Rihanna
+|Female Artist of the Year
+| {{nominated}}
+|-
+|R&B Artist of the Year
+| {{nominated}}
+|-
+| rowspan="2" |[[2023 iHeartRadio Music Awards|2023]]
+|"[[Lift Me Up (Rihanna song)|Lift Me Up]]"
+|Best Lyrics
+|{{nom}}
+| rowspan="2" | <ref>{{Cite web |title=2023 iHeartRadio Music Awards: See The Full List Of Nominees {{!}} iHeartRadio |url=https://news.iheart.com/featured/iheartradio-music-awards/content/2023-01-10-2023-iheartradio-music-awards-see-the-full-list-of-nominees/ |access-date=2023-01-13 |website=iHeartRadio Music Awards |language=en}}</ref>
+|-
+|Rihanna Navy
+|Best Fan Army
+|{{nom}}
+|-
+! scope="row" |[[Japan Gold Disc Awards]]
+|2006
+|Rihanna
+|International Best New Artist
+|{{won}}
+|<ref>{{cite web |title=The 20th Japan Gold Disc Music Awards 2006 |url=http://www.riaj.or.jp/e/data/gdisc/2006.html |access-date=17 April 2013 |work=RIAJ}}</ref>
+|-
+! scope="row" rowspan="3" |[[Juno Awards]]
+|2008
+|''Good Girl Gone Bad''
+| rowspan="3" |[[Juno Award for International Album of the Year|International Album of the Year]]
+| {{won}}
+|<ref>{{cite web |title=RIHANNA ANNOUNCES 7TH STUDIO ALBUM UNAPOLOGETIC RELEASED MONDAY, NOVEMBER 19 |url=http://www.universalmusic.ca/press-releases/rihanna-announces-7th-studio-album-unapologetic-released-mon-nov-19/ |publisher=Universal Music}}</ref>
+|-
+|2012
+|''Loud''
+| {{nom}}
+|<ref>{{cite web |title=2012 Juno Awards Nominees |url=http://junoawards.ca/wp-content/uploads/2012/02/2012-JUNO-Awards-Nominees-List.pdf |publisher=Juno Awards |access-date=May 28, 2013 |archive-date=August 12, 2014 |archive-url=https://web.archive.org/web/20140812210356/http://junoawards.ca/wp-content/uploads/2012/02/2012-JUNO-Awards-Nominees-List.pdf |url-status=dead }}</ref>
+|-
+|2017
+|''Anti''
+| {{nom}}
+|
+|-
+! scope="row" |La Chanson de l'année
+|2012
+|"Diamonds"
+|Song of the Year
+|{{nom}}
+|<ref>{{cite web |date=31 December 2012 |title=SLa Chanson de l'année 2012 : Garou bat Rihanna, Alicia Keys ou M. Pokora, Twitter se révolte ! |url=http://www.meltybuzz.fr/la-chanson-de-l-annee-2012-garou-bat-rihanna-alicia-keys-ou-m-pokora-twitter-se-revolte-a147994.html |work=Melty Buzz}}</ref>
+|-
+! scope="row" |[[Latin American Music Awards]]
+|2016
+|"This Is What You Came For" <small>(with Calvin Harris)</small>
+|Favorite Dance Song
+|{{won}}
+|<ref>{{cite web |date=7 October 2016 |title=Latin American Music Awards 2016: Complete List of Winners |url=http://www.eonline.com/news/799813/latin-american-music-awards-2016-complete-list-of-winners |access-date=7 October 2016}}</ref>
+|-
+! scope="row" |[[Las Vegas Film Critics Society]]
+|[[27th Satellite Awards|2023]]
+|"Lift Me Up"
+|Best Original Song
+| {{nom}}
+|
+|-
+! rowspan="7" scope="row" |[[Los 40 Music Awards|Los Premios 40 Principales]]
+|2007
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Best International Song
+| {{won}}
+|<ref>{{cite web |title=Ediciones anteriores |url=http://www.los40.com/premios-40-principales/ediciones-anteriores/ |publisher=Premios 40}}</ref>
+|-
+|2010
+| rowspan="2" |Rihanna
+| rowspan="2" |Best International Artist
+| {{nom}}
+|<ref>{{cite web |date=14 October 2010 |title=NOMINACIONES A LOS PREMIOS 40 PRINCIPALES 2010 |url=http://www.lahiguera.net/musicalia/notidesc.php?noticia=18588 |publisher=LaHiguera}}</ref>
+|-
+| rowspan="2" |2011
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |title=Lista de nominados a los Premios 40 Principales 2011 |url=http://www.tvyespectaculos.com/2011/10/13/lista-de-nominados-a-los-premios-40-principales-2011/ |url-status=dead |archive-url=https://web.archive.org/web/20160318100111/http://www.tvyespectaculos.com/2011/10/13/lista-de-nominados-a-los-premios-40-principales-2011/ |archive-date=2016-03-18 |access-date=2013-05-29 |publisher=Los40}}</ref>
+|-
+|"[[S&M (song)|S&M]]"
+|Best International Song
+| {{nom}}
+|-
+|2012
+|''[[Talk That Talk]]''
+|Best International Album
+| {{nom}}
+| <ref>{{cite web |title=Categoría nacional españa |url=http://www.los40.com/premios-40-principales/nominados/ |publisher=Los40}}</ref>
+|-
+| rowspan="2" |2013
+|Rihanna
+|Best International Artist
+|{{nom}}
+| rowspan="2" | <ref>{{cite web |date=10 October 2013 |title=Pablo Alborán lidera las nominaciones a los Premios 40 Principales 2013 |url=http://www.cadenaser.com/cultura/articulo/pablo-alboran-lidera-nominaciones-premios-principales-2013/csrcsrpor/20131010csrcsrcul_2/Tes |access-date=22 July 2014 |publisher=Cadena SER}}</ref>
+|-
+|''[[Unapologetic]]''
+|Best International Album
+|{{nom}}
+|-
+! rowspan="2" scope="row" |[[Meteor Music Awards]]
+|2008
+| rowspan="2" |Rihanna
+| rowspan="2" |Best International Female
+| {{nom}}
+| 
+|-
+|2009
+| {{nom}}
+| <ref>{{cite web |title=Meteor Awards 2009 Nominees Revealed |url=http://www.goldenplec.com/meteor-awards-2009-nominees-revealed/ |url-status=dead |archive-url=https://web.archive.org/web/20120723125152/http://www.goldenplec.com/meteor-awards-2009-nominees-revealed/ |archive-date=2012-07-23 |access-date=2013-05-29 |work=Goldenplec}}</ref>
+|-
+! rowspan="7" scope="row" |[[MOBO Awards]]
+|2006
+| rowspan="2" |Rihanna
+|Best R&B Artist
+| {{won}}
+| 
+|-
+| rowspan="2" |2007
+|Best International Act
+| {{won}}
+| rowspan="2" | <ref>{{cite news |date=September 19, 2007 |title=Mobo Awards 2007: Winners in full |url=http://news.bbc.co.uk/1/hi/entertainment/7003572.stm |work=BBC}}</ref>
+|-
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Best Video
+| {{nom}}
+|-
+|2008
+| rowspan="4" |Rihanna
+| rowspan="4" |Best International Act
+| {{nom}}
+|<ref>{{cite web |title=The MOBO Awards 2008 |url=https://www.bbc.co.uk/1xtra/events/mobos08.shtml |work=BBC}}</ref>
+|-
+|2010
+| {{nom}}
+|<ref>{{cite web |title=Nominations Announced for the MOBO Awards 2010! |url=http://www.mobo.com/news-blogs/nominations-announced-for-the-mobo-awards-2010 |url-status=dead |archive-url=https://web.archive.org/web/20110714110633/http://www.mobo.com/news-blogs/nominations-announced-for-the-mobo-awards-2010 |archive-date=2011-07-14 |access-date=2013-05-28 |work=MOBO}}</ref>
+|-
+|2011
+| {{Won}}
+|<ref>{{cite web |title=MOBO Awards 2011: Winners List In Full |url=http://www.gigwise.com/news/67643/MOBO-Awards-2011-Winners-List-In-full |work=Gigwise}}</ref>
+|-
+|2012
+| {{nom}}
+|<ref>{{cite web |title=MOBO Awards 2012 – who might win? |url=http://www.mobo.com/news-blogs/mobo-awards-2012-nominees-shortlist-revealed |url-status=dead |archive-url=https://web.archive.org/web/20170806100337/http://www.mobo.com/news-blogs/mobo-awards-2012-nominees-shortlist-revealed |archive-date=2017-08-06 |access-date=2013-05-28 |work=MOBO}}</ref>
+|-
+! rowspan="3" scope="row" |MP3 Music Awards
+|2010
+|"Russian Roulette"
+|The BFV Award
+| {{nom}}
+|<ref>{{cite web |title=MP3 Awards 2010 Nominations |url=http://www.music-news.com/shownews.asp?nItemID=34972 |publisher=Music News}}</ref>
+|-
+| rowspan="2" |2011
+| rowspan="1" |"All of the Lights" <small>(with [[Kanye West]])</small>
+|The HRR Award
+| {{won}}
+| rowspan="2" |<ref>{{cite web |title=Kanye, Adele Lead 2011 MP3 Music Awards Winners |url=http://www.craveonline.com/music/articles/179607-kanye-adele-lead-2011-mp3-music-awards-winners |url-status=dead |archive-url=https://web.archive.org/web/20120122050718/http://www.craveonline.com/music/articles/179607-kanye-adele-lead-2011-mp3-music-awards-winners |archive-date=2012-01-22 |access-date=2013-05-28 |publisher=Crave Online}}</ref>
+|-
+| rowspan="1" |"Cheers (Drink to That)"
+|The BFV Award
+| {{nom}}
+|-
+! rowspan="2" scope="row" |[[MTV Movie & TV Awards]]
+|2014
+|''[[This Is the End]]''
+|[[MTV Movie Award for Best Cameo|Best Cameo]]
+|{{Won}}
+| <ref>{{cite web |date=14 April 2014 |title=MTV Movie Awards 2014: Winners list in full as Hunger Games Catching Fire sweeps the board |url=https://www.independent.co.uk/arts-entertainment/films/news/mtv-movie-awards-2014-winners-list-in-full-as-hunger-games-catching-fire-sweeps-the-board-9258401.html |access-date=15 April 2014 |work=The Independent}}</ref>
+|-
+|2023
+|"[[Lift Me Up (Rihanna song)|Lift Me Up]]"
+|Best Song
+|{{nom}}
+| 
+|-
+! rowspan="45" scope="row" |[[MTV Video Music Awards]]
+| rowspan="2" |2006
+| rowspan="2" |"SOS"
+|[[MTV Video Music Award – Viewer's Choice|Viewer's Choice]]
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |title=2006 MTV Video Music Awards Winners |url=http://www.mtv.com/ontv/vma/2006/categories.jhtml |work=MTV}}{{dead link|date=June 2024|bot=medic}}{{cbignore|bot=medic}}</ref>
+|-
+|[[MTV Video Music Award for Best New Artist|Best New Artist in a Video]]
+| {{nom}}
+|-
+| rowspan="4" |2007
+|Herself
+|[[MTV Video Music Award for Best Female Video|Female Artist of the Year]]
+|{{nom}}
+| rowspan="4" | <ref>{{cite web |title=2007 MTV Video Music Awards Winners |url=http://www.mtv.com/ontv/vma/2007/categories.jhtml |work=MTV}}{{dead link|date=June 2024|bot=medic}}{{cbignore|bot=medic}}</ref>
+|-
+| rowspan="3" |"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|[[MTV Video Music Award for Video of the Year|Video of the Year]]
+| {{won}}
+|-
+|[[MTV Video Music Award for Monster Single of the Year|Monster Single of the Year]]
+| {{won}}
+|-
+|[[MTV Video Music Award for Best Direction|Best Director]]
+| {{nom}}
+|-
+| rowspan="2" |2008
+| rowspan="2" |"Take a Bow"
+|Best Female Video
+| {{nom}}
+| rowspan="2" |<ref>{{cite web |title=2008 MTV Video Music Awards Winners |url=http://www.mtv.com/ontv/vma/2008/categories.jhtml |archive-url=https://web.archive.org/web/20080828094524/http://www.mtv.com/ontv/vma/2008/categories.jhtml |url-status=dead |archive-date=August 28, 2008 |work=MTV}}</ref>
+|-
+|Best Direction
+| {{nom}}
+|-
+| rowspan="1" |2009
+| rowspan="1" |"Live Your Life" <small>(with [[T.I.]])</small>
+|Best Male Video
+| {{won}}
+|
+|-
+|2010
+|"Rude Boy"
+|[[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+|<ref>{{cite web |title=2010 MTV Video Music Awards Winners |url=http://www.mtv.com/ontv/vma/2010/categories.jhtml |archive-url=https://web.archive.org/web/20100805164045/http://www.mtv.com/ontv/vma/2010/categories.jhtml |url-status=dead |archive-date=August 5, 2010 |work=MTV}}</ref>
+|-
+| rowspan="8" |2011
+| rowspan="4" |"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Best Male Video
+|{{nom}}
+|
+|-
+|Best Cinematography
+|{{nom}}
+|
+|-
+|Best Direction
+|{{nom}}
+|
+|-
+|Best Video with a Message
+|{{nom}}
+| 
+|-
+| rowspan="4" |"All of the Lights" <small>(with [[Kanye West]] & Kid Cudi)</small>
+|Best Collaboration
+|{{nom}}
+| 
+|-
+|Best Editing
+|{{nom}}
+|
+|-
+|Best Hip-Hop Video
+|{{nom}}
+|
+|-
+|Best Male Video
+|{{nom}}
+|
+|-
+| rowspan="11" |2012
+| rowspan="2" |"Princess of China" <small>(with [[Coldplay]])</small>
+|Best Editing
+| {{nom}}
+| rowspan="11" | <ref>{{cite web |title=2012 MTV Video Music Awards Winners |url=http://www.mtv.com/ontv/vma/2012/categories.jhtml |archive-url=https://web.archive.org/web/20120731143529/http://www.mtv.com/ontv/vma/2012/categories.jhtml |url-status=dead |archive-date=July 31, 2012 |work=MTV}}</ref>
+|-
+|Best Direction
+| {{nom}}
+|-
+| rowspan="4" |"Take Care" <small>(with Drake)</small>
+|Best Male Video
+| {{nom}}
+|-
+|Best Art Direction
+| {{nom}}
+|-
+|Best Cinematography
+| {{nom}}
+|-
+|Video of the Year
+| {{nom}}
+|-
+| rowspan="2" |"Where Have You Been"
+|[[MTV Video Music Award for Best Choreography|Best Choreography]]
+| {{nom}}
+|-
+|[[MTV Video Music Award for Best Visual Effects|Best Visual Effects]]
+| {{nom}}
+|-
+| rowspan="3" |"We Found Love" <small>(ft. [[Calvin Harris]])</small>
+|Video of the Year
+|{{won}}
+|-
+|[[MTV Video Music Award for Best Pop Video|Best Pop Video]]
+|{{nom}}
+|-
+| rowspan="2" |Best Female Video
+|{{nom}}
+|-
+| rowspan="1" |2013
+| rowspan="1" |"Stay" <small>(ft. [[Mikky Ekko]])</small>
+|{{nom}}
+| <ref>{{cite web |title=2013 MTV Video Music Awards Nominations |url=http://www.mtv.com/ontv/vma/2013/categories.jhtml |archive-url=https://web.archive.org/web/20130719014700/http://www.mtv.com/ontv/vma/2013/categories.jhtml |url-status=dead |archive-date=July 19, 2013 |work=MTV}}</ref>
+|-
+| rowspan="3" |2014
+| rowspan="3" |"The Monster" <small>(with [[Eminem]])</small>
+|Best Collaboration
+|{{nom}}
+| 
+|-
+|Best Direction
+|{{nom}}
+| 
+|-
+|Best Male Video
+|{{nom}}
+| 
+|-
+| rowspan="1" |2015
+| rowspan="1" |"American Oxygen"
+|Best Video With A Social Message
+|{{nom}}
+| <ref>{{cite web |title=2015 MTV Video Music Awards Nominations |url=http://www.mtv.com/ontv/vma/2015 |archive-url=https://web.archive.org/web/20151120001444/http://www.mtv.com/ontv/vma/2015/ |url-status=dead |archive-date=November 20, 2015 |work=MTV}}</ref>
+|-
+| rowspan="5" |2016
+| rowspan="2" |"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+|Best Female Video
+| {{nom}}
+| 
+|-
+| rowspan="2" |Best Collaboration
+|{{nom}}
+| 
+|-
+| rowspan="2" |"This Is What You Came For" <small>(with [[Calvin Harris]])</small>
+| {{nom}}
+| 
+|-
+|Best Male Video
+| {{won}}
+| 
+|-
+|Herself
+|[[Michael Jackson Video Vanguard Award]]
+| {{won}}
+|
+|-
+| rowspan="4" |2017
+| rowspan="4" |"[[Wild Thoughts]]" <small>(with [[DJ Khaled]] & [[Bryson Tiller]])</small>
+|Best Collaboration
+| {{nom}}
+|
+|-
+|Video of The Year
+|{{nom}}
+|
+|-
+|Best Art Direction
+|{{nom}}
+|
+|-
+|Song of the Summer
+|{{nom}}
+|
+|-
+| rowspan="2" |2018
+| rowspan="2" |"[[Lemon (N.E.R.D and Rihanna song)|Lemon]]" <small>(with [[N.E.R.D.]])</small>
+|Best Collaboration
+|{{nom}}
+|
+|-
+|Best Editing
+|{{won}}
+|
+|-
+! rowspan="16" scope="row" |[[MTV Video Music Awards Japan]]
+| rowspan="1" |2006
+|"Pon de Replay"
+|Best New Artist
+| {{won}}
+| 
+|-
+| rowspan="1" |2007
+|"[[SOS (Rihanna song)|SOS]]"
+|Best Pop Video
+| {{nom}}
+| 
+|-
+| rowspan="1" |2008
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Video of the Year
+| {{nom}}
+| 
+|-
+| rowspan="2" |2009
+| rowspan="2" |"Live Your Life" <small>(with [[T.I.]])</small>
+|Best Hip-Hop Video
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |date=19 March 2009 |title=NeYo, Beyonce Earn MTV Video Music Awards Japan Nominations |url=http://singersroom.com/content/2009-03-19/neyo-beyonce-earn-mtv-video-music-awards-japan-nominations/amp/}}</ref>
+|-
+|Best Collaboration
+| {{nom}}
+|-
+| rowspan="1" |2010
+|"Russian Roulette"
+|Best Female Video
+| {{nom}}
+| <ref>{{cite web |title=MTV World Stage VMAJ 2010 |date=April 2010 |url=http://ohnotheydidnt.livejournal.com/45512340.html}}</ref>
+|-
+| rowspan="3" |2011
+| rowspan="2" |"Only Girl (In the World)"
+|Best Female Video
+| {{nom}}
+| rowspan="3" | <ref>{{cite web |title=ANNOUNCING THE WINNERS OF THIS YEAR'S MTV VMAJs |url=http://www.mtvjapan.com/vmaj2011/en/blog/ |url-status=dead |archive-url=https://web.archive.org/web/20150118013826/http://www.mtvjapan.com/vmaj2011/en/blog/ |archive-date=2015-01-18 |access-date=2017-04-30 |work=MTV}}</ref>
+|-
+|Best R&B Video
+| {{won}}
+|-
+|"Love the Way You Lie" <small>(ft. [[Eminem]])</small>
+|Best Collaboration Video
+| {{nom}}
+|-
+| rowspan="2" |2012
+| rowspan="2" |"We Found Love" <small>(ft. [[Calvin Harris]])</small>
+|Best Female Video
+| {{nom}}
+| rowspan="2" |<ref>{{cite web |title=Award show to be held on Saturday June 23, 2012 at Makuhari Messe in Chiba Prefecture, Japan |url=http://www.mtvasia.com/news/vmaj-2012-nominees-announced |work=MTV}}</ref>
+|-
+|Best Pop Video
+| {{nom}}
+|-
+| rowspan="2" |2013
+| rowspan="2" |"Diamonds"
+|Best Female Video
+| {{nom}}
+| rowspan="2" |<ref>{{cite web |title=Bruno Mars, FUN., One Direction, Taylor Swift and Kana Nishino lead with three nominations each |url=http://www.mtvasia.com/news/mtv-japan-unveils-mtv-vmaj-2013-nominations |work=MTV}}</ref>
+|-
+|Best R&B Video
+| {{nom}}
+|-
+| rowspan="3" |2016
+|"Work" <small>(ft. [[Drake (entertainer)|Drake]])</small>
+|Best Female Video – International
+| {{nom}}
+| rowspan="3" |<ref>{{cite web |date=September 2016 |title=Nominees Announced for the MTV Video Music Awards Japan 2016 |url=http://aramajapan.com/news/tvmovie/musicaward-showithnominees-announced-for-the-mtv-video-music-awards-japan-2016/63199/ |access-date=7 October 2016}}</ref>
+|-
+|''Anti''
+|Album of the Year – International
+| {{nom}}
+|-
+|This Is What You Came For <small>(with Calvin Harris)</small>
+|Best Dance Video
+| {{nom}}
+|-
+! rowspan="30" scope="row" |[[MTV Europe Music Awards]]
+| rowspan="1" |2005
+|Rihanna
+|Best New Act
+|{{nom}}
+| <ref>{{cite web |date=November 3, 2005 |title=MTV Europe awards: nominations in full |url=https://www.theguardian.com/culture/2005/nov/03/popandrock |url-status=dead |archive-url=https://web.archive.org/web/20140920040357/https://www.theguardian.com/culture/2005/nov/03/popandrock |archive-date=September 20, 2014 |access-date=August 16, 2023 |work=[[The Guardian]]}}</ref>
+|-
+| rowspan="2" |2006
+|Rihanna
+|Best R&B
+|{{won}}
+| <ref>{{cite web |title=Kanye West sore loser at MTV Europe Awards |url=http://usatoday30.usatoday.com/life/music/news/2006-11-02-europe-mtv-awards_x.htm |work=USA Today}}</ref>
+|-
+|"[[SOS (Rihanna song)|SOS]]"
+|Best Song
+|{{nom}}
+| <ref>{{cite web |title=Red Hot Chili Peppers Lead MTV Europe Awards Nominations |url=http://www.entertainmentwise.com/news/22479/red-hot-chili-peppers-lead-mtv-europe-awards-nominations |url-status=dead |archive-url=https://web.archive.org/web/20120610120153/http://www.entertainmentwise.com/news/22479/Red-Hot-Chili-Peppers-Lead-MTV-Europe-Awards-Nominations |archive-date=2012-06-10 |access-date=2015-03-30 |work=Entertainmentwise}}</ref>
+|-
+| rowspan="3" |2007
+| rowspan="2" |Rihanna
+|Ultimate Urban
+|{{won}}
+| <ref>{{cite web |title=Amy Winehouse wins at the MTV Europe Music Awards |url=https://www.telegraph.co.uk/culture/music/3668974/Amy-Winehouse-wins-at-the-MTV-Europe-Music-Awards.html |work=Telegraph|date=November 2, 2007 }}</ref>
+|-
+|Best Solo
+|{{nom}}
+| rowspan="2" | <ref>{{cite web |title=MTV EMA nominations revealed. |url=http://ohnotheydidnt.livejournal.com/15761839.html |work=ONTD|date=September 24, 2007 }}</ref>
+|-
+|"Umbrella" <small>(with [[Jay-Z]])</small>
+|Most Addictive Track
+|{{nom}}
+|-
+|2008
+|Rihanna
+|Act of 2008
+| {{nom}}
+| <ref>{{cite web |title=MTV Europe Music Awards 2008 Nominees |url=http://www.musicloversgroup.com/mtv-europe-music-awards-2008-nominees/ |work=Music Lovers Group}}</ref>
+|-
+| rowspan="5" |2010
+|"Rude Boy"
+| rowspan="2" |Best Song
+| {{nom}}
+| rowspan="5" | <ref>{{cite web |title=2010 MTV Europe Music Awards Winners |url=http://www.musicloversgroup.com/2010-mtv-europe-music-awards-winners/ |work=Music Lovers Group}}</ref>
+|-
+| rowspan="2" |"Love the Way You Lie" <small>(with [[Eminem]])</small>
+| {{nom}}
+|-
+|Best Video
+| {{nom}}
+|-
+| rowspan="3" |Rihanna
+|Best Female
+| {{nom}}
+|-
+| rowspan="2" |Best Pop
+| {{nom}}
+|-
+|2011
+| {{nom}}
+|<ref>{{cite web |date=November 6, 2011 |title=MTV EMAs – winners in full |url=http://www.digitalspy.co.uk/music/news/a349429/mtv-emas-winners-in-full.html |work=[[Digital Spy]]}}</ref>
+|-
+| rowspan="8" |2012
+| rowspan="2" |"We Found Love" <small>(ft. [[Calvin Harris]])</small>
+|Best Video
+| {{nom}}
+| rowspan="8" |<ref>{{cite web |date=November 11, 2012 |title=MTV Europe Music Awards 2012 – the winners in full |url=http://www.digitalspy.co.uk/music/news/a437333/mtv-europe-music-awards-2012-the-winners-in-full.html |work=[[Digital Spy]]}}</ref>
+|-
+|Best Song
+| {{nom}}
+|-
+| rowspan="6" |Rihanna
+|Best Female Artist
+| {{nom}}
+|-
+|Best Pop Artist
+| {{nom}}
+|-
+|Best Look
+| {{nom}}
+|-
+|Biggest Fans
+| {{nom}}
+|-
+|Worldwide Act
+| {{nom}}
+|-
+|Best North American Act
+| {{won}}
+|-
+| rowspan="2" |2013
+|"Diamonds"
+|Best Song
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |title=MTV EMAs 2013: Nominations List |url=http://www.capitalfm.com/music-news/mtv-emas-2013-nominations-list/ |work=Capital FM}}</ref>
+|-
+|Rihanna
+|Best Look
+| {{nom}}
+|-
+| rowspan="1" |2014
+|"The Monster" <small>(with [[Eminem]])</small>
+|Best Song
+|{{nom}}
+| <ref>{{cite web |title=Madonna and Robbie sing for stars at MTV Awards |url=http://www.mtv.com/news/1931931/2014-mtv-ema-nominations/ |archive-url=https://web.archive.org/web/20140919002215/http://www.mtv.com/news/1931931/2014-mtv-ema-nominations/ |url-status=dead |archive-date=September 19, 2014 |work=MTV}}</ref>
+|-
+|2015
+| rowspan="4" |Rihanna
+| rowspan="2" |Best Female
+|{{won}}
+| <ref>{{cite web |title=MTV EMA 2015 Winners |url=http://tv.mtvema.com/winners |work=MTV |access-date=June 8, 2016 |archive-date=July 16, 2014 |archive-url=https://web.archive.org/web/20140716104709/http://tv.mtvema.com/winners |url-status=dead }}</ref>
+|-
+| rowspan="4" |2016
+|{{nom}}
+|
+|-
+|Best Pop
+|{{nom}}
+|
+|-
+|Best Look
+|{{nom}}
+|
+|-
+|"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+|Best Song
+|{{nom}}
+|
+|-
+|2017
+|"[[Wild Thoughts]]" <small>(with [[DJ Khaled]] & [[Bryson Tiller]])</small>
+|Best Song
+| {{nom}}
+|
+|-
+! rowspan="4" scope="row" |[[MTV Africa Music Awards]]
+|2008
+| rowspan="4" |Rihanna
+|Best R&B Artist
+| {{nom}}
+|
+|-
+|2010
+| rowspan="3" |Best International Artist
+| {{nom}}
+|<ref>{{cite web |title=MTV Africa Music Awards nominations announced – Vote now |url=http://www.thisisafrica.me/music/detail/1128/mtv-africa-music-awards-nominations-announced-vote-now |url-status=dead |archive-url=https://web.archive.org/web/20131109154000/http://www.thisisafrica.me/music/detail/1128/mtv-africa-music-awards-nominations-announced-vote-now |archive-date=November 9, 2013 |access-date=November 1, 2010 |work=This Is Africa}}</ref>
+|-
+|[[MTV Africa Music Awards 2014|2014]]
+|{{nom}}
+| <ref>{{cite web |date=28 May 2014 |title=MTV News – 2014 MAMA Best International Nominees Revealed! |work=MTV Base |url=http://www.mtvbase.com/news/2014-mama-best-international-nominees-revealed/ |access-date=28 May 2014 |publisher=[[MTV Base (United Kingdom and Ireland)|MTV Base]]}}</ref>
+|-
+|[[MTV Africa Music Awards 2016|2016]]
+|{{nom}}
+| <ref>{{Cite web |date=22 October 2016 |title=Here's the Full List of Nominees at the 2016 MTV Africa Music Awards in Johannesburg |url=http://www.okayafrica.com/in-brief/mtv-africa-music-awards-2016-nominees-mtvmama2016/}}</ref>
+|-
+! scope="row" |[[MTV Video Music Brazil|MTV Video Music Brasil]]
+|2012
+|Rihanna
+|Best International Artist
+| {{nom}}
+|
+|-
+! rowspan="8" scope="row" |[[MTV|MTV Video Play Awards]]
+| rowspan="3" |2011
+|"Rude Boy"
+|Double Platinum
+| {{won}}
+| rowspan="3" | <ref>{{cite web |title=Rihanna and Lady Gaga Lead 2010 MTV Video Play Awards |url=http://www.antimusic.com/news/11/feb/02Rihanna_and_Lady_Gaga_Lead_2010_MTV_Video_Play_Awards.shtml |access-date=February 2, 2011 |work=Anti Music}}</ref>
+|-
+|"Russian Roulette"
+|Platinum
+| {{won}}
+|-
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Double Platinum
+| {{won}}
+|-
+| rowspan="2" |2012
+|"What's My Name?" <small>(ft. [[Drake (Canadian rapper)|Drake]])</small>
+|Double Platinum
+| {{won}}
+| rowspan="2" | <ref>{{cite web |date=13 February 2012 |title=MTV Video Play Awards: Check Out Which Artist is Most Played |url=http://www.beirutnightlife.com/music/artists/mtv-video-play-awards-check-artist-played/ |access-date=February 13, 2012 |work=Beirut Night Life}}</ref>
+|-
+|"Who's That Chick?" <small>(with [[David Guetta]])</small>
+| rowspan="2" |Platinum
+| {{won}}
+|-
+| rowspan="3" |2013
+|"Princess of China" <small>(with [[Coldplay]])</small>
+| {{won}}
+| rowspan="3" | <ref>{{cite web |title=MTV honours most-played music videos of 2012 |url=http://www.musicweek.com/news/read/mtv-honours-most-played-music-videos-of-2012/053570 |access-date=February 13, 2013 |work=Musicweek}}</ref>
+|-
+|"We Found Love" <small>(ft. [[Calvin Harris]])</small>
+| rowspan="2" |Double Platinum
+| {{won}}
+|-
+|"Where Have You Been"
+| {{won}}
+|-
+! rowspan="4" scope="row" |[[O Music Awards|MTV O Music Awards]]
+| rowspan="4" |2011
+|Rihanna Navy
+|Fan Army FTW
+| {{nom}}
+|
+|-
+|"Shy Ronnie 2: Ronnie & Clyde" <small>(with [[The Lonely Island]])</small> 
+|Funniest Music Short
+| {{nom}}
+|
+|-
+|"F**K Yeah Rihanna"
+|F**K Yeah Tumblr
+| {{nom}}
+|
+|-
+|"Catfight" <small>(shared with [[Katy Perry]])</small> 
+|Favorite Animated GIF
+| {{nom}}
+|
+|-
+! rowspan="4" scope="row" |[[MTV MIAW Awards|MTV Millennial Awards]]
+|2014
+|Rihanna
+|Celebrity without filter on Instagrammer
+| {{nom}}
+|
+|-
+|2016
+|"Work" <small>(ft. Drake)</small>
+|International Hit of the Year
+| {{won}}
+| 
+|-
+|2017
+|"This is What You Came For" <small>(with Calvin Harris)</small>
+|Collaboration of the Year
+| {{nom}}
+| 
+|-
+|2018
+|Rihanna
+|Global Instagrammer
+| {{nom}}
+| <ref>{{cite web |date=18 April 2018 |title=MTV Millennial 2018: nominations |url=http://www.mtvla.com/mx/mtv-miawithnoticias/flor-vigna-mica-viciconte-mica-suarez-lali-y-mas-argentinos-nominados-a-los-premios-mtv-miaw-2018 |access-date=21 April 2018}}</ref>
+|-
+! rowspan="20" scope="row" |[[MTV Italian Music Awards]]
+| rowspan="2" |2007
+| rowspan="1" |Rihanna
+|First Lady
+|{{nom}}
+| 
+|-
+|"[[Umbrella (song)|Umbrella]]"
+|Best Number One of the Year
+| {{nom}}
+| 
+|-
+| rowspan="3" |2011
+| rowspan="8" |Rihanna
+|Hot&Sexy Awards
+|{{nom}}
+| 
+|-
+|Too Much Awards
+|{{nom}}
+| 
+|-
+|Wonder Woman
+|{{nom}}
+| 
+|-
+| rowspan="1" |2012
+|Wonder Woman
+|{{nom}}
+| 
+|-
+| rowspan="2" |2013
+|Wonder Woman
+|{{nom}}
+|
+|-
+|Instavip
+|{{nom}}
+|
+|-
+| rowspan="3" |2014
+|Best Look
+|{{nom}}
+|
+|-
+|Artist Saga
+|{{nom}}
+|
+|-
+|"[[Can't Remember to Forget You]]" <small>([[Shakira]] ft. Rihanna)</small>
+|Best Video
+|{{nom}}
+|
+|-
+| rowspan="3" |2015
+| rowspan="9" |Rihanna
+|Best Look
+|{{won}}
+|
+|-
+|Artist Saga
+|{{nom}}
+|
+|-
+|#MTVAwardsStar
+|{{nom}}
+| 
+|-
+| rowspan="3" |2016
+|Best International Female
+|{{nom}}
+| 
+|-
+|Artist Saga
+|{{nom}}
+| 
+|-
+|#MTVAwardsStar
+|{{nom}}
+| 
+|-
+| rowspan="3" |2017
+|Best Look and Smile
+| {{won}}
+| rowspan="3" |
+|-
+|Artist Saga
+|{{nom}}
+|-
+|#MTVAwardsStar
+|{{nom}}
+|-
+! rowspan="20" scope="row" |[[IHeartRadio MMVAs|MuchMusic Video Awards]]
+| rowspan="2" |2006
+| rowspan="2" |"[[SOS (Rihanna song)|SOS]]"
+|International Video of the Year – Artist
+| {{won}}
+| rowspan="2" | <ref>{{cite web |title=2006 MuchMusic Video Awards |url=http://www.metrolyrics.com/2006-muchmusic-video-awards.html |url-status=dead |archive-url=https://web.archive.org/web/20110401153402/http://www.metrolyrics.com/2006-muchmusic-video-awards.html |archive-date=2011-04-01 |publisher=Metro Lyrics}}</ref>
+|-
+|UR Fave International Artist/Group
+| {{nom}}
+|-
+|2007
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+| rowspan="2" |International Video of the Year – Artist
+| {{nom}}
+|<ref>{{cite web |title=2007 MuchMusic Video Awards |url=http://www.metrolyrics.com/2007-muchmusic-video-awards.html |url-status=dead |archive-url=https://web.archive.org/web/20110405211916/http://www.metrolyrics.com/2007-muchmusic-video-awards.html |archive-date=2011-04-05 |publisher=Metro Lyrics}}</ref>
+|-
+| rowspan="3" |2008
+|"Don't Stop the Music"
+| {{won}}
+| rowspan="3" |<ref>{{cite web |date=17 June 2008 |title=Is Rihanna's Umbrella 2007's Most Watched Video? |url=http://singersroom.com/content/2008-06-17/Is-Rihannas-Umbrella-2007s-Most-Watched-Video/ |publisher=Singersroom}}</ref>
+|-
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Most Watched Video
+| {{won}}
+|-
+|"Don't Stop the Music"
+|UR Fave International Artist/Group
+| {{nom}}
+|-
+|2009
+|"Live Your Life" <small>(with [[T.I.]])</small>
+| rowspan="2" |International Video of the Year – Artist
+| {{nom}}
+|
+|-
+|2010
+|"Rude Boy"
+| {{nom}}
+|<ref>{{cite web |title=Much Music Video Awards 2010 Nominees |url=http://oceanup.com/2010/05/18/much-music-video-awards-2010-nominees |url-status=dead |archive-url=https://web.archive.org/web/20131014233232/http://oceanup.com/2010/05/18/much-music-video-awards-2010-nominees |archive-date=2013-10-14 |access-date=2013-05-29 |publisher=Ocean Up}}</ref>
+|-
+| rowspan="6" |2011
+| rowspan="3" |"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Most Watched Video of the Year
+| {{nom}}
+| rowspan="6" |<ref>{{cite web |title=2011 MuchMusic Video Awards nominees revealed |url=http://entertainment.ca.msn.com/music/features/2011-muchmusic-video-awards-nominees-revealed |url-status=dead |archive-url=https://web.archive.org/web/20131109211608/http://entertainment.ca.msn.com/music/features/2011-muchmusic-video-awards-nominees-revealed |archive-date=2013-11-09 |access-date=2013-05-29 |publisher=MSN}}</ref>
+|-
+|International Video of the Year – Artist
+| {{nom}}
+|-
+|UR Fave International Artist
+| {{nom}}
+|-
+| rowspan="2" |"Only Girl (In the World)"
+|International Video of the Year – Artist
+| {{nom}}
+|-
+|Most Watched Video of the Year
+| {{nom}}
+|-
+|"Who's That Chick?" <small>(with [[David Guetta]])</small>
+| rowspan="2" |International Video of the Year – Artist
+| {{nom}}
+|-
+| rowspan="3" |2012
+| rowspan="2" |"We Found Love" <small>(ft. [[Calvin Harris]])</small>
+| {{nom}}
+| rowspan="3" | <ref>{{cite web |date=16 May 2012 |title=Chris Brown, Nicki Minaj, Rihanna Among 2012 Much Music Nominees |url=http://singersroom.com/content/2012-05-16/Chris-Brown-Nicki-Minaj-Rihanna-among-2012-Much-Music-Nominees/#ixzz1v8DNrR26 |publisher=Singersroom}}</ref>
+|-
+|UR Fave International Artist/Group
+| {{nom}}
+|-
+|"Take Care" <small>(with [[Drake (Canadian rapper)|Drake]])</small>
+|International Video of the Year by a Canadian
+| {{nom}}
+|-
+|2013
+|"Diamonds"
+|International Video of the Year – Artist
+| {{nom}}
+| <ref>{{cite web |title=MuchMusic Video Awards 2013 Nominees |url=http://oceanup.com/2013/may/22/muchmusic-video-awards-2013-nominees |url-status=dead |archive-url=https://web.archive.org/web/20130623113201/http://oceanup.com/2013/may/22/muchmusic-video-awards-2013-nominees |archive-date=2013-06-23 |access-date=2013-05-29 |publisher=Ocean Up}}</ref>
+|-
+| rowspan="2" |2016
+| rowspan="2" |"[[Work (Rihanna song)|Work]]" <small>(ft. Drake)</small>
+|iHeartRadio International Artist of the Year
+|{{nom}}
+|
+|-
+|Most Buzzworthy International Artist or Group
+|{{nom}}
+|
+|-
+! rowspan="3" scope="row" |[[Myx Music Award]]s
+|2011
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Favorite International Video
+| {{nom}}
+|<ref>{{cite web |title=MYX Music Awards 2011 Winners |url=http://www.myxph.com/features/1782/myx-music-awards-2011-winners/ |url-status=dead |archive-url=https://web.archive.org/web/20160306034711/http://myxph.com/features/1782/myx-music-awards-2011-winners |archive-date=2016-03-06 |publisher=MyX Music Awards}}</ref>
+|-
+| rowspan="2" |2013
+|"Right Now" <small>(ft. David Guetta)</small>
+|Favorite International Video
+| {{nom}}
+|
+|-
+|"Diamonds"
+|Favorite R&B Video
+| {{won}}
+|
+|-
+! rowspan="10" scope="row" |[[NAACP Image Awards]]
+|2008
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Outstanding Song
+| {{nom}}
+|<ref>{{cite web |title=39th NAACP Image Awards Show 2008 |url=http://voices.yahoo.com/39th-naacp-image-awards-show-2008-906733.html?cat=7 |url-status=dead |archive-url=https://web.archive.org/web/20121223070935/http://voices.yahoo.com/39th-naacp-image-awards-show-2008-906733.html?cat=7 |archive-date=December 23, 2012 |access-date=February 14, 2008 |work=Yahoo!}}</ref>
+|-
+|2009
+| rowspan="2" |Rihanna
+| rowspan="2" |Outstanding Female Artist
+| {{nom}}
+|<ref>{{cite news |date=February 10, 2009 |title=Chris Brown and Rihanna both up for NAACP Image Awards |url=http://goldderby.latimes.com/awards_goldderby/2009/02/chris-brown-and.html |url-status=dead |archive-url=https://web.archive.org/web/20170312194640/http://goldderby.latimes.com/awards_goldderby/2009/02/chris-brown-and.html |archive-date=March 12, 2017 |access-date=February 10, 2009 |newspaper=LA Times}}</ref>
+|-
+| rowspan="2" |2010
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |title='Precious,' Jay-Z, Rihanna and Sandra Bullock headline NAACP Image Awards nods |url=http://www.hitfix.com/articles/precious-jay-z-alicia-keys-and-sandra-bullock-headline-naacp-image-awards-nods |archive-url=https://web.archive.org/web/20131113211435/http://www.hitfix.com/articles/precious-jay-z-alicia-keys-and-sandra-bullock-headline-naacp-image-awards-nods |url-status=dead |archive-date=November 13, 2013 |access-date=January 6, 2010 |work=Hit Fix}}</ref>
+|-
+|"[[Run This Town]]" <small>(with [[Jay-Z]] & [[Kanye West]])</small>
+|Outstanding Duo or Group
+| {{nom}}
+|-
+| rowspan="2" |2011
+|Rihanna
+|Outstanding Female Artist
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |title=Rihanna, Kanye West Nominated for 42nd NAACP Image Awards |url=http://www.rap-up.com/2011/01/12/rihanna-kanye-west-nominated-for-42nd-naacp-image-awards/ |archive-url=https://web.archive.org/web/20110115031018/http://www.rap-up.com/2011/01/12/rihanna-kanye-west-nominated-for-42nd-naacp-image-awards/ |url-status=dead |archive-date=January 15, 2011 |work=Rap-Up}}</ref>
+|-
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Outstanding Duo, Group or Collaboration
+| {{nom}}
+|-
+|2018
+|"[[Loyalty (Kendrick Lamar song)|Loyalty]]" <small>(with [[Kendrick Lamar]])</small>
+|Outstanding Duo, Group or Collaboration
+|{{won}}
+| <ref>{{cite web |title=Rihanna Pleads for Equality at NAACP Image Awards: 'Tell Your Friends to Pull Up' |url=https://variety.com/2020/tv/news/rihanna-pleads-for-equality-at-naacp-image-awards-tell-your-friends-to-pull-up-1203511949/ |url-status=dead |archive-url=https://web.archive.org/web/20130819141428/http://https/ |archive-date=August 19, 2013 |access-date=February 23, 2020 |work=Variety}}</ref>
+|-
+|2020
+|Rihanna
+|[[NAACP Image Award – President's Award|President's Award]]
+| {{won}}
+| 
+|-
+| rowspan="2" |2023
+| rowspan="2" |"[[Lift Me Up (Rihanna song)|Lift Me Up]]"
+|Outstanding Soul/R&B Song
+| {{nominated}}
+| 
+|-
+|[[NAACP Image Award for Outstanding Music Video|Outstanding Music Video]]
+| {{won}}
+| 
+|-
+! scope="row" |[[NME Awards|''NME'' Awards]]
+|2008
+|Rihanna
+|Sexiest Woman
+|{{nom}}
+|<ref>{{cite web |title=Shockwaves NME Awards 2008: Kylie Minogue voted Sexiest Woman |url=https://www.nme.com/news/nme-awards/34782 |access-date=February 28, 2008 |work=NME}}</ref>
+|-
+! rowspan="22" scope="row" |[[NRJ Music Award]]s
+| rowspan="2" |2007
+|Rihanna
+|International Revelation of the Year
+|{{nom}}
+|<ref>{{cite web |title=Nommés des NRJ Music Awards 2007 |url=http://www.toutelatele.com/nommes-des-nrj-music-awards-2007-5106 |work=toutelatele |access-date=April 30, 2017 |archive-date=June 20, 2020 |archive-url=https://web.archive.org/web/20200620090713/https://www.toutelatele.com/nommes-des-nrj-music-awards-2007-5106 |url-status=dead }}</ref>
+|-
+|"[[Unfaithful (song)|Unfaithful]]"
+| rowspan="2" |Best International Song
+|{{won}}
+|<ref>{{cite web |title=Palmarès des NRJ Music Awards 2007 |url=http://www.toutelatele.com/palmares-des-nrj-music-awards-2007-6006 |access-date=April 30, 2017 |archive-date=December 4, 2020 |archive-url=https://web.archive.org/web/20201204143402/https://www.toutelatele.com/palmares-des-nrj-music-awards-2007-6006 |url-status=dead }}</ref>
+|-
+| rowspan="3" |2008
+|"[[Don't Stop the Music (Rihanna song)|Don't Stop the Music]]"
+|{{won}}
+|<ref>{{cite web |title=Palmarès des NRJ Music Awards 2008 : Christophe Maé et Christophe Willem, grands vainqueurs ! |url=http://teemix.aufeminin.com/news-musique/palmares-des-nrj-music-awards-2008-christophe-mae-et-christophe-willem-grands-vainqueurs-s933462.html }}{{Dead link|date=July 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|-
+|''[[Good Girl Gone Bad]]''
+|Best International Album
+|{{nom}}
+| rowspan="2" |<ref>{{cite web |title=NRJ Music Awards 2008 : tous les nommés |date=November 26, 2007 |url=http://www.toutelatele.com/nrj-music-awards-2008-tous-les-nommes-8694}}</ref>
+|-
+|Rihanna
+|Best International Female
+|{{nom}}
+|-
+| rowspan="2" |2009
+|"[[Disturbia (song)|Disturbia]]"
+|Best International Song
+|{{won}}
+| rowspan="2" | <ref>{{cite web |title=NRJ music awards 2009: mistake on the winner name! |url=http://www.citizenside.com/en/photos/people/2009-01-17/12234/nrj-music-awards-2009-mistake-on-the-winner-name.html#f=0/63728 |work=Citizen Side |access-date=May 30, 2013 |archive-date=January 21, 2016 |archive-url=https://web.archive.org/web/20160121183050/http://www.citizenside.com/en/photos/people/2009-01-17/12234/nrj-music-awards-2009-mistake-on-the-winner-name.html#f=0/63728 |url-status=dead }}</ref>
+|-
+| rowspan="2" |Rihanna
+| rowspan="2" |Best International Female
+|{{nom}}
+|-
+|2010
+|{{won}}
+|<ref>{{cite web |date=25 January 2010 |title=Rihanna, Beyonce Top NRJ Music Award Winners |url=http://singersroom.com/content/2010-01-25/Rihanna-Beyonce-Top-NRJ-Music-Award-Winners/ |work=Singersroom}}</ref>
+|-
+| rowspan="4" |2011
+| rowspan="2" |"[[Love the Way You Lie]]" <small>(with [[Eminem]])</small>
+|Best International Song
+|{{nom}}
+| rowspan="4" | <ref>{{cite web |title=NRJ Music Awards 2011 : les nominations, Lady Gaga déjà favorite |url=http://www.staragora.com/news/nrj-music-awards-2011-les-nominations-lady-gaga-deja-favorite/409758 |work=Staragora}}</ref>
+|-
+|Video of the Year
+|{{nom}}
+|-
+|Rihanna
+|Best International Female
+|{{nom}}
+|-
+|Rihanna & Eminem
+|Best International Duo
+|{{nom}}
+|-
+| rowspan="2" |2012
+|Rihanna
+|Best International Female
+|{{won}}
+| rowspan="2" |<ref>{{cite web |title=2012 NRJ Music Awards |url=http://www.metrolyrics.com/2012-nrj-music-awards.html |url-status=dead |archive-url=https://web.archive.org/web/20130412120417/http://www.metrolyrics.com/2012-nrj-music-awards.html |archive-date=2013-04-12 |work=Metro Lyrics}}</ref>
+|-
+|"[[We Found Love]]" <small>(ft. [[Calvin Harris]])</small>
+|Best International Song
+|{{nom}}
+|-
+| rowspan="3" |2013
+|Rihanna
+|Best International Female
+|{{won}}
+| rowspan="3" |<ref>{{cite web |title=2013 NRJ Music Awards |url=http://www.metrolyrics.com/2013-nrj-music-awards.html |url-status=dead |archive-url=https://web.archive.org/web/20130629235328/http://www.metrolyrics.com/2013-nrj-music-awards.html |archive-date=2013-06-29 |work=Metro Lyrics}}</ref>
+|-
+|"[[Diamonds (Rihanna song)|Diamonds]]"
+|Best International Song
+|{{nom}}
+|-
+|"[[Where Have You Been]]"
+|Video of the Year
+|{{nom}}
+|-
+| rowspan="1" |2013
+| rowspan="3" |Rihanna
+| rowspan="3" |Best International Female
+|{{nom}}
+| <ref>{{cite web |title=Katy Perry et Maître Gims : la star américaine et le Wati-boy confirment leur présence à la 15e édition des NRJ Music Awards ! |url=http://www.public.fr/News/Katy-Perry-et-Maitre-Gims-la-star-americaine-et-le-Wati-boy-confirment-leur-presence-a-la-15e-edition-des-NRJ-Music-Awards-459383.amp |work=Public |access-date=April 30, 2017 |archive-date=June 20, 2020 |archive-url=https://web.archive.org/web/20200620090715/https://amp.public.fr/News/Katy-Perry-et-Maitre-Gims-la-star-americaine-et-le-Wati-boy-confirment-leur-presence-a-la-15e-edition-des-NRJ-Music-Awards-459383 |url-status=dead }}</ref>
+|-
+|2015
+|{{nom}}
+|
+|-
+| rowspan="3" |2016
+|{{nom}}
+| rowspan="3" | <ref>{{cite web |title=NRJ Music Awards 2016 : La liste des nommés |url=http://www.ozap.com/actu/nrj-music-awards-2016-la-liste-des-nommes/508061 |work=Ozap|date=November 12, 2016 }}</ref>
+|-
+|Rihanna & Calvin Harris
+|Best International Duo
+|{{nom}}
+|-
+|"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+|Video of the Year
+|{{nom}}
+|-
+! rowspan="6" scope="row" |[[Nickelodeon Kids' Choice Awards]]
+| rowspan="2" |2009
+|Rihanna
+|Favorite Female Singer
+|{{nom}}
+| rowspan="2" |<ref>{{cite web |title=2009 Nickelodeon Kids Choice Awards Nominees List Released; Fans Will Vote on Finalists |url=http://voices.yahoo.com/2009-nickelodeon-kids-choice-awards-nominees-list-2622794.html?cat=33 |url-status=dead |archive-url=https://web.archive.org/web/20130529191346/http://voices.yahoo.com/2009-nickelodeon-kids-choice-awards-nominees-list-2622794.html?cat=33 |archive-date=May 29, 2013 |access-date=February 6, 2009 |work=Yahoo!}}</ref>
+|-
+|"[[Don't Stop the Music (Rihanna song)|Don't Stop the Music]]"
+|Favorite Song
+|{{nom}}
+|-
+|2017
+|Rihanna
+|Favorite Female Singer
+|{{nom}}
+|
+|-
+|2019
+|''[[Ocean's 8]]''
+|Best Movie Actress
+|{{nom}}
+|
+|-
+|2023
+|Rihanna
+|Favorite Female Artist
+|{{nom}}
+|
+|-
+|2023
+|"[[Lift Me Up (Rihanna song)|Lift Me Up]]"
+|Favorite Song
+|{{nom}}
+| 
+|-
+! rowspan="3" scope="row" |[[Nickelodeon Australian Kids' Choice Awards]]
+|2006
+|Rihanna
+|Favorite International Artist
+|{{nom}}
+|<ref>{{cite web |title=Prepare To Be Slimed…As The Australian Nickelodeon Kids' Choice Awards Nominees Are Announced! |url=http://phx.corporate-ir.net/phoenix.zhtml?c=85242&p=irol-newsArticle_pf&ID=1014006&highlight= |url-status=dead |archive-url=https://web.archive.org/web/20160121183050/http://phx.corporate-ir.net/phoenix.zhtml?c=85242&p=irol-newsArticle_pf&ID=1014006&highlight= |archive-date=2016-01-21 |access-date=2013-05-29 |work=Viacom}}</ref>
+|-
+|2007
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Favorite Song
+|{{nom}}
+| <ref>{{cite web |title=Voting Open for Nickelodeon's Australian Kids' Choice Awards 2007 |url=http://www.nickkcapress.com/2007KCA/aus/Voting%20Open%20140807.pdf |access-date=August 14, 2007 |work=Nickk Capress |archive-date=February 20, 2017 |archive-url=https://web.archive.org/web/20170220235956/http://www.nickkcapress.com/2007KCA/aus/Voting%20Open%20140807.pdf |url-status=dead }}</ref>
+|-
+|2008
+|Rihanna
+|Favorite International Artist
+|{{nom}}
+|
+|-
+! scope="row" |[[Nickelodeon UK Kids' Choice Awards]]
+|2007
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|MTV Hits Best Music Video
+|{{nom}}
+|<ref>{{cite web |date=30 July 2007 |title=In full: Nickelodeon Kids' Choice Awards UK nominees |url=http://www.digitalspy.co.uk/tv/news/a68524/in-full-nickelodeon-kids-choice-awards-uk-nominees.html |access-date=July 30, 2007 |work=Digital Spy}}</ref>
+|-
+! scope="row" |[[Premios Oye!]]
+|2013
+|"Diamonds"
+|English Song of the Year
+|{{won}}
+|<ref name="Oye!">{{cite web |last=Rojas |first=Miriam |date=17 May 2013 |title=Lista completa de los ganadores de Premios Oye! 2013 |url=http://musica.terra.com.mx/lista-completa-de-los-ganadores-de-premios-oye-2013,f6081cb49b2be310VgnVCM5000009ccceb0aRCRD.html |access-date=10 April 2014 |work=Terra.com.mx |publisher=Telefónica S.A.}}</ref>
+|-
+! rowspan="20" scope="row" |[[People's Choice Awards]]
+|[[34th People's Choice Awards|2008]]
+|"Shut Up and Drive"
+|Favorite R&B Song
+|{{won}}
+| <ref>{{cite web |title=2008 People's Choice Awards Goes on in Spite of the Writer's Strike |url=http://voices.yahoo.com/2008-peoples-choice-awards-goes-spite-the-791257.html?cat=33 |url-status=dead |archive-url=https://archive.today/20130615214912/http://voices.yahoo.com/2008-peoples-choice-awards-goes-spite-the-791257.html?cat=33 |archive-date=2013-06-15 |access-date=2013-05-29 |work=Yahoo!}}</ref>
+|-
+| rowspan="3" |[[35th People's Choice Awards|2009]]
+|Rihanna
+|Favorite Female Singer
+|{{nom}}
+| rowspan="3" |<ref>{{cite web |title=People's Choice Awards 2009 Nominees |url=http://www.peopleschoice.com/pca/awards/nominees/index.jsp?year=2009 |url-status=dead |archive-url=https://web.archive.org/web/20160330232911/http://www.peopleschoice.com/pca/awards/nominees/index.jsp?year=2009 |archive-date=2016-03-30 |access-date=2013-05-29 |work=Digital Spy}}</ref>
+|-
+|"Disturbia"
+|Favorite Pop Song
+|{{nom}}
+|-
+|"Take a Bow"
+|Favorite R&B Song
+|{{nom}}
+|-
+| rowspan="2" |[[36th People's Choice Awards|2010]]
+|"Run This Town" <small>(with [[Jay-Z]] & [[Kanye West]])</small>
+| rowspan="2" |Favorite Music Collaboration
+|{{won}}
+| rowspan="2" | <ref>{{cite web |date=7 January 2010 |title=People's Choice Awards 2010: The Winners |url=http://www.digitalspy.co.uk/showbiz/news/a194568/peoples-choice-awards-2010-the-winners.html |access-date=January 7, 2010 |work=Digital Spy}}</ref>
+|-
+|"Live Your Life" <small>(with [[T.I.]])</small>
+|{{nom}}
+|-
+| rowspan="3" |[[37th People's Choice Awards|2011]]
+|Rihanna
+|Favorite Pop Artist
+|{{won}}
+| rowspan="3" | <ref>{{cite web |date=6 January 2011 |title=People's People's Choice Awards 2011: The Winners |url=http://www.digitalspy.co.uk/showbiz/news/a296264/peoples-choice-awards-2011-the-winners.html |access-date=January 6, 2011 |work=Digital Spy}}</ref>
+|-
+| rowspan="2" |"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Favorite Music Video
+|{{won}}
+|-
+|Favorite Song
+|{{won}}
+|-
+| rowspan="2" |[[38th People's Choice Awards|2012]]
+| rowspan="7" |Rihanna
+|Favorite Pop Artist
+|{{nom}}
+| rowspan="2" | <ref>{{cite web |date=12 January 2012 |title=People's Choice Awards 2012: The winners in full |url=http://www.digitalspy.co.uk/showbiz/news/a359235/peoples-choice-awards-2012-the-winners-in-full.html |access-date=January 12, 2012 |work=Digital Spy}}</ref>
+|-
+| rowspan="3" |Favorite R&B Artist
+|{{won}}
+|-
+|[[39th People's Choice Awards|2013]]
+|{{won}}
+|<ref>{{cite web |date=10 January 2013 |title=People's Choice Awards 2013: The winners and nominees in full |url=http://www.digitalspy.co.uk/showbiz/news/a448890/peoples-choice-awards-2013-the-winners-and-nominees-in-full.html |access-date=January 10, 2013 |work=Digital Spy}}</ref>
+|-
+|[[40th People's Choice Awards|2014]]
+|{{nom}}
+|
+|-
+|[[42nd People's Choice Awards|2015]]
+|Favorite Animated Movie Voice
+|{{nom}}
+|
+|-
+| rowspan="4" |[[43rd People's Choice Awards|2017]]
+|Favorite Female Singer
+|{{nom}}
+|
+|-
+|Favorite R&B Artist
+|{{won}}
+| 
+|-
+|"[[Work (Rihanna song)|Work]]"
+|Favorite Song
+|{{nom}}
+|
+|-
+|''[[Anti (album)|Anti]]''
+|Favorite Album
+|{{nom}}
+| 
+|-
+|[[45th People's Choice Awards|2019]]
+| rowspan="2" |Rihanna
+|The Style Star of 2019
+|{{nom}}
+|
+|-
+|[[46th People's Choice Awards|2020]]
+|The Style Star of 2020
+|{{nom}}
+|
+|-
+!rowspan="1" scope="row" |[[Primetime Emmy Awards]]
+|[[75th Primetime Creative Arts Emmy Awards|2023]]
+|[[Super Bowl LVII halftime show|Super Bowl LVII Halftime Show Starring Rihanna]]
+|[[Primetime Emmy Award for Outstanding Variety Special (Live)|Outstanding Variety Special (Live)]]
+|{{nom}}
+|<ref>{{Cite web |title=Outstanding Variety Special (Live) 2023 - Nominees & Winners |url=https://www.televisionacademy.com/awards/nominees-winners/2023/outstanding-variety-music-or-comedy-special |access-date=2025-09-13 |website=Television Academy |language=en}}</ref>
+|-
+! rowspan="3" scope="row" |[[Radio Disney Music Awards]]
+| rowspan="2" |2006
+|Rihanna
+|Best Female Singer
+|{{nom}}
+| rowspan="2" | <ref>{{cite web |date=April 21, 2014 |title=Vote for the Radio Disney Awards!!! |url=http://www.shineon-media.com/2006/11/16/vote-for-the-radio-disney-awards |work=shine on media}}</ref>
+|-
+|"[[SOS (Rihanna song)|SOS]]"
+|Best Song
+|{{nom}}
+|-
+|[[2017 Radio Disney Music Awards|2017]]
+|"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+|Best Song to Lip Sync to
+|{{won}}
+|<ref>{{cite web |date=March 21, 2017 |title=Radio disney music awards 2017 nominations |url=http://www.eonline.com/news/833663/radio-disney-music-awards-2017-complete-list-of-nominations/ |work=e online}}</ref>
+|-
+! scope="row" |[[Satellite Awards]]
+|[[27th Satellite Awards|2023]]
+|"Lift Me Up"
+|[[Satellite Award for Best Original Song|Best Original Song]]
+|{{nom}}
+| 
+|-
+! rowspan="19" scope="row" |[[Soul Train Music Awards]]
+| rowspan="2" |[[2010 Soul Train Music Awards|2010]]
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Best Hip-Hop Song of the Year
+|{{won}}
+|
+|-
+|"Rude Boy"
+|Best R&B Song
+|{{nom}}
+|
+|-
+| rowspan="3" |2011
+|"Man Down"
+|Best Caribbean Performance
+|{{won}}
+|
+|-
+|"Only Girl (In the World)"/"What's My Name?"
+|Best Dance Performance
+|{{nom}}
+| 
+|-
+|"All of the Lights" <small>(with [[Kanye West]])</small>
+|Best Hip-Hop Song of the Year
+|{{nom}}
+|
+|-
+|[[2012 Soul Train Music Awards|2012]]
+|"Where Have You Been"
+|Best Dance Performance
+|{{nom}}
+|
+|-
+|2015
+|"[[Bitch Better Have My Money]]"
+|Song of the Year
+|{{nom}}
+|<ref>{{cite web |last1=Kennedy |first1=Gerrick D. |date=16 October 2015 |title=The Weeknd, Bruno Mars lead Soul Train Awards nominations |url=https://www.latimes.com/entertainment/music/posts/la-et-ms-the-weeknd-bruno-mars-lead-soul-train-awards-nominations-20151016-story.html |access-date=17 October 2015 |website=Los Angeles Times}}</ref>
+|-
+| rowspan="7" |2016
+|Rihanna
+|Best R&B/Soul Female Artist
+|{{nom}}
+| rowspan="7" |<ref>{{cite web |title=Drake leads Soul Train Awards 2016 nominations |url=http://www.rap-up.com/2016/10/12/drake-leads-soul-train-awards-2016-nominations/ |archive-url=https://web.archive.org/web/20161013073050/http://www.rap-up.com/2016/10/12/drake-leads-soul-train-awards-2016-nominations/ |url-status=dead |archive-date=October 13, 2016 |website=Rap-Up.com}}</ref>
+|-
+| rowspan="4" |"[[Work (Rihanna song)|Work]]" <small>(ft. [[Drake (musician)|Drake]])</small>
+|Best Collaboration
+|{{nom}}
+|-
+|Best Dance Performance
+|{{nom}}
+|-
+|Song of the Year
+|{{nom}}
+|-
+|Video of the Year
+|{{nom}}
+|-
+| rowspan="1" |"[[Needed Me]]"
+|The Ashford & Simpson's Songwriting Award
+|{{nom}}
+|-
+| rowspan="1" |''[[Anti (album)|Anti]]''
+|Album/Mixtape of the Year
+|{{nom}}
+|-
+| rowspan="5" |2017
+| rowspan="5" |"[[Wild Thoughts]]" <small>(with [[DJ Khaled]] & [[Bryson Tiller]])</small>
+|Video of the Year
+|{{nom}}
+| rowspan="5" |<ref>{{cite magazine |title=Soul Train Music Awards 2017 – Nominees |url=https://www.billboard.com/music/rb-hip-hop/soul-train-awards-2017-nominees-solange-bruno-mars-bet-8005601/ |magazine=Billboard}}</ref>
+|-
+|Best Hip-Hop Song of the Year
+|{{nom}}
+|-
+|Song of the Year
+|{{nom}}
+|-
+|Best Dance Performance
+|{{nom}}
+|-
+|Best Collaboration
+|{{won}}
+|-
+! scope="row" |[[Swiss Music Awards]]
+|2008
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|International Song
+|{{won}}
+| <ref>{{cite web |title=2009 "Swiss Grammys" spotlight local musicians |url=http://www.swissinfo.ch/eng/archive/Swiss_Grammys_spotlight_local_musicians.html?cid=6467566 |access-date=February 28, 2008 |work=Swiss Info |archive-date=December 24, 2013 |archive-url=https://web.archive.org/web/20131224173002/http://www.swissinfo.ch/eng/archive/Swiss_Grammys_spotlight_local_musicians.html?cid=6467566 |url-status=dead }}</ref>
+|-
+! rowspan="56" scope="row" |[[Teen Choice Awards]]
+|2005
+|Pon de Replay
+|Choice: Summer Song
+|{{nom}}
+| <ref>{{cite news |title=Teen Choice Awards |url=http://www.fox.com/tca2005/nominees.htm |url-status=dead |archive-url=https://web.archive.org/web/20060108193620/http://www.fox.com/tca2005/nominees.htm |archive-date=2006-01-08 |work=Fox}}</ref>
+|-
+| rowspan="7" |2006
+| rowspan="5" |Rihanna
+|Choice Music: R&B Artist
+|{{won}}
+| rowspan="7" | <ref>{{cite news |title=List of Teen Choice Awards winners |url=http://usatoday30.usatoday.com/life/television/news/2006-08-20-teen-choice-winners_x.htm |access-date=March 30, 2015 |work=USA Today}}</ref>
+|-
+|Choice Music: Breakout Artist Female
+|{{won}}
+|-
+|Choice Miscellaneous: Female Hottie
+|{{nom}}
+|-
+|Choice: Female Artist
+|{{nom}}
+|-
+|Choice: V Cast Artist
+|{{nom}}
+|-
+|"SOS"
+|Choice: Music Single
+|{{nom}}
+|-
+|"Unfaithful"
+|Choice: Summer Song
+|{{nom}}
+|-
+| rowspan="6" |2007
+| rowspan="4" |Rihanna
+|Choice Music: R&B Artist
+|{{won}}
+| rowspan="6" |<ref>{{cite news |title=Teen Choice Awards Pirates |url=https://www.cinemablend.com/newithTeen-Choice-Awards-Pirates-6194.html |access-date=March 30, 2015 |work=Cinema Blend}}</ref>
+|-
+|Choice Female Hottie
+|{{nom}}
+|-
+|Choice Music: Female Artist
+|{{nom}}
+|-
+|Choice Music: Summer Artist
+|{{nom}}
+|-
+|"Umbrella" <small>(with [[Jay-Z]])</small>
+|Choice Music: Single
+|{{nom}}
+|-
+|"Shut Up And Drive"
+|Choice Music: Song of the Summer
+|{{nom}}
+|-
+| rowspan="4" |2008
+| rowspan="3" |Rihanna
+|Choice Music: R&B Artist
+|{{nom}}
+| rowspan="4" |<ref>{{cite news |date=June 17, 2012 |title=2008 Teen Choice Awards winners and nominees |url=http://theenvelope.latimes.com/env-2008-teen-choice-awards-scorecard17jun17,0,2603341.htmlstory |url-status=dead |archive-url=https://web.archive.org/web/20080912051322/http://theenvelope.latimes.com/env-2008-teen-choice-awards-scorecard17jun17%2C0%2C2603341.htmlstory |archive-date=September 12, 2008 |access-date=June 16, 2012 |work=Los Angeles Times}}</ref>
+|-
+|Choice Female Hottie
+|{{nom}}
+|-
+|Choice Music: Female Artist
+|{{nom}}
+|-
+|"Don't Stop the Music"
+|Choice Music: Single
+|{{nom}}
+|-
+|2009
+|"Live Your Life" <small>(with [[T.I.]])</small>
+|Choice Music: Hook Up
+|{{nom}}
+| <ref>{{cite news |date=June 15, 2009 |title=Teen Choice Awards 2009 nominees |url=http://latimesblogs.latimes.com/awards/2009/06/teen-choice-awards-2009-nominees.html |access-date=June 25, 2009 |work=Los Angeles Times}}</ref>
+|-
+| rowspan="4" |2010
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Choice Music: Rap/Hip-Hop Track
+|{{won}}
+|<ref>28 June 2010. [https://web.archive.org/web/20100703011227/http://hollywoodcrush.mtv.com/2010/06/28/teen-choice-2010-nominees/ Teen Choice Awards 2010: Second (Giant) Wave Of Nominees Announced!]</ref>
+|-
+|Rihanna
+|Choice Music: R&B Artist
+|{{nom}}
+| rowspan="3" | <ref>14 June 2010. [http://hollywoodcrush.mtv.com/2010/06/14/teen-choice-awards-2010-nominees/ Teen Choice Awards 2010: First Round Of Nominees Announced] {{Webarchive|url=https://web.archive.org/web/20110714130058/http://hollywoodcrush.mtv.com/2010/06/14/teen-choice-awards-2010-nominees/|date=2011-07-14}}</ref>
+|-
+|''Rated R''
+|Choice Album R&B
+|{{nom}}
+|-
+| rowspan="2" |Rihanna
+|Choice Summer: Summer Music Star – Female
+|{{nom}}
+|-
+| rowspan="2" |2011
+|Choice Music: Female Artist
+|{{nom}}
+| rowspan="2" |<ref>{{cite web |title=Teen Choice Awards 2011 Winners, Nominations List |url=http://www.shallownation.com/2011/08/04/teen-choice-awards-2011-winners-nominations-list/ |access-date=August 4, 2011 |work=Shallow Nation}}</ref>
+|-
+|"All of the Lights" <small>(with [[Kanye West]])</small>
+|Choice Music: R&B/Hip-Hop Track
+|{{nom}}
+|-
+| rowspan="6" |2012
+| rowspan="4" |Rihanna
+|Choice Music: Female Artist
+|{{nom}}
+| rowspan="3" |<ref name=":0">{{cite web |date=2012-05-18 |title=Teen Choice Awards 2012: First wave nominees in full |url=http://www.digitalspy.co.uk/showbiz/news/a382471/teen-choice-awards-2012-first-wave-nominees-in-full.html |access-date=May 18, 2012 |work=Digital Spy}}</ref>
+|-
+|Choice Fashion: Female Hottie
+|{{nom}}
+|-
+|Choice Music: Summer Music Star: Female
+|{{nom}}
+|-
+|Choice Movie: Breakout Female {{small|(for ''[[Battleship (film)|Battleship]]'')}}
+|{{won}}
+|<ref>{{cite web |date=2012-06-15 |title=Teen Choice Awards 2012: Second wave nominations in full |url=http://www.digitalspy.co.uk/showbiz/news/a387458/teen-choice-awards-2012-second-wave-nominations-in-full.html |access-date=June 15, 2012 |work=Digital Spy}}</ref>
+|-
+| rowspan="2" |"Take Care" <small>(with [[Drake (Canadian rapper)|Drake]])</small>
+|Choice Music: Male Single
+|{{nom}}
+| rowspan="2" | <ref name=":0" />
+|-
+|Choice Music: R&B/Hip-Hop Track
+|{{nom}}
+|-
+| rowspan="5" |2013
+| rowspan="3" |Rihanna
+|Choice Music: Female Artist
+|{{nom}}
+| rowspan="5" | <ref>{{cite web |title=2013 Teen Choice Award Nominations: Twilight and Vampire Diaries Are Tops, Taylor Swift and Harry Styles Square Off |url=http://uk.eonline.com/news/422134/2013-teen-choice-award-nominations-twilight-and-vampire-diaries-are-tops-taylor-swift-and-harry-styles-square-off |access-date=May 22, 2013 |work=E! Online}}</ref>
+|-
+|Choice Music: Summer Music Star Female
+|{{nom}}
+|-
+|Choice Other: Twitter Personality
+|{{nom}}
+|-
+|"Stay"
+|Choice Music: Break-Up Song
+|{{nom}}
+|-
+|"Diamonds"
+|Choice Music: R&B/Hip- Hop Song
+|{{nom}}
+|-
+| rowspan="3" |2014
+| rowspan="3" |Rihanna
+|Choice Fashion: Female Hottie
+|{{nom}}
+| rowspan="3" |<ref>{{cite web |date=10 August 2014 |title=Teen Choice Awards: The Complete Winners List |url=https://www.hollywoodreporter.com/news/teen-choice-awards-2014-winners-724423 |access-date=March 30, 2015 |work=Hollywoodreporter}}</ref>
+|-
+|Choice Web: Social Media Queen
+|{{nom}}
+|-
+|Choice Web: Instagrammer
+|{{nom}}
+|-
+| rowspan="7" |2015
+| rowspan="4" |Rihanna
+|Choice Music: Female Artist
+|{{nom}}
+| rowspan="7" | <ref>{{cite magazine |last=Coggan |first=Devan |date=June 9, 2015 |title=Teen Choice Award nominations pit Zayn Malik against One Direction |url=https://www.ew.com/article/2015/06/09/teen-choice-award-nominations-2015 |access-date=July 12, 2015 |magazine=[[Entertainment Weekly]] |publisher=[[Time Inc.]]}}</ref>
+|-
+|Choice Fashion: Female Hottie
+|{{nom}}
+|-
+|Choice Music: Summer Star: Female
+|{{nom}}
+|-
+|Choice Other: Selfie Taker
+|{{nom}}
+|-
+| rowspan="2" |"[[Bitch Better Have My Money]]"
+|Choice Music: R&B/Hip-Hop Song
+|{{nom}}
+|-
+|Choice Music: Party Song
+|{{nom}}
+|-
+|"[[FourFiveSeconds]]"
+|Choice Music: R&B/Hip-Hop Song
+|{{nom}}
+|-
+| rowspan="5" |2016
+| rowspan="2" |Rihanna
+|Choice Music: Female Artist
+|{{nom}}
+| rowspan="5" |<ref>{{cite web |date=29 July 2016 |title=Teen Choice Awards: Complete List of Nominees |url=https://www.hollywoodreporter.com/lists/teen-choice-awards-2016-nominees-915639/item/tca-summer-star1-915707 |work=[[The Hollywood Reporter]]}}</ref>
+|-
+|Choice Summer Music Star: Female
+|{{nom}}
+|-
+|"[[Work (Rihanna song)|Work]]"
+|Choice Music: R&B/Hip-Hop Song
+|{{nom}}
+|-
+| rowspan="2" |"[[This Is What You Came For]]"
+|Choice Music: Party Song
+|{{nom}}
+|-
+|Choice Music: Summer Song
+|{{nom}}
+|-
+| rowspan="5" |2018
+| rowspan="5" |Rihanna
+|Choice Music: R&B/Hip-Hop Artist
+|{{nom}}
+| 
+|-
+|Choice Music: Best Female Artist
+|{{nom}}
+| 
+|-
+|Choice Music: Best Fandom RihannaNavy
+|{{nom}}
+|
+|-
+|Choice Fashion: Female Hottie
+|{{nom}}
+|
+|-
+|Choice Fashion: Choice Style Icon
+|{{nom}}
+|
+|-
+! rowspan="4" scope="row" |[[Telehit Awards]]
+| rowspan="2" |2012
+| rowspan="2" |"[[We Found Love]]" <small>(ft. Calvin Harris)</small>
+|Song of the Year
+|{{won}}
+| rowspan="2" |<ref>{{cite web |date=November 23, 2012 |title=Nominados de los Premios Telehit 2012 |url=http://www.tvyespectaculos.mx/2012/10/25/niminados-a-los-premios-telehit-2012/ |access-date=February 23, 2017 |publisher=TVyEspectaculos.mx |language=es}}</ref>
+|-
+|Video of the Year
+|{{nom}}
+|-
+| rowspan="2" |2016
+| rowspan="1" |Rihanna
+|Best Female Solo Artist
+|{{won}}
+| rowspan="2" | <ref>{{cite web |date=November 11, 2016 |title=¡Ellos son los ganadores de los Premios Telehit 2016! |url=http://www.tvynovelas.com/mx/noticias/16/11/10/ganadores-premios-telehit-2016-musica/ |access-date=February 23, 2017 |publisher=TVyNovelas.com |language=es |archive-date=July 31, 2017 |archive-url=https://web.archive.org/web/20170731191110/http://www.tvynovelas.com/mx/noticias/16/11/10/ganadores-premios-telehit-2016-musica/ |url-status=dead }}</ref>
+|-
+| rowspan="1" |"Work" <small>(ft. Drake)</small>
+|Song of the Year
+|{{nom}}
+|-
+! rowspan="2" scope="row" |[[Radio Academy#Honours and awards|The Radio Academy Honours]]
+|2008
+| rowspan="2" |Rihanna
+| rowspan="2" |Most Played Artist on British Radio
+| {{won}}
+| rowspan="2" |<ref>{{cite web |title=Radio Academy Honours |url=http://www.radioacademy.org/about/honours/ |url-status=dead |archive-url=https://web.archive.org/web/20150901030000/http://www.radioacademy.org/about/honours/ |archive-date=2015-09-01 |publisher=The Radio Academy}}</ref>
+|-
+|2012
+| {{won}}
+|-
+! rowspan="8" scope="row" |[[4Music|4Music Video Honours]]
+| rowspan="4" |2011
+|Rihanna
+|Best Girl
+| {{won}}
+|<ref>{{cite web |date=November 21, 2011 |title=news: 4Music Video Honours 2011 – The Results |url=http://www.4music.com/news/news/2097/4Music-Video-Honours-2011-The-Results |publisher=[[4Music]]}}</ref>
+|-
+|"California King Bed"
+| rowspan="3" |Best Video
+| {{nom}}
+| rowspan="3" |<ref>{{cite web |date=October 21, 2011 |title=news: 4Music Video Honours 2011 – Best Video Nominees |url=http://www.4music.com/news/news/1786/4Music-Video-Honours-2011-Best-Video-Nomineests |publisher=[[4Music]]}}</ref>
+|-
+|"What's My Name?" <small>(with [[Drake (Canadian rapper)|Drake]])</small>
+| {{nom}}
+|-
+|"Who's That Chick?" <small>(with [[David Guetta]])</small>
+| {{nom}}
+|-
+| rowspan="4" |2012
+|Rihanna
+|Best Girl
+| {{nom}}
+| rowspan="4" | <ref>{{cite web |title=show: 4Music Video Honours 2012 Best Girl |url=http://www.4music.com/shows/592/4Music-Video-Honours-2012-Best-Girl |publisher=[[4Music]]}}</ref>
+|-
+|"Princess of China" <small>(with [[Coldplay]])</small>
+| rowspan="3" |Best Video
+| {{nom}}
+|-
+|"Where Have You Been" <small>(with [[Calvin Harris]])</small>
+| {{nom}}
+|-
+|"Take Care" <small>(with Drake)</small>
+| {{nom}}
+|-
+! rowspan="8" scope="row" |[[Urban Music Awards]]
+| rowspan="2" |2007
+|"Unfaithful"
+|Best Music Video
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |date=March 18, 2007 |title=NOMINATIONS FOR THE URBAN MUSIC AWARDS USA ANNOUNCED!! |url=http://urbanmusicawards.net/2011/07/l-16/ |work=Urban Music Awards |access-date=May 28, 2013 |archive-date=July 14, 2014 |archive-url=https://web.archive.org/web/20140714125836/http://urbanmusicawards.net/2011/07/l-16/ |url-status=dead }}</ref>
+|-
+|Rihanna
+|Best R&B Act
+| {{won}}
+|-
+| rowspan="4" |2009
+|"Rehab"
+|Best Music Video
+| {{won}}
+| rowspan="2" |<ref>{{cite web |date=July 20, 2009 |title=Rihanna scoops two Urban Music wins |url=http://metro.co.uk/2009/07/20/rihanna-scoops-two-urban-music-wins-283196/ |work=Metro}}</ref>
+|-
+| rowspan="4" |Rihanna
+|Best Female Act
+| {{won}}
+|-
+|Best R&B Act
+| {{nom}}
+| rowspan="2" |<ref>{{cite web |date=July 12, 2009 |title=URBAN MUSIC AWARDS USA REVEALS NOMINATIONS!! |url=http://urbanmusicawards.net/2011/07/urban-music-awards-usa-reveals-nominations/ |url-status=dead |archive-url=https://web.archive.org/web/20121215061747/http://urbanmusicawards.net/2011/07/urban-music-awards-usa-reveals-nominations/ |archive-date=December 15, 2012 |access-date=May 28, 2013 |work=Urban Music Awards}}</ref>
+|-
+|Artist of the Year
+| {{nom}}
+|-
+|2010
+|Best International Artist
+| {{nom}}
+|<ref>{{cite web |date=July 11, 2011 |title=The Urban Music Awards 2010 {{as written|anno|nunces [sic]}} UK nominees |url=http://urbanmusicawards.net/2011/07/a-15/ |work=Urban Music Awards |access-date=May 28, 2013 |archive-date=July 22, 2014 |archive-url=https://web.archive.org/web/20140722152809/http://urbanmusicawards.net/2011/07/a-15/ |url-status=dead }}</ref>
+|-
+|2012
+|Unapologetic
+|Album of the year
+| {{won}}
+|
+|-
+! scope="row" |[[UK Festival Awards]]
+|2016
+|Rihanna (''[[V Festival]]'')
+|Best Headline Performance
+| {{nom}}
+| 
+|-
+! rowspan="6" scope="row" |[[UK Music Video Awards]]
+| rowspan="1" |2011
+|"Love the Way You Lie" <small>(with [[Eminem]])</small>
+|Best Urban Video – International
+| {{nom}}
+|<ref>{{cite web |date=October 12, 2011 |title=UK Music Video Awards 2011: here are the nominations! |url=http://www.promonews.tv/2011/10/12/uk-music-video-awards-2011-here-are-the-nominations/ |url-status=dead |archive-url=https://web.archive.org/web/20111013035216/http://www.promonews.tv/2011/10/12/uk-music-video-awards-2011-here-are-the-nominations/ |archive-date=October 13, 2011 |access-date=December 12, 2012 |work=Promo News}}</ref>
+|-
+| rowspan="1" |2012
+|"We Found Love" <small>(ft. [[Calvin Harris]])</small>
+|Best Pop Video – International
+| {{nom}}
+| <ref>{{cite web |date=December 12, 2012 |title=Music Genre Categories |url=http://www.ukmva.com/content/nominations/music-genre-categories |url-status=dead |archive-url=https://web.archive.org/web/20121012234840/http://www.ukmva.com/content/nominations/music-genre-categories |archive-date=October 12, 2012 |access-date=December 12, 2012 |work=UKMVA}}</ref>
+|-
+| rowspan="2" |2015
+| rowspan="2" |"Bitch Better Have My Money"
+|Best Pop Video – International
+| {{won}}
+| rowspan="2" |<ref>{{cite web |date=November 7, 2015 |title=UK Video Music Awards 2015 – All the winners |url=http://www.musicweek.com/news/read/uk-music-video-awards-2015-all-the-winners-2/063333 |work=UKMVA}}</ref>
+|-
+|Best Styling in a Video
+| {{won}}
+|-
+| rowspan="1" |2016
+| rowspan="1" |"This Is What You Came For" <small>(ft. [[Calvin Harris]])</small>
+|Best Dance Video – UK
+| {{nom}}
+|<ref>{{cite web |date=October 7, 2017 |title=UK Music Video Awards 2016: here are the nominations |url=http://www.promonews.tv/news/2016/09/21/uk-music-video-awards-2016-here-are-nominations |work=promonews}}</ref>
+|-
+| rowspan="1" |[[2018 UK Music Video Awards|2018]]
+| rowspan="1" |"Lemon" <small>(ft. [[N.E.R.D.]])</small>
+|Best Choreography in a Video
+| {{nom}}
+| <ref>{{Cite web |title=craft and technical – ukmva 2018 |url=https://www.ukmva.com/Pages/Detail/103-craft-and-techincal-categories |access-date=2018-10-06 |website=www.ukmva.com |archive-date=October 6, 2018 |archive-url=https://web.archive.org/web/20181006234820/https://www.ukmva.com/Pages/Detail/103-craft-and-techincal-categories |url-status=dead }}</ref>
+|-
+! scope="row" |[[VH1|VH1 Soul VIBE Awards]]
+|2007
+|"Umbrella" <small>(ft. [[Jay-Z]])</small>
+|Video of the Year
+| {{won}}
+|
+|-
+! scope="row" |[[WDM Radio Awards]]
+|2017
+|"[[This Is What You Came For]]" <small>(with [[Calvin Harris]])</small>
+|Best Global Track
+| {{won}}
+|<ref>{{cite web |title=Nominados a los WDM Radio Awards |url=http://los40.com.mx/especiales/wdm-Radio-Awards/nominados-wdm.html?int=news-wdm-40mexico |url-status=dead |archive-url=https://web.archive.org/web/20170307162620/http://los40.com.mx/especiales/wdm-Radio-Awards/nominados-wdm.html?int=news-wdm-40mexico |archive-date=7 March 2017 |access-date=21 February 2017 |website=LOS40}}</ref>
+|-
+! rowspan="2" scope="row" |[[Webby Awards]]
+| rowspan="2" |2016
+| rowspan="2" |ANTIdiaRy
+|Mobile Campaign
+| {{won}}
+|<ref>{{cite web |title=2016 Webby Awards Winners for Mobile Campaigns |url=http://webbyawards.com/winners/2016/advertising-media/campaigns/mobile-campaigns/ |access-date=4 November 2016}}</ref>
+|-
+|Best Use of Video or Moving Image
+| {{won}}
+| <ref>{{cite web |title=2016 Webby Awards Winners for Best Use of Video or Moving Image |url=http://webbyawards.com/winners/2016/advertising-media/features/best-use-of-video-or-moving-image/ |access-date=4 November 2016}}</ref>
+|-
+! rowspan="14" scope="row" |[[World Music Awards]]
+| rowspan="2" |2006
+| rowspan="14" |Rihanna
+|World's Best-Selling Barbadian Artist
+| {{won}}
+|
+|-
+|World's Best Selling R&B Artist
+| {{nom}}
+| 
+|-
+| rowspan="3" |2007
+|World's Best Entertainer of the Year
+| {{won}}
+|
+|-
+|World's Best-Selling Pop Female Artist
+| {{won}}
+|
+|-
+|World's Best-Selling R&B Female Artist
+| {{won}}
+|
+|-
+| rowspan="2" |2008
+|World's Best-Selling R&B Female Artist
+| {{nom}}
+| 
+|-
+|World's Best-Selling Barbadian Artist
+| {{won}}
+|
+|-
+| rowspan="2" |2010
+|World's Best Pop/Rock Artist
+| {{nom}}
+|
+|-
+|World's Best song
+| {{nom}}
+|
+|-
+| rowspan="5" |2014
+|World's Best Female Artist
+| {{nom}}
+| 
+|-
+|World's Best Live Act
+| {{nom}}
+|
+|-
+|World's Best Entertainer of the Year
+| {{nom}}
+| 
+|-
+|World's song of the Year
+| {{nom}}
+|
+|-
+|World's best video
+| {{nom}}
+| 
+|-
+! rowspan="3" scope="row" |[[YouTube Music Awards]]
+| rowspan="2" |2013
+|Rihanna
+|Artist of the Year
+| {{nom}}
+| rowspan="2" | <ref>{{cite web |last=Michalski |first=Jennifer |date=October 22, 2013 |title=Here Are The Nominations For YouTube's First Music Awards |url=http://www.businessinsider.com/youtubes-music-awards-nominations-complete-list-2013-10 |access-date=November 3, 2013 |website=Business Insider}}</ref>
+|-
+|"Diamonds"
+|YouTube Phenomenon
+| {{nom}}
+|-
+| rowspan="1" |2015
+|Rihanna
+|50 Artists to Watch
+| {{won}}
+|<ref>{{cite magazine |last=McIntyre |first=Hugh |date=March 3, 2015 |title=Here Are The Winners Of The 2015 YouTube Music Awards |url=https://www.forbes.com/sites/hughmcintyre/2015/03/03/here-are-the-winners-of-the-2015-youtube-music-awards/ |access-date=March 30, 2015 |magazine=Forbes}}</ref>
+|}
+
+== Other accolades ==
+===State and international honors===
+{| class="wikitable plainrowheaders sortable" style="margin-right: 0;"
+|+ Name of country, year given, and name of honor
+|-
+! scope="col" | Country
+! scope="col" | Year
+! scope="col" | Honor
+! scope="col" class="unsortable" | {{Abbr|Ref.|References}}
+|-
+! rowspan="2" scope="row" | United States
+| style="text-align:center;" | 2017
+| Harvard Foundation for Interracial & Cultural Relations Humanitarian of the Year
+| style="text-align:center;"| <ref>{{cite web |last1=Gaca |first1=Anna |title=Watch Rihanna Accept Her Harvard University Humanitarian of the Year Award |url=https://www.spin.com/2017/02/rihanna-harvard-university-humanitarian-year-award-video/ |website=Spin |access-date=12 February 2024 |date=2017-02-28}}</ref>
+|-
+| style="text-align: center;" |2026
+|Edison Achievement Award
+| style="text-align: center;" |<ref>{{Cite web |last=Gardner |first=Chris |date=2026-04-14 |title=Rihanna to Receive Edison Achievement Award for “Reshaping the World Through Innovation” |url=https://www.hollywoodreporter.com/lifestyle/lifestyle-news/rihanna-edison-achievement-awards-innovation-business-1236563835/ |access-date=2026-04-19 |website=The Hollywood Reporter |language=en-US}}</ref>
+|}
+
+=== World records ===
+{| class="wikitable plainrowheaders sortable"
+|+List of world records achieved by Rihanna
+! Publication
+! Year
+! World record
+! {{Abbr|R. status|Record status}}
+! class="unsortable" | {{Abbr|Ref.|Reference}}
+|-
+! rowspan="6" scope="row" |''[[Guinness World Records]]''
+|2010
+|Female Artist with the Most U.S. Number-one Singles in a Year
+|{{won|Record}}
+|<ref>{{cite web |title=Female artist with the most US no.1 singles in a year |url=http://www.guinnessworldrecords.com/world-records/female-artist-with-the-most-us-no1-singles-in-a-year |access-date=30 August 2016}}</ref>
+|-
+|2010
+|Most Digital Number-one Singles in the US
+|{{won|Record}}
+|<ref>{{cite web |title=Most digital no.1 singles in the US |url=http://www.guinnessworldrecords.com/world-records/most-digital-no1-singles-in-the-us |access-date=30 August 2016}}</ref>
+|-
+|2011
+|Most Consecutive Years of UK No.1 Singles
+|{{won|Record}}
+|<ref>{{cite web |title=Most consecutive years of UK No.1 singles |url=http://www.guinnessworldrecords.com/world-records/first-female-artist-to-have-uk-no1-singles-in-five-consecutive-years |access-date=30 August 2016}}</ref>
+|-
+|2012
+|The Best Selling Digital Artist (US)
+|{{won|Record}}
+|<ref>{{cite web |date=7 September 2012 |title=Rihanna, Lady Gaga and Adele break World Records with digital music sales |url=http://www.guinnessworldrecords.com/news/2012/9/rihanna-lady-gaga-and-adele-break-world-records-with-digital-music-sales-44685 |access-date=30 August 2016}}</ref>
+|-
+|2013
+|Most Consecutive Weeks on UK Singles Chart (Multiple Singles)
+|{{won|Record}}
+|<ref>{{cite web |title=Most consecutive weeks on UK singles chart (multiple singles) |work=Guinness World Records |url=http://www.guinnessworldrecords.com/world-records/most-consecutive-weeks-on-uk-singles-chart-(multiple-singles) |access-date=30 August 2016}}</ref>
+|-
+|2014
+|Most "Liked" Person on Facebook
+|{{won|Record}}
+|<ref>{{cite web |date=23 June 2017 |title=List of Rihanna's Guinness world records |url=http://www.gobarbados.org/list-of-rihanna-guinness-world-records/ |access-date=23 June 2017 |archive-date=July 13, 2023 |archive-url=https://web.archive.org/web/20230713051008/https://www.gobarbados.org/list-of-rihanna-guinness-world-records/ |url-status=dead }}</ref>
+|}
+
+== Notes ==
+
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Rihanna}}
+
+[[Category:Lists of awards received by musician|Rihanna]]
+[[Category:Rihanna|Awards]]

@@ -1,0 +1,1142 @@
+{{Short description|none}}
+{{Infobox awards list
+| name = [[Zara Larsson]]
+| image = Zara Larsson 2019 by Glenn Francis.jpg
+| image_size = 220px
+| alt = 
+| caption = Larsson at the [[2019 iHeartRadio Music Awards]]
+| wins = 66 <!-- Updated September 28, 2026 --->
+| nominations = 207 <!-- Updated April 14, 2026; includes pending awards-->
+| customs = {{Infobox musician awards/customs|[[American Music Awards]]|2|5}}
+{{Infobox musician awards/customs|[[Brit Awards]]|0|4}}
+{{Infobox musician awards/customs|[[Grammy Awards]]|0|1}}
+{{Infobox musician awards/customs|[[iHeartRadio Music Awards]]|0|5}}
+{{Infobox musician awards/customs|[[MTV Europe Music Awards]]|5|11}}
+{{Infobox musician awards/customs|[[MTV Video Music Awards]]|1|7}}
+}}
+
+Swedish singer [[Zara Larsson]] is the recipient of numerous awards, including two [[American Music Awards]], five [[MTV European Music Awards]], and nine [[Rockbjörnen]]. Additionally, Larsson has received six [[Grammis]] out of thirteen nominations, which are considered as the Swedish equivalent of the [[Grammy Award]]s, for which Larsson has also received one nomination.
+
+{{TOC limit|2}}
+
+==Awards and nominations==
+{| class="wikitable sortable plainrowheaders" 
+|+
+|-
+! scope="col" | Award
+! scope="col" | Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Recipient(s) and nominee(s)
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable" |{{Abbr|Ref.|References}}
+|-
+! scope="row" rowspan="5" |[[American Music Awards]]
+| rowspan="5" |[[American Music Awards of 2026|2026]]
+|Herself
+|Breakthrough Pop Artist
+|{{nom}}
+| rowspan="ee5" style="text-align: center;" |<ref name="auto1">{{Cite web |last=Grein |first=Paul |date=14 April 2026 |title=Taylor Swift Leads 2026 American Music Awards Noms, With Olivia Dean, sombr & More Nipping at Her Heels |url=https://www.billboard.com/lists/2026-american-music-awards-nominations-full-list/ |access-date=14 April 2026 |website=Billboard |language=en-US}}</ref>
+|-
+|''[[Midnight Sun (Zara Larsson album)|Midnight Sun]]''
+|Breakthrough Album of the Year
+|{{won}}
+| rowspan="2" align = "center" |<ref>{{Cite web|url= https://digital.abcaudio.com/news/american-music-awards-2026-winners |title= American Music Awards 2026: The winners |access-date=1 November 2026 |website=[[ABC Audio]]}}</ref>
+|-
+| rowspan="2" |"[[Stateside (song)|Stateside]]" {{small|(with [[PinkPantheress]])}}
+|Collaboration of the Year
+|{{won}}
+|-
+|Song of the Summer
+|{{nom}}
+| rowspan="2" align = "center" |<ref name="auto1" />
+|-
+|"[[Lush Life (Zara Larsson song)|Lush Life]]"
+|Social Song of the Year
+|{{nom}}
+|-
+! scope="row" rowspan="2"| [[American Society of Composers, Authors and Publishers|ASCAP London Awards]]
+| rowspan="2"| 2017
+| rowspan="3" | "[[Never Forget You (Zara Larsson and MNEK song)|Never Forget You]]" {{small|(with [[MNEK]])}}
+| Top EDM Song
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite news|url=https://www.ascap.com/press/2017/10-16-london-awards-winners |title=Dua Lipa, The Amazons, Steve Mac And MNEK Honoured With Prestigious ASCAP Awards At Ceremony In London Tonight|work=ASCAP|access-date=November 16, 2019}}</ref>
+|-
+| Winning Song
+| {{won}}
+|-
+! scope="row"| [[American Society of Composers, Authors and Publishers|ASCAP Pop Music Awards]]
+| 2017
+| Winning Song
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.ascap.com/popawards17 |title=2017 ASCAP Pop Music Awards|website=ASCAP|access-date=April 24, 2018}}</ref>
+|-
+! scope="row" | [[Bambi Award]]
+| 2023
+| rowspan="6" | Herself
+| Music International
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web |date=November 18, 2023 |title=Zara Larsson Wins International Music Star Award at 2023 Bambi |url=https://glamstyled.com/zara-larsson-international-music-award-2023-bambi/ |website=GlamStyled.com}}</ref>
+|-
+! scope="row"| [[BBC Radio 1's Teen Awards]]
+| 2017
+| Most Entertaining Celebrity
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.bbc.co.uk/mediacentre/latestnews/2017/r1-teen-awards |title=Liam Payne, Rita Ora, The Vamps, Camila Cabello and Dua Lipa to perform at BBC Radio 1's Teen Awards 2017|work=BBC|access-date=November 16, 2019}}</ref>
+|-
+! scope="row"| Big Apple Music Awards
+| 2017
+| Best Swedish Act
+| {{nominated}}
+| style="text-align:center;"|<ref>{{cite web|title=Zara Larsson Has been nominated for a "Best Swedish Act Award " at the Big Apple Music Awards ® 2017 |url=https://www.facebook.com/BAMAofficial/photos/a.255501067889260/1110595885713103|publisher=Big Apple Music Awards Foundation |access-date=6 January 2021}}</ref>
+|-
+! scope="row"  |[[Billboard Women in Music]]
+| 2026
+| [[Billboard Women in Music#Breakthrough Artist|Breakthrough Artist]]
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web |last1=Bain |first1=Katie |title=Zara Larsson on the Gamechanging Year That Made Her ‘A Girl Worth Talking About In Pop Culture’ |url=https://www.billboard.com/music/awards/zara-larsson-women-in-music-2026-breakthrough-1236223477/ |website=Billboard |access-date=23 August 2026 |date=16 April 2026}}</ref>
+|-
+! scope="row" rowspan="2"| Blog Awards
+| rowspan="2"| 2014
+| Best Blogger Artist
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite news|url=https://www.expressen.se/noje/zara-larsson-vinnare-pa-galan-blog-awards/ |title=Zara Larsson vinnare på galan Blog Awards|work=Expressen|access-date=October 7, 2017}}</ref>
+|-
+| Best Celebrity
+| {{won}}
+|-
+! scope="row"| [[BMI Awards|BMI London Awards]]
+| 2017
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Winning Song
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.bmi.com/news/entry/2017-bmi-london-awards|title=Jay Kay and Top Songwriters Honored at 2017 BMI London Awards
+|work=BMI|access-date=October 9, 2017}}</ref>
+|-
+! scope="row"| [[Bravo Otto]]
+| 2016
+| Herself
+| Super Female Singer
+| {{won|place=Bronze}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://twitter.com/bauermediagroup/status/827445324788678656 |title= Leserpreis #BRAVO-Otto für @lisaandlena @TiniStoessel @ShawnMendes @NewDistrict @karolsevilla + @_ruggero Mehr unter|date=May 15, 2017|work=bauermediagroup|access-date=December 28, 2017}}</ref>
+|-
+! scope="row" rowspan="4"| [[Brit Awards]]
+| rowspan="2"| [[2017 Brit Awards|2017]]
+| rowspan="2"| "[[Girls Like]]" {{small|(with [[Tinie Tempah]])}}
+| [[Brit Award for British Single of the Year|Best British Single of the Year]]
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://www.billboard.com/articles/news/7697649/brit-awards-2017-winners-list |title=Brit Awards 2017: See the Full Winners List|work=Billboard|access-date=November 16, 2019}}</ref>
+|-
+| [[Brit Award for British Video of the Year|Best British Video]]
+| {{nominated}}
+|-
+| rowspan="2"| [[2018 Brit Awards|2018]]
+| rowspan="2"| "[[Symphony (Clean Bandit song)|Symphony]]" {{small|(with [[Clean Bandit]])}}
+| Best British Single of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://www.billboard.com/articles/news/8094236/brit-awards-nominees-list-2018 |title=Brit Awards 2018: Full List of Nominees|work=Billboard|access-date=November 16, 2019}}</ref>
+|-
+| Best British Video
+| {{nominated}}
+|-
+! scope="row" rowspan="2"| [[Editora Abril|Capricho Awards]]
+| 2016
+| rowspan="2" | Herself
+| Revelation of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://capricho.abril.com.br/famosos/capricho-awards-2016/|title=Começou a votação do CAPRICHO Awards 2016.|work=Editora Abril|access-date=October 10, 2016|archive-url=https://web.archive.org/web/20161010051112/https://capricho.abril.com.br/famosos/capricho-awards-2016/ |archive-date=October 10, 2016|url-status=dead|language=pt-BR}}</ref>
+|-
+| 2017
+| International Revelation of the Year
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://capricho.abril.com.br/famosos/saiu-a-lista-de-vencedores-do-capricho-awards-2017/ |title=Saiu a lista de vencedores do CAPRICHO Awards 2017!|work=Editora Abril|access-date=April 12, 2018|language=pt-BR}}</ref>
+|-
+! scope="row" rowspan="5"| [[Awards for world music#daf BAMA MUSIC AWARDS|DAF Bama Music Awards]]
+| rowspan="2"| 2016
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Best Song
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite news|url=http://africanmuzikmag.com/daf-bama-music-awards-2016-full-nominations-list/|title=Daf Bama Music Awards 2016 – Full Nominations List|work=African Muzik Magazine|access-date=July 16, 2016|language=en-US|archive-date=September 5, 2018|archive-url=https://web.archive.org/web/20180905175653/http://africanmuzikmag.com/daf-bama-music-awards-2016-full-nominations-list/|url-status=dead}}</ref>
+|-
+| rowspan="2" | Herself
+| Best New Artist
+| {{nom}}
+|-
+| rowspan="3"|2017
+| Best Swedish Female Act
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.facebook.com/dafent/photos/a.1641247305903798/1635951246433404|title=Sweden's Zara Larsson has been nominated for daf BAMA MUSIC AWARDS 2017!|work=Daf Entertainment|access-date=January 6, 2021|language=en-US}}</ref>
+|-
+| ''[[So Good (Zara Larsson album)|So Good]]''
+| Best Album
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.facebook.com/dafent/photos/a.697289936966211/1875311575830702|title=BAMA'S Best Album: Who Will Win, Who Should Win!|work=Daf Entertainment|access-date=January 6, 2021|language=en-US}}</ref>
+|-
+| "[[Symphony (Clean Bandit song)|Symphony]]" {{small|(with [[Clean Bandit]])}}
+| Best Song
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.facebook.com/dafent/photos/a.697289936966211/1876138412414685|title=BAMA'S Best Song: Who Will Win, Who Should Win!|work=Daf Entertainment|access-date=January 6, 2021|language=en-US}}</ref>
+|-
+! rowspan="11" scope="row" | [[Electronic Dance Music Awards]]
+| 2017
+| "Never Forget You" (Pyrodox remix) {{small|(with [[MNEK]])}}
+| rowspan="2"|Best Trap Remix
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |url= https://dancingastronaut.com/2017/02/2017-remix-awards-announce-nominees-mmw-event/ |title= The Remix Awards announce 2017 nominees |first=Austin |last=Evenson |date=18 February 2017 |access-date=1 November 2026 |website=[[Dancing Astronaut]]}}</ref>
+|-
+| 2018
+|"Ain't My Fault" (R3hab remix)
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web |url= https://www.prweb.com/releases/the_3rd_annual_remix_awards_to_be_held_at_the_historic_fontainebleau_hotel_iheartradio_elektrik_pool_party_miami_march_23_2018_from_12_00pm_7_00pm_edt/prweb15300110.htm |title= The 3rd Annual Remix Awards To Be Held at the Historic Fontainebleau Hotel, iHeartRadio elektrik Pool Party Miami, March 23, 2018, from 12:00pm-7:00pm EDT |first=Emily |last=Tan |date=12 March 2018 |access-date=1 November 2026 |website=[[Cision|PRWeb]]}}</ref>
+|-
+| rowspan="2"| [[2023 Electronic Dance Music Awards|2023]]
+| rowspan="1"|Herself
+| Vocalist Of The Year
+| {{won}}
+| style="text-align:center"|<ref>{{Cite web |last=Davide |date=5 April 2023 |title=Miami: all the winners of EDMA 2023 • EDM Lab |url=https://www.edm-lab.com/en/events/edma-2023-winners/ |access-date=1 November 2026 |website=EDM Lab |language=en-US}}</ref>
+|-
+|"Words" {{small|(with [[Alesso]])}}
+| Dance/Electro Pop Song of the Year
+| {{nom}}
+| align = "center" |<ref>{{Cite web |url= https://edm.com/events/electronic-dance-music-awards-2023/ |title= Tiësto, Rezz, Afrojack, David Guetta and More Nab 2023 EDMA Nominations |date=27 February 2023 |access-date=1 November 2026 |website=[[EDM.com]]}}</ref>
+|-
+| rowspan="2"| [[2024 Electronic Dance Music Awards|2024]]
+| rowspan="1"|Herself
+| Vocalist Of The Year
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web |url= https://edm.com/news/fan-voting-now-open-2024-electronic-dance-music-awards-edmas/ |title= Fan Voting for the 2024 Electronic Dance Music Awards is Now Open |date=19 February 2024 |access-date=1 November 2026 |website=EDM.com}}</ref>
+|-
+|"On My Love" {{small|(with [[David Guetta]])}}
+| Music Video of the Year
+| {{nom}}
+|-
+| rowspan="1"| [[2025 Electronic Dance Music Awards|2025]]
+| rowspan="3" |Herself
+| rowspan="2" | Vocalist Of The Year
+| {{nom}}
+| style="text-align:center;" rowspan="1"|<ref>{{Cite web |author=EDM com Staff |date=2025-02-24 |title=Nominees Revealed, Fan Voting Opens for 2025 Electronic Dance Music Awards |url=https://edm.com/news/fan-voting-open-nominees-revealed-2025-edmas-electronic-dance-music-awards |access-date=2025-02-25 |website=EDM.com - The Latest Electronic Dance Music News, Reviews & Artists |language=en}}</ref>
+|-
+| rowspan="4" |[[2026 Electronic Dance Music Awards|2026]]
+|{{Won}}
+| rowspan="4" style="text-align: center;" |<ref>{{Cite web |title=2026 EDMAs Winners Announced: Here's Who Won Big This Year |url=https://www.iheart.com/content/2026-03-24-2026-edmas-winners-announced-heres-who-won-big-this-year/ |access-date=2026-03-25 |website=iHeart |language=en}}</ref>
+|-
+|Breakout Artist of the Year
+|{{Nominated}}
+|-
+|"[[Midnight Sun (Zara Larsson song)|Midnight Sun]]"
+|Music Video of the Year
+|{{Nominated}}
+|-
+|"[[Crush (Zara Larsson song)|Crush]]"
+|Pop-Dance Anthem of the Year
+|{{Nominated}}
+|-
+!scope="row" rowspan="2"| [[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Denmark)]]
+| rowspan="2"| 2017
+| ''[[So Good (Zara Larsson album)|So Good]]''
+| Best Foreign Album
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|title=GAFFA-Prisen – og vinderne er...|url=https://gaffa.dk/nyhed/125893/gaffa-prisen-og-vinderne-er/ |website=GAFFA.dk|access-date=September 1, 2019|language=Danish}}</ref>
+|-
+| Herself
+| Best Foreign Act
+| {{nominated}}
+|-
+!scope="row" rowspan="2"| [[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Norway)]]
+| rowspan="2"| 2017
+| ''[[So Good (Zara Larsson album)|So Good]]''
+| Best Foreign Album
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite news|url=http://gaffa.no/prisen |title=GAFFA Prisen 2017|work=GAFFA.no|access-date=November 13, 2017|archive-url=https://web.archive.org/web/20180815024727/http://gaffa.no/prisen |archive-date=August 15, 2018|url-status=dead|language=Norwegian}}</ref>
+|-
+| rowspan="4" | Herself
+| Best Foreign Act
+| {{nominated}}
+|-
+!scope="row" rowspan="14"| [[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Sweden)]]
+| rowspan="4"| 2014
+| Best Pop Act
+| {{nominated}}
+| style="text-align:center;" rowspan="4"|<ref>{{Cite web|title=Wow! I'm nominated for Gaffa Awards 2014! For "Swedish Pop of the year", "Swedish soloartist of the year", "Swedish breakthrough artist of the year" AND "Swedish song of the year" (for Rooftop). THANK YOU, and please vote! <3|url=https://www.facebook.com/ZaraLarssonOfficial/posts/893891953968303 |website=Facebook|access-date=September 1, 2019}}</ref>
+|-
+| Best Swedish Solo Act
+| {{nominated}}
+|-
+| Best Swedish Breakthrough
+| {{nominated}}
+|-
+| "[[Rooftop (song)|Rooftop]]"
+| Best Swedish Song
+| {{nominated}}
+|-
+| 2015
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Best Swedish Song
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=http://gaffa.se/nyhet/102681|title=GAFFA-Priset 2015 – här är alla vinnarna|date=January 4, 2015|work=GAFFA.se|access-date=October 14, 2017|language=sv|archive-date=October 19, 2017|archive-url=https://web.archive.org/web/20171019055953/http://gaffa.se/nyhet/102681|url-status=dead}}</ref>
+|-
+| 2016
+| rowspan="3" | Herself
+| Best Swedish Solo Act
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=http://gaffa.se/nyhet/114185/gaffa-priset-2016-och-vinnarna-aer/|title=GAFFA-Priset 2016 – och vinnarna är ...|date=January 24, 2016|work=GAFFA.se|access-date=October 14, 2017|language=sv|archive-date=October 19, 2017|archive-url=https://web.archive.org/web/20171019055751/http://gaffa.se/nyhet/114185/gaffa-priset-2016-och-vinnarna-aer/|url-status=dead}}</ref>
+|-
+| rowspan="4"| 2018
+| Best Swedish Solo Act
+| {{won}}
+| style="text-align:center;" rowspan="4"|<ref>{{Cite news|url=http://gaffa.se/nyhet/125535/gaffa-priset-2018-haer-aer-alla-vinnarna|title=GAFFA-Priset 2018 – här är alla vinnarna|work=GAFFA.se|access-date=April 1, 2018|language=sv|archive-date=February 18, 2018|archive-url=https://web.archive.org/web/20180218160304/http://gaffa.se/nyhet/125535/gaffa-priset-2018-haer-aer-alla-vinnarna|url-status=dead}}</ref>
+|-
+| Best Swedish Live Act
+| {{nominated}}
+|-
+| ''[[So Good (Zara Larsson album)|So Good]]''
+| Best Swedish Album
+| {{won}}
+|-
+| "[[Symphony (Clean Bandit song)|Symphony]]" {{small|(with [[Clean Bandit]])}}
+| Best Swedish Song
+| {{won}}
+|-
+| 2019
+| "[[Ruin My Life]]"
+| Best Swedish Song
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://gaffa.se/nyhet/135584/gaffa-priset-2019-och-vinnarna-aer|title=GAFFA-Priset 2019 – och vinnarna är ...|date=February 20, 2019|work=GAFFA.se|access-date=May 7, 2019|language=sv|archive-date=May 7, 2019|archive-url=https://web.archive.org/web/20190507123544/https://gaffa.se/nyhet/135584/gaffa-priset-2019-och-vinnarna-aer|url-status=dead}}</ref>
+|-
+| rowspan="2"|2020
+| Herself
+| Best Swedish Solo Act
+| {{nominated}}
+| style="text-align:center;" rowspan=2""|<ref>{{cite web|url=https://gaffa.se/priset/r%C3%B6stning|title=GAFFA-PRISET '20|work=[[Gaffa (magazine)|Gaffa]]|language=sv|access-date=11 September 2021|archive-url=https://web.archive.org/web/20200806064658/https://gaffa.se/priset/r%C3%B6stning|archive-date=6 August 2020}}</ref>
+|-
+| "[[Don't Worry Bout Me (Zara Larsson song)|Don't Worry Bout Me]]"
+| rowspan="2"| Best Swedish Song
+| {{nominated}}
+|-
+| 2021
+| "[[Love Me Land]]"
+| {{nominated}}
+| style="text-align:center;"|<ref>{{cite web|url=https://gaffa.se/priset/r%C3%B6stning|title=GAFFA-PRISET '21: Vilka är dina favoriter? RÖSTA NU!|work=[[Gaffa (magazine)|Gaffa]]|language=sv|access-date=6 May 2021|archive-url=https://web.archive.org/web/20210212133348/https://gaffa.se/priset/r%C3%B6stning|archive-date=12 February 2021}}</ref>
+|-
+! scope="row" rowspan="11"| [[Gaygalan Awards]]
+| 2014
+| "[[Uncover (song)|Uncover]]"
+| Best Swedish Song of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://www.qx.se/noje/25220/nominera-dina-favoriter-till-qx-gaygala-2014 |title=Nominera dina favoriter till QX Gaygala 2014|work=QX.se|date=October 27, 2013}}</ref>
+|-
+| rowspan="2"| 2016
+| rowspan="2"| Herself
+| Hetero of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=http://www.qx.se/noje/gaygalan/30158/har-ar-de-nominerade-till-qx-gaygala-2016 |title=Här är de nominerade till QX Gaygala 2016!|work=QX.se|date=December 15, 2015}}</ref>
+|-
+| Artist of the Year
+| {{nominated}}
+|-
+| rowspan="2"| 2017
+| "[[Ain't My Fault]]"
+| Best Swedish Song of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://www.qx.se/noje/138576/qx-galan-2017-vinnarna-i-alla-kategorier/ |title=QXgalan 2017 — Vinnarna i alla kategorier!|work=QX.se|date=February 2, 2017}}</ref>
+|-
+| Herself
+| Hetero of the Year
+| {{nominated}}
+|-
+| rowspan="2"| 2018
+| "[[Only You (Zara Larsson song)|Only You]]"
+| Best Swedish Song of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://www.qx.se/noje/gaygala/153771/dags-att-nominera-till-qx-gaygala-2018/ |title=Dags att nominera till QX Gaygala 2018! |work=QX.se|date=December 1, 2017}}</ref>
+|-
+| "[[Symphony (Clean Bandit song)|Symphony]]" {{small|(with [[Clean Bandit]])}}
+| Best International Song of the Year
+| {{won}}
+|-
+| 2019
+| "[[Ruin My Life]]"
+| rowspan="4"|Song of the Year
+| {{nominated}}
+|style="text-align:center;"|<ref>{{Cite web|url=https://www.galamagazine.se/nu-kan-du-rosta-fram-vinnare-till-qx-gaygala-2019-och-de-nominerade-ar/ |title=NU KAN DU RÖSTA FRAM VINNARE TILL QX GAYGALA 2019! OCH DE NOMINERADE ÄR…|work=galamagazine.se|access-date=August 31, 2019}}</ref>
+|-
+| 2021
+| "Säg mig var du står" {{small|(with [[Carola Häggkvist|Carola]])}}
+| {{nominated}}
+|style="text-align:center;"|<ref>{{Cite web|url=https://www.qx.se/noje/gaygala/205897/har-ar-alla-nominerade-till-qx-gaygala-2021/ |title=Här är alla nominerade till QX Gaygala 2021! – QX|work=QX|access-date=December 23, 2020}}</ref>
+|-
+| 2022
+| "Look What You've Done"
+| {{nominated}}
+|style="text-align:center;"|<ref>{{Cite web|last=Larsson|first=Ronny|url=https://www.qx.se/noje/220007/nu-kan-ni-nominera-till-qx-gaygala-2022/ |title=Nominera till QX Gaygala 2022 (AVSLUTAD)|work=QX|access-date=November 25, 2021}}</ref>
+|-
+| 2023
+| "[[Words (Alesso song)|Words]]" {{small|(with [[Alesso]])}}
+| {{nominated}}
+|style="text-align:center;"|<ref>{{Cite web|last=Larsson|first=Ronny|url=https://www.qx.se/noje/qx-galan/240197/qx-gaygala-2023-dags-att-nominera-era-favoriter/ |title=QX Gaygala 2023: Dags att nominera era favoriter!|work=QX|access-date=November 30, 2022}}</ref>
+|-
+! rowspan="4"  scope="row"| [[Global Awards]]
+| [[2019 Global Awards|2019]]
+| rowspan="3" |Herself
+| Social Media Superstar
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|title=The 2019 Global Awards Nominees|url=https://www.global.com/awards/categories|work=Global Awards|access-date=November 16, 2019|archive-url=https://web.archive.org/web/20171224155426/https://www.global.com/awards/categories|archive-date=December 24, 2017|url-status=dead}}</ref> 
+|-
+| rowspan="3" | [[2024 Global Awards|2024]]
+| Best Female
+| {{nom}}
+| rowspan="3"  style="text-align:center;"|<ref>{{Cite web |date=2024-03-22 |title=The Global Awards 2024: Raye and Taylor Swift amongst winners announced |url=https://www.heart.co.uk/global-awards/2024-winners-list-announced/ |access-date=2024-03-29 |website=Heart |language=en}}</ref>
+|-
+| Best Pop
+| {{nom}}
+|-
+| "[[Can't Tame Her]]"
+| Best Song
+| {{nom}}
+|-
+! scope="row" rowspan="19"| [[Grammis]]
+| 2014
+| "[[Uncover (song)|Uncover]]"
+| Song of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://grammis.se/nominated_year/2014/|title=2014 Archives - Grammis|work=grammis.se|access-date=November 16, 2019|language=sv|archive-date=April 14, 2019|archive-url=https://web.archive.org/web/20190414161941/https://grammis.se/nominated_year/2014/|url-status=dead}}</ref>
+|-
+| 2015
+| "[[Carry You Home (Zara Larsson song)|Carry You Home]]"
+| Song of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://grammis.se/nominated_year/2015/|title=2015 Archives - Grammis|work=grammis.se|access-date=November 16, 2019|language=sv|archive-date=January 16, 2021|archive-url=https://web.archive.org/web/20210116062250/https://grammis.se/nominated_year/2015/|url-status=dead}}</ref>
+|-
+| rowspan="2"| 2016
+| Herself
+| Artist of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://grammis.se/nominated_year/2016/|title=2016 Archives - Grammis|work=grammis.se|access-date=November 16, 2019|language=sv|archive-date=February 24, 2020|archive-url=https://web.archive.org/web/20200224041737/https://grammis.se/nominated_year/2016/|url-status=dead}}</ref>
+|-
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Song of the Year
+| {{nominated}}
+|-
+| rowspan="2"| 2017
+| Herself
+| Artist of the Year
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://grammis.se/nominated_year/2017/|title=2017 Archives - Grammis|work=grammis.se|access-date=November 16, 2019|language=sv|archive-date=October 29, 2020|archive-url=https://web.archive.org/web/20201029160523/http://grammis.se/nominated_year/2017/|url-status=dead}}</ref>
+|-
+| "[[Ain't My Fault]]"
+|  Song of the Year
+| {{nominated}}
+|-
+| rowspan="4"| 2018
+| Herself
+| Artist of the Year
+| {{won}}
+| style="text-align:center;" rowspan="4"|<ref>{{Cite web|url=https://grammis.se/nominated_year/2018/|title=2018 Archives - Grammis|work=grammis.se|access-date=November 16, 2019|language=sv|archive-date=October 29, 2020|archive-url=https://web.archive.org/web/20201029173238/https://grammis.se/nominated_year/2018/|url-status=dead}}</ref>
+|-
+| rowspan="2"| ''[[So Good (Zara Larsson album)|So Good]]''
+| Album of the Year
+| {{won}}
+|-
+| Pop Album of the Year
+| {{nominated}}
+|-
+| "[[Only You (Zara Larsson song)|Only You]]"
+| Song of the Year
+| {{won}}
+|-
+| 2019
+| "[[Ruin My Life]]"
+| Song of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://grammis.se/nominated_year/2019/|title=2019 Archives - Grammis|work=grammis.se|access-date=November 16, 2019|language=sv|archive-date=October 17, 2020|archive-url=https://web.archive.org/web/20201017140433/https://grammis.se/nominated_year/2019/|url-status=dead}}</ref>
+|-
+| 2022
+| ''[[Poster Girl (album)|Poster Girl]]''
+| Pop of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://metromode.se/noje/grammisgalan-2022-har-ar-alla-nominerade/ |title=NÖJE Grammisgalan 2022 – Här är alla nominerade |work=Metro Mode |access-date=March 23, 2022 |language=sv}}</ref>
+|-
+| rowspan="3"|2024
+| Herself
+| Artist of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web|url=https://grammis.se/news/har-ar-arets-nominerade-till-grammis-2024/ |title=Här är årets nominerade till Grammis 2024 |work=Grammis |access-date=June 24, 2024 |language=sv}}</ref>
+|-
+| "[[Can't Tame Her]]"
+| Song of the Year
+| {{nominated}}
+|-
+| rowspan="2" | Herself
+| Pop Artist of the Year
+| {{nominated}}
+|-
+| rowspan="2"|2025
+| Artist of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|last=Thimgren |first=Emma |url=https://gaffa.se/nyheter/2025/februari/grammis-2025-har-ar-alla-nominerade/ |title=GRAMMIS 2025: Här är alla nominerade |work=Gafa |access-date=December 16, 2025 |language=sv}}</ref>
+|-
+| "[[You Love Who You Love]]"
+| Song of the Year
+| {{nominated}}
+|-
+| rowspan=2|2026
+| Herself
+| Artist of the Year
+| {{won}}
+| style="text-align:center;"|<ref>https://grammis.se/nominerade/arets-artist-2/</ref>
+|-
+| ''[[Midnight Sun (Zara Larsson album)|Midnight Sun]]''
+| Pop of the Year
+| {{won}}
+| style="text-align:center;"|<ref>https://grammis.se/nominerade/arets-pop-2/</ref>
+|-
+! scope="row"| [[Grammy Awards]]
+| [[68th Annual Grammy Awards|2026]]
+| "[[Midnight Sun (Zara Larsson song)|Midnight Sun]]"
+| [[Grammy Award for Best Dance Pop Recording|Best Dance Pop Recording]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.grammy.com/news/2026-grammys-nominations-album-of-the-year|title=2026 GRAMMYS: See The Full Nominations List|date=November 7, 2025|work=Grammy.com|access-date=November 7, 2025}}</ref> 
+|-
+! scope="row"| [[:sv:Guldtuben|Guldtuben]]
+| 2016
+| Herself
+| Artist of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.expressen.se/noje/har-ar-allt-du-behover-veta-om-guldtuben-2016/ |title=Guldtuben 2016 – allt du behöver veta om Youtube-galan|date=March 24, 2016|work=Expressen|access-date=November 16, 2019}}</ref>
+|-
+! scope="row"| [[Hollywood Music in Media Awards]]
+| 2019
+| "[[Invisible (Zara Larsson song)|Invisible]]"
+| Best Original Song in an Animated Film
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.hmmawards.com/|title=10th Annual // HOLLYWOOD MUSIC IN MEDIA AWARDS // November 20, 2019 • The Avalon, Hollywood |website=www.hmmawards.com|access-date=2019-12-10}}</ref>
+|-
+! scope="row" rowspan="5"| [[iHeartRadio Music Awards]]
+| [[2017 iHeartRadio Music Awards|2017]]
+| "[[Too Good]]"
+| Best Cover Song
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|title=2017 iHeartRadio Music Awards: Complete Winners List|url=https://www.billboard.com/music/pop/iheartradio-music-awards-2017-winners-list-7710210/ |website=Billboard|access-date=June 6, 2017}}</ref>
+|-
+| rowspan="4"|[[2026 iHeartRadio Music Awards|2026]]
+| "[[Midnight Sun (Zara Larsson song)|Midnight Sun]]"
+| Favorite TikTok Dance
+| {{nominated}}
+| style="text-align:center;" rowspan="4"|<ref>{{Cite web|last=Fields|first=Taylor|date=January 8, 2026|title=2026 iHeartRadio Music Awards: See The Full List Of Nominees|url=https://www.iheart.com/content/2026-01-07-2026-iheartradio-music-awards-see-the-full-list-of-nominees/|access-date=January 8, 2026|website=[[iHeartMedia]]}}</ref>
+|-
+| ''Zara Larsson – Up Close''
+| Favorite On Screen
+| {{nominated}}
+|-
+| [[Midnight Sun Tour]]
+| Favorite Tour Style
+| {{nominated}}
+|-
+| "[[Lush Life (Zara Larsson song)|Lush Life]]" star
+| Favorite Tour Tradition
+| {{nominated}}
+|-
+! scope="row"| [[Latin American Music Awards]]
+| [[Latin American Music Awards of 2016|2016]]
+| "[[Never Forget You (Zara Larsson and MNEK song)|Never Forget You]]" {{small|(with [[MNEK]])}}
+| Favorite Dance Song
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.nbcnews.com/news/latino/these-are-2016-latin-american-music-awards-nominees-n641241 |title=These are the 2016 Latin American Music Awards Nominees|publisher=NBC News|access-date=September 26, 2017}}</ref>
+|-
+! scope="row"| [[:it:Latin Music Italian Awards|Latin Music Italian Awards]]
+| 2016
+| Herself
+| Best International Female Artist
+| {{nominated}}
+| style="text-align:center;"|<ref>{{cite web|url=https://lmiaofficial.wordpress.com/2016/10/22/latin-music-italian-awards-2016-le-nomination/|title=Latin Music Italian Awards 2016: le nomination!|first=|last=|work=Latin Music|access-date=8 January 2021|date=22 October 2016}}</ref>
+|-
+! scope="row" rowspan="2"| [[Los 40 Music Awards]]
+|rowspan="2"| [[Los 40 Music Awards 2026|2026]]
+| Herself
+| [[Premios 40 Principales for Best International Artist|Best International Artist]]
+| {{pending}}
+| rowspan="2" style="text-align:center;"|
+|-
+|[[Midnight Sun Tour]]
+|Best International Tour
+|{{pending}}
+|-
+! scope="row"| [[MOBO Awards]]
+| 2016
+| "[[Girls Like]]" {{small|(with [[Tinie Tempah]])}}
+| Best Song
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://www.mobo.com/news-blogs/2016-mobo-awards-see-full-winners-list |title=2016 MOBO Awards: See The Full Winners List|website=MOBO|access-date=September 26, 2017|archive-url=https://web.archive.org/web/20170926235852/http://www.mobo.com/news-blogs/2016-mobo-awards-see-full-winners-list |archive-date=September 26, 2017|url-status=dead}}</ref>
+|-
+!scope="row" rowspan="11"| [[MTV Europe Music Awards]]
+| rowspan="2"| [[2015 MTV Europe Music Awards|2015]]
+| rowspan="13" | Herself
+| [[MTV Europe Music Award for Best Push Act|Best Push Act]]
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=http://www.capitalfm.com/music-news/mtv-emas-2015-nominations-list/ |title=MTV EMAs 2015 Nominations List Revealed: Taylor Swift Leads The Way!|publisher=CapitalFM|date=September 15, 2015|access-date=September 15, 2015|url-status=live|archive-url=https://web.archive.org/web/20150919005342/http://www.capitalfm.com/music-news/mtv-emas-2015-nominations-list/ |archive-date=September 19, 2015}}</ref>
+|-
+| [[MTV Europe Music Award for Best Swedish Act|Best Swedish Act]]
+| {{nominated}}
+|-
+| rowspan="3"| [[2016 MTV Europe Music Awards|2016]]
+| [[MTV Europe Music Award for Best New Act|Best New Act]]
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite news|url=https://www.mtv.co.uk/news/ilb7kc/justin-bieber-beyonce-lead-the-2016-mtv-ema-nominations-see-the-full-list |title=Justin Bieber & Beyoncé Lead The 2016 MTV EMA Nominations – See The Full List!|publisher=MTV News|date=September 27, 2016|access-date=September 27, 2016|url-status=live|archive-url=https://web.archive.org/web/20160928161031/http://www.mtv.co.uk/ema/news/justin-bieber-beyonce-lead-the-2016-mtv-ema-nominations-see-the-full-list |archive-date=September 28, 2016}}</ref>
+|-
+| Best Swedish Act
+| {{nominated}}
+|-
+| [[MTV Europe Music Award for Best Worldwide Act|Best Worldwide Act]]
+| {{won}}
+|-
+| [[2017 MTV Europe Music Awards|2017]]
+| Best Swedish Act
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web|title=Here's the full list of MTV EMA 2017 winners|url=https://www.nme.com/news/music/heres-full-list-mtv-ema-2017-winners-2158725 |publisher=MNE.com|access-date=November 16, 2019}}</ref>
+|-
+| [[2019 MTV Europe Music Awards|2019]]
+| Best Swedish Act
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|title=de är nominerade till bästa svenska artist på mtv ema 2019|url=https://www.mtv.se/artikel/6gdqss/de-aer-nominerade-till-baesta-svenska-artist-pa-mtv-ema-2019|publisher=MTV.se|access-date=November 16, 2019|language=sv|archive-date=November 16, 2019|archive-url=https://web.archive.org/web/20191116141542/https://www.mtv.se/artikel/6gdqss/de-aer-nominerade-till-baesta-svenska-artist-pa-mtv-ema-2019|url-status=dead}}</ref>
+|-
+| [[2020 MTV Europe Music Awards|2020]]
+| rowspan="4"|[[MTV Europe Music Award for Best Nordic Act|Best Nordic Act]]
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web|last=|first=|date=October 6, 2020|title=Lady Gaga, BTS, Justin Bieber Lead 2020 MTV EMA Nominations|url=https://variety.com/2020/music/news/mtv-ema-nominations-full-list-lady-gaga-bts-justin-bieber-1234793431/|access-date= October 6, 2020|website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| [[2021 MTV Europe Music Awards|2021]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.billboard.com/articles/news/awards/9647596/2021-mtv-ema-nominations/|title=Justin Bieber Leads 2021 MTV EMA Nominations|publisher=Billboard|date=October 20, 2021|access-date=October 22, 2021}}</ref>
+|-
+| [[2023 MTV Europe Music Awards|2023]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite magazine |last=Kaufman |first=Gil |date= October 4, 2023 |title=Taylor Swift, Olivia Rodrigo and SZA Lead 2023 MTV EMAs Nominations: See List |url=https://www.billboard.com/music/awards/2023-mtv-emas-nominations-list-1235432723/ |access-date=4 October 2023 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| [[2024 MTV Europe Music Awards|2024]]
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite magazine |last=Saunders |first=Angel |date=10 November 2024 |title=MTV EMAs 2024: See the Complete Winners List! |url=https://people.com/mtv-emas-2024-complete-winners-list-8741964 |access-date=11 November 2024 |magazine=[[People (magazine)|People]]}}</ref>
+|-
+! scope="row"| [[MTV Italian Music Awards]]
+| 2017
+| Best Artist from the World
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://news.mtv.it/musica/tim-mtv-awards-2017-votazioni-aperte-nomination/ |title=Tutte le nomination dei TIM MTV Awards 2017|publisher=MTV.it|language=it|access-date=September 26, 2017|date=April 21, 2017}}</ref>
+|-
+! rowspan="7" scope="row" | [[MTV Video Music Awards]]
+| [[2016 MTV Video Music Awards|2016]]
+| [[MTV Video Music Award for Best New Artist|Best New Artist]]
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.ew.com/article/2016/07/26/mtv-vma-2016-nominations |title=Beyoncé and Adele lead 2016 MTV VMA nominations|publisher=Entertainment Weekly|access-date=July 26, 2016}}</ref>
+|-
+| [[2025 MTV Video Music Awards|2025]]
+| "[[Pretty Ugly (Zara Larsson song)|Pretty Ugly]]"
+| [[MTV Video Music Award for Best Choreography|Best Choreography]]
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web |last=Willman |first=Chris |date=August 5, 2025 |title=Lady Gaga Leads MTV VMAs Nominations With 12, Followed by Bruno Mars and Kendrick Lamar |url=https://variety.com/2025/music/news/lady-gaga-leads-mtv-vmas-nominations-1236478366/ |access-date=August 5, 2025 |website=[[Variety (magazine)|Variety]] |language=en-US}}</ref>
+|-
+| rowspan="5" |[[2026 MTV Video Music Awards|2026]]
+| rowspan="5" |"[[Stateside (song)|Stateside]]" {{small|(with [[PinkPantheress]])}}
+|[[MTV Video Music Award for Song of the Year|Song of the Year]]
+|{{nom}}
+| rowspan="5" style="text-align: center;" |<ref>{{Cite web |last=Grein |first=Paul |date=2026-08-18 |title=Madonna Leads 2026 MTV VMA Nominations: Full List |url=https://www.billboard.com/lists/2026-mtv-vma-nominations-list-madonna-video-music-awards/ |access-date=2026-08-19 |website=Billboard |language=en-US}}</ref>
+|-
+|[[MTV Video Music Award for Best Collaboration|Best Collaboration]]
+|{{nom}}
+|-
+|[[MTV Video Music Award for Best Dance|Best Dance]]
+|{{nom}}
+|-
+|[[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+|{{won}}
+|-
+|[[MTV Video Music Award for Best Visual Effects|Best Visual Effects]]
+|{{nom}}
+|-
+! scope="row"| [[MTV International|MTV Video Play Awards]]
+| 2016
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Winning Video
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.mtv.co.uk/news/u5zxhq/mtvs-most-played-videos-2016-sia-tops-the-list-with-cheap-thrills-but-who-else-is-up-there |title=MTV's Most Played Videos 2016: Sia Tops the List with "Cheap Thrills", But Who Else is Up There?|work=MTV.co.uk|date=December 20, 2016|access-date=May 14, 2017}}</ref>
+|-
+! scope="row" rowspan="2"| [[:sv:Musikexportpriset|Musikexportpriset]]
+| 2016
+| rowspan="3" | Herself
+| rowspan="2"| Special Mention
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=http://www.government.se/press-releases/2017/02/ann-linde-presents-governments-music-export-prize/ |title=Ann Linde presents Government's Music Export Prize|date=February 14, 2016|work=Government Offices of Sweden|access-date=October 14, 2017}}</ref>
+|-
+| 2017
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.regeringen.se/artiklar/2018/05/nomineringar-till-musikexportpriset-2017/ |title=Nomineringar till Musikexportpriset 2017|date=May 3, 2018|work=General Secretariat of the Government of Sweden|access-date=January 6, 2020}}</ref>
+|-
+! scope="row" rowspan="5"| [[Musikförläggarnas Pris]]
+| rowspan="3"| 2016
+| Breakthrough of the Year
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web|title=VINNARNA VID MUSIKFÖRLÄGGARNAS PRIS|url=http://www.musikindustrin.se/2016/11/12/vinnarna-vid-musikforlaggarnas-pris/ |publisher=Musikindustrin|access-date=November 15, 2019|language=sv}}</ref>
+|-
+| rowspan="2"| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Song of the Year
+| {{won}}
+|-
+| Most Streamed Song of the Year
+| {{won}}
+|-
+| 2017
+| "[[Ain't My Fault]]"
+| Song of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|title=Nominerade till Musikförläggarnas Pris 2017|url=https://news.cision.com/se/musikforlaggarna/r/nominerade-till-musikforlaggarnas-pris-2017,c2364117 |publisher=news.cision.com|access-date=November 15, 2019|language=sv}}</ref>
+|-
+| 2024
+| International Success of the Year
+| Herself
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|title=De är nominerade till Musikförläggarnas Pris 2024|url=https://musikforlaggarna.se/nyhet/de-ar-nominerade-till-musikforlaggarnas-pris-2024/ |date=October 17, 2024 |publisher=Musikförläggarnas|access-date=February 2, 2026|language=sv}}</ref>
+|-
+! scope="row" rowspan="10"| [[Nickelodeon Kids' Choice Awards]]
+| [[2014 Kids' Choice Awards|2014]]
+| rowspan="12" | Herself
+| Best Swedish Star
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://kca.nickelodeon.se/vinnare|title=2014 KCA Winners|work=Nickelodeon|url-status=dead|archive-url=https://web.archive.org/web/20140828191428/http://kca.nickelodeon.se/vinnare |archive-date=August 28, 2014}}</ref>
+|-
+| [[2015 Kids' Choice Awards|2015]]
+| Favorite Swedish Star
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://kca.nickelodeon.se/rosta?category=Favorite-Swedish-Star |title=Sveriges Favoritstjärna 2015|work=Nickelodeon|date=August 14, 2015|url-status=dead|archive-url=https://web.archive.org/web/20150403181353/http://kca.nickelodeon.se/rosta?category=Favorite-Swedish-Star |archive-date=April 3, 2015}}</ref>
+|-
+| [[2016 Kids' Choice Awards|2016]]
+| Favorite Swedish Star
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://kca.nickelodeon.se/vinnare |title=2016 KCA Winners|work=Nickelodeon|url-status=dead|archive-url=https://web.archive.org/web/20160330124714/http://kca.nickelodeon.se/vinnare |archive-date=March 30, 2016}}</ref>
+|-
+| rowspan="2"| [[2017 Kids' Choice Awards|2017]]
+| Favorite Swedish Star
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite news|url=https://frida.baaam.se/har-ar-alla-nominerade-till-kids-choice-awards-2017/|title=Här är alla nominerade till Kids Choice Awards 2017|work=frida.baam.se|access-date=November 16, 2019|language=sv}}{{Dead link|date=January 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|-
+| Favorite Global Music Star
+| {{nominated}}
+|-
+| rowspan="4"| [[2018 Kids' Choice Awards|2018]]
+| Favorite Swedish Star
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|title=ZARA LARSSON – FAVORITE SWEDISH STAR|url=https://www.ten.se/zara-larsson-favorite-swedish-star/ |publisher=Ten Music Group|access-date=November 16, 2019}}</ref>
+|-
+| Favorite Global Music Star
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.hollywoodreporter.com/lists/kids-choice-awards-complete-list-winners-2018-1089562/item/2018-kids-choice-awards-favorite-video-game-1087622 |title=Kids' Choice Awards: Complete List of Winners|author=<!--Staff writer(s)-->|date=March 24, 2018|work=The Hollywood Reporter|archive-url=https://web.archive.org/web/20180325232103/https://www.hollywoodreporter.com/lists/kids-choice-awards-complete-list-winners-2018-1089562/item/2018-kids-choice-awards-favorite-video-game-1087622 |archive-date=March 25, 2018|url-status=live|access-date=August 5, 2019}}</ref>
+|-
+| Favorite Norwegian Star
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://nickalive.blogspot.com/2018/02/nickelodeons-international-channels.html |title=Nickelodeon's International Channels Announce Their Local 2018 Kids' Choice Awards Nominees and Air Dates|work=NickALive!|date=November 16, 2019}}</ref>
+|-
+| Favorite Danish Star
+| {{nominated}}
+|-
+| [[2024 Kids' Choice Awards|2024]]
+| Favorite Global Music Star
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|last=Petski|first=Denise|title=Taylor Swift, Olivia Rodrigo, Beyoncé, Timothée Chalamet, Ayo Edebiri Among 2024 Kids' Choice Awards Nominees – Full List|url=https://deadline.com/2024/06/nickelodeon-kids-choice-awards-nominations-2024-full-list-taylor-swift-1235957982/|date=June 4, 2024|access-date=June 4, 2024|website=[[Deadline Hollywood]]}}</ref>
+|-
+! scope="row"| [[NME Awards|''NME'' Awards]]
+| [[NME Awards 2017|2017]]
+| Best New Artist
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.nme.com/news/music/beyonce-nominated-vo5-nme-awards-2017 |title=Beyoncé leads nominations for the VO5 NME Awards 2017|last=Daly|first=Rhian|date=January 12, 2017|access-date=January 13, 2017|work=NME}}</ref><br><ref>{{Cite web|url=https://www.billboard.com/articles/news/7693458/metallica-adele-bastille-pet-shop-boys-2017-nme-awards |title=Metallica, Adele, Bastille & Pet Shop Boys Win at 2017 NME Awards|last=Brandle|first=Lars|date=February 16, 2017|access-date=February 26, 2017|work=Billboard|url-status=live|archive-url=https://web.archive.org/web/20170227145952/http://www.billboard.com/articles/news/7693458/metallica-adele-bastille-pet-shop-boys-2017-nme-awards|archive-date=February 27, 2017}}</ref>
+|-
+!scope="row" rowspan="2"| [[NRJ Music Awards]]
+| rowspan="2"| [[2016 NRJ Music Awards|2016]]
+| [[NRJ Music Award|International Breakthrough of the Year]]
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|title=NRJ Music Awards 2016|publisher=NRJ Music Awards|url=http://www.nrj.fr/music-awards |language=French|access-date=September 29, 2016|archive-url=https://web.archive.org/web/20160929163645/http://www.nrj.fr/music-awards|archive-date=September 29, 2016}}</ref>
+|-
+| "[[This One's for You (David Guetta song)|This One's For You]]" {{small|(with [[David Guetta]])}}
+| International Song of the Year
+| {{nominated}}
+|-
+! scope="row" rowspan="16"| [[P3 Gold Awards]]
+| 2014
+| "[[Uncover (song)|Uncover]]"
+| Song of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://sverigesradio.se/sida/artikel.aspx?programid=2938&artikel=5722804 |title=Här är artisterna som är nominerade till P3 Guld 2014|work=sverigesradio.se|access-date=December 3, 2013|language=sv}}</ref>
+|-
+| 2015
+| rowspan="2" | Herself
+| Artist of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://sverigesradio.se/sida/artikel.aspx?programid=2938&artikel=6034097 |title=Här är artisterna som är nominerade till P3 Guld 2015|work=sverigesradio.se|access-date=December 2, 2014|language=sv}}</ref>
+|-
+| rowspan="2"| 2016
+| Artist of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://sverigesradio.se/sida/artikel.aspx?programid=2938&artikel=6314562 |title=Här är artisterna som är nominerade till P3 Guld 2016|work=sverigesradio.se|access-date=December 1, 2015|language=sv}}</ref>
+|-
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Song of the Year
+| {{won}}
+|-
+| rowspan="3"| 2017
+| rowspan="2"| Herself
+| Artist of the Year
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web|url=https://sverigesradio.se/sida/artikel.aspx?programid=2938&artikel=6573812 |title=Här är artisterna som är nominerade till P3 Guld 2017|work=sverigeradio.se|access-date=January 21, 2017|language=sv}}</ref>
+|-
+| Gold Microphone
+| {{nominated}}
+|-
+| "[[Ain't My Fault]]"
+| Song of the Year
+| {{nominated}}
+|-
+| rowspan="3"| 2018
+| ''[[So Good (Zara Larsson album)|So Good]]''
+| Album of the Year
+| {{nominated}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web|url=https://sverigesradio.se/sida/artikel.aspx?programid=2938&artikel=6833011 |title=Här är alla nominerade till P3 Guld 2018|work=sverigesradio.se|access-date=December 1, 2017|language=sv}}</ref>
+|-
+| "[[Symphony (Clean Bandit song)|Symphony]]" {{small|(with [[Clean Bandit]])}}
+| Song of the Year
+| {{nominated}}
+|-
+| Herself
+| Gold Microphone
+| {{nominated}}
+|-
+| 2019
+| "[[Ruin My Life]]"
+| Song of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://sverigesradio.se/sida/artikel.aspx?programid=3964&artikel=7099177 |title=Här är alla nominerade artister till P3 Guld 2019 |work=sverigesradio.se|access-date=November 16, 2019|language=sv}}</ref>
+|-
+| 2021
+| rowspan="2"|Herself
+| Artist of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://sverigesradio.se/sida/artikel.aspx?programid=3964&artikel=7616055 |title=Här är alla nominerade artister till P3 Guld 2021 |work=sverigesradio.se|access-date=December 7, 2020|language=sv}}</ref>
+|-
+| rowspan="2"|2023
+| Gold Microphone
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web|last=Edliden|first=Ann|url=https://www.aftonbladet.se/nojesbladet/musik/a/kEv5Va/efter-kritikstormen-de-kan-vinna-pa-p3-guld |title=Efter kritikstormen – de kan vinna på P3 Guld |work=Aftonbladet|access-date=September 22, 2024|language=sv}}</ref>
+|-
+| "[[Words (Alesso song)|Words]]"
+| Song of the Year
+| {{nom}}
+|-
+| rowspan="2"|2024
+| Herself
+| Artist of the Year
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web|url=https://www.aftonbladet.se/nojesbladet/musik/a/bg0Lqg/de-kan-fa-pris-pa-p3-guld |title=De kan få pris på P3 Guld – här är alla nominerade |work=Aftonbladet|access-date=September 22, 2024|language=sv}}</ref>
+|-
+| "[[Can't Tame Her]]"
+| Song of the Year
+| {{nom}}
+|-
+! scope="row"| [[Radio Disney Music Awards]]
+| [[2017 Radio Disney Music Awards|2017]]
+| "[[Never Forget You (Zara Larsson and MNEK song)|Never Forget You]]" {{small|(with [[MNEK]])}}
+| [[Radio Disney Music Award for Song to Dance to|Best Dance Track]]
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://www.eonline.com/news/833663/radio-disney-music-awards-2017-complete-list-of-nominations/ |title=Radio Disney Music Awards 2017: Complete List of Nominations|work=E! News|access-date=March 3, 2017|url-status=live|archive-url=https://web.archive.org/web/20170304015850/http://www.eonline.com/news/833663/radio-disney-music-awards-2017-complete-list-of-nominations |archive-date=March 4, 2017}}</ref>
+|-
+! scope="row" rowspan="24"| [[Rockbjörnen]]
+| rowspan="2"| 2013
+| rowspan="5" | Herself
+| Best Female Live Artist
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=http://www.posh24.se/heta_nyheter/hela_listan_har_ar_alla_vinnare_fran_rockbjornen_2013 |title=Hela listan! Här är alla vinnare från Rockbjörnen 2013!|work=posh24.se|date=August 29, 2013}}</ref>
+|-
+| Breakthrough of the Year
+| {{won}}
+|-
+| 2014
+| Best Female Live Artist
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web|url=http://www.posh24.se/rockbjornen/hela_listan_har_ar_stjarnorna_som_vann_arets_rockbjornen |title=Hela listan: Här är stjärnorna som vann årets Rockbjörnen!|work=posh24.se|date=August 29, 2014}}</ref>
+|-
+| rowspan="3"| 2015
+| Best Female Live Artist
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web|url=http://www.aftonbladet.se/nojesbladet/article21249372.ab |title=Här är alla vinnarna i Rockbjörnen|work=Aftonbladet|date=August 13, 2015}}</ref>
+|-
+| Special Award
+| {{won}}
+|-
+| Zara Larsson fans
+| Best Fans
+| {{nominated}}
+|-
+| rowspan="2"| 2016
+| Herself
+| Best Female Live Artist
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=http://www.aftonbladet.se/nojesbladet/article23356895.ab |title=Här är vinnarna i Rockbjörnen 2016 – och så var succégalan|work=Aftonbladet|date=August 17, 2016}}</ref>
+|-
+| Zara Larsson fans
+| Best Fans
+| {{nominated}}
+|-
+| rowspan="3"| 2017
+| Herself
+| Best Female Live Artist
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite web|url=http://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/eV374/zara-larsson-vinner-rockbjorn-for-arets-svenska-lat |title=Rockbjörnen 2017: Zara Larsson vinner "Årets svenska låt"|work=Aftonbladet|date=August 15, 2017}}</ref>
+|-
+| "[[Only You (Zara Larsson song)|Only You]]"
+| Best Swedish Song 
+| {{won}}
+|-
+| Zara Larsson fans
+| Best Fans
+| {{nominated}}
+|-
+| rowspan="2"| 2018
+| Herself
+| Best Female Live Artist
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/21eO4a/artisterna-om-att-bli-nominerade-i-rockbjornen-2018-ofattbart |title=2018 Rockbjörnen|work=Aftonbladet|date=July 10, 2018}}</ref>
+|-
+| Zara Larsson fans
+| Best Fans
+| {{nominated}}
+|-
+| rowspan="2"| 2019
+| Herself
+| Best Female Live Artist
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/K3a5E7/rockbjornen-2019--har-ar-alla-nominerade |title=2019 Rockbjörnen|work=Aftonbladet|date=July 9, 2019}}</ref>
+|-
+| Zara Larsson fans
+| Best Fans
+| {{nominated}}
+|-
+| 2020
+| "[[Like It Is (song)|Like It Is]]"
+| Best Foreign Song 
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/op4awm/rockbjornen-2020--allt-du-behover-veta|title=Rockbjörnen 2020 – allt du behöver veta|work=Aftonbladet|date=July 6, 2020}}</ref>
+|-
+| 2021
+| rowspan="5"|Herself
+| rowspan="5"|Female Artist of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.hant.se/noje/allt-om-rockbjornen-2021/7681771|title=Så blir Rockbjörnen 2021 – allt du vill veta om galan|work=Hänt|date=July 1, 2020}}</ref>
+|-
+| 2023
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite web|last=Månsson|first=Annie|url=https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/zEwyj4/rockbjornen-2023-alla-nominerade-artister|title=Rockbjörnen 2023: Alla nominerade artister inför årets gala|work=Aftonbladet|date=August 21, 2023|access-date=September 22, 2024}}</ref>
+|-
+| 2024
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://metromode.se/noje/rockbjornen-2024-vinnare/|title=Rockbjörnen 2024 – alla vinnare|work=Metro Mode|date=September 19, 2024|access-date=September 22, 2024}}</ref>
+|-
+| 2025
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://via.tt.se/pressmeddelande/4057343/rockbjornen-slog-rekord-unga-och-kvinnor-foljde-galan?publisherId=3236931&lang=sv|title=Rockbjörnen slog rekord – unga och kvinnor följde galan|work=Via TT|date=September 19, 2025|access-date=February 1, 2026|language=sv}}</ref>
+|-
+| rowspan=4|2026
+| {{won}}
+| style="text-align:center;" rowspan=4|<ref>https://www.aftonbladet.se/nojesbladet/musik/rockbjornen/a/j0Ke5A/rockbjornen-2026-nominerade-artister-latar</ref>
+|-
+| Zara Larsson fans
+| Best Fans
+| {{won}}
+|-
+| "[[Stateside (song)|Stateside]]" {{small|(with [[PinkPantheress]])}}
+| Best Foreign Song
+| {{won}}
+|-
+| "Puss Puss"
+| Best Swedish Song
+| {{nom}}
+|-
+! scope="row"| Rollers Music Awards
+| 2015
+| "[[Uncover (song)|Uncover]]"
+| Best Ballad of the Year
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://equipoaturollo.wordpress.com/2015/10/03/rollersmusicawards-2015/#more-747 |title=Rollers Music Awards 2015|work=Equipo A Tu Rollo|access-date=January 6, 2021}}</ref>
+|-
+! scope="row" rowspan="23"| Scandipop Awards
+| 2013
+| rowspan="3"| Herself
+| Scandipop's Brighttest New Hope
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=http://www.scandipop.co.uk/the-2013-scandipop-awards-the-winners/ |title=The 2013 Scandipop Awards: The Winners!|date=January 24, 2013|work=Scandipop|access-date=October 14, 2017}}</ref>
+|-
+| rowspan="4"| 2014
+| Best Female Artist
+| {{nominated}}
+| style="text-align:center;" rowspan="4"|<ref>{{Cite news|url=http://www.scandipop.co.uk/the-2014-scandipop-awards-the-winners/ |title=The 2014 Scandipop Awards: The Winners!|date=February 3, 2014|work=Scandipop|access-date=October 14, 2017}}</ref>
+|-
+| Best New Artist
+| {{won}}
+|-
+| "[[Uncover (song)|Uncover]]"
+| Best Single From a New Artist
+| {{won}}
+|-
+| ''[[Introducing (EP)|Introducing]]''
+| Best EP
+| {{nominated}}
+|-
+| rowspan="4"| 2015
+| Herself
+| Best Female Artist
+| {{nominated}}
+| style="text-align:center;" rowspan="4"|<ref>{{Cite news|url=http://www.scandipop.co.uk/the-2015-scandipop-awards-the-winners/ |title=The 2015 Scandipop Awards: The Winners!|date=January 16, 2015|work=Scandipop|access-date=October 14, 2017}}</ref>
+|-
+| ''[[1 (Zara Larsson album)|1]]''
+| Best Album
+| {{nominated}}
+|-
+| "[[Rooftop (song)|Rooftop]]"
+| Best Song Pop
+| {{nominated}}
+|-
+| "[[Weak Heart]]"
+| Best Ballad
+| {{nominated}}
+|-
+| rowspan="3"| 2016
+| Herself
+| Best Female Artist
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite news|url=http://www.scandipop.co.uk/the-2016-scandipop-awards-the-winners/ |title=The 2016 Scandipop Awards: The Winners!|date=January 12, 2016|work=Scandipop|access-date=October 14, 2017}}</ref>
+|-
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Best Song Pop
+| {{nominated}}
+|-
+| "[[Never Forget You (Zara Larsson and MNEK song)|Never Forget You]]" {{small|(with [[MNEK]])}}
+| Best Video
+| {{won}}
+|-
+| rowspan="5"| 2017
+| Herself
+| Best Female Artist
+| {{won}}
+| style="text-align:center;" rowspan="5"|<ref>{{Cite news|url=http://www.scandipop.co.uk/the-2017-scandipop-awards-the-winners/ |title=The 2017 Scandipop Awards: The Winners!|date=January 16, 2017|work=Scandipop|access-date=October 14, 2017}}</ref>
+|-
+| "[[Ain't My Fault]]"
+| Best Song Pop
+| {{won}}
+|-
+| "[[This One's for You (David Guetta song)|This One's for You]]" {{small|(with [[David Guetta]])}}
+| Best Dance Pop Song
+| {{won}}
+|-
+| rowspan="3" | Herself
+| Global Superstar
+| {{won}}
+|-
+| Social Heroe of the Year
+| {{won}}
+|-
+| rowspan="3"| 2018
+| Best Female Popstar
+| {{won}}
+| style="text-align:center;" rowspan="3"|<ref>{{Cite news|url=https://www.scandipop.co.uk/2018-scandipop-awards-winners/ |title=The 2018 Scandipop Awards: The Winners!|date=January 26, 2018|work=Scandipop|access-date=January 26, 2018}}</ref>
+|-
+| ''[[So Good (Zara Larsson album)|So Good]]''
+| Best Album
+| {{won}}
+|-
+| "[[Symphony (Clean Bandit song)|Symphony]]" {{small|(with [[Clean Bandit]])}}
+| Best Dance Pop Song
+| {{won}}
+|-
+| 2019
+| "[[Ruin My Life]]"
+| Pop Song of the Year
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.scandipop.co.uk/2019-scandipop-awards-nominations-voting-open/ |title=The 2019 Scandipop Awards: The Nominees! |date=December 26, 2018|work=Scandipop|access-date=December 25, 2018}}</ref>
+|-
+| 2020
+| "[[All the Time (Zara Larsson song)|All the Time]]"
+| Best Pop Song 
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.scandipop.co.uk/2020-scandipop-awards-winners/|title=The 2020 Scandipop Awards: The Winners! |date=February 5, 2020|work=Scandipop|access-date=February 5, 2020}}</ref>
+|-
+| 2021
+| "Säg mig var du står" {{small|(with [[Carola Häggkvist|Carola]])}}
+| Best Schlager Pop Song 
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://scandipop.co.uk/scandipop-awards-2021-nominations-voting-open/|title=Scandipop Awards 2021: The Nominations. Voting Open! |date=December 30, 2020|work=Scandipop|access-date=January 1, 2021}}</ref>
+|-
+! scope="row"| [[Spotify|Spotify Awards]]
+| 2020
+| rowspan="2"| Herself
+| Most-Streamed EDM Female Artist
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.nacionrex.com/musica/spotify-awards-200-nominados-categorias-finalistas-premios-20200219-0007.html|title=Conoce a todos los nominados a los Spotify Awards 2020|author=Reyes, Van|date=February 19, 2020|website=nacionrex.com|access-date=February 22, 2020|language=Spanish}}</ref>
+|-
+! scope="row"| [[Streamy Awards]]
+| [[7th Streamy Awards|2017]]
+| Breakthrough Artist
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|url=https://www.streamys.org/2017/08/announcing-the-nominations-for-the-7th-annual-streamys/|title=Announcing the Nominations for the 7th Annual Streamys|website=Streamy Awards|access-date=September 26, 2017|date=August 22, 2017|archive-date=September 5, 2018|archive-url=https://web.archive.org/web/20180905142552/https://www.streamys.org/2017/08/announcing-the-nominations-for-the-7th-annual-streamys/|url-status=dead}}</ref>
+|-
+! scope="row" rowspan="2"| [[Music Week|Sync Awards]]
+| rowspan="2"| 2016
+| "[[Lush Life (Zara Larsson song)|Lush Life]]"
+| Best Online / Viral Advert Song
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite news|url=http://www.musicweek.com/publishing/read/music-week-sync-awards-2016-finalists-revealed/066101 |title=Music Week Sync Awards 2016 finalists revealed|date=September 16, 2016|work=Music Week|access-date=October 14, 2017}}</ref>
+|-
+| Herself
+| International Breakout Project
+| {{won}}
+|-
+! scope="row" rowspan="3"| [[Teen Choice Awards]]
+| rowspan="2"| [[2016 Teen Choice Awards|2016]]
+| "[[Never Forget You (Zara Larsson and MNEK song)|Never Forget You]]" {{small|(with [[MNEK]])}}
+| [[Teen Choice Award for Choice Music – Break-Up Song|Choice Music: Break-Up Song]]
+| {{nominated}}
+| style="text-align:center;" rowspan="2"|<ref>{{Cite web|url=http://www.usmagazine.com/entertainment/news/teen-choice-awards-2016-all-the-nominees-and-winners-w431883 |title=Teen Choice Awards 2016 Nominations Announced: See the "First Wave" of Potential Winners|last=Takeda|first=Allison|work=Us Weekly|date=July 31, 2016|access-date=August 3, 2016|url-status=live|archive-url=https://web.archive.org/web/20160802185031/http://www.usmagazine.com/entertainment/news/teen-choice-awards-2016-all-the-nominees-and-winners-w431883 |archive-date=August 2, 2016}}</ref>
+|-
+| rowspan="2" | Herself
+| Choice Music: International Artist
+| {{nominated}}
+|-
+| [[2017 Teen Choice Awards|2017]]
+| [[Teen Choice Award for Choice Music – Breakout Artist|Choice Breakout Artist]]
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|last=Mahjouri|first=Shakiel|url=http://etcanada.com/news/247604/2017-teen-choice-awards-winners-list/ |archive-url=https://web.archive.org/web/20170816021903/http://etcanada.com/news/247604/2017-teen-choice-awards-winners-list/ |url-status=dead |archive-date=August 16, 2017 |title=2017 Teen Choice Awards Winners List!|publisher=Entertainment Tonight Canada|date=August 13, 2017|access-date=August 15, 2017}}</ref>
+|-
+! scope="row" rowspan=2| [[UK Music Video Awards]]
+| rowspan=2|2026
+| rowspan=2|"[[Stateside (song)|Stateside]]" {{small|(with [[PinkPantheress]])}}
+| Best Pop Video – UK 
+| {{pending}}
+| style="text-align:center;" rowspan=2|<ref>https://www.musicweek.com/talent/read/charli-xcx-leads-nominations-at-2026-uk-music-video-awards/095107</ref>
+|-
+| Best Styling in a Video
+| {{pending}}
+|-
+! scope="row"| [[WDM Radio Awards]]
+| 2017
+| "[[This One's for You (David Guetta song)|This One's For You]]" {{small|(with [[David Guetta]])}}
+| Best Global Track
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite web|title=WDM Radio Awards 2017|url=http://los40.com.mx/especiales/wdm-Radio-Awards/nominados-wdm.html?int=news-wdm-40mexico |website=LOS40|access-date=September 26, 2017|url-status=dead|archive-url=https://web.archive.org/web/20170307162620/http://los40.com.mx/especiales/wdm-Radio-Awards/nominados-wdm.html?int=news-wdm-40mexico |archive-date=March 7, 2017}}</ref>
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.imdb.com/name/nm3706357/awards List of awards and nominations] at the [[Internet Movie Database]]
+
+{{Zara Larsson}}
+
+{{DEFAULTSORT:Larsson, Zara}}
+[[Category:Lists of awards received by Swedish musician|Larsson, Zara]]
+[[Category:Zara Larsson|Awards]]

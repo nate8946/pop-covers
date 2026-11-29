@@ -1,0 +1,4182 @@
+{{Short description|none}}
+{{Infobox Musician Awards
+| name = Anitta
+| image = Anitta for Spotify.jpg
+| caption = Anitta in 2019.
+| wins = 335
+| nominations = 838
+| award1 = [[Brazilian Music Awards]]
+| award1W = 1
+| award1N = 4
+| award2 = [[Billboard Latin Music Awards]]
+| award2W = 0
+| award2N = 3
+| award3 = [[Latin American Music Awards]]
+| award3W = 4
+| award3N = 8
+| award4 = [[Latin Grammy Awards]]
+| award4W = 0
+| award4N = 10
+| award5 = [[Melhores do Ano]]
+| award5W = 4
+| award5N = 7
+| award6 = [[MTV Europe Music Awards]]
+| award6W = 9
+| award6N = 17
+| award7 = [[MTV Video Music Awards]]
+| award7W = 3
+| award7N = 5
+| award8 = [[Multishow Brazilian Music Award]]
+| award8W = 23
+| award8N = 60
+| award9 = [[Grammy Awards]]
+| award9W = 0
+| award9N = 2
+| iHeartRadio Music Social Star Award = 
+}}
+
+[[Anitta (singer)|Anitta]] is a Brazilian singer and songwriter. She has received several awards and nominations, including four [[Latin American Music Awards]], eight [[MTV Europe Music Awards]], three [[MTV Video Music Award]] and ten [[Latin Grammy Award]] nominations, and two [[Grammy Awards]] nominations. She has also received various Brazilian awards such as one [[Brazilian Music Awards]], four [[Melhores do Ano]], twenty three [[Multishow Brazilian Music Award]]s, eight [[Meus Prêmios Nick]] and nine [[MTV Millennial Awards Brazil]].
+
+She rose to national fame with the release of her single "[[Show das Poderosas]]" in 2013, for which she received two [[Multishow Brazilian Music Award]]s, including Video of the Year. In the following years she released three studio albums, ''[[Anitta (album)|Anitta]]'' in 2013, ''[[Ritmo Perfeito]]'' in 2014 and ''[[Bang! (Anitta album)|Bang!]]'' in 2015. In 2014, she received her first [[Latin Grammy]] nomination for [[Latin Grammy Award for Best Brazilian Song|Best Brazilian Song]] for "Zen", the same year the won her first [[MTV Europe Music Award]] for [[MTV Europe Music Award for Best Brazilian Act|Best Brazilian Act]], her first of five consecutive wins in the category.
+
+Between 2016 and 2019, she collaborated with several Latin American and American artists, releasing songs both in Spanish and Portuguese, including "[[Downtown (Anitta and J Balvin song)|Downtown]]" with Colombian singer [[J. Balvin]], which was nominated for the [[Latin Grammy Award for Best Urban Song]] in 2018 and "[[R.I.P. (Sofía Reyes song)|R.I.P.]]" with Mexican singer [[Sofia Reyes]] and British singer [[Rita Ora]], which won a [[Premio Lo Nuestro]] and a [[Latin American Music Award]].
+
+In 2019, she released her fourth studio album ''[[Kisses (album)|Kisses]]'', receiving a nomination for the [[Latin Grammy Award for Best Urban Music Album]]. In 2022, she released her fifth album ''[[Versions of Me]]'', the album was commercially successful and included the single "[[Envolver]]", Anitta's most successful single, garnering a [[Guinness World Record]] for being the first solo Latin artist to reach No.1 on Spotify. Additionally, the song won [[MTV Video Music Award for Best Latino Artist|Best Latin]] at the [[2022 MTV Video Music Awards]], making her the first Brazilian artist to win a [[MTV Video Music Award|VMA]].<ref>{{Cite news |url=https://los40.com/los40/2022/08/29/musica/1661765498_206232.html|title=Anitta Hace HIstoria en Los MTV VMA 2022 y Lo Celebra Cantada 'Envolver' de La Manera Más Sensual |last=Montes|first=Carolina|date=August 29, 2022 |work=Los40|access-date=August 29, 2022|language=es}}</ref>
+
+==Awards and nominations==
+{{Compact TOC|center=yes|name=no|j=|k=|o=|y=|x=|z=|allowtoc=yes}}
+{| class="wikitable sortable plainrowheaders" style="width: auto;"
+|-
+! scope="col" | Award
+! scope="col" | Year
+! scope="col" | Recipient(s) and nominee(s)
+! scope="col" | Category
+! scope="col" | Result
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+!scope="row" rowspan="1" | [[All Africa Music Awards]] {{Anchor|A}} 
+| [[All Africa Music Awards 2022|2022]]
+| rowspan="4" | [[Anitta (singer)|Anitta]]
+| Best Global Act
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |title=Premiados AFRIMA 2022 [1/2]: Brasil e Nigéria - Rádio Câmara |url=https://www.camara.leg.br/radio/programas/936253-premiados-afrima-2022-1-2-brasil-e-nigeria/ |access-date=2023-03-21 |website=Portal da Câmara dos Deputados |language=pt-br}}</ref>
+|-
+!scope="row" rowspan="1" |  [[American Music Awards]]
+| [[American Music Awards of 2022|2022]]
+| [[American Music Award for Favorite Latin Artist|Favorite Female Latin Artist]]
+| {{Won}}
+| style="text-align:center;"| <ref>{{cite web|url=https://variety.com/2022/music/news/american-music-awards-nominations-bad-bunny-1235402085/|title=American Music Awards Nominations: Bad Bunny Leads With Eight Nods, Followed by Beyoncé, Drake and Taylor Swift|last=Moreau|first=Jordan|work=[[Variety (magazine)|Variety]]|date=October 13, 2022|access-date=October 14, 2022|archive-url=https://web.archive.org/web/20221014041707/https://variety.com/2022/music/news/american-music-awards-nominations-bad-bunny-1235402085/|archive-date=October 14, 2022|url-status=live}}</ref>
+|-
+!scope="row" rowspan="2" |  APCA Trophy
+| 2013
+| Revelation singer
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |title=Anitta é eleita revelação de 2013 pela APCA |url=https://www.radiosatfm.com.br/blogue/anitta-e-eleita-revelacao-de-2013-pela-apca/ |access-date=2022-11-12 |website=Radio SAT FM |language=pt-BR}}</ref>
+|-
+| 2017
+| Artist of the Year
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |title=APCA escolhe os melhores de 2017 - 11/12/2017 - Ilustrada |url=http://www1.folha.uol.com.br/ilustrada/2017/12/1942551-apca-escolhe-os-melhores-de-2017.shtml |access-date=2022-11-12 |website=Folha de S.Paulo}}</ref>
+|-
+!scope="row" rowspan="12" |  Área VIP Award
+| rowspan="3" | 2018
+| "[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+| Hit of the Year
+| {{Nominated}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |date=2018-12-12 |title=Prêmio Área VIP - Vote nos Melhores da Mídia em 2018 |url=https://www.areavip.com.br/premio/melhores-da-midia-2018/ |access-date=2022-11-11 |website=Área VIP |language=pt-BR}}</ref>
+|-
+| rowspan="10"| Anitta
+| Best Singer
+| {{Nominated}}
+|-
+| rowspan="2" | VIP of the Year
+| {{Nominated}}
+|-
+| rowspan="2" | 2019
+| {{Won}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |date=2019-12-20 |title=Prêmio Área VIP – Vote nos Melhores da Mídia em 2019 |url=https://www.areavip.com.br/premio/melhores-da-midia-2019/ |access-date=2022-11-11 |website=Área VIP |language=pt-BR}}</ref>
+|-
+| rowspan="2" | Best Singer
+| {{Won}}
+|-
+| rowspan="2" | 2020
+| {{Nominated}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |date=2020-12-22 |title=Prêmio Área VIP – Vote nos Melhores da Mídia em 2020 |url=https://www.areavip.com.br/premio/melhores-da-midia-2020/ |access-date=2022-11-11 |website=Área VIP |language=pt-BR}}</ref>
+|-
+| rowspan="2" | VIP of the Year
+| {{Nominated}}
+|-
+| rowspan="2" | 2021
+| {{Nominated}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |date=2022-01-21 |title=Confira os Vencedores do "Prêmio Área VIP – Melhores da Mídia 2021" |url=https://www.areavip.com.br/premio/vencedores-premio-area-vip-melhores-da-midia-2021/ |access-date=2022-11-11 |website=Área VIP |language=pt-BR}}</ref>
+|-
+| rowspan="2" | Best Singer
+| {{Nominated}}
+|-
+| rowspan="3" | 2022
+| {{Nominated}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |last=Fernandes |first=Wandreza |date=2022-12-21 |title=Prêmio Área VIP - Melhores da Mídia 2022 – VOTE! |url=https://www.areavip.com.br/premio/melhores-da-midia-2022/ |access-date=2022-12-22 |website=Área VIP |language=pt-BR}}</ref>
+|-
+| VIP of the Year
+| {{Nominated}}
+|-
+| "[[Envolver]]"
+| Hit of the Year 
+| {{Nominated}}
+|-
+!scope="row" rowspan="1" | [[ASCAP Award]]
+| 2019
+| "[[Machika]]" {{small|(with [[J Balvin]] and Jeon)}}
+| Winning Song
+| {{won}}
+| style="text-align:center;"| <ref>{{Cite web |url=https://www.ascap.com/news-events/awards/2019/latin-awards |title=El Premio ASCAP 2019 |website=ASCAP |access-date=March 6, 2019}}</ref>
+|-
+!scope="row" rowspan="2" |[[Asian Pop Music Awards]]
+| rowspan="2" |2023
+| rowspan="2" |"[[Back for More (Tomorrow X Together and Anitta Song)|Back for More]]"  {{small|(with [[Tomorrow X Together]])}}
+|Best Collaboration
+|{{Nominated}}
+| style="text-align:center;" rowspan="2" |<ref>{{Cite web |last=Sai |first=Aishwarya |date=2023-11-30 |title=From BTS' V to Straykids: A complete list of KPop nominations at Asian Pop Music Awards 2023 |url=https://www.sportskeeda.com/pop-culture/from-bts-v-straykids-a-complete-list-kpop-nominations-asian-pop-music-awards-2023 |access-date=2023-12-03 |website=www.sportskeeda.com |language=en-us}}</ref>
+|-
+|Best Producer
+|{{Nominated}}
+|-
+!scope="row" rowspan="1" | Band Folia Trophy {{Anchor|B}} 
+| 2020
+| "Contatinho"
+| Carnival Music
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |title=Bahia Folia: 'O Mundo Vai', de Ivete Sangalo, é eleita música do carnaval 2020 |url=https://g1.globo.com/ba/bahia/carnaval/2020/noticia/2020/02/26/pesquisa-bahia-folia-divulga-a-musica-vencedora-do-carnaval-2020.ghtml |access-date=2022-11-12 |website=G1 |date=26 February 2020 |language=pt-br}}</ref>
+|-
+!scope="row" rowspan="1" | [[Amazon Music|Best of the Year Amazon Music]]
+| 2022
+| rowspan="5" | Anitta
+| Best of 2022 - POP
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |date=2022-12-09 |title=Melhores do Ano: Amazon Music elege os artistas e podcasts que mais se destacaram em 2022 |url=https://www.tudocelular.com/android/noticias/n199418/melhores-do-ano-amazon-music-elege-os-artistas-e-podcasts-que-mais-se-destacaram-em-2022.html |access-date=2023-01-09 |website=TudoCelular.com |language=pt-br}}</ref>
+|-
+! rowspan="3" scope="row" | [[Billboard Latin Music Awards]]
+| [[2019 Billboard Latin Music Awards|2019]]
+| Social Artist of the Year
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite magazine |url=https://www.billboard.com/music/latin/ozuna-leads-2019-billboard-latin-music-awards-finalists-complete-list-8497865/ |title=Ozuna Leads 2019 Billboard Latin Music Awards Finalists: Complete List of Nominees |last=Cobo |first=Leila |date=12 February 2019 |magazine=Billboard |access-date=21 February 2019}}</ref>
+|-
+| [[2022 Billboard Latin Music Awards|2022]]
+| rowspan="2" | [[Billboard Latin Music Award for Hot Latin Songs Artist of the Year|Hot Latin Songs Artist of the Year, Female]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite magazine|url=https://www.billboard.com/music/latin/2022-billboard-latin-music-awards-nominations-1235127837/|title=Bad Bunny Tops 2022 Billboard Latin Music Awards Finalists: Complete List|magazine=Billboard|first=Griselda|last=Flores|date=August 18, 2022|accessdate=August 19, 2022}}</ref>
+|-
+| [[2024 Billboard Latin Music Awards|2024]]
+|{{nom}}
+|<ref>{{Cite magazine |last=Ratner-Arias |first=Sigal |date=2024-09-12 |title=Karol G Tops 2024 Billboard Latin Music Awards Finalists: Complete List |url=https://www.billboard.com/music/latin/billboard-latin-music-awards-2024-finalists-complete-list-1235772510/ |access-date=2024-09-12 |magazine=Billboard |language=en-US}}</ref>
+|-
+! scope="row" |[[Billboard Latin Women in Music|Billboard Latin Woman in Music]]
+|[[Billboard Latin Women in Music|2025]]
+|Vanguard Award
+|{{Yes2|Honored}}
+|<ref>{{Cite magazine |last=Raygoza |first=Isabela |date=2025-04-23 |title=Anitta Opens Up About the Woman Behind the Superstar: 'We Need to Embrace All Parts of Ourselves' |url=https://www.billboard.com/music/latin/anitta-latin-women-in-music-2025-interview-1235946447/#:~:text=As%20the%20recipient%20of%20the,a%20league%20of%20her%20own. |access-date=2025-04-25 |magazine=Billboard |language=en-US}}</ref>
+|-
+! rowspan="1" scope="row" |[[BMI Latin Awards]]
+|2026
+|"[[Bellakeo]]" <small>(with [[Peso Pluma]])</small>
+|Songwriters & Publishers of the Most-Performed Songs of the Year
+|{{Yes2|Honored}}
+|<ref>{{Cite web |title=BMI Latin Awards 2026 {{!}} BMI Awards |url=https://awards.bmi.com/show/latin-2026 |access-date=2026-03-26 |website=BMI.com |language=en}}</ref>
+|-
+! rowspan="4" scope="row" |[[Brazilian Music Awards]]
+| rowspan="2" |[[2023 Brazilian Music Awards|2023]]
+|''[[Versions of Me]]''
+|Release in a Foreign Language
+|{{Nominated}}
+| style="text-align:center;" rowspan="2" |<ref>{{Cite web |title=Indicações do 30º Prêmio da Música Brasileira refletem pulverização do mercado fonográfico |url=https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2023/04/25/indicacoes-do-30o-premio-da-musica-brasileira-refletem-pulverizacao-do-mercado-fonografico.ghtml |access-date=2023-04-26 |website=G1 |date=25 April 2023 |language=pt-br}}</ref>
+|-
+|"Tropa"
+|Audiovisual Project
+|{{nom}}
+|-
+| [[2024 Brazilian Music Awards|2024]]
+| ''[[Funk Generation|Funk Generation: A Favela Love Story]]''
+| rowspan="2"|Release in a Foreign Language
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.premiodamusica.com.br/premiado/anitta|title=Brazilian Music Awards – Awarded Artists – Anitta|website=Prêmio da Música Brasileira|language=pt-br}}</ref>
+|-
+| [[2025 Brazilian Music Awards|2025]]
+| ''[[Funk Generation]]''
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|title=Veja os indicados ao Prêmio BTG Pactual da Música Brasileira 2025|trans-title=See the nominees for the 2025 BTG Pactual Brazilian Music Awards|url=https://billboard.com.br/veja-os-indicados-ao-premio-btg-pactual-da-musica-brasileira-2025/|website=[[Billboard Brasil]]|language=pt-br}}</ref>
+|-
+!scope="row" rowspan="2" | Cariocas do Ano Awards {{Anchor|C}} 
+| 2016
+| rowspan="2" | Anitta
+| Singer of the Year
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |date=2016-12-07 |title=Confira a lista de vencedores do Prêmio Cariocas do Ano |url=https://www.ofuxico.com.br/noticias/confira-a-lista-de-vencedores-do-premio-cariocas-do-ano/ |access-date=2022-11-11 |website=OFuxico |language=pt-br}}</ref>
+|-
+| 2022
+| Carioca of the Year
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |title=Cariocas do ano: Anitta é a vencedora na categoria música |url=https://vejario.abril.com.br/beira-mar/anitta-carioca-do-ano-musica/ |access-date=2022-12-17 |website=VEJA RIO |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="2" | CarnaUOL Trophy
+| rowspan="2" | 2019
+| "[[Bola Rebola]]" {{small|(with [[J Balvin]] and Tropkillaz)}}
+| rowspan="2" | Summer Hit at Carnival
+| {{Nominated}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |title=Campeã! "Eu Vou Tu Vai" vence o Troféu CarnaUOL Hit do Verão 2019 |url=https://noticias.uol.com.br/carnaval/2019/noticias/redacao/2019/03/06/campea-eu-vou-tu-vai-vence-o-trofeu-carnauol-hit-do-verao-2019.htm |access-date=2022-11-12 |website=noticias.uol.com.br |language=pt-br}}</ref>
+|-
+| "Terremoto" {{small|(with [[Kevinho]])}}
+| {{Nominated}}
+|-
+! rowspan="28" scope="row" | Capricho Awards
+| rowspan="2" | 2014
+| "Cobertor"
+| Best National Clip
+| {{Nominated}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |title=Vencedores Capricho Awards 2014 |url=https://capricho.abril.com.br/entretenimento/vencedores-capricho-awards-2014/ |access-date=2023-03-22 |website=Capricho |language=pt-BR}}</ref>
+|-
+| rowspan="2" | Anitta
+| rowspan="2" | Best National Singer
+| {{Nominated}}
+|-
+| rowspan="3" | 2015
+| {{Won}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |title=Vencedores Capricho Awards 2015 |url=https://capricho.abril.com.br/entretenimento/vencedores-capricho-awards-2015/ |access-date=2022-11-11 |website=Capricho |language=pt-BR}}</ref>
+|-
+| rowspan="2" | "[[Deixa Ele Sofrer]]"
+| Best National Clip
+| {{Won}}
+|-
+| rowspan="2" | National Hit
+| {{Nominated}}
+|-
+| rowspan="4" | 2016
+| rowspan="2" | "[[Sim ou Não]]" {{small|(featuring [[Maluma]])}}
+| {{Won}}
+| style="text-align:center;" rowspan="4"| <ref>{{Cite web |title=Capricho Awards 2016: veja a lista completa dos vencedores |url=https://capricho.abril.com.br/entretenimento/capricho-awards-2016-veja-a-lista-completa-dos-vencedores/ |access-date=2022-11-11 |website=Capricho |language=pt-BR}}</ref>
+|-
+| Best National Clip
+| {{Nominated}}
+|-
+| rowspan="5" |Anitta
+| Best National Style
+| {{Nominated}}
+|-
+| Best National Singer
+| {{Won}}
+|-
+| rowspan="12" |2017
+| National Artist
+| {{Won}}
+| rowspan="12" style="text-align:center;" | <ref>{{Cite web |title=Saiu a lista de vencedores do Capricho Awards 2017! |url=https://capricho.abril.com.br/entretenimento/saiu-a-lista-de-vencedores-do-capricho-awards-2017/ |access-date=2022-11-11 |website=Capricho |language=pt-BR}}</ref>
+|-
+| National Crush
+| {{Nominated}}
+|-
+| National Fashionista
+| {{Nominated}}
+|-
+|"[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+| rowspan="3" | Best National Clip
+| {{Won}}
+|-
+| rowspan="3" |"[[Sua Cara]]" <small>(with [[Major Lazer]] & [[Pabllo Vittar]])</small>
+|-
+| {{Nominated}}
+|-
+| rowspan="6" |Best Hit with Anitta
+|{{Nominated}}
+|-
+|"[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+| {{Won}}
+|-
+| "Loka" | "Loka"
+| {{Nominated}}
+|-
+| "Will I See You" | "Will I See You"
+| {{Nominated}}
+|-
+|"[[Paradinha (song)|Paradinha]]"
+| {{Nominated}}
+|-
+|"[[Você Partiu Meu Coração]]"
+| {{Nominated}}
+|-
+| rowspan="4" | 2020
+| rowspan="2" | Anitta
+| National Artist
+| {{Won}}
+| style="text-align:center;" rowspan="4"| <ref>{{Cite web |title=Você escolheu! Saiba quem são os vencedores do CH Awards 2020 |url=https://capricho.abril.com.br/entretenimento/vencedores-do-ch-awards-2020/ |access-date=2022-11-11 |website=Capricho |language=pt-BR}}</ref>
+|-
+| Brazil Icon
+| {{Nominated}}
+|-
+| Anitta and Gessica Kayane 
+| Best Friends
+| {{Nominated}}
+|-
+| "[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| Feat of the Year
+| {{Won}}
+|-
+| rowspan="3" | 2022
+| Anitta
+| National Artist
+| {{Nominated}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |title=CH Awards 2022: confira a lista completa de vencedores |url=https://capricho.abril.com.br/entretenimento/ch-awards-2022-confira-a-lista-completa-de-vencedores/ |access-date=2022-12-17 |website=Capricho |language=pt-BR}}</ref>
+|-
+| "[[Envolver]]"
+| Hit of the Year 
+| {{Won}}
+|-
+| ''[[Versions of Me]]''
+| Album of the Year
+| {{Won}}
+|-
+! rowspan="2" scope="row" |[[Clubbing TV|Clubbing TV Awards France]]
+|2024
+|"Used to Be"
+|Best Highlight of the Week Video
+|{{Won}}
+|<ref>{{Cite web |title=CLUBBING TV AWARDS 6TH EDITION |url=https://clubbingtv.com/awards/ |access-date=2024-02-08 |website=Clubbing TV |language=en-US}}</ref>
+|-
+|2025
+|"[[Funk Rave]]"
+|Best Crossover Music Video
+|{{Won}}
+|<ref>{{Cite web |title=CLUBBING TV AWARDS 7TH EDITION |url=https://clubbingtv.com/awards/ |access-date=2025-04-12 |website=Clubbing TV |language=en-US}}</ref>
+|-
+!scope="row" rowspan="16" | CONTIGO! Online Award
+| rowspan="7" | 2017
+| Anitta
+| Best Female Singer
+| {{Nominated}}
+| style="text-align:center;" rowspan="7"| <ref>{{Cite web |date=2018-01-12 |title=Conheça os vencedores do Prêmio CONTIGO! Online |url=https://contigo.uol.com.br/noticias/ultimas/conheca-os-vencedores-do-premio-contigo-online.phtml |access-date=2022-11-11 |website=Contigo! |language=pt-br}}</ref>
+|-
+| "[[Sua Cara]]" <small>(with [[Major Lazer]] & [[Pabllo Vittar]])</small>
+| rowspan="4" | Hit of the Year
+| {{Won}}
+|-
+| "[[Paradinha (song)|Paradinha]]"
+| {{Nominated}}
+|-
+| "Loka"
+| {{Nominated}}
+|-
+| "[[Você Partiu Meu Coração]]"
+| {{Nominated}}
+|-
+| "[[Downtown (Anitta and J Balvin song)|Downtown]]" <small>(with [[J. Balvin]])</small>
+| rowspan="2" | Best Clip
+| {{Nominated}}
+|-
+| "[[Sua Cara]]" <small>(with [[Major Lazer]] & [[Pabllo Vittar]])</small>
+| {{Nominated}}
+|-
+| 2018
+| rowspan="2" | Anitta
+| rowspan="2" | Best Female Singer
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |date=2019-03-01 |title=Confira os vencedores do Prêmio Contigo! Online 2018 |url=https://contigo.uol.com.br/noticias/ultimas/confira-os-vencedores-do-premio-contigo-online-2018.phtml |access-date=2022-11-11 |website=Contigo! |language=pt-br}}</ref>
+|-
+| rowspan="3" | 2019
+| {{Won}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |date=2020-01-13 |title=Prêmio Contigo! Online 2019 - Veja a lista completa dos vencedores |url=https://contigo.uol.com.br/noticias/exclusivas/premio-contigo-online-2019-veja-a-lista-completa-dos-vencedores.phtml |access-date=2022-11-11 |website=Contigo! |language=pt-br}}</ref>
+|-
+| Anittinha's Club
+| Best Children's Program
+| {{Nominated}}
+|-
+| "[[Onda Diferente]]" {{small|(with [[Ludmilla (singer)|Ludmilla]] and [[Snoop Dogg]])}}
+| Hit of the Year
+| {{Nominated}}
+|-
+| rowspan="3" | 2020
+| rowspan="2" | Anitta
+| Best Female Singer
+| {{Nominated}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |date=2020-12-21 |title=Prémio Contigo! 2020: Veja a lista completa dos vencedores |url=https://contigo.uol.com.br/noticias/exclusivas/premio-contigo-2020-veja-a-lista-completa-dos-vencedores.phtml |access-date=2022-11-11 |website=Contigo! |language=pt-br}}</ref>
+|-
+| Best TikToker
+| {{Nominated}}
+|-
+| "[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| Best Song of the Year
+| {{Nominated}}
+|-
+| rowspan="2" | 2022
+| "[[Envolver]]"
+| Song of the Year
+| {{Nominated}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |first=Gustavo |last=Assumpção |date=2023-01-17 |title=PRÊMIO CONTIGO! 2022: Confira a lista completa dos vencedores |url=https://contigo.uol.com.br/noticias/premio-contigo-online/premio-contigo-2022-confira-lista-completa-dos-vencedores.phtml |access-date=2023-01-18 |website=Contigo! |language=pt-br}}</ref>
+|-
+| Anitta
+| Best Female Singer
+| {{Won}}
+|-
+!scope="row" rowspan="1" | Correio Folia Thophy
+| 2023
+| "Ai Papai"
+| Carnival Music
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |last=Moura |first=Gabriel |date=2023-02-09 |title=CORREIO FOLIA: Vote no prêmio que define melhor música do Carnaval 2023 |url=https://www.correio24horas.com.br/noticia/nid/correio-folia-vote-no-premio-que-define-melhor-musica-do-carnaval-2023/ |access-date=2023-02-16 |website=Jornal Correio |language=pt-BR |archive-date=2023-02-16 |archive-url=https://web.archive.org/web/20230216012302/https://www.correio24horas.com.br/noticia/nid/correio-folia-vote-no-premio-que-define-melhor-musica-do-carnaval-2023/ |url-status=dead }}</ref>
+|-
+!scope="row" rowspan="2" | daf BAMA MUSIC AWARDS {{Anchor|D}} 
+| rowspan="2" | 2018
+| rowspan="2" | Anitta
+| Best Brazilian Act
+| {{Won}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |title=daf BAMA MUSIC AWARDS |url=https://www.bama-music-awards.org/ |access-date=2022-11-10 |website=bama-music-awards |language=en}}</ref>
+|-
+| BAMA's Best Female
+| {{Nominated}}
+|-
+!scope="row" rowspan="1" | Danado de Bom Trophy
+| 2018
+| "Romance com Safadeza"
+| Hit do São João
+| {{Nominated}}
+|
+|-
+!scope="row" rowspan="1" |Deezer Monitor Music Awards
+|2021
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|Best Female Pop Song
+|{{Nominated}}
+|<ref>{{Cite web |title=:: monitor Music Awards 2021 :: |url=https://monitormusicawards.com/21/ |access-date=2023-07-05 |website=monitormusicawards.com}}</ref>
+|-
+!scope="row" rowspan="1" | Digital Music Experience Awards
+| 2015
+| "[[Na Batida]]"
+| Top Ringback Tone
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |date=2015-11-14 |title=Aline Barros vence Ivete Sangalo, Anitta, Padre Fábio de Melo e ganha DMX Awards 2015 |url=https://folhanobre.com.br/2015/11/14/aline-barros-vence-ivete-sangalo-anitta-padre-fabio-de-melo-e-ganha-dmx-awards-2015/8149/ |access-date=2022-11-10 |website=Folha Nobre |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="6" | DNA da Balada Awards
+| rowspan="3" | 2015
+| Anitta
+| Best National Female Singer
+| {{Nominated}}
+| style="text-align:center;" rowspan="6"| <ref>{{Cite web |title=Confira quem foram os vencedores do segundo premio dna da balada |url=https://www.dnadabalada.com.br/acontece/confira-quem-foram-os-vencedores-do-segundo-premio-dna-da-balada/}}</ref>
+|-
+| rowspan="2" | "[[Bang (Anitta song)|Bang]]"
+| Best National Music
+| {{Nominated}}
+|-
+| Best National Clip
+| {{Won}}
+|-
+| rowspan="3" | 2016
+| "[[Sim ou Não]]" {{small|(featuring [[Maluma]])}}
+| Best National Production Clip
+| {{Won}}
+|-
+| rowspan="4" | Anitta
+| Best Snapchat
+| {{Nominated}}
+|-
+| Best National Female Singer
+| {{Nominated}}
+|-
+!scope="row" rowspan="1" | Domínio Teen Awards
+|2020
+|Featured Artist 2020
+|{{Won}}
+|<ref>{{Cite web |date=2023-07-02 |title=Tudo sobre Anitta |url=https://www.ofuxico.com.br/famosos/anitta-tudo-sobre/ |access-date=2023-07-05 |website=OFuxico |language=pt-br}}</ref>
+|-
+!scope="row" rowspan="1" | Empreende Brazil Conference {{Anchor|E}}
+| 2019
+| Revelation Lecture Award
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |title=Empreende Brazil Conference. |url=https://empreendebrazil.com.br/programacao/}}</ref>
+|-
+!scope="row" rowspan="5" | Extra de Televisão Awards
+| 2013
+| "[[Meiga e Abusada]]"
+| rowspan="5" | Best Musical Theme
+| {{Nominated}}
+| style="text-align:center;" rowspan="5"| <ref>{{Cite web |title=Prêmio do Jornal Extra Online |url=https://extra.globo.com/tv-e-lazer/premio-extra-tv/ |access-date=2023-03-22 |website=extra.globo.com |language=pt-BR}}</ref>
+|-
+| 2014
+| "Zen"
+| {{Nominated}}
+|-
+| 2015
+| "[[Na Batida]]"
+| {{Nominated}}
+|-
+| 2016
+| "[[Totalmente Demais]]"
+| {{Nominated}}
+|-
+| 2017
+| "[[Essa Mina é Louca|Essa Mina É Louca]]"
+| {{Nominated}}
+|-
+! rowspan="22" scope="row" | F5 Awards  {{Anchor|F}}
+| rowspan="2" | 2014
+| "[[Na Batida]]"
+| Hit of the Year
+| {{Won}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |date=2014-12-19 |title=Confira a lista completa de vencedores da primeira edição do Prêmio F5 |url=https://f5.folha.uol.com.br/celebridades/2014/12/1565021-confira-a-lista-completa-de-vencedores-da-primeira-edicao-do-premio-f5.shtml |access-date=2022-11-11 |website=F5 |language=pt-BR}}</ref>
+|-
+| rowspan="4" | Anitta
+| Female Singer of the Year
+| {{Won}}
+|-
+| 2015
+| "Kitty" of the Year
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |date=2015-12-01 |title=Prêmio F5 celebra melhores do ano na TV e internet; conheça os indicados e vote |url=https://f5.folha.uol.com.br/televisao/2015/12/1713293-premio-f5-celebra-melhores-do-ano-na-tv-e-internet-conheca-os-indicados-e-vote.shtml |access-date=2022-11-11 |website=F5 |language=pt-BR}}</ref>
+|-
+| rowspan="3" | 2017
+| Female Singer of the Year
+| {{Nominated}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |date=2018-01-03 |title=Prêmio 'F5': Conheça os vencedores de 2017 |url=https://f5.folha.uol.com.br/celebridades/2018/01/premio-f5-conheca-os-vencedores-de-2017.shtml |access-date=2022-11-11 |website=F5 |language=pt-BR}}</ref>
+|-
+| Sexiest Woman
+| {{Nominated}}
+|-
+| "[[Paradinha (song)|Paradinha]]"
+| rowspan="2" | Hit of the Year
+| {{Nominated}}
+|-
+| rowspan="3" | 2018
+| "Romance com Safadeza"
+| {{Nominated}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |date=2018-12-22 |title=Vencedores do Prêmio F5 2018 |url=https://fotografia.folha.uol.com.br/galerias/1620575177312389-vencedores-do-premio-f5-2018 |access-date=2022-11-11 |website=Fotografia - Folha de S.Paulo |language=pt-BR}}</ref>
+|-
+| rowspan="4" | Anitta
+| Best Singer or Duo
+| {{Won}}
+|-
+| rowspan="2" | Sexiest Woman
+| {{Won}}
+|-
+| rowspan="5" | 2019
+| {{Won}}
+| style="text-align:center;" rowspan="5"| <ref>{{Cite web |date=2019-11-19 |title=Prêmio F5: Veja indicados e vote nos principais destaques do entretenimento em 2019 |url=https://f5.folha.uol.com.br/premio-f5/2019/11/premio-f5-veja-indicados-e-vote-nos-principais-destaques-do-entretenimento-em-2019.shtml |access-date=2022-11-11 |website=F5 |language=pt-BR}}</ref>
+|-
+| Female Singer of the Year
+| {{Nominated}}
+|-
+| "[[Onda Diferente]]" {{small|(with [[Ludmilla (singer)|Ludmilla]] and [[Snoop Dogg]])}}
+| Hit of the Year
+| {{Won}}
+|-
+| Anitta and [[Ludmilla (singer)|Ludmilla]]
+| rowspan="3" | Gossip of the Year
+| {{Won}}
+|-
+| Anitta, Pedro Scooby e [[Luana Piovani]]
+| {{Nominated}}
+|-
+| rowspan="4" | 2020
+| Anitta and Leo Dias
+| {{Won}}
+| style="text-align:center;" rowspan="4"| <ref>{{Cite web |date=2020-11-24 |title=Prêmio F5: Veja indicados e vote nos principais destaques do entretenimento em 2020 |url=https://f5.folha.uol.com.br/premio-f5/2020/11/premio-f5-veja-indicados-e-vote-nos-principais-destaques-do-entretenimento-em-2020.shtml |access-date=2022-11-11 |website=F5 |language=pt-BR}}</ref>
+|-
+| Anitta
+| Female Singer of the Year
+| {{Won}}
+|-
+| "Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+| rowspan="2" | Hit of the Year
+| {{Nominated}}
+|-
+| "[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| {{Won}}
+|-
+| rowspan="3" | 2021
+| rowspan="2" | Anitta
+| Female Singer of the Year
+| {{Nominated}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |date=2021-11-16 |title=Prêmio F5: Veja indicados e vote nos destaques do entretenimento em 2021 |url=https://f5.folha.uol.com.br/premio-f5/2021/11/premio-f5-veja-indicados-e-vote-nos-destaques-do-entretenimento-em-2021.shtml |access-date=2022-11-11 |website=F5 |language=pt-BR}}</ref>
+|-
+| Sexiest Woman
+| {{Nominated}}
+|-
+| "[[Girl from Rio (song)|Girl from Rio]]"
+| Song of the Year
+| {{Nominated}}
+|-
+|2024
+| rowspan="5" |Anitta
+|Musical Artist of the Year
+|{{Won}}
+|<ref>{{Cite web |date=2024-12-19 |title=Prêmio F5: Confira a lista de todos os vencedores da edição 2024 da premiação |url=https://f5.folha.uol.com.br/premio-f5/2024/12/premio-f5-confira-a-lista-de-todos-os-vencedores-da-edicao-2024-da-premiacao.shtml |access-date=2025-01-29 |website=F5 |language=pt-BR}}</ref>
+|-
+! rowspan="1" scope="row" | Fans Choice Awards Mexico
+| 2023
+|  Urban Female Artist
+|{{Won}}
+| style="text-align:center;" | <ref>{{Cite web |last=fchamx |date=2023-03-16 |title=GANADORES FANS CHOICE AWARDS 2023 |url=https://fanschoice.io/ganadores-fanschoiceawards-2023/ |access-date=2023-03-16 |website=FANS CHOICE AWARDS ® {{!}} Premios de Música {{!}} NFT Blockchain |language=es}}</ref>
+|-
+!scope="row" rowspan="1" | Faz Diferença Award
+| 2018
+| Second Notebook: Music
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |date=2018-03-28 |title=Prêmio Faz Diferença: 'Sempre quis usar o entretenimento para mostrar coisas importantes às crianças', diz Anitta |url=https://oglobo.globo.com/politica/premio-faz-diferenca-sempre-quis-usar-entretenimento-para-mostrar-coisas-importantes-as-criancas-diz-anitta-22537165 |access-date=2022-11-11 |website=O Globo |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="7" |Flame Roem World Award
+| rowspan="7" |2021
+|Brazilian Singer of the Year
+|{{Won}}
+| rowspan="7" |
+|-
+|Artist of the Year
+|{{Nominated}}
+|-
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|Brazilian Video of the Year
+|{{Won}}
+|-
+|Anitta and [[Juliette (Brazilian singer)|Juliette]]
+|2021 Shipp
+|{{Won}}
+|-
+|[[Anitters]]
+|Brazilian Fandom of the Year
+|{{Nominated}}
+|-
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|Collaboration of the Year
+|{{Nominated}}
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|International Song of the Year
+|{{Nominated}}
+|-
+! rowspan="5" scope="row" |Febre Teen Awards
+| 2014
+| rowspan="3" |Anitta
+| rowspan="2" |Brazilian Artist of the Year
+| {{Nominated}}
+| style="text-align:center;" | <ref>{{Cite web |title=Confira os ganhadores da edição de 2014! – Prêmio Febre Teen |url=http://97.74.211.37/premiofebreteen.com.br/2014-2/ |access-date=2022-11-11 |language=en-US}}</ref>
+|-
+| rowspan="4" |2016
+| {{Nominated}}
+| rowspan="4" style="text-align:center;" |  <ref>{{Cite web |title=Confira os vencedores do Prêmio Febre Teen 2016! – Prêmio Febre Teen |url=http://97.74.211.37/premiofebreteen.com.br/vencedores2016/ |access-date=2022-11-11 |language=en-US}}</ref>
+|-
+| Best Snapchat
+| {{Nominated}}
+|-
+| rowspan="2" | "[[Bang (Anitta song)|Bang]]"
+|Best Song/Hit
+| {{Nominated}}
+|-
+|Best National Clip| Best National Clip
+|{{Nominated}}
+|-
+!scope="row" rowspan="1" | Festa Nacional da Música
+| 2014
+| Anitta
+| Singer of the Year
+| {{Won}}
+| style="text-align:center;"| <ref>{{Cite web |date=2014-10-21 |title=Anitta é homenageada na Festa Nacional da Música |url=https://www.ofuxico.com.br/noticias/anitta-e-homenageada-na-festa-nacional-da-musica/ |access-date=2022-11-10 |website=OFuxico |language=pt-br}}</ref>
+|-
+!scope="row" rowspan="1" | Fornova Melhores do Ano
+| 2020
+| "Terremoto" {{small|(with [[Kevinho]])}}
+| Best single
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |last=Release |first=Press |date=2020-01-29 |title=Fornova Melhores do Ano Nova Era revela os nomeados para 2019 |url=https://presspoint.pt/melhores-do-ano-nova-era/ |access-date=2023-03-22 |website=Press Point |language=pt-PT}}</ref>
+|-
+!scope="row" rowspan="1" | Furacão 2000 Trophy
+| 2010
+| rowspan="3" | Anitta
+| Revelation of Funk
+| {{Won}}
+|
+|-
+! rowspan="2" scope="row" | Geração Glamour Awards   {{Anchor|G}}
+| 2015
+| rowspan="2" | Best Singer
+|{{Won}}
+| style="text-align:center;"| <ref>{{Cite web |date=2015-03-27 |title=Glamour elege as mulheres do ano |url=https://casavogue.globo.com/Eventos-etc/noticia/2015/03/glamour-elege-mulheres-do-ano.html |access-date=2022-11-10 |website=Casa Vogue |language=pt-br}}</ref>
+|-
+|2021
+|{{Won}}
+|<ref>{{Cite web |date=2021-10-07 |title=Geração Glamour 2021 - Game Changers: as premiadas da edição! |url=https://glamour.globo.com/geracao-glamour/noticia/2021/10/geracao-glamour-2021-gamechangers-premiadas-da-edicao.ghtml |access-date=2023-07-05 |website=Glamour |language=pt-br}}</ref>
+|-
+!scope="row" rowspan="1" | [[GLAAD Media Award]] 
+| [[34th GLAAD Media Awards|2023]]
+| ''[[Versions of Me]]''
+| [[GLAAD Media Award for Outstanding Music Artist|Outstanding Music Artist]]
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite magazine |last=Daw |first=Stephen |date=2023-01-18 |title=Demi Lovato, Kim Petras, Anitta & More Nominated for 2023 GLAAD Media Awards: See the Full List |url=https://www.billboard.com/culture/pride/2023-glaad-media-awards-nominations-demi-lovato-kim-petras-anitta-1235200125/ |access-date=2023-01-18 |magazine=Billboard |language=en-US}}</ref>
+|-
+! rowspan="2" scope="row" | [[Grammy Awards|Grammy Award]]
+| [[65th Annual Grammy Awards|2023]]
+|Anitta
+| [[Grammy Award for Best New Artist|Best New Artist]]
+| {{Nominated}}
+| style="text-align:center;" | <ref>{{Cite web |title=2023 GRAMMY Nominations: See The Complete Nominees List |url=https://www.grammy.com/news/2023-grammy-nominations-complete-winners-nominees-list |access-date=2022-11-15 |website=www.grammy.com}}</ref>
+|-
+|[[67th Annual Grammy Awards|2025]]
+|[[Funk Generation]]
+|[[Grammy Award for Best Latin Pop Album|Best Latin Pop Album]]
+|{{Nominated}}
+|<ref>{{Cite news |last=O'Connor |first=Roisin |date=2024-11-08 |title=Grammys 2025 nominations live: Charli XCX up for Album of the Year with Beyonce and Taylor Swift |url=https://www.independent.co.uk/arts-entertainment/music/news/grammys-2025-nominations-live-taylor-swift-sabrina-carpenter-beyonce-b2643673.html |access-date=2024-11-08 |work=The Independent |language=en}}</ref>
+|-
+!scope="row" |[[Grande Prêmio do Cinema Brasileiro]]
+|2021
+|''[[Anitta: Made in Honório]]''
+|Best Pay TV/OTT Documentary Series
+|{{Nominated}}
+|<ref>{{Cite web |date=2021-09-28 |title=Confira os indicados ao Grande Prêmio do Cinema Brasileiro 2021 |url=https://www.arrobanerd.com.br/confira-os-indicados-ao-grande-premio-do-cinema-brasileiro-2021/ |access-date=2023-07-05 |website=www.arrobanerd.com.br |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="4" | [[Gshow|Gshow Awards]]
+| rowspan="3" | 2017
+| "[[Paradinha (song)|Paradinha]]"
+| rowspan="2" | Anthem of the Year
+| {{Nominated}}
+| rowspan="3" style="text-align:center;" | <ref>{{Cite web |title=Prêmio Gshow 2017: conheça os indicados e dê seu voto |url=https://gshow.globo.com/Famosos/noticia/premio-gshow-2017-conheca-os-indicados-e-de-seu-voto.ghtml |access-date=2022-11-11 |website=gshow |date=15 December 2017 |language=pt-br}}</ref>
+|-
+| "[[Sua Cara]]" <small>(with [[Major Lazer]] & [[Pabllo Vittar]])</small>
+| {{Nominated}}
+|-
+| rowspan="2" | [[Anitters]] - [[Anitta (singer)|Anitta]]
+| rowspan="2" | fansFandom of the Year
+| {{Nominated}}
+|-
+| 2018
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |title=Prêmio Gshow 2018: conheça as categorias |url=https://gshow.globo.com/fim-de-ano/noticia/premio-gshow-2018-conheca-as-categorias.ghtml |access-date=2022-11-11 |website=gshow |date=19 December 2018 |language=pt-br}}</ref>
+|-
+! rowspan="17" scope="row" | [[Heat Latin Music Awards]] {{Anchor|H}} 
+| rowspan="3" | [[2019 Heat Latin Music Awards|2019]]
+| Anitta
+| Best Female Artist
+| {{Nominated}}
+| rowspan="3" style="text-align:center;" | <ref>{{Cite magazine |last=Fernandez |first=Suzette |date=November 21, 2018 |title=J Balvin Tops Heat Latin Music Awards Nominations: See Full List |url=https://www.billboard.com/music/latin/heat-latin-music-awards-nominations-8486254/ |magazine=Billboard |access-date=November 22, 2018}}</ref>
+|-
+| rowspan="2" | "[[Machika]]" {{small|(with [[J Balvin]] and Jeon)}}
+|Best Collaboration
+| {{Nominated}}
+|-
+| Best Video
+| {{Nominated}}
+|-
+| rowspan="2"| 2020
+| rowspan="5" | Anitta
+|Best Female Artist
+| {{nom}}
+| rowspan="2" style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/music/awards/heat-latin-music-awards-2020-nominees-8551344/|title=J Balvin & Farruko Lead Heat Latin Music Awards 2020 Nominations: See Full List|last=Fernandez|first=Suzette|magazine=Billboard|access-date=December 17, 2021|date=February 18, 2020|url-status=live|archive-date=December 12, 2021|archive-url=https://web.archive.org/web/20211212195959/https://www.billboard.com/music/awards/heat-latin-music-awards-2020-nominees-8551344/}}</ref>
+|-
+| Best Artist South Region
+| {{Won}}
+|-
+| rowspan="4" | [[2021 Heat Latin Music Awards|2021]]
+| Best Female Artist
+|{{Nominated}}
+| rowspan="4" style="text-align:center;" | <ref>{{cite magazine |last=Roiz |first=Jessica |title=Anitta, Karol G, CNCO & More Win Big at Heat Latin Music Awards 2021: Full List |url=https://www.billboard.com/music/latin/heat-latin-music-awards-2021-winners-list-9596160/ |magazine=Billboard |access-date=July 9, 2022}}</ref>
+|-
+|Female Empowerment Trailblazer Award| Female Empowerment Trailblazer Award
+| {{yes2|Honored}}
+|-
+| Best Artist South Region
+|{{Won}}
+|-
+| "Mi Niña (Remix)" {{small|(with [[Wisin]], [[Myke Towers]] and [[Maluma]])}} 
+| Best Video
+|{{Won}}
+|-
+| rowspan="2"|2022
+| rowspan="4" | Anitta
+|Best Female Artist
+| {{nom}}
+| rowspan="2" style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/music/latin/heat-latin-music-awards-2022-winners-list-1235081071/|title=2022 Heat Latin Music Awards: The Complete List of Winners|last=Roiz|first=Jessica|magazine=Billboard|access-date=October 13, 2022}}</ref>
+|-
+| rowspan="2" | Best Artist South Region
+| {{Won}}
+|-
+| rowspan="3" |2024
+|{{Won}}
+| rowspan="3" |<ref>{{Cite magazine |last=Roiz |first=Jessica |date=2024-05-10 |title=Karol G & Feid Lead 2024 Heat Latin Music Awards Nominations: Complete List |url=https://www.billboard.com/music/latin/heat-latin-music-awards-2024-nominations-premios-heat-1235679262/ |access-date=2024-05-11 |magazine=Billboard |language=en-US}}</ref>
+|-
+|Best Female Artist
+|{{Nominated}}
+|-
+|"[[Bellakeo]]" <small>(with [[Peso Pluma]])</small>
+|Best Collaboration
+|{{Nominated}}
+|-
+| rowspan="3" |2025
+|"[[Alegría (Tiago PZK, Anitta and Emilia song)|Alegría]]" {{small|(with [[Tiago PZK]] and [[Emilia Mernes|Emilia]])}}
+|Best Music Video
+|{{Pending}}
+| rowspan="3" |<ref>{{Cite magazine |last=Roiz |first=Jessica |date=2025-04-23 |title=Beéle Leads 2025 Heat Latin Music Awards Nominations: Complete List |url=https://www.billboard.com/music/latin/heat-latin-music-awards-2025-nominations-premios-heat-1235953832/ |access-date=2025-04-25 |magazine=Billboard |language=en-US}}</ref>
+|-
+| rowspan="3" |Anitta
+|Best Artist South Region
+|{{Pending}}
+|-
+|Best Female Artist
+|{{Pending}}
+|-
+! rowspan="7" scope="row" |[[iBest Award]] {{Anchor|I}} 
+| 2021
+|Influencer of the Year - Rio de Janeiro
+|{{Won}}
+|
+|-
+| rowspan="6" | 2022
+| rowspan="2" | [[Anitters]] - [[Anitta (singer)|Anitta]] fans
+| Fandom Brazil
+|{{Won}}
+| rowspan="6" style="text-align:center;" | <ref>{{Cite web |title=Premio iBest Resultados 2022 |url=https://app.premioibest.com/resultados/2022}}</ref>
+|-
+| Music Fandom
+|{{Won}}
+|-
+| rowspan="5" | Anitta
+| Influencer of the Year - Rio de Janeiro
+| {{Won}}
+|-
+| Music Personality
+| {{Won}}
+|-
+| Person of the Year
+| {{Won}}
+|-
+| Instagrammer of the Year
+| {{Won}}
+|-
+!scope="row" rowspan="3" | [[iHeartRadio Music Awards]]
+| [[2018 iHeartRadio Music Awards|2018]]
+| Social Star Award
+| {{Won}}
+| style="text-align:center;"| <ref>{{cite web |date=12 March 2018 |title=The 2018 iHeartRadio Music Awards Winners - Complete List! |url=https://www.broadwayworld.com/article/The-2018-iHeartRadio-Music-Awards-Winners-Complete-List-20180312 |access-date=15 March 2018 |work=Broadway World}}</ref>
+|-
+| rowspan="2" | [[2023 iHeartRadio Music Awards|2023]]
+| rowspan="2" | "[[Envolver]]"
+| Best Music Video
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=2023 iHeartRadio Music Awards: See The Full List Of Nominees |url=https://www.iheart.com/content/2023-01-10-2023-iheartradio-music-awards-see-the-full-list-of-nominees/ |access-date=2023-01-11 |website=iHeart |language=en}}</ref>
+|-
+| TikTok Bop of the Year
+|{{Nominated}}
+|-
+!scope="row" |Impact Awards (Playing for Chance Foundation)
+|2025
+| rowspan="11" |Anitta
+|Impact Award
+|{{Yes2|Honored}}
+|<ref>{{Cite web |last=Morzelli |first=Alana |date=2025-03-18 |title=Projeto social de Curitiba homenageia Anitta em evento internacional |url=https://www.bemparana.com.br/curitiba/projeto-social-de-curitiba-homenageia-anitta-em-evento-internacional/#:~:text=Projeto%20social%20de%20Curitiba%20homenageia%20Anitta%20em%20evento%20internacional,-Reda%C3%A7%C3%A3o%20Bem%20Paran%C3%A1&text=O%20Projeto%20social%20Instituto%20Playing,em%20Miami,%20nos%20Estados%20Unidos. |access-date=2025-04-12 |website=Bem Paraná |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="7" | Imprensa Trophy
+| 2014
+|Revelation of the Year
+|{{Nominated}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |title=Sistema Brasileiro de Televisão - SBT |url=https://www.sbt.com.br/especiais/trofeu-imprensa#fotos |access-date=2022-11-12 |website=www.sbt.com.br}}</ref>
+|-
+|2015
+| rowspan="6" |Best Female Singer
+|{{Nominated}}
+|-
+|2016
+|{{Nominated}}
+|-
+|2017
+|{{Nominated}}
+|-
+|2018
+|{{Won}}
+|-
+|2019
+|{{Won}}
+|-
+|2022
+|{{Won}}
+|-
+!scope="row"  rowspan="1" | Influency.me Awards
+| 2019
+| Artist of the Year
+| {{Nominated}}
+| style="text-align:center;"| <ref>{{Cite web |last=Freitas |first=Stéphanie |date=2019-11-07 |title=Conheça os grandes vencedores do Prêmio Influency.me 2019 |url=https://premio.influency.me/blog/vencedores-premio-influency-me/ |access-date=2022-11-11 |website=Prêmio Influency.me - O Oscar da Influência Digital. |language=pt-BR |archive-date=2019-11-08 |archive-url=https://web.archive.org/web/20191108141307/https://premio.influency.me/blog/vencedores-premio-influency-me/ |url-status=dead }}</ref>
+|-
+!scope="row"  rowspan="2" | International Golden Panther Music Awards
+| 2019
+| rowspan="2" | Best Brazilian Artist
+| {{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Citation |title=Lista de prêmios e indicações recebidos por Anitta |date=2022-11-06 |url=https://pt.wikipedia.org/w/index.php?title=Lista_de_pr%C3%AAmios_e_indica%C3%A7%C3%B5es_recebidos_por_Anitta&oldid=64691204 |work=Wikipédia, a enciclopédia livre |language=pt |access-date=2022-11-10}}</ref> 
+|-
+| 2020
+| {{Nominated}}
+|-
+!scope="row"  rowspan="1" | International Reggae and World Music Awards
+| 2020
+|"[[Fuego (DJ Snake, Sean Paul and Anitta song)|Fuego]]"
+| Best Crossover Song
+|{{Won}}
+| style="text-align:center;"| <ref>{{Cite web |title=IRAWMA – International Reggae & World Music Awards |url=https://irawma.com/ |access-date=2022-11-10 |language=en}}</ref>
+|-
+!scope="row"  rowspan="7" | Internet Trophy
+| 2014
+| rowspan="7" | Anitta
+| Revelation of the Year
+|{{Nominated}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |title=Sistema Brasileiro de Televisão - SBT |url=https://www.sbt.com.br/especiais/trofeu-internet#votacao |access-date=2022-11-12 |website=www.sbt.com.br}}</ref>
+|-
+|2015
+| rowspan="6" | Best Female Singer
+|{{Nominated}}
+|-
+|2016
+|{{Nominated}}
+|-
+|2017
+|{{Nominated}}
+|-
+|2018
+|{{Nominated}}
+|-
+|2019
+|{{Nominated}}
+|-
+|2022
+|{{Nominated}}
+|-
+!scope="row"  rowspan="8" | [[Latin American Music Awards]]  {{Anchor|L}} 
+| [[Latin American Music Awards of 2018|2018]]
+| "[[Medicina (Anitta song)|Medicina]]"
+| rowspan="2"|Favorite Video
+| {{won}}
+| style="text-align:center;"|<ref>{{cite magazine|url=https://www.billboard.com/music/latin/2018-latin-amas-winner-list-8481760/| title=Latin American Music Awards 2018 Winners List: CNCO & Ozuna Win Big|magazine=[[Billboard (magazine)|Billboard]]|first=Suzette|last=Fernandez|date=October 25, 2018|access-date=August 28, 2022}}</ref>
+|-
+| [[Latin American Music Awards of 2019|2019]]
+| "[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}} 
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|url=https://www.telemundo.com/shows/2019/10/11/lista-de-ganadores-de-los-latin-american-music-awards-2019-tmna3548440?image=9211154|title=Lista de ganadores de los Latin American Music Awards 2019|website=[[Telemundo]]|date=October 11, 2019|accessdate=August 28, 2022|language=es}}</ref>
+|-
+| rowspan="2"| [[Latin American Music Awards of 2021|2021]]
+| rowspan="3"| Anitta
+| Favorite Female Artist
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite magazine|last=Flores|first=Griselda|date=February 9, 2021|title=2021 Latin American Music Awards Announce Date, Location & More Details|url=https://www.billboard.com/music/latin/2021-latin-american-music-awards-latin-amas-date-location-9523418/|access-date=March 3, 2021|magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| rowspan="2"|Social Artist of the Year
+| {{nom}}
+|-
+|rowspan=2| [[Latin American Music Awards of 2022|2022]]
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |last=Gawley |first=Paige |date=March 3, 2022 |title=2022 Latin American Music Awards: Bad Bunny Leads the Nominations |url=https://www.etonline.com/2022-latin-american-music-awards-bad-bunny-leads-the-nominations-180224 |access-date=2022-03-06 |website=[[Entertainment Tonight]] |publisher= |language=en-US}}</ref>
+|-
+| "[[Girl from Rio (song)|Girl from Rio]]"
+| Favorite Video
+| {{won}}
+|-
+| rowspan="2" |[[Latin American Music Awards of 2023|2023]]
+|"[[Envolver]]"
+|Best Urban Song
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |last=Univision |title=Nominados Latin American Music Awards 2023: Lista completa de artistas |url=https://www.univision.com/shows/latin-american-music-awards/latin-american-music-awards-2023-lista-completa-nominados |access-date=2023-03-13 |website=Univision |date=13 March 2023 |language=spanish}}</ref>
+|-
+| Anitta
+|Best Artist – Pop
+|{{Nominated}}
+|-
+! rowspan="10" scope="row" | [[Latin Grammy Awards]]
+| [[15th Annual Latin Grammy Awards|2014]]
+|"Zen"
+| [[Latin Grammy Award for Best Portuguese Language Song|Best Brazilian Song]]
+|{{Nom}}
+| 
+|-
+|[[17th Annual Latin Grammy Awards|2016]]
+| "Pra Todas Elas" {{small|(with Tubarão and Maneirinho)}}
+|rowspan="2"|[[Latin Grammy Award for Best Urban Fusion/Performance|Best Urban Fusion/Performance]]
+|{{Nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.latingrammy.com/es/nominees|title=NOMINADOS 17a Entrega Anual del Latin GRAMMY|website=LatinGrammys|accessdate=September 6, 2021|language=es|archive-url=https://web.archive.org/web/20160926215517/https://www.latingrammy.com/es/nominees|archive-date=September 26, 2016}}</ref>
+|-
+| rowspan="2"|[[19th Annual Latin Grammy Awards|2018]]
+| "[[Sua Cara]]" <small>(with [[Major Lazer]] & [[Pabllo Vittar]])</small>
+|{{Nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite news |url=https://www.univision.com/especiales/latin-grammy/lista-completa-de-los-nominados-a-los-premios-latin-grammy-2018 |title=Lista completa de los nominados a los premios Latin GRAMMY 2018 |date=28 September 2018 |work=Univision |access-date=15 November 2018 |language=es}}</ref>
+|-
+| "[[Downtown (Anitta and J Balvin song)|Downtown]]" <small>(with [[J. Balvin]])</small>
+| [[Latin Grammy Award for Best Urban Song|Best Urban Song]]
+|{{Nom}}
+|-
+|[[20th Annual Latin Grammy Awards|2019]]
+|''[[Kisses (album)|Kisses]]''
+|[[Latin Grammy Award for Best Urban Music Album|Best Urban Music Album]]
+|{{Nom}}
+| style="text-align:center;"|<ref>{{Cite magazine|url=https://www.rollingstone.com/music/music-latin/latin-grammys-2019-winners-list-912915/|title=Latin Grammys 2019: The Complete Winners List|last=Exposito|first=Suzy|date=November 15, 2019|magazine=Rolling Stone|language=en-US|access-date=November 15, 2019}}</ref>
+|-
+|[[21st Annual Latin Grammy Awards|2020]]
+|"Rave de Favela" <small>(with MC Lan, BEAM and [[Major Lazer]])</small>
+|Best Urban Song
+|{{Nom}}
+| style="text-align:center;"|<ref>{{Cite web|date=18 June 2020|title=Nominados al Latin Grammy se anunciarán en septiembre|url=https://amqueretaro.com/vivir-mas/2020/06/18/nominados-al-latin-grammy-se-anunciaran-en-septiembre/|access-date=22 August 2020|website=AM Querétaro|language=es}}</ref>
+|-
+| rowspan="2" |[[23rd Annual Latin Grammy Awards|2022]]
+| rowspan="2" |"[[Envolver]]"
+|[[Latin Grammy Award for Record of the Year|Record of the Year]]
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=September 20, 2022 |title=23rd Annual Latin GRAMMY Awards® FINAL NOMINATIONS |url=https://www.latingrammy.com/files/23rd_latin_grammy_nominations.pdf |access-date=September 20, 2022 |website=[[Latin Recording Academy]] |archive-date=September 23, 2022 |archive-url=https://web.archive.org/web/20220923181649/https://www.latingrammy.com/files/23rd_latin_grammy_nominations.pdf |url-status=dead }}</ref>
+|-
+|[[Latin Grammy Award for Best Reggaeton Performance|Best Reggaeton Performance]]
+|{{Nominated}}
+|-
+| rowspan="2" |[[25th Annual Latin Grammy Awards|2024]]
+|"[[Mil Veces]]"
+|[[Latin Grammy Award for Record of the Year|Record of the Year]]
+|{{Nominated}}
+| rowspan="2" |<ref>{{Cite web |title=List Completa dos Indicados {{!}} Indicados Latin GRAMMY 2024 {{!}} LatinGRAMMY.com |url=https://www.latingrammy.com/pt/premiacao/indicados-25a-entrega-anual-do-latin-grammy |access-date=2024-09-17 |website=www.latingrammy.com |language=pt}}</ref>
+|-
+|"[[Joga Pra Lua|Joga pra Lua]]"  {{Small|(with [[Pedro Sampaio]])}}
+|[[Latin Grammy Award for Best Portuguese-Language Urban Performance|Best Portuguese Language Urban Performance]]
+|{{Nominated}}
+|-
+!scope="row"  rowspan="26" |Latin Music Italian Awards
+|2014
+|"[[Meu Lugar]]"
+|Best Latin Female Album of The Year
+|{{Won}}
+| style="text-align:center;"|<ref>{{Cite news |title=Latin Music Italian Awards 2014: le nomination! #LMIA2014 |language=it-it |work=Latin Music Official |url=https://www.latinmusicofficial.it/?p=1619 |access-date=2022-11-11}}</ref>
+|-
+|2015
+| rowspan="2" | Anitta
+|Artist Saga
+|{{Nominated}}
+| style="text-align:center;"|<ref>{{Cite web |title=Latin Music Italian Awards 2015: le nomination! #LMIA2015 – Latin Music Official |url=https://www.latinmusicofficial.it/?p=3143 |access-date=2022-11-11 |website=www.latinmusicofficial.it | date=26 February 2021 }}</ref>
+|-
+| rowspan="2" |2016
+|Best Latin Alternative Artist of The Year
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Latin Music Italian Awards 2016 |url=https://lmiaofficial.wordpress.com/ |access-date=2022-11-11 |website=LATIN MUSIC ITALIAN AWARDS 2016 |language=it-IT}}</ref>
+|-
+|"[[Sim ou Não]]" {{small|(featuring [[Maluma]])}}
+|Best Latin Female Video of The Year
+|{{Nominated}}
+|-
+| rowspan="3" |2017
+| rowspan="2" | Anitta
+|Best Brazilian Artist of the Year
+|{{Nominated}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=Latin Music Italian Awards 2017: le nomination! – Latin Music Official |url=https://www.latinmusicofficial.it/?p=13478 |access-date=2022-11-11 |website=www.latinmusicofficial.it |archive-date=2022-01-28 |archive-url=https://web.archive.org/web/20220128170258/https://www.latinmusicofficial.it/?p=13478 |url-status=dead }}</ref>
+|-
+|Best Latin #InstaVip
+|{{Nominated}}
+|-
+|"[[Paradinha (song)|Paradinha]]"
+|Best Latin Female Video of The Year
+|{{Nominated}}
+|-
+| rowspan="2" |2018
+|"[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+|Best Brazilian Song of the Year
+|{{Won}}
+| style="text-align:center;"|<ref>{{Cite web |title=Latin Music Official Awards 2018: lista completa dei vincitori – Latin Music Official |url=https://www.latinmusicofficial.it/?p=17348 |access-date=2022-11-11 |website=www.latinmusicofficial.it}}</ref>
+|-
+| rowspan="3" | Anitta
+| rowspan="2" |Best Brazilian Artist of The Year
+|{{Nominated}}
+| style="text-align:center;"|<ref>{{Cite web |title=Latin Music Official Awards 2018, lista completa delle nomination! – Latin Music Official |url=https://www.latinmusicofficial.it/?p=17293 |access-date=2022-11-11 |website=www.latinmusicofficial.it |archive-date=2021-12-29 |archive-url=https://web.archive.org/web/20211229215223/https://www.latinmusicofficial.it/?p=17293 |url-status=dead }}</ref>
+|-
+| rowspan="8" |2019
+|{{Won}}
+| rowspan="8" style="text-align:center;" |<ref>{{Cite web |title=Latin Music Italian Awards 2019: lista completa dei vincitori – Latin Music Official |url=https://www.latinmusicofficial.it/?p=20032 |access-date=2022-11-11 |website=www.latinmusicofficial.it |archive-date=2021-12-29 |archive-url=https://web.archive.org/web/20211229235256/https://www.latinmusicofficial.it/?p=20032 |url-status=dead }}</ref>
+|-
+|Best Latin Concert in Italy
+|{{Nominated}}
+|-
+|"[[Bola Rebola]]" {{small|(with [[J Balvin]] and Tropkillaz)}}
+| rowspan="3" |Best Brazilian Song of the Year
+|{{Won}}
+|-
+|"Terremoto" {{small|(with [[Kevinho]])}}
+|{{Nominated}}
+|-
+|"Favela Chegou"
+|{{Nominated}}
+|-
+| rowspan="3" |"[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+|Best Latin Female Video
+|{{Won}}
+|-
+|Best Spanglish Song
+|{{Won}}
+|-
+|Best Latin Choreography Video
+|{{Nominated}}
+|-
+| rowspan="9" |2020
+|[[Anitters]] - [[Anitta (singer)|Anitta]] fans
+|Best Latin Fandom
+|{{Won}}
+| rowspan="9" style="text-align:center;" |<ref>{{Cite web |title=Latin Music Official Italian Awards 2020 |url=https://www.latinmusicofficial.it/?page_id=17163 |access-date=2022-11-11 |website=www.latinmusicofficial.it |archive-date=2021-01-11 |archive-url=https://web.archive.org/web/20210111203924/https://www.latinmusicofficial.it/?page_id=17163 |url-status=dead }}</ref>
+|-
+| rowspan="2" |"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|Best Spanglish Song
+|{{Won}}
+|-
+|Best Latin Female Video
+|{{Won}}
+|-
+|"Paloma" {{small|(with [[Fred de Palma]])}}
+|Best Eurolatino Song
+|{{Nominated}}
+|-
+| rowspan="2" | Anitta
+|Best Look
+|{{Nominated}}
+|-
+|Best Brazilian Artist
+|{{Nominated}}
+|-
+|"Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+| rowspan="2" |Best Brazilian Song
+|{{Nominated}}
+|-
+| rowspan="2" |"Rave de Favela" <small>(with MC Lan, BEAM and [[Major Lazer]])</small>
+|{{Nominated}}
+|-
+|Best Latin Video Choreography
+|{{Nominated}}
+|-
+! rowspan="7" scope="row" |Latino Music Awards
+|2021
+|Anitta
+|Best Female Artist (Urban)
+|{{Won}}
+|<ref>{{Cite web |last=LATINOSHOWAWARDS.COM |title=LATINOSHOWAWARDS.COM |url=https://latinoshowawards.com/ganadores-2021-1 |access-date=2023-07-01 |website=LATINOSHOWAWARDS.COM |language=es-CO |archive-date=2023-07-01 |archive-url=https://web.archive.org/web/20230701054804/https://latinoshowawards.com/ganadores-2021-1 |url-status=dead }}</ref>
+|-
+| rowspan="4" |2022
+| rowspan="3" |"[[Envolver]]"
+|Song of the Year
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Nominados |url=https://latinoshowawards.com/nominados |access-date=2022-11-11 |website=latinoshowawards.com |language=es-AR |archive-date=2022-08-28 |archive-url=https://web.archive.org/web/20220828123442/https://latinoshowawards.com/nominados |url-status=dead }}</ref>
+|-
+|TikTok Viral Song
+|{{Nominated}}
+|-
+|Videoclip of the Year
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Ganadores 2022 |url=https://latinoshowawards.com/ganadores-2022 |access-date=2022-11-11 |website=latinoshowawards.com |language=es-AR |archive-date=2023-02-07 |archive-url=https://web.archive.org/web/20230207025313/https://latinoshowawards.com/ganadores-2022 |url-status=dead }}</ref>
+|-
+| rowspan="3" |Anitta
+| rowspan="3" |Best Female Artist (Urban)
+|{{Won}}
+|-
+|2023
+|{{Nominated}}
+|<ref>{{Cite web |last=LATINOSHOWAWARDS.COM |title=LATINOSHOWAWARDS.COM |url=https://latinoshowawards.com/resumen-de-borabora-2023 |access-date=2023-07-01 |website=LATINOSHOWAWARDS.COM |language=es-CO |archive-date=2023-07-01 |archive-url=https://web.archive.org/web/20230701054806/https://latinoshowawards.com/resumen-de-borabora-2023 |url-status=dead }}</ref>
+|-
+|2024
+|{{Nominated}}
+|<ref>{{Cite web |last=LATINOSHOWAWARDS.COM |title=LATINOSHOWAWARDS.COM |url=https://latinomusic.us/nominados-2024 |access-date=2024-06-10 |website=LATINOSHOWAWARDS.COM |language=es-CO}}</ref>
+|-
+!scope="row"  rowspan="8" |LGBT + Som Awards
+| rowspan="4" |2019
+|[[Kisses (album)|Kisses]]
+|Best Album
+|{{Won}}
+| rowspan="8" style="text-align:center;" |<ref>{{Cite web |title=LGBT + Som 2021: Lil Nas X, Las Bibas e Bemti colecionam vitórias - Guia Gay São Paulo |url=https://www.guiagaysaopaulo.com.br/noticias/cultura/lgbt-som-2021-lil-nas-x-las-bibas-e-bemti-colecionam-vitorias |access-date=2022-11-29 |website=www.guiagaysaopaulo.com.br |language=pt}}</ref>
+|-
+|"[[Bola Rebola]]" {{small|(with [[J Balvin]] and Tropkillaz)}}
+| rowspan="3" |Best International Pop Song — Featuring or Group
+|{{Nominated}}
+|-
+|"[[Faz Gostoso (Madonna song)|Faz Gostoso]]" {{small|(with [[Madonna]])}}
+|{{Nominated}}
+|-
+|"[[Onda Diferente]]" {{small|(with [[Ludmilla (singer)|Ludmilla]] and [[Snoop Dogg]])}}
+|{{Nominated}}
+|-
+| rowspan="2" |2020
+| rowspan="2" |"Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+|Best Music Video
+|{{Nominated}}
+|-
+| rowspan="2" |Best Song — Featuring or Group
+|{{Nominated}}
+|-
+| rowspan="2" |2021
+| rowspan="2" |"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|{{Nominated}}
+|-
+|Best Music Video
+|{{Nominated}}
+|-
+! rowspan="8" scope="row" | [[LOS40 Music Awards]]
+| rowspan="2" |[[LOS40 Music Awards 2019|2019]]
+| Anitta
+| Artist or Producer Los40 Urban
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web |title=LOS40 Music Awards 2019: artistas nominados |url=https://los40.com/especiales/los40-music-awards/2019/nominados/ |accessdate=September 13, 2019 |website=LOS40 |language=Spanish}}</ref>
+|-
+| "[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+| International Video of the Year
+|{{Won}}
+|-
+| [[LOS40 Music Awards 2020|2020]]
+| rowspan="2" | Anitta
+| Best Latin Act
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |title=PROGRAMA ESPECIAL: Nominados a LOS40 Music Awards 2020 |url=https://www.youtube.com/watch?v=3F2266SNFTc |publisher=YouTube |access-date=October 17, 2020 |language=es |date=October 15, 2020}}</ref>
+|-
+| rowspan="3"|[[LOS40 Music Awards 2022|2022]]
+| Best Latin Act
+|{{Won}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite magazine |last=Flores |first=Griselda |date=2022-11-05 |title=Los40 Music Awards: Lista de ganadores |url=https://www.billboard.com/espanol/musica/los40-lista-de-ganadores-1235166707/ |access-date=2022-11-10 |magazine=Billboard |language=es-ES}}</ref>
+|-
+| ''[[Versions of Me]]''
+| Best Latin Album
+|{{Nominated}}
+|-
+| "[[Envolver]]" {{small|(with Justin Quiles)}}
+| Best Latin Collaboration
+|{{Nominated}}
+|-
+|[[Los 40 Music Awards 2023|2023]]
+|"[[Funk Rave]]"
+| rowspan="2" |Best Music Video
+|{{Nominated}}
+|<ref>{{Cite web |last=LOS40 |date=2023-10-17 |title=Nominados a LOS40 Music Awards Santander 2023: Aitana, Feid y Manuel Turizo, máximos favoritos con 6 candidaturas {{!}} LOS40 Music Awards |url=https://los40.com/2023/10/17/nominados-a-los40-music-awards-santander-2023-aitana-feid-y-manuel-turizo-maximos-favoritos-con-6-candidaturas/ |access-date=2023-10-17 |website=LOS40 |language=es-ES}}</ref>
+|-
+|[[Los 40 Music Awards 2024|2024]]
+|"Aceita"
+|{{nom}}
+|<ref>{{Cite web |last=LOS40 |title=LOS40 Music Awards. Nominados 2023 |url=https://los40.com/los40_music_awards/2024/nominados/ |access-date=2024-10-08 |website=LOS40 |language=es-ES}}</ref>
+|-
+!scope="row"  rowspan="2" |Los Angeles International Music Video Festival
+| rowspan="2" |2020
+| rowspan="2" |"Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+|Best Artistic Performance
+|{{Won}}
+| rowspan="2" |
+|-
+|Best Music Video
+|{{Nominated}}
+|-
+!scope="row" rowspan="1" |Maratona da Alegria   {{Anchor|M}}
+|2019
+| Anitta
+|Presentation title in the 10 years of history of the "Maratona da Alegria"
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |title=Anitta é um dos destaques da Maratona da Alegria |url=https://www.boadiversao.com.br/guia/rio-de-janeiro/noite/noticia/id/76096/anitta_e_um_dos_destaques_da_maratona_da_alegria_2019 |access-date=2022-11-10 |website=www.boadiversao.com.br}}</ref>
+|-
+!scope="row" rowspan="7"|[[Melhores do Ano]]
+| rowspan="2"|2013
+|"[[Show das Poderosas]]"
+| Best Song of the Year
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=M. Solano, Tatá Werneck: veja vencedores do Melhores do Ano |url=https://www.terra.com.br/diversao/tv/programas/m-solano-tata-werneck-veja-vencedores-do-melhores-do-ano,71480a6fdbcc4410VgnVCM20000099cceb0aRCRD.html |access-date=2022-11-10 |website=Terra |language=pt-BR}}</ref>
+|-
+| rowspan="4" |Anitta
+| rowspan="4" | Best Female Singer
+| {{Nominated}}
+|-
+| 2015
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=http://gshow.globo.com/tv/noticia/2015/12/confira-os-vencedores-do-premio-melhores-do-ano-2015.html|title=Confira os vencedores do Prêmio Melhores do Ano de 2015|website=gshow|date=December 13, 2015|accessdate=August 28, 2022|language=pt}}</ref>
+|-
+| 2016
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=http://gshow.globo.com/tv/noticia/2016/12/melhores-do-ano-2016-conheca-os-vencedores-do-premio.html|title='Melhores do Ano 2016': conheça os vencedores do prêmio|website=gshow|date=December 18, 2016|accessdate=August 28, 2022|language=pt}}</ref>
+|-
+| rowspan="2"|2017
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|url=https://gshow.globo.com/programas/domingao-do-faustao/melhores-do-ano/2017/noticia/trofeu-domingao-2017-vote-nos-seus-artistas-favoritos.ghtml|title='Troféu Domingão 2017': Vote nos seus artistas favoritos|website=gshow|date=November 5, 2017|accessdate=August 28, 2022|language=pt}}</ref>
+|-
+| "[[Paradinha (song)|Paradinha]]"
+| Best Song of the Year
+| {{nom}}
+|-
+| 2018
+| Anitta
+| Best Female Singer
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://gshow.globo.com/programas/domingao-do-faustao/melhores-do-ano/2018/noticia/trofeu-domingao-melhores-do-ano-2018-vencedores-de-cada-categoria.ghtml|title='Troféu Domingão - Melhores do Ano 2018': vencedores de cada categoria|website=gshow|date=December 9, 2018|accessdate=August 28, 2022|language=pt}}</ref>
+|-
+!scope="row" rowspan="13" |Melhores do Ano FM O Dia
+| rowspan="4" |2015
+|"Cobertor" {{small|(with [[Projota]])}}
+|Best Clip
+|{{Nominated}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite web |date=2016-03-25 |title=Confira os ganhadores do prêmio Melhores do Ano FM O Dia |url=https://www.ofuxico.com.br/noticias/confira-os-ganhadores-do-premio-melhores-do-ano-fm-o-dia/ |access-date=2022-11-11 |website=OFuxico |language=pt-br}}</ref>
+|-
+|"Blá Blá Blá"
+|Best Music
+|{{Nominated}}
+|-
+| rowspan="4" | Anitta
+|Best CD or DVD
+|{{Won}}
+|-
+| rowspan="2" |Best Solo Artist
+|{{Won}}
+|-
+| rowspan="4" |2016
+|{{Won}}
+| rowspan="9" style="text-align:center;" |<ref>{{Cite web |title=Melhores do Ano da FM o Dia 2016 |url=https://www.fmodia.com.br/melhores-do-ano/2016/03/29/anitta-domina-a-grande-noite-do-radio-carioca/}}</ref>
+|-
+|Best Group/Artist
+|{{Won}}
+|-
+|"[[Deixa Ele Sofrer]]"
+|Best Clip
+|{{Won}}
+|-
+|"Na Batida"
+| rowspan="2" |Best Music
+|{{Won}}
+|-
+| rowspan="5" |2017
+|"[[Bang (Anitta song)|Bang]]"
+|{{Won}}
+|-
+|"Bang Tour"
+|Best Show
+|{{Nominated}}
+|-
+|"[[Sim ou Não]]" {{small|(featuring [[Maluma]])}}
+|Best Clip
+|{{Won}}
+|-
+| rowspan="5" |Anitta
+|Best Group/Artist
+|{{Nominated}}
+|-
+|Best Solo Artist
+|{{Won}}
+|-
+!scope="row" rowspan="26"|[[Meus Prêmios Nick]]
+| rowspan="2"|2013
+| Favorite Female Singer
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web |date=July 22, 2013 |title=Confira a lista de indicados a primeira fase do Meus Prêmios Nick 2013! |url=http://capricho.abril.com.br/famosos/confira-lista-indicados-ao-meus-premios-nick-2013-747681.shtml |accessdate=August 28, 2022 |website=Capricho |language=pt |archive-date=July 23, 2013 |archive-url=https://archive.today/20130723165502/http://capricho.abril.com.br/famosos/confira-lista-indicados-ao-meus-premios-nick-2013-747681.shtml |url-status=dead }}</ref>
+|-
+| Musical Revelation
+|{{Nominated}}
+|-
+| rowspan="2"|2014
+| Favorite Female Singer
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|url=https://natelinha.uol.com.br/noticias/2014/09/02/nickelodeon-divulga-os-indicados-da-segunda-fase-do-meus-premios-nick-79244.php|title=indicados da segunda fase do "Meus Prêmios Nick"}}</ref>
+|-
+|"Cobertor" {{small|(with Projota)}}
+| Song of the Year
+| {{Nominated}}
+|-
+| rowspan="2"|2015
+| rowspan="4"| Anitta
+| Favorite Female Singer
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web|url=http://audienciaetv.com.br/2015/08/nickelodeon-abre-2a-fase-de-votacao-para-16a-edicao-dos-meus-premios-nick/ |title=Nickelodeon abre 2ª fase de votação para 16ª Edição dos Meus Prêmios Nick |accessdate=August 26, 2015|archive-url=https://web.archive.org/web/20160805023023/http://www.audienciaetv.com.br/2015/08/nickelodeon-abre-2a-fase-de-votacao-para-16a-edicao-dos-meus-premios-nick/|archive-date=August 5, 2016|language=pt}}</ref>
+|-
+| Gata do Ano
+| {{nom}}
+|-
+| rowspan="3"|2016
+| Favorite Female Singer
+| {{won}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web|title=Confira os indicados ao Meus Prêmios Nick 2016|url=https://febreteen.com.br/2016/08/confira-os-indicados-ao-meus-premios-nick-2016/|website=Febre Teen|date=August 5, 2016|accessdate=August 26, 2019|language=pt|first=Daniel|last=Pacônio}}</ref>
+|-
+| Gata Trendy
+| {{nom}}
+|-
+| "[[Bang (Anitta song)|Bang]]"
+| Song of the Year
+| {{nom}}
+|-
+| rowspan="5"|2017
+| rowspan="2"| Anitta
+| Favorite Female Singer or Duo
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{cite web|url=https://capricho.abril.com.br/entretenimento/sairam-os-indicados-ao-meus-premios-nick-2017/ |title=Saíram os indicados ao Meus Prêmios Nick 2017 |publisher=Capricho|access-date=August 7, 2022|date=September 5, 2017|language=Portuguese}}</ref>
+|-
+| Favorite Brazilian Instagrammer
+| {{nom}}
+|-
+| rowspan="2"|"Paradinha"
+| Favorite Brazilian Hit
+| {{nom}}
+|-
+| Favorite Brazilian Video
+| {{nom}}
+|-
+| "[[Sim ou Não]]" {{small|(featuring [[Maluma]])}}
+| Favorite Collaboration
+| {{nom}}
+|-
+| rowspan="5"|2018
+| rowspan="2"| Anitta
+| Favorite Musical Artist
+| {{won}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web|title=Meus Prêmios Nick 2018, confira a lista de vencedores! - KBOING|url=https://www.kboing.com.br/noticias/Meus-Premios-Nick-2018-confira-a-lista-de-vencedores-+18110814321197.html|website=kboing|accessdate=November 19, 2019|language=pt}}</ref><ref>{{Cite web|title=Estão abertas as votações para o 'Meus Prêmios Nick 2018'; veja indicados|url=https://popcultura.com.br/2018/08/28/meus-premios-nick-2018-indicados/|website=popcultura.com.br|accessdate=November 19, 2019|archive-date=April 22, 2021|archive-url=https://web.archive.org/web/20210422162942/https://popcultura.com.br/2018/08/28/meus-premios-nick-2018-indicados/|url-status=dead}}</ref>
+|-
+| Gata Trendy
+| {{won}}
+|-
+| [[Anitters]] - [[Anitta (singer)|Anitta]] fans
+| Fandom of the Year
+| {{nom}}
+|-
+| "Medicina"
+| rowspan="2"|Song of the Year
+| {{won}}
+|-
+| "Ao Vivo e A Cores" {{small|(with [[Matheus & Kauan]])}}
+| {{nom}}
+|-
+| rowspan="3"|2019
+| Anitta
+| Favorite Musical Artist
+| {{won}}
+| rowspan="3" style="text-align:center;" |<ref>{{cite web|url=https://www.ofuxico.com.br/noticias-sobre-famosos/vem-conferir-os-vencedores-da-20-edicao-do-meus-premios-nick/2019/10/17-361376.html|title=VEM CONFERIR OS VENCEDORES DA 20ª EDIÇÃO DO MEUS PRÊMIOS NICK|website=O Fuxico|date=17 October 2019|accessdate=November 7, 2019|archive-date=17 October 2019|archive-url=https://web.archive.org/web/20191017083614/https://www.ofuxico.com.br/noticias-sobre-famosos/vem-conferir-os-vencedores-da-20-edicao-do-meus-premios-nick/2019/10/17-361376.html|url-status=dead}}</ref>
+|-
+| [[Anitters]] - [[Anitta (singer)|Anitta]] fans
+| Fandom of the Year
+| {{nom}}
+|-
+| Anitta at the 2015 Meus Prêmios Nick
+| Best Show (20 Years of Meus Prêmios Nick)
+| {{won}}
+|-
+| 2020
+| rowspan="2"| Anitta
+| rowspan="2"|Favorite Musical Artist
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://portalpopline.com.br/meus-premios-nick-lista-indicados-2020/|title=Meus Prêmios Nick: veja lista completa de indicados de 2020|website=POPline|date=22 July 2020 |accessdate=July 22, 2020}}</ref>
+|-
+| rowspan="3"|2021
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |url= https://revistaquem.globo.com/QUEM-News/noticia/2021/09/meus-premios-nick-looks-vencedores-slimes-e-mais-destaques-da-edicao.html |title= Meus Prêmios Nick: looks, vencedores, slimes e mais destaques da edição|accessdate=September 29, 2021|website=Quem}}</ref>
+|-
+| Plínio
+| InstaPets
+| {{won}}
+|-
+| "[[Girl from Rio (song)|Girl from Rio]]"
+| Favorite National Hit
+| {{won}}
+|-
+! rowspan="17" scope="row" |[[MTV Europe Music Awards]]
+| rowspan="2" |[[2014 MTV Europe Music Awards|2014]]
+| rowspan="16" | Anitta
+|[[MTV Europe Music Award for Best Brazilian Act|Best Brazilian Act]]
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web |title=Pitty, Anitta, Projota, Marcelo D2 e MC Guimê disputarão prêmio no EMA 2014 |url=https://www.vagalume.com.br/news/2014/08/22/pitty-anitta-projota-marcelo-d2-e-mc-guime-disputarao-premio-no-ema-2014.html |accessdate=October 9, 2020 |publisher=[[Vagalume]] |language=Portuguese}}</ref>
+|-
+|rowspan="2"|[[MTV Europe Music Award for Best Latin American Act|Best Latin American Act]]
+|{{Nominated}}
+|-
+|rowspan="2"|[[2015 MTV Europe Music Awards|2015]]
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite magazine |date=September 15, 2015 |title=EMA 2015: Emicida e Anitta estão entre os concorrentes ao prêmio de Melhor Artista Brasileiro |url=https://rollingstone.uol.com.br/noticia/ema-2015-emicida-e-anitta-estao-entre-os-concorrentes-ao-premio-de-melhor-artista-brasileiro/ |accessdate=October 9, 2020 |magazine=[[Rolling Stone|Rolling Stone Brazil]] |language=Portuguese}}</ref>
+|-
+|rowspan="8"|[[MTV Europe Music Award for Best Brazilian Act|Best Brazilian Act]]
+|{{Won}}
+|-
+|[[2016 MTV Europe Music Awards|2016]]
+|{{Won}}
+| style="text-align:center;" |<ref>{{cite web |date=September 27, 2016 |title=Anitta, Ludmilla e Karon Conka são indicadas ao MTV EMA 2016. Veja a lista completa |url=https://www.diariodepernambuco.com.br/noticia/viver/2016/09/anitta-ludmilla-e-karon-conka-sao-indicadas-ao-mtv-ema-2016-veja-a.html |accessdate=October 9, 2020 |publisher=[[Diário de Pernambuco]] |language=Portuguese}}</ref>
+|-
+|[[2017 MTV Europe Music Awards|2017]]
+|{{Won}}
+| style="text-align:center;" |<ref>{{cite web |date=November 12, 2017 |title=MTV EMA 2017 Confira a lista de vencedores |url=https://www.omelete.com.br/musica/mtv-ema-2017-confira-a-lista-de-vencedores |accessdate=October 9, 2020 |publisher=[[Omelete]] |language=Portuguese}}</ref>
+|-
+|[[2018 MTV Europe Music Awards|2018]]
+|{{Won}}
+| style="text-align:center;" |<ref>{{cite web |date=October 4, 2018 |title=Anitta, Ludmilla, Alok, Nego do Borel e Pabllo Vittar concorrem a prêmio no EMA 2018 |url=https://www.bemparana.com.br/noticia/anitta-ludmilla-alok-nego-do-borel-e-pabllo-vittar-concorrem-a-premio-no-ema-2018#.X4BngNAzY2w |accessdate=October 9, 2020 |publisher=Bem Paraná |language=Portuguese}}</ref>
+|-
+|[[2019 MTV Europe Music Awards|2019]]
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{cite web |date=October 1, 2019 |title=MTV Europe Music Awards: Anitta, Ludmilla, Pabllo Vittar, Emicida e Kevin O Chris são indicados |url=https://g1.globo.com/pop-arte/musica/noticia/2019/10/01/mtv-europe-music-awards-anitta-ludmilla-pabllo-vittar-emicida-e-kevin-o-chris-sao-indicados.ghtml |accessdate=October 9, 2020 |publisher=[[G1 (website)|G1]] |language=Portuguese}}</ref>
+|-
+|[[2020 MTV Europe Music Awards|2020]]
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{cite web |date=October 7, 2020 |title=Anitta, Pabllo Vittar e Ludmilla disputam o MTV EMA 2020 |url=https://www.terra.com.br/diversao/musica/anitta-pabllo-vittar-e-ludmilla-disputam-o-mtv-ema-2020,dbcd853633be9b9f678b1dc7b8d6d039wzmpiq3d.html |accessdate=October 9, 2020 |publisher=[[Terra (company)|Terra]] |language=Portuguese}}</ref>
+|-
+| [[2021 MTV Europe Music Awards|2021]]
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{cite web |date=November 14, 2021 |title=Manu Gavassi, Maluma... artistas prestigiam MTV EMA, na Hungria |url=https://vogue.globo.com/lifestyle/cultura/Musica/noticia/2021/11/artistas-prestigiam-mtv-ema-na-hungria.html |accessdate=November 14, 2021 |work=[[Vogue (magazine)|Vogue]] |language=Portuguese}}</ref>
+|-
+| rowspan="2"|[[2022 MTV Europe Music Awards|2022]]
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=2022 MTV EMAs |url=https://stage-www-mtvema-com.webplex.vmn.io/ |access-date=2022-11-14 |website=stage-www-mtvema-com.webplex.vmn.io |language=en}}</ref>
+|-
+| rowspan="2" | [[MTV Europe Music Award for Best Latin|Best Latin]]
+|{{Won}}
+|-
+| rowspan="2" |[[2023 MTV Europe Music Awards|2023]]
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |title=MTV EMA 2023: Anitta, Kevin O Chris e Matuê são indicados; veja a lista |url=https://billboard.com.br/mtv-ema-2023-anitta-kevin-o-chris-e-matue-sao-indicados-veja-a-lista/}}</ref>
+|-
+| rowspan="2" |[[MTV Europe Music Award for Biggest Fans|Biggest Fans]]
+|{{nom}}
+|-
+| rowspan="3" |[[2024 MTV Europe Music Awards|2024]]
+|{{nom}}
+| rowspan="3" |<ref>{{Cite web |last=Skinner |first=Tom |date=2024-10-08 |title=MTV EMAs 2024: Check out all the nominations |url=https://www.nme.com/news/music/mtv-emas-2024-check-out-all-the-nominations-3800600 |access-date=2024-10-08 |website=NME |language=en-GB}}</ref>
+|-
+|[[MTV Europe Music Award for Best Latin|Best Latin]]
+|{{nom}}
+|-
+|"[[Bellakeo]]" {{small|(with [[Peso Pluma]])}}
+|[[MTV Europe Music Award for Best Collaboration|Best Collaboration]]
+|{{nom}}
+|-
+!scope="row" rowspan="1" |MTV Israel: Annual Parade
+|2018
+|"[[Machika]]" {{small|(with [[J Balvin]] and Jeon)}}
+|Best Video of the Year
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Tudo sobre Anitta |url=https://www.ofuxico.com.br/famosos/anitta-tudo-sobre/ |access-date=2023-03-22 |website=OFuxico |language=pt-br}}</ref>
+|-
+! rowspan="16" scope="row" |[[MTV Millennial Awards]]
+| rowspan="2"|[[2018 MTV Millennial Awards|2018]]
+| "[[Downtown (Anitta and J Balvin song)|Downtown]]" <small>(with [[J. Balvin]])</small>
+| Hit of the Year
+| {{won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web|title=La evolución de los nominados a Explosión Urbana en los MTV MIAW|url=https://www.mtvla.com/noticias/06ex70/la-evolucion-de-los-nominados-a-explosion-urbana-en-los-mtv-miaw|website=MTV LA|access-date=July 9, 2022|date=May 28, 2018|language=es}}</ref>
+|-
+| "[[Machika]]" {{small|(with [[J Balvin]] and Jeon)}}
+| Video of the Year
+| {{nom}}
+|-
+| rowspan="3"|[[2019 MTV Millennial Awards|2019]]
+| rowspan="2"| Anitta
+| Instastories
+| {{nom}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title= 2019 MTV MIAW Nominees – Complete List |url= https://plugtimes.com/2019/05/2019-mtv-miaw-nominees/ |work= pLUGtIMES |access-date= May 8, 2019 |archive-date= May 8, 2019 |archive-url= https://web.archive.org/web/20190508172238/https://plugtimes.com/2019/05/2019-mtv-miaw-nominees/ |url-status= dead }}</ref>
+|-
+| Viral Artist
+| {{nom}}
+|-
+| "[[R.I.P. (Sofía Reyes song)|R.I.P.]]" "[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+| Music Ship of the Year (Best Collaboration)
+| {{nom}}
+|-
+| [[2021 MTV Millennial Awards|2021]]
+| rowspan="3"| Anitta
+| Bichota of the Year
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web|title= Estos son los nominados a los MTV MIAW 2021|url=https://billboard.com.ar/estos-son-los-nominados-a-los-mtv-miaw-2021/|work=Billboard Argentina|access-date= 7 June 2021}}</ref>
+|-
+| rowspan="5" |[[2022 MTV Millennial Awards|2022]]
+| Global Content Creator
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |last=Redação |date=2022-06-06 |title=MTV Miaw Mexico 2022: Veja a lista de indicados, tem Anitta, Martinez Twins, Boggi, Kenia Os, Manu Rios… |url=https://www.breaktudo.com/mtv-miaw-mexico-2022-veja-a-lista-de-indicados-tem-anitta-martinez-twins-boggi-kenia-os-manu-rios/ |access-date=2023-03-22 |website=BreakTudo.com |language=pt-BR}}</ref>
+|-
+| Motomami of the Year
+| {{nom}}
+|-
+| rowspan="2" | "[[Envolver]]"
+| Viral Anthem
+| {{nom}}
+|-
+|Viral Bomb
+|{{Won}}
+|-
+| Anitta and [[Bella Poarch]]
+| Crazy Collab
+| {{nom}}
+|-
+|[[2023 MTV MIAW Awards|2023]]
+|Anitta
+|La Loba of the Year
+|{{nom}}
+|<ref>{{Cite web |last=Quililongo |first=Pascale |date=2023-07-04 |title=Desde Pedro Pascal a Karol G: MTV MIAW 2023 revela la lista de nominados y nominadas |url=https://los40.cl/2023/desde-pedro-pascal-a-karol-g-mtv-miaw-2023-revela-la-lista-de-nominados-y-nominadas-160299.html |access-date=2023-07-05 |website=LOS40 Chile |language=es}}</ref>
+|-
+| rowspan="4" |[[2024 MTV MIAW Awards|2024]]
+|"[[Bellakeo]]" {{small|(with [[Peso Pluma]])}}
+| rowspan="2" |Bellakeo Supremo
+|{{nom}}
+| rowspan="4" |<ref>{{Cite web |title=MTV MIAW 2024 {{!}} MTVLA |url=https://miaw.mtvla.com/ |access-date=2024-06-10 |website=MIAW Latam}}</ref>
+|-
+|"Bota Niña" {{small|(with [[Bad Gyal]])}}
+|{{nom}}
+|-
+|Anitta and [[Peso Pluma]]
+|Epic Kiss of the Year
+|{{Won}}
+|-
+|[[Anitters]] - [[Anitta (singer)|Anitta]] fans
+|Fandom of the Year
+|{{nom}}
+|-
+! rowspan="38" scope="row" |[[MTV Millennial Awards Brazil]]
+| rowspan="10" |2018
+| rowspan="3" |Anitta
+| MIAW Icon
+| {{nom}}
+| rowspan="10" style="text-align:center;" |<ref>{{cite web|title=Conheça todos os vencedores do MTV Miaw que será transmitido nesta quinta|url=https://entretenimento.uol.com.br/noticias/redacao/2018/05/24/conheca-todos-os-vencedores-do-mtv-miaw-que-sera-transmitido-nesta-quinta.htm|accessdate=August 29, 2022|website=Entretenimiento ULOL|date=May 24, 2018|language=pt}}</ref>
+|-
+| Musical Artist
+| {{won}}
+|- 
+| Instagrammer 
+| {{nom}}
+|-
+| [[Anitters]] - [[Anitta (singer)|Anitta]] fans
+| Fandom of the Year
+| {{nom}}
+|-
+| Anitta and [[SpongeBob SquarePants]]
+| Selfie of the Year
+| {{nom}}
+|-
+| rowspan="3"|"[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+| Viral Dance
+| {{nom}}
+|-
+| Video of the Year
+| {{nom}}
+|-
+| Anthem of the Year
+| {{won}}
+|-
+| "[[Machika]]" {{small|(with [[J Balvin]] and Jeon)}}
+| International Hit
+| {{nom}}
+|-
+| "[[Downtown (Anitta and J Balvin song)|Downtown]]" <small>(with [[J. Balvin]])</small>
+| Collaboration of the Year
+| {{won}}
+|-
+| rowspan="8"|2019
+| rowspan="2"| Anitta
+| Musical Artist
+| {{nom}}
+| rowspan="8" style="text-align:center;" |<ref>{{cite web|title=MTV MIAW 2019: Veja lista completa de vencedores|url=https://entretenimento.uol.com.br/noticias/redacao/2019/07/04/mtv-miaw-2019-veja-lista-completa-de-vencedores.htm|accessdate=August 29, 2022|website=Entretenimiento ULOL|date=July 4, 2019|language=pt|first=Osmar|last=Portilho}}</ref>
+|-
+| Live Master
+| {{nom}}
+|-
+| [[Anitters]] - [[Anitta (singer)|Anitta]] fans
+| Fandom of the Year
+| {{nom}}
+|-
+| Plínio
+| Pet of the Year
+| {{won}}
+|-
+| "[[Banana (Anitta song)|Banana]]" {{small|(with [[Becky G]])}}
+| Video of the Year
+| {{won}}
+|-
+| "Romance com Safadeza" {{small|(with [[Wesley Safadão]])}}
+| Karaoke Anthem
+| {{nom}}
+|-
+| "Onda Diferente" {{small|(with [[Ludmilla (singer)|Ludmilla]] and [[Snoop Dogg]])}}
+| Collaboration of the Year
+| {{nom}}
+|-
+| "[[Bola Rebola]]" {{small|(with [[J Balvin]] and Tropkillaz)}}
+| Anthem of the Year
+| {{won}}
+|-
+| rowspan="5"|[[2020 MTV Millennial Awards Brazil|2020]]
+| Anitta
+| Musical Artist
+| {{won}}
+| rowspan="5" style="text-align:center;" |<ref>{{cite web|url= https://www.uol.com.br/splash/noticias/2020/09/24/mtv-miaw-2020-vencedores.htm|title= MTV Miaw 2020: Confira os vencedores da premiação|work=Splash|publisher=[[Universo Online|UOL]]|language=Portuguese|date=September 24, 2020|accessdate=September 24, 2020}}</ref>
+|-
+| [[Anitters]] - [[Anitta (singer)|Anitta]] fans
+| Fandom of the Year
+| {{nom}}
+|-
+| rowspan="2"|"Desce pro Play (Pa, Pa, Pa)" {{small|(with MC Zaac and [[Tyga]])}}
+| Anthem of the Year
+| {{nom}}
+|-
+| rowspan="2"|National Collaboration
+| {{nom}}
+|-
+| "Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+| {{won}}
+|-
+| rowspan="8"|2021
+| rowspan="2"| Anitta
+| Musical Artist
+| {{nom}}
+| rowspan="8" style="text-align:center;" |<ref>{{cite web|url=https://www.uol.com.br/splash/noticias/2021/09/23/mtv-miaw-2021-lista-dos-vencedores.htm|title=Pabllo é destaque do MTV Miaw, e Sonza sai sem nada; conheça os vencedores|work=Splash|publisher=[[Universo Online|UOL]]|date=July 26, 2022|accessdate=September 24, 2020|language=pt}}</ref>
+|-
+| Girl Boss
+| {{nom}}
+|-
+| [[Anitters]] - [[Anitta (singer)|Anitta]] fans
+| Fandom of the Year
+| {{nom}}
+|-
+| Norbert Macedo
+| Pet Influencer
+| {{nom}}
+|-
+| "[[Girl from Rio (song)|Girl from Rio]]"
+| rowspan="2"|Video of the Year
+| {{won}}
+|-
+| rowspan="3"|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+| {{nom}}
+|-
+| National Collaboration
+| {{nom}}
+|-
+| Anthem of the Year
+| {{nom}}
+|-
+| rowspan="7"|[[2022 MTV Millennial Awards Brazil|2022]]
+| rowspan="3"| Anitta
+| MIAW Icon
+| {{nom}}
+| rowspan="7" style="text-align:center;" |<ref>{{cite web|url=https://revistaquem.globo.com/QUEM-News/noticia/2022/07/mtv-miaw-2022-veja-lista-de-indicados-e-vencedores.html|title=MTV MIAW 2022: veja lista de vencedores|website=Quem|date=September 23, 2021|accessdate=September 24, 2020|language=pt}}</ref>
+|-
+| Musical Artist
+| {{nom}}
+|-
+| From Brasil!
+| {{nom}}
+|-
+| [[Anitta (singer)|Anitta]] and [[Bruna Marquezine]]
+| Dupla de Milhões
+| {{nom}}
+|-
+| ''[[Versions of Me]]''
+| Album of the Year
+| {{nom}}
+|-
+| rowspan="3" |"[[Envolver]]"
+| Global Hit
+| {{nom}}
+|-
+| Choreography
+| {{nom}}
+|-
+! rowspan="5" scope="row" |[[MTV Video Music Awards]]
+| [[2022 MTV Video Music Awards|2022]]
+| rowspan="4" | [[MTV Video Music Award for Best Latino Artist|Best Latin]]
+| {{Won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Melas |first=Chloe |date=26 July 2022 |title=These are the nominees for the 2022 MTV Video Music Awards |url=https://www.cnn.com/2022/07/26/entertainment/mtv-vma-nominations-2022/index.html |access-date=2022-07-26 |website=CNN}}</ref>
+|-
+|[[2023 MTV Video Music Awards|2023]]
+|"[[Funk Rave]]"
+|{{Won}}
+|<ref>{{Cite web |date=2023-08-08 |title=VMAs 2023: Saiba os indicados ao prêmio de música americano, além de Anitta por Melhor Clipe Latino |url=https://gshow.globo.com/tudo-mais/pop/noticia/vmas-2023-saiba-os-indicados-ao-premio-de-musica-americano.ghtml |access-date=2023-08-08 |website=gshow |language=pt-br}}</ref>
+|-
+| rowspan="3" |[[2024 MTV Video Music Awards|2024]]
+|"[[Bellakeo]]"
+| {{nom}}
+| rowspan="3" |<ref>{{Cite web |title=Video of the Year - Vote Now – Nominees for 2024 VMAs |url=https://vma.votenow.tv/?category=video-of-the-year |access-date=2024-08-06 |website=vma.votenow.tv |language=en}}</ref>
+|-
+| rowspan="2" |"Mil Veces"
+|{{Won}}
+|-
+|[[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+|-
+! rowspan="62" scope="row" |[[Multishow Brazilian Music Award]]s
+| rowspan="3" |2013
+| Anitta
+| [[Multishow Brazilian Music Award for New Artist|New Artist]]
+|{{Nominated}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |date=3 September 2013 |title=Conheça os vencedores do Prêmio Multishow 2013 |url=https://g1.globo.com/rio-de-janeiro/musica/noticia/2013/09/conheca-os-vencedores-do-premio-multishow-2013.html |access-date=August 29, 2022 |website=Globo |language=pt}}</ref>
+|-
+| rowspan="2"|"[[Show das Poderosas]]"
+| Música-Chiclete
+|{{Won}}
+|-
+| Video of the Year
+|{{Won}}
+|-
+| rowspan="2" |2014
+|"[[Na Batida]]"
+|Best Music Video
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|url=http://multishow.globo.com/especiais/premio-multishow-2014/materias/os-indicados-ao-premio-multishow-2014.htm|title=Os indicados ao Prêmio Multishow 2014|website=Globo.com|date=February 11, 2014|accessdate=February 25, 2016|language=pt}}</ref>
+|-
+| "Zen"
+| [[Multishow Brazilian Music Award for Song of the Year|Best Song]]
+| {{nom}}
+|-
+| rowspan="6"|2015
+| rowspan="2"| Anitta
+| Best Female Singer
+| {{nom}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite web |url=http://g1.globo.com/pop-arte/noticia/2015/09/veja-os-vencedores-do-premio-multishow-2015.html|title=Veja os vencedores do Prêmio Multishow 2015|website=G1|date=September 1, 2015|accessdate=September 2, 2015|language=pt}}</ref>
+|-
+| [[Multishow Brazilian Music Award for Show of the Year|Best Show]]
+| {{won}}
+|-
+| rowspan="2"|"[[Ritmo Perfeito]]"
+| [[Multishow Brazilian Music Award for Song of the Year|Best Song]]
+| {{won}}
+|-
+| [[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+| {{nom}}
+|-
+| "Cobertor" {{small|(with Projota)}}
+| Música Chiclete
+| {{nom}}
+|-
+| "[[Deixa Ele Sofrer]]"
+| [[Multishow Brazilian Music Award for Hit of the Year|New Hit]]
+| {{nom}}
+|-
+| rowspan="8"|[[2016 Multishow Brazilian Music Award|2016]]
+| rowspan="2"| Anitta
+| Best Female Singer
+| {{nom}}
+| rowspan="8" style="text-align:center;" |<ref>{{cite web |url=http://multishow.globo.com/especiais/premio-multishow-2016/materias/saiba-quem-sao-os-indicados-e-vencedores-do-premio-multishow-2016.htm|title=Saiba quem são os indicados ao Prêmio Multishow 2016|website=Globo.com|date=October 7, 2016|accessdate=October 25, 2015|language=pt}}</ref>
+|-
+| [[Multishow Brazilian Music Award for Show of the Year|Best Show]]
+| {{won}}
+|-
+| rowspan="4"|"[[Bang (Anitta song)|Bang]]"
+| [[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+| {{nom}}
+|-
+| Música Chiclete
+| {{nom}}
+|-
+| [[Multishow Brazilian Music Award for Hit of the Year|Best Hit]]
+| {{nom}}
+|-
+| Best Music Video
+| {{nom}}
+|-
+| "Blecaute" {{small|(with [[Jota Quest]])}}
+| [[Multishow Brazilian Music Award for Song of the Year|Best Song]]
+| {{won}}
+|-
+| "Se Você Pensa" {{small|(with [[Skank (band)|Skank]] and [[Lenine (musician)|Lenine]])}}
+| Best Música Boa ao Vivo
+| {{nom}}
+|-
+| rowspan="6"|[[2017 Multishow Brazilian Music Award|2017]]
+| rowspan="2"| Anitta
+| Best Female Singer
+| {{won}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite web|title= Anitta é a grande protagonista do Prêmio Multishow 2017 |url = https://oglobo.globo.com/cultura/anitta-a-grande-protagonista-do-premio-multishow-2017-21988404|work=O Globo|access-date= 11 October 2016|language=pt}}</ref>
+|-
+| [[Multishow Brazilian Music Award for Show of the Year|Best Show]]
+| {{nom}}
+|-
+| "[[Sim ou Não]]" {{small|(featuring [[Maluma]])}}
+| rowspan="2"|[[Multishow Brazilian Music Award for Song of the Year|Best Song]]
+| {{won}}
+|-
+| "[[Você Partiu Meu Coração]]" {{small|(with [[Nego do Borel]] and Wesley Safadão)}}
+| {{nom}}
+|-
+| "Loka" {{small|(with [[Simone & Simaria]])}}
+| Música Chiclete
+| {{won}}
+|-
+| "Paradinha"
+| [[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+| {{nom}}
+|-
+| rowspan="5"|[[2018 Multishow Brazilian Music Award|2018]]
+| rowspan="2"| Anitta
+| Best Female Singer
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web|title=Confira os grandes vencedores do Prêmio Multishow|url=https://multishow.globo.com/especiais/premio-multishow-2018/noticia/confira-os-grandes-vencedores-do-premio-multishow.ghtml|work=O Globo|access-date=August 29, 2022|date=September 25, 2018|language=pt}}</ref>
+|-
+| [[Multishow Brazilian Music Award for Show of the Year|Best Show]]
+| {{nom}}
+|-
+| rowspan="2"|"[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+| Música Chiclete
+| {{won}}
+|-
+| rowspan="2"|[[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+| {{won}}
+|-
+| "Romance com Safadeza" {{small|(with Wesley Safadão)}}
+| {{nom}}
+|-
+| rowspan="4"|[[2019 Multishow Brazilian Music Award|2019]]
+| Anitta
+| Best Female Singer
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{cite web|last=Branco Cruz |first=Felipe |title=Prêmio Multishow 2019: veja a lista completa com todos os indicados ao prêmio |url=https://entretenimento.uol.com.br/noticias/redacao/2019/07/29/gabriel-diniz-e-indicado-a-cantor-do-ano-no-premio-multishow-veja-a-lista-completa.htm |website=UOL|accessdate=July 29, 2019|date=July 29, 2019|language=pt}}</ref>
+|-
+| "Onda Diferente" {{small|(with Ludmilla, Snoop Dogg and Papatinho)}}
+| rowspan="2"|Música Chiclete
+| {{won}}
+|-
+| "[[Bola Rebola]]" {{small|(with [[J Balvin]] and Tropkillaz)}}
+| {{nom}}
+|-
+| "Terremoto" {{small|(with [[Kevinho]])}}
+| [[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+| {{won}}
+|-
+| rowspan="4"|[[2020 Multishow Brazilian Music Award|2020]]
+| Anitta
+| Best Female Singer
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{cite web |url=https://tvefamosos.uol.com.br/noticias/redacao/2020/11/11/premio-multishow-2020-vencedores.htm |title=Prêmio Multishow 2020: Confira a lista de vencedores |accessdate=November 18, 2020|website=tvefamosos.uol.com.br|language=pt-br}}</ref>
+|-
+| rowspan="2"|"Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+| Video of the Year
+| {{nom}}
+|-
+| Música Chiclete
+| {{nom}}
+|-
+| "Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+| [[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+| {{won}}
+|-
+| rowspan="5"|[[2021 Multishow Brazilian Music Award|2021]]
+| rowspan="2"| Anitta
+| Best Female Singer
+| {{nom}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |last=Olímpio |first=Victória |url=https://www.correiobraziliense.com.br/diversao-e-arte/2021/10/4956320-premio-multishow-2021-confira-a-lista-completa-dos-indicados.html |title=Prêmio Multishow 2021: confira a lista completa dos indicados |date=2021-10-19 |accessdate=2021-11-07 |website=Diversão e Arte |language=pt-BR}}</ref>
+|-
+| [[Multishow Brazilian Music Award for Show of the Year|Performance of the Year]]
+| {{nom}}
+|-
+| rowspan="2"|"[[Girl from Rio (song)|Girl from Rio]]"
+| [[Multishow Brazilian Music Award for Song of the Year|Song of the Year]]
+| {{won}}
+|-
+| rowspan="2"|[[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+| {{won}}
+|-
+| "Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+| {{nom}}
+|-
+| rowspan="8" |[[2022 Multishow Brazilian Music Award|2022]]
+| rowspan="2" | Anitta
+|[[Multishow Brazilian Music Award for Artist of the Year|Artist of the Year]]
+|{{Won}}
+| rowspan="8" style="text-align:center;" |<ref>{{Cite web |title=Prêmio Multishow 2022: veja a lista dos vencedores |url=https://multishow.globo.com/especiais/premio-multishow-2022/noticia/premio-multishow-2022-veja-a-lista-dos-vencedores.ghtml}}</ref>
+|-
+|Voice of the Year
+|{{Nominated}}
+|-
+| rowspan="2" |''[[Versions of Me]]''
+|[[Multishow Brazilian Music Award for Album of the Year|Album of the Year]]
+|{{Nominated}}
+|-
+|[[Multishow Brazilian Music Award for Cover of the Year|Cover of the Year]]
+|{{Nominated}}
+|-
+| rowspan="3" |"[[Envolver]]"
+|[[Multishow Brazilian Music Award for Song of the Year|Song of the Year]]
+|{{Won}}
+|-
+|[[Multishow Brazilian Music Award for Hit of the Year|Hit of the Year]]
+|{{Nominated}}
+|-
+| rowspan="4" |[[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+|{{Nominated}}
+|-
+|"[[Boys Don't Cry (Anitta song)|Boys Don't Cry]]"
+|{{Won}}
+|-
+| rowspan="5" |[[2023 Multishow Brazilian Music Award|2023]]
+|"[[Funk Rave]]"
+|{{Nominated}}
+| rowspan="5" |<ref>{{Cite web |date=2023-10-09 |title=Prêmio Multishow 2023: conheça as categorias e vote nos indicados |url=https://gshow.globo.com/multishow/premio-multishow/2023/noticia/premio-multishow-2023-conheca-as-categorias-e-vote-nos-indicados.ghtml |access-date=2023-10-09 |website=gshow |language=pt-br}}</ref>
+|-
+| rowspan="2" |"Pilantra" {{small|(with [[Jão]])}}
+|{{Won}}
+|-
+|[[Multishow Brazilian Music Award for Pop of the Year|Pop of the Year]]
+|{{Nominated}}
+|-
+|"[[Funk Rave]]"
+|[[Multishow Brazilian Music Award for Funk of the Year|Funk of the Year]]
+|{{Nominated}}
+|-
+| rowspan="2" |Anitta
+| rowspan="2" |[[Multishow Brazilian Music Award for Artist of the Year|Artist of the Year]]
+|{{Nominated}}
+|-
+| rowspan="6" |[[2024 Multishow Brazilian Music Award|2024]]
+|{{Nominated}}
+| rowspan="6" |<ref>{{Cite web |last=Brasil |first=Billboard |date=2024-10-24 |title=Veja os indicados ao Prêmio Multishow 2024 - Billboard Brasil |url=https://billboard.com.br/veja-os-indicados-ao-premio-multishow-2024/ |access-date=2024-10-24 |website=billboard.com.br |language=pt-BR}}</ref>
+|-
+|"[[Joga Pra Lua]]" {{small|(with Dennis and [[Pedro Sampaio]])}}
+|[[Multishow Brazilian Music Award for Funk of the Year|Funk of the Year]]
+|{{Won}}
+|-
+| rowspan="2" |''[[Funk Generation]]'' 
+|[[Multishow Brazilian Music Award for Album of the Year|Album of the Year]]
+|{{Nominated}}
+|-
+|[[Multishow Brazilian Music Award for Cover of the Year|Cover of the Year]]
+|{{Nominated}}
+|-
+|"[[Mil Veces]]"
+|[[Multishow Brazilian Music Award for TVZ Music Video of the Year|TVZ Music Video of the Year]]
+|{{Won}}
+|-
+|Anitta
+|[[Vanguard Trophy]]
+| {{yes2|Honored}}
+|-
+! rowspan="13" scope="row" | Music Video Festival Awards
+| rowspan="6" |2021
+| rowspan="4" |"[[Girl from Rio (song)|Girl from Rio]]"
+|Best Music Video
+|{{Won}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite web |title=2021 |url=https://www.musicvideofestival.com.br/awards/2021/ |access-date=2022-12-14 |website=m-v-f- |language=pt-BR}}</ref>
+|-
+|Best Art Direction in a Videoclip
+|{{Nominated}}
+|-
+|Best Choreography in a Videoclip
+|{{Nominated}}
+|-
+| rowspan="2" |Best Costume in a Videoclip
+|{{Won}}
+|-
+| rowspan="2" |"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|{{Nominated}}
+|-
+|Special Effects in Videoclip
+|{{Nominated}}
+|-
+| rowspan="2" |2022
+|"Gata"
+|Best Costume Design in a Music Video in Partnership with Urban Performance
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Music Video Festival 2022 |url=https://www.musicvideofestival.com.br/awards/2022/}}</ref>
+|-
+|"Tropa"
+|Best Video for a Brand or Institution
+|{{Nominated}}
+|-
+|2023
+|"[[Funk Rave]]"
+|Best Music Video
+|{{Nominated}}
+|<ref>{{Cite web |title=2023 |url=https://www.musicvideofestival.com.br/awards/2023/ |access-date=2025-01-29 |website=m-v-f- |language=pt-BR}}</ref>
+|-
+| rowspan="4" |2024
+| rowspan="2" |''[[Funk Generation|Funk Generation: A Baile Funk Experience]]''
+|National Choreography
+|{{Won}}
+| rowspan="4" |<ref>{{Cite web |title=2024 |url=https://www.musicvideofestival.com.br/awards/8857/ |access-date=2025-01-29 |website=m-v-f- |language=pt-BR}}</ref>
+|-
+|National Costume
+|{{Won}}
+|-
+|"[[Aceita]]"
+|National Photography
+|{{Nominated}}
+|-
+|"[[São Paulo (song)|São Paulo]]"
+|International Innovation
+|{{Nominated}}
+|-
+!scope="row" rowspan="7" |[[Nickelodeon Kids' Choice Awards]]  {{Anchor|N}}
+| rowspan="2" |[[2014 Kids' Choice Awards|2014]]
+|"Zen"
+|Hit of the Year - Brazil
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Anitta, Mc Guimê e NX Zero disputam prêmio no Kids' Choice Awards - 26/02/2014 - Folhinha |url=http://www1.folha.uol.com.br/folhinha/2014/02/1418106-anitta-mc-guime-e-nx-zero-disputam-premio-no-kids-choice-awards.shtml |access-date=2022-11-10 |website=Folha de S.Paulo}}</ref>
+|-
+| rowspan="7" | Anitta
+| rowspan="3" |Favorite Artist - Brazil
+|{{Nominated}}
+|-
+| [[2015 Kids' Choice Awards|2015]]
+| {{nom}}
+|  style="text-align:center;" |<ref>{{Cite news |last=Sousa |first=Matheus |date=February 21, 2015 |title=Kids Choice Awards 2015: confira a lista de indicados |language=pt |work=ANMTV |url=http://anmtv.xpg.uol.com.br/kids-choice-awards-2015-confira-a-lista-de-indicados/ |access-date=March 27, 2015 |archive-date=April 2, 2015 |archive-url=https://web.archive.org/web/20150402091252/http://anmtv.xpg.uol.com.br/kids-choice-awards-2015-confira-a-lista-de-indicados/ |url-status=dead }}</ref>
+|-
+| [[2016 Kids' Choice Awards|2016]]
+| {{nom}}
+| 
+|-
+| [[2017 Kids' Choice Awards|2017]]
+| Favorite Brazilian Personality
+| {{nom}}
+| 
+|-
+| [[2022 Kids' Choice Awards|2022]]
+| Favorite Brazilian Artist
+| {{won}}
+|  style="text-align:center;" |<ref>{{cite web|url=http://kca.mundonick.com.br/vota|title=2022 Kids' Choice Awards - Brazil winners|work=[[Nickelodeon (Brazilian TV channel)|Nickelodeon Brazil]]|access-date=April 13, 2022}}</ref>
+|-
+|[[2023 Kids' Choice Awards|2023]]
+|Favorite Latin Artist
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Kids' Choice Awards 2023 |url=https://facebook.com/nickelodeon |access-date=2023-01-31 |publisher=Nickelodeon |via=facebook.com |language=en}}</ref>
+|-
+! scope="row" | [[Nickelodeon Mexico Kids' Choice Awards]]
+|2024
+|Brazilian Artist
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Ismerim |first=Flávio |title=Veja a lista de brasileiros pré-indicados ao Kids Choice Awards México |url=https://www.cnnbrasil.com.br/entretenimento/veja-a-lista-de-brasileiros-pre-indicados-ao-kids-choice-awards-mexico/ |access-date=2024-11-17 |website=CNN Brasil |date=21 September 2024 |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="4" |[[NRJ Music Awards]]
+| rowspan="2" |2021
+| rowspan="2" |"Mon Soleil" {{small|(with [[Dadju]])}}
+|Francophone Collaboration of the Year
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=NRJ Music Awards 2021 - Les gagnants et résultats par catégorie! |date=20 November 2021 |url=https://www.nrj.fr/music-awards/actualites/les-gagnants-et-resultats-par-categorie-71355858}}</ref>
+|-
+|Francophone Song of the Year
+|{{Nominated}}
+|-
+| rowspan="2" |2022
+|"[[Envolver]]"
+|International Song of the Year 
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=2022-10-10 |title=Temporada de premiações! Anitta é indicada ao NRJ Music Awards, na França |url=https://portalpopline.com.br/anitta-indicada-nrj-music-awards-franca/ |access-date=2023-03-22 |website=POPline |language=pt-BR}}</ref>
+|-
+| rowspan="3" | Anitta
+|International Female Artist of the Year
+|{{Nominated}}
+|-
+! rowspan="2" scope="row" | [[People's Choice Awards]]  {{Anchor|P}}
+|[[48th People's Choice Awards|2022]]
+|The Latin Artist of 2022
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Anitta é indicada no People's Choice Awards na categoria "Melhor Artista Latino" |url=https://vogue.globo.com/noticia/2022/10/anitta-e-indicada-no-peoples-choice-awards.ghtml |access-date=2023-03-22 |website=Vogue |date=26 October 2022 |language=pt-br}}</ref>
+|-
+|[[49th People's Choice Awards|2024]]
+|The Female Latin Artist of the Year
+|{{Nominated}}
+|<ref>{{Cite web |last=Entertainment |first=E! |title=People's Choice Awards |url=https://votepca.com/ |access-date=2024-02-08 |website=votepca.com |language=en}}</ref>
+|-
+!scope="row" rowspan="3" |[[PLAY - Portuguese Music Awards]]
+|2020
+|"Terremoto" {{small|(with [[Kevinho]])}}
+| rowspan="3" |Lusophony Award
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Edição 2020 – Play – Prémios da Música Portuguesa |url=https://www.playpremiosdamusicaportuguesa.pt/edicao-2020-2/ |access-date=2023-03-22 |language=pt-PT}}</ref>
+|-
+|2022
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Edição 2022 – Play – Prémios da Música Portuguesa |url=https://www.playpremiosdamusicaportuguesa.pt/nomeados-2022/ |access-date=2022-11-10 |language=pt-PT}}</ref>
+|-
+|2023
+|"No Chão Novinha" {{small|(with Pedro Sampaio)}}
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Edição 2023 – Play – Prémios da Música Portuguesa |url=https://www.playpremiosdamusicaportuguesa.pt/edicao-2023/ |access-date=2023-03-15 |language=pt-PT}}</ref>
+|-
+!scope="row" rowspan="25" |POP Mais Awards
+| rowspan="4" |2018
+|"[[Veneno (song)|Veneno]]"
+|Best Brazilian Videoclip
+|{{Nominated}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite web |date=2018-12-29 |title=Prêmio Pop Mais: Confira os ganhadores da primeira edição |url=https://portalpopmais.com.br/premio-pop-mais-confira-os-ganhadores-da-primeira-edicao/ |access-date=2022-11-29 |website=portalpopmais.com.br |language=pt-BR}}</ref>
+|-
+|"[[Medicina (song)|Medicina]]"
+|Brazilian Song of the Year
+|{{Won}}
+|-
+| rowspan="5" | Anitta
+|Best Brazilian Artist
+|{{Nominated}}
+|-
+| rowspan="2" |Best Fanbase
+|{{Won}}
+|-
+| rowspan="7" |2019
+|{{Nominated}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |date=2019-12-15 |title=Confira os vencedores do Prêmio POP Mais 2019 |url=https://portalpopmais.com.br/confira-os-vencedores-do-premio-pop-mais-2019/ |access-date=2022-11-29 |website=portalpopmais.com.br |language=pt-BR}}</ref>
+|-
+|Artist of the Year
+|{{Won}}
+|-
+|Latin Explosion
+|{{Won}}
+|-
+|[[Kisses (album)|Kisses]]
+|Album of the Year
+|{{Won}}
+|-
+| rowspan="2" |"[[Onda Diferente]]" {{small|(with [[Ludmilla (singer)|Ludmilla]] and [[Snoop Dogg]])}}
+|Best Collaboration
+|{{Nominated}}
+|-
+|Song of the Year
+|{{Nominated}}
+|-
+|"[[Banana (Anitta song)|Banana]]" {{small|(with [[Becky G]])}}
+| rowspan="2" |Best Music Video
+|{{Nominated}}
+|-
+| rowspan="7" |2020
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|{{Won}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |date=2020-12-13 |title=Confira os vencedores do Prêmio POP Mais 2020 |url=https://portalpopmais.com.br/vencedores-premio-pop-mais-2020/ |access-date=2022-11-29 |website=portalpopmais.com.br |language=pt-BR}}</ref>
+|-
+|"[[Tócame (song)|Tócame]]"
+|Best Quarantine Clip
+|{{Won}}
+|-
+|"Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+|Song of the Year
+|{{Nominated}}
+|-
+|"Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+|Best Collaboration
+|{{Nominated}}
+|-
+| rowspan="7" |Anitta
+|Musical Artist of the Year
+|{{Won}}
+|-
+|Fandom of the Year
+|{{Won}}
+|-
+|Best POP Artist
+|{{Nominated}}
+|-
+| rowspan="7" |2021
+|Best Female Artist
+|{{Nominated}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |date=2021-12-10 |title=Juliette é destaque entre os vencedores do Prêmio POP Mais 2021; veja lista |url=https://portalpopmais.com.br/vencedores-premio-pop-mais-2021/ |access-date=2022-11-29 |website=portalpopmais.com.br |language=pt-BR}}</ref>
+|-
+|Performance
+|{{Nominated}}
+|-
+|Top Social
+|{{Nominated}}
+|-
+|Best Fandom
+|{{Nominated}}
+|-
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|Best Collaboration
+|{{Nominated}}
+|-
+| rowspan="2" |"[[Girl from Rio (song)|Girl from Rio]]"
+|Best Music Video
+|{{Won}}
+|-
+|Song of the Year
+|{{Won}}
+|-
+!scope="row" rowspan="1" | Pop Mundo News Awards
+|2020
+| rowspan="2" |Anitta
+|Singer of the Year
+|{{Won}}
+|<ref>{{Cite web |date=2023-07-02 |title=Tudo sobre Anitta |url=https://www.ofuxico.com.br/famosos/anitta-tudo-sobre/ |access-date=2023-07-05 |website=OFuxico |language=pt-br}}</ref>
+|-
+! rowspan="2" scope="row" |POPTime Awards
+| rowspan="2" |2019
+|National Artist of the Year
+|{{Nominated}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Confira todos os vencedores do POPTime Awards 2019 |url=https://portalpoptime.com.br/confira-todos-os-vencedores-do-poptime-awards-2019/ |access-date=2022-11-11 |archive-date=2020-01-05 |archive-url=https://web.archive.org/web/20200105160531/http://portalpoptime.com.br/confira-todos-os-vencedores-do-poptime-awards-2019/ |url-status=dead }}</ref>
+|-
+|"Terremoto" {{small|(with [[Kevinho]])}}
+|National Song of the Year
+|{{Nominated}}
+|-
+!scope="row" rowspan="1" |Premio EXA
+|2019
+| rowspan="4" | Anitta
+|Presentation title at the EXA Concerto 2019
+|{{Won}}
+|
+|-
+!scope="row" rowspan="1" |Premio GQ Hombre del Año México
+|2018
+|Best International Female Singer
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |title=Anitta ganha troféu em premiação de revista no México: 'Não posso acreditar' |url=https://www.purepeople.com.br/noticia/anitta-faz-performance-sexy-e-vence-premio-em-evento-de-revista-no-mexico-veja-video_a248152/1 |access-date=2022-11-11 |website=www.purepeople.com.br |date=November 2018 |language=br}}</ref>
+|-
+!scope="row" rowspan="2" |Prêmio GQ Men of the Year Brasil
+|2017
+| rowspan="2" |Woman of the Year
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Blumen |first=Felipe |title=Conheça o troféu do Prêmio Men Of The Year 2017 |url=https://gq.globo.com/Cultura/noticia/2017/11/conheca-o-trofeu-do-premio-men-year-2017.html |access-date=2022-11-11 |website=GQ |date=21 August 2022 |language=pt-br}}</ref>
+|-
+|2019
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |title=Da Redação - Prêmio GQ: quem venceu e quem foi no Men of the Year 2019 |url=https://amauryjr.blog.bol.uol.com.br/2019/11/28/premio-gq-quem-venceu-e-quem-foi-no-men-of-the-year-2019/ |access-date=2022-11-11 |website=amauryjr.blog.bol.uol.com.br |language=pt-br}}</ref>
+|-
+! rowspan="59" scope="row" |[[Prêmio Jovem Brasileiro]]
+| rowspan="3" |2014
+|"[[Na Batida]]"
+|Best Music
+|{{Won}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=Prêmio Jovem Brasileiro 2014 - Conheça os vencedores :: TV - Premiações Artísticas |url=https://tv-premiacoes-artisticas.webnode.page/news/pr%C3%AAmio-jovem-brasileiro-2014-conhe%C3%A7a-os-vencedores/ |access-date=2022-11-12 |website=tv-premiacoes-artisticas.webnode.page}}</ref>
+|-
+| rowspan="4" | Anitta
+|Best Young Female Singer
+|{{Won}}
+|-
+|Best Dance
+|{{Won}}
+|-
+| rowspan="5" |2015
+|Best Young Female Singer
+|{{Won}}
+| rowspan="11" style="text-align:center;" |<ref>{{Cite web |last=Daruzves |first=Marcos |date=2016-10-08 |title=Vencedores do Prêmio Jovem Brasileiro 2016 e 2015 |url=https://www.breaktudo.com/vencedores-do-premio-jovem-brasileiro-2016/ |access-date=2022-11-12 |website=Breaktudo |language=pt-BR}}</ref>
+|-
+|Young of the Year
+|{{Nominated}}
+|-
+|"[[Ritmo Perfeito|Ritmo Pefeito]]"
+|Song of the Year
+|{{Nominated}}
+|-
+|Best Show
+|Meu Lugar Tour
+|{{Nominated}}
+|-
+|"No Meu Talento"
+|Clip of the Year
+|{{Nominated}}
+|-
+| rowspan="6" |2016
+|"[[Bang (Anitta song)|Bang]]"
+|Song of the Year
+|{{Nominated}}
+|-
+|Bang Tour
+|Best Show
+|{{Nominated}}
+|-
+| rowspan="8" | Anitta
+|Best Presenter
+|{{Nominated}}
+|-
+|Best Instagram
+|{{Nominated}}
+|-
+|Young of the Year
+|{{Nominated}}
+|-
+| rowspan="2" |Best Young Female Singer
+|{{Won}}
+|-
+| rowspan="7" |2017
+|{{Won}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |title=Prêmio Jovem Brasileiro 2017 - Lista dos vencedores :: TV - Premiações Artísticas |url=https://tv-premiacoes-artisticas.webnode.page/news/premio-jovem-brasileiro-2017-lista-dos-vencedores/ |access-date=2023-03-22 |website=tv-premiacoes-artisticas.webnode.page}}</ref>
+|-
+|Young of the Year
+|{{Nominated}}
+|-
+|Best Instagram
+|{{Nominated}}
+|-
+|Best Presenter
+|{{Nominated}}
+|-
+|"[[Você Partiu Meu Coração]]" {{small|(with [[Nego do Borel]] and Wesley Safadão)}}
+|Clip of the Year
+|{{Won}}
+|-
+|"[[Paradinha (song)|Paradinha]]"
+|Best Music
+|{{Nominated}}
+|-
+|Bang Tour
+|Best Show
+|{{Nominated}}
+|-
+| rowspan="7" |2018
+|"[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+|Hit 2018
+|{{Nominated}}
+| rowspan="7" style="text-align:center;" |<ref>{{Cite web |date=2018-10-04 |title=Prêmio Jovem Brasileiro 2018: Confira a lista de vencedores, tem Vivian Amorim, Sophia Abrahão, Carlinhos Maia |url=https://www.breaktudo.com/premio-jovem-brasileiro-2018-confira-a-lista-de-vencedores-tem-vivian-amorim-sophia-abrahao-carlinhos-maia/ |access-date=2022-11-12 |website=Breaktudo |language=pt-BR}}</ref>
+|-
+|"[[Downtown (Anitta and J Balvin song)|Downtown]]" <small>(with [[J. Balvin]])</small>
+|¡Me Gusta!
+|{{Nominated}}
+|-
+|[[Anitters]] - [[Anitta (singer)|Anitta]] fans
+|Best fandom in Brazil
+|{{Nominated}}
+|-
+| rowspan="7" | Anitta
+|Young of the Year
+|{{Nominated}}
+|-
+|Best Presenter
+|{{Nominated}}
+|-
+|Best Instagram
+|{{Nominated}}
+|-
+| rowspan="2" |Best Female Singer
+|{{Won}}
+|-
+| rowspan="12" |2019
+|{{Won}}
+| rowspan="12" style="text-align:center;" |<ref>{{Cite web |date=2019-10-02 |title=Prêmio Jovem Brasileiro 2019: Lista de vencedores tem Carol Peixinho, Flavia Pavanelli, Anitta, Felipe Neto, Carol Biazin e muitos outros |url=https://www.breaktudo.com/premio-jovem-brasileiro-2019-lista-de-vencedores-tem-carol-peixinho-flavia-pavanelli-anitta-felipe-neto-carol-biazin-e-muitos-outros/ |access-date=2022-11-12 |website=Breaktudo |language=pt-BR}}</ref>
+|-
+|Best Instagram
+|{{Nominated}}
+|-
+|Best Show
+|{{Nominated}}
+|-
+|Bombastic Clip
+|"Não Perco Meu Tempo"
+|{{Nominated}}
+|-
+|"Ao Vivo e A Cores"
+| rowspan="3" |Best Feat
+|{{Nominated}}
+|-
+|"Favela Chegou"
+|{{Nominated}}
+|-
+| rowspan="2" |"Terremoto" {{small|(with [[Kevinho]])}}
+|{{Won}}
+|-
+|Hit of the Year
+|{{Nominated}}
+|-
+|"[[Banana (Anitta song)|Banana]]" {{small|(with [[Becky G]])}}
+| rowspan="4" |¡Me Gusta!
+|{{Nominated}}
+|-
+|"[[Medicina (song)|Medicina]]"
+|{{Nominated}}
+|-
+|"[[Veneno (song)|Veneno]]"
+|{{Nominated}}
+|-
+|"[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+|{{Nominated}}
+|-
+| rowspan="10" |2020
+|''Anitta Dentro da Casinha''
+|Best Program
+|{{Nominated}}
+| rowspan="10" style="text-align:center;" |<ref>{{Cite web |date=2021-10-08 |title=Conheça os ganhadores da 20ª edição do Prêmio Jovem Brasileiro |url=https://portalpopline.com.br/ganhadores-20-premio-jovem-brasileiro/ |access-date=2023-03-22 |website=POPline |language=pt-BR}}</ref>
+|-
+| rowspan="3" |"Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+|Best Feat
+|{{Won}}
+|-
+|Hit of the Year
+|{{Nominated}}
+|-
+|Bombastic Clip
+|{{Nominated}}
+|-
+| rowspan="8" | Anitta
+|Young with the most style in Brazil
+|{{Nominated}}
+|-
+|Best Fandom
+|{{Nominated}}
+|-
+|Best Instagram
+|{{Nominated}}
+|-
+|Best TikToker in Brazil
+|{{Nominated}}
+|-
+|Best Live
+|{{Nominated}}
+|-
+| rowspan="2" |Best Female Singer
+|{{Nominated}}
+|-
+| rowspan="6" |2021
+|{{Nominated}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite web |date=2021-10-08 |title=Conheça os ganhadores da 20ª edição do Prêmio Jovem Brasileiro - POPline |url=https://portalpopline.com.br/ganhadores-20-premio-jovem-brasileiro/ |access-date=2022-11-12 |language=pt-BR}}</ref>
+|-
+|Best Latin Singer
+|{{Won}}
+|-
+|"[[Girl from Rio (song)|Girl From Rio]]"
+| rowspan="2" |Bombastic Clip
+|{{Nominated}}
+|-
+| rowspan="3" |"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|{{Won}}
+|-
+|Hit of the Year
+|{{Nominated}}
+|-
+|Feat of the Year
+|{{Nominated}}
+|-
+|2022
+| rowspan="2" | Anitta
+| rowspan="2" |Best Female Singer
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |date=2022-08-17 |title=Confira os indicados ao PJB 2022! |url=https://premiojovem.com.br/2022/08/17/confira-os-indicados-ao-pjb-2022/ |access-date=2022-11-12 |website=premiojovem.com.br |language=pt-BR}}</ref>
+|-
+| rowspan="2" |2023
+|{{Nominated}}
+| rowspan="2" |<ref>{{Cite web |url=https://vote.premiojovem.com.br/vote/categories/MUSICA |access-date=2023-08-17 |website=vote.premiojovem.com.br |title=Archived copy |archive-date=2023-08-17 |archive-url=https://web.archive.org/web/20230817202302/https://vote.premiojovem.com.br/vote/categories/MUSICA |url-status=dead }}</ref>
+|-
+|"[[Funk Rave]]"
+|Hit of the Year
+|{{Nominated}}
+|-
+!scope="row" rowspan="6" |Prêmio Rádio Globo Quem
+| rowspan="6" |2021
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+| rowspan="2" |Best Choreography
+|{{Won}}
+| rowspan="6" |<ref>{{Cite web |date=2022-08-28 |title=Prêmio Rádio Globo Quem: vencedores, performances e tudo o que rolou! |url=https://revistaquem.globo.com/Premio-Radio-Globo-Quem/noticia/2021/06/premio-radio-globo-quem-vencedores-performances-e-tudo-o-que-rolou.html |access-date=2023-07-05 |website=Quem |language=pt-br}}</ref>
+|-
+|"Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+|{{Nominated}}
+|-
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+| rowspan="2" |Best Feat
+|{{Nominated}}
+|-
+|"Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+|{{Nominated}}
+|-
+|"Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+|Best Brazilian Pop Song
+|{{Nominated}}
+|-
+| rowspan="2" |Anitta
+|Best Fan Club
+|{{Nominated}}
+|-
+!scope="row" rowspan="2" |Premios Eres
+| rowspan="2" |2018
+|Best Female Singer
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=Lista de ganadores de los premios Eres 2018 |url=https://www.noventagrados.com.mx/espectaculos/lista-de-ganadores-de-los-premios-eres-2018.htm |access-date=2022-11-11 |website=Noventa Grados |language=es}}</ref>
+|-
+|"[[Downtown (Anitta and J Balvin song)|Downtown]]" <small>(with [[J. Balvin]])</small>
+|Best Music Video
+|{{Won}}
+|-
+! rowspan="2" scope="row" |[[Premios Gardel]]
+|[[25th Annual Premios Gardel|2023]]
+|"[[La Loto]]"  <small>(with [[Tini (singer)|Tini]] and [[Becky G]])</small>
+| rowspan="2" |Best Urban Collaboration
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Premios Gardel {{!}} CAPIF |url=https://premiosgardel.org.ar/ |access-date=2023-04-11 |website=premiosgardel.org.ar}}</ref>
+|-
+|2025
+|"[[Alegría (Tiago PZK, Anitta and Emilia song)|Alegría]]" {{Small|(with [[Tiago PZK]] and [[Emilia Mernes|Emilia]])}}
+|{{Pending}}
+|<ref>{{Cite web |last=Martin |first=Por Hugo |date=2025-04-24 |title=Premios Gardel 2025: la lista completa de los nominados |url=https://www.infobae.com/teleshow/2025/04/24/premios-gardel-2025-la-lista-completa-de-los-nominados/ |access-date=2025-04-25 |website=infobae |language=es-ES}}</ref>
+|-
+!scope="row"  rowspan="9" |Premios Hits del Verano
+| rowspan="9" |2021
+| rowspan="2" |"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|Best Music Video Choreography
+|{{Won}}
+| rowspan="9" |
+|-
+|Best Brazilian Music Video
+|{{Nominated}}
+|-
+| rowspan="3" |"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|Favorite Collaboration
+|{{Won}}
+|-
+|Video of the Year
+|{{Won}}
+|-
+|Hit of the Summer
+|{{Won}}
+|-
+| rowspan="2" |"[[Girl from Rio (song)|Girl from Rio]]"
+|Record of the year
+|{{Won}}
+|-
+|Viral Music
+|{{Nominated}}
+|-
+| rowspan="3" |Anitta
+|Summer Artist
+|{{Won}}
+|-
+|Favorite Female Artist
+|{{Nominated}}
+|-
+! rowspan="1" scope="row" |Premios HOY Magazine
+|2020
+|Best Latin Singer of the Year
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |last=Reyes |first=John |date=2020-11-11 |title=Premios HOY Magazine 2020: ¡estos son los nominados! |url=https://www.hoymagazine.es/premios-hoy-magazine-2020-estos-son-los-nominados/ |access-date=2022-11-11 |website=Hoy Magazine |language=es}}</ref>
+|-
+! rowspan="18" scope="row" |[[Premios Juventud]]
+| [[2019 Premios Juventud|2019]]
+| "[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+| Sick Dance Routine (Best Choreography)
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite magazine|url=https://www.billboard.com/music/latin/premios-juventud-2019-nominees-list-8512499/|title=Maluma, Bad Bunny and Anuel AA Lead Premios Juventud Nominations: Full List|magazine=[[Billboard (magazine)|Billboard]]|date=May 21, 2019|access-date=July 3, 2019|first=Suzette|last=Fernández}}</ref>
+|-
+| rowspan="2"|[[2021 Premios Juventud|2021]]
+| "Mi Niña (Remix)" {{small|(with Wisin, Myke Towers and Maluma)}}
+| La Mezcla Perfecta (Song with the Best Collaboration)
+| {{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite magazine |last=Flores |first=Griselda |date=July 23, 2021|title=2021 Premios Juventud Winners: Complete List |url=https://www.billboard.com/music/latin/2021-premios-juventud-winners-9605209/ |access-date=March 22, 2022|magazine=Billboard |language=en-US}}</ref>
+|-
+| "[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| OMG Collaboration (Collaboration with an Anglo artist)
+| {{nom}}
+|-
+| rowspan="6"|[[2022 Premios Juventud|2022]]
+| rowspan="2"| Anitta
+| Artist of the Youth – Female
+| {{nom}}
+| rowspan="6" style="text-align:center;" |<ref>{{cite web |last1=Garcia |first1=Thania |title=Karol G and J Balvin Lead Premios Juventud Nominations With 11 Each |url=https://variety.com/2022/music/news/premios-juventud-awards-nominations-karol-g-j-balvin-rauw-alejandro-farruko-1235293937/ |website=[[Variety (magazine)|Variety]] |access-date=June 23, 2022 |date=June 14, 2022}}</ref>
+|-
+| My Favorite Streaming Artist
+| {{nom}}
+|-
+| rowspan="3"|"[[Envolver]]"
+| The Catchiest Song
+| {{nom}}
+|-
+| The Hottest Choreography
+| {{won}}
+|-
+| Best Social Dance Challenge
+| {{nom}}
+|-
+| "[[Envolver|Envolver (Remix)]]" {{small|(with [[Justin Quiles]])}}
+| Viral Track of the Year
+| {{nom}}
+|-
+| rowspan="5" |[[2023 Premios Juventud|2023]]
+|Anitta
+|Premios Juventud Female Artist
+| {{nom}}
+| rowspan="5" |<ref>{{Cite magazine |last=Flores |first=Griselda |date=2023-06-13 |title=2023 Premios Juventud Nominations: See the Complete List |url=https://www.billboard.com/music/latin/2023-premios-juventud-nominations-list-bad-bunny-1235352167/ |access-date=2023-06-13 |magazine=Billboard |language=en-US}}</ref>
+|-
+| rowspan="2" |"[[La Loto]]" {{Small|(with [[Tini (singer)|Tini]] and [[Becky G]])}}
+|Girl Power
+| {{nom}}
+|-
+|Hottest Choreo
+| {{nom}}
+|-
+|''[[Versions of Me]]''
+|Best Pop/Urban Album
+| {{nom}}
+|-
+|"No Más" {{Small|(with [[Murda Beatz]] featuring [[Quavo]], [[J Balvin]] and [[Pharrell Williams]])}}
+|OMG Collaboration
+| {{nom}}
+|-
+| rowspan="4" |[[2024 Premios Juventud|2024]]
+|"[[Funk Rave]]"
+|Best Urban Track
+|{{nom}}
+| rowspan="3" |<ref>{{Cite web |title=Premios Juventud 2024: Lista completa de artistas nominados |date=25 June 2024 |url=https://www.univision.com/shows/premios-juventud/premios-juventud-2024-lista-completa-de-artistas-nominados-y-como-votar}}</ref>
+|-
+|"[[Bellakeo]]" <small>(with [[Peso Pluma]])</small>
+|Lá Mezcla Perfecta
+|{{Won}}
+|-
+| rowspan="3" |Anitta
+|Premios Juventud Female Artist
+|{{nom}}
+|-
+|Agent of Change
+|{{Yes2|Honored}}
+|<ref>{{Cite web |last=Salerno |first=Orlando |date=2024-07-05 |title=Anitta será reconocida como Agente de Cambio 2024 |url=https://estacion40.com.py/anitta-sera-reconocida-como-agente-de-cambio-2024/ |access-date=2024-07-26 |website=Estación 40 |language=es-AR}}</ref>
+|-
+! rowspan="12" scope="row" |Prêmios Likes Brasil
+| rowspan="6" |2021
+|Twitter of the Year
+|{{Won}}
+| rowspan="6" |<ref>{{Cite web |last=Maciel |first=Maria |date=2021-04-30 |title=Prêmios Like Brasil 2021: Manu Gavassi, Pocah, Anitta e Pabllo Vittar são indicados na categoria 'Feat Preferido' |url=https://horatoptv.com.br/2021/04/30/premios-like-brasil-2021-manu-gavassi-pocah-anitta-e-pabllo-vittar-sao-indicados-na-categoria-feat-preferido/ |access-date=2023-07-05 |website=Hora Top TV |language=pt-BR}}</ref>
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| rowspan="2" |Clip Doesn't Stop Playing
+|{{Won}}
+|-
+| rowspan="2" |"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|{{Nominated}}
+|-
+| rowspan="2" |Favorite Collaboration
+|{{Nominated}}
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|{{Won}}
+|-
+|"Desce pro Play (PA PA PA)" {{small|(with Mc Zaac and [[Tyga]])}}
+|Brazilian Viral Hit
+|{{Nominated}}
+|-
+| rowspan="6" |2022
+| rowspan="3" |Anitta
+|Timeless Teen Icon
+| {{yes2|Honored}}
+| rowspan="6" |
+|-
+|Twitter of the Year
+|{{Won}}
+|-
+|Artist Prêmios Likes Brasil
+|{{Nominated}}
+|-
+|"[[Envolver]]"
+|Streaming Trophy to the Legend
+|{{Won}}
+|-
+|"No Chão Novinha" {{small|(with Pedro Sampaio)}}
+|Viral Song
+|{{Won}}
+|-
+|"[[Faking Love (Anitta song)|Faking Love]]" {{Small|(with [[Saweetie]])}}
+|Collaboration of the Year
+|{{Won}}
+|-
+! rowspan="29" scope="row" |[[Premios Lo Nuestro]]
+| rowspan="4" |[[Premio Lo Nuestro 2019|2019]]
+| rowspan="3" | Anitta
+| Social Artist of the Year
+|{{Nominated}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite magazine |last=Roiz |first=Jessica |date=8 January 2019 |title=Premio Lo Nuestro 2019 Nominations: Natti Natasha, J Balvin, Bad Bunny Lead Nods |url=https://www.billboard.com/music/latin/premio-lo-nuestro-2019-nominations-full-list-8492678/ |magazine=Billboard |access-date=21 February 2019}}</ref>
+|-
+| Revelation Artist of the Year
+|{{Nominated}}
+|-
+| Female Urban Artist of the Year
+|{{Nominated}}
+|-
+| "[[Machika]]" {{small|(with [[J Balvin]] and Jeon)}}
+| Urban Collaboration of the Year
+|{{Nominated}}
+|-
+| rowspan="2"|[[Premio Lo Nuestro 2020|2020]]
+| rowspan="2"|"[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+| Crossover Collaboration of the Year
+| {{Nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{cite web|url=https://www.univision.com/shows/premio-lo-nuestro/premios-lo-nuestro-2020-cuando-es-como-ver-en-vivo-hora-tickets-y-artistas?pipVideo=true|title=Lista completa de ganadores de los Premio Lo Nuestro 2020|website=Univisión |date=20 February 2020 }}</ref>
+|-
+| [[Lo Nuestro Award for Video of the Year|Video of the Year]]
+| {{nom}}
+|-
+| rowspan="2"|[[Premio Lo Nuestro 2021|2021]]
+| "[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| Crossover Collaboration of the Year
+| {{Nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite magazine|title=J Balvin, Maluma and Camilo Lead 2021 Premio Lo Nuestro Nominations: Full List|url=https://www.billboard.com/music/latin/premio-lo-nuestro-2021-nominations-list-9509937/|access-date=16 January 2021|magazine=Billboard|language=en}}</ref>
+|-
+| rowspan="2" | Anitta
+| rowspan="2"|Female Urban Artist of the Year
+| {{nom}}
+|-
+| rowspan="2" | [[Premio Lo Nuestro 2022|2022]]
+| {{Nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web|title=Nominados Premio Lo Nuestro 2022: lista completa de artistas|url=https://www.univision.com/shows/premio-lo-nuestro/nominados-premio-lo-nuestro-2022|access-date=2022-02-26|website=Univision|date=25 January 2022 |language=es}}</ref>
+|-
+|"La Mamá de La Mamá (Remix)"
+|Pop-Urban Song of the Year
+|{{Nominated}}
+|-
+| rowspan="6" |[[Premio Lo Nuestro 2023|2023]]
+| rowspan="3" |"[[Envolver]]"
+|Song of the Year
+|{{Nominated}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite magazine |last=Raygoza |first=Isabela |date=2023-01-23 |title=Sebastián Yatra lidera nominaciones a Premio Lo Nuestro 2023 con 10: Lista completa |url=https://www.billboard.com/espanol/musica/premio-lo-nuestro-2023-lista-completa-de-nominados-sebastian-yatra-bad-bunny-grupo-firme-1235203274/ |access-date=2023-01-23 |magazine=Billboard |language=es-ES}}</ref>
+|-
+|Pop-Urban Song of the Year
+|{{Nominated}}
+|-
+|Urban - Song of the Year
+|{{Nominated}}
+|-
+|"[[Envolver]] (Remix)" {{small|(with [[Justin Quiles]])}}
+|Remix of the Year
+|{{Nominated}}
+|-
+|''[[Versions of Me]]''
+|Urban - Album of the Year
+|{{Nominated}}
+|-
+| rowspan="2" | Anitta
+| rowspan="2" |Urban - Female Artist of the Year
+|{{Nominated}}
+|-
+| rowspan="2" |[[Premio Lo Nuestro 2024|2024]]
+|{{Nominated}}
+| rowspan="2" |<ref>{{Cite web |last=Inc |first=US Sweeps |title=Premio Lo Nuestro 2024 |url=https://binkd.co/goapP |access-date=2024-02-08 |website=Premio Lo Nuestro 2024}}</ref>
+|-
+|"[[La Loto]]" {{Small|(with [[Tini (singer)|Tini]] and [[Becky G]])}}
+|Pop-Urban - Collaboration Of The Year  
+|{{Nominated}}
+|-
+| rowspan="7" |[[Premio Lo Nuestro 2025|2025]]
+|''[[Funk Generation]]''
+|Pop-Urban Album of the Year
+|{{Nominated}}
+| rowspan="7" |<ref>{{Cite magazine |last=Roiz |first=Jessica |date=2025-01-22 |title=Becky G & Carín León Lead 2025 Premio Lo Nuestro Nominations: Complete List |url=https://www.billboard.com/music/latin/premio-lo-nuestro-2025-nominations-list-1235880015/ |access-date=2025-01-22 |magazine=Billboard |language=en-US}}</ref>
+|-
+|"[[Bellakeo]]" {{Small|(with [[Peso Pluma]])}}
+|[[Lo Nuestro Award for Urban Song of the Year|Urban Song of the Year]]
+|{{Won}}
+|-
+|"[[Funk Rave]]"
+|Pop-Urban Song of the Year
+|{{Nominated}}
+|-
+|"[[Alegría (Tiago PZK, Anitta and Emilia song)|Alegría]]" {{Small|(with [[Tiago PZK]] and [[Emilia Mernes|Emilia]])}}
+|[[Lo Nuestro Award for Collaboration of the Year|Urban Collaboration Of The Year]] 
+|{{Nominated}}
+|-
+| rowspan="2" |"[[La Tóxica (Alejandro Fernández and Anitta song)|La Tóxica]]" {{Small|(with [[Alejandro Fernández]])}}
+|The Perfect Mix of the Year
+|{{Nominated}}
+|-
+|Mariachi/Ranchera Song Of The Year
+|{{Nominated}}
+|-
+| rowspan="2" |Anitta
+|Urban - Female Artist of the Year
+|{{Nominated}}
+|-
+| rowspan="4" |2026
+|Urban - Female Artist of the Year
+|{{Pending}}
+| rowspan="4" |<ref>{{Cite web |date=2026-01-13 |title=Prêmio Lo Nuestro 2026: Anitta disputa quatro categorias e celebra indicações |url=https://lorena.ig.com.br/categoria/musica/premio-lo-nuestro-anitta |access-date=2026-01-15 |website=Lorena - Moda, Beleza, Celebridades, Esportes e Reality}}</ref>
+|-
+|"[[Romeo (Anitta song)|Romeo]]"
+|[[Lo Nuestro Award for Urban Song of the Year|Urban Song of the Year]]
+|{{Pending}}
+|-
+|“[[En 4]]”  {{Small|(with [[Kenia Os]])}}
+|Best Female Combination
+|{{Pending}}
+|-
+|"[[São Paulo (song)|São Paulo]]"  {{Small|(with [[The Weeknd]])}}
+|Crossover Collaboration of the Year
+|{{Pending}}
+|-
+! rowspan="1" scope="row" |Premios Master Music
+|2025
+|Anitta
+|Internacional Artist
+|{{Nominated}}
+|
+|-
+!scope="row" rowspan="1" |[[Premios MUSA|Premios Musa]]
+|2022
+|"[[Envolver]] (Remix)" {{small|(with [[Justin Quiles]])}}
+|International Latin Song of the Year
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Premios MUSA 2022 |url=https://premiosmusa.cl/ |access-date=2022-12-07 |website=Premios MUSA 2022 |language=es}}</ref>
+|-
+! rowspan="7" scope="row" |Premios Quiero
+| rowspan="3" |2019
+|"[[Medicina (song)|Medicina]]"
+|Best Video Female Artist
+|{{Nominated}}
+| rowspan="3"  style="text-align:center;" |<ref>{{Cite web |title=Premios Quiero 2019 |url=https://www.qmusica.tv/Programa/premios-quiero-2019/23 |access-date=2022-11-12 |website=Quiero música en mi idioma |language=es |archive-date=2019-12-26 |archive-url=https://web.archive.org/web/20191226145454/https://www.qmusica.tv/Programa/premios-quiero-2019/23 |url-status=dead }}</ref>
+|-
+|"[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+|Best Choreography
+|{{Nominated}}
+|-
+| rowspan="10" | Anitta
+|Best Artist YouTube Channel
+|{{Nominated}}
+|-
+|2020
+|Best Instagrammer Musician
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |last=DSNET |title=🏆Premios Quiero 2020🏆 - Programa completo |url=https://www.qmusica.tv/Video/🏆premios-quiero-2020🏆--programa-completo/2113 |access-date=2023-03-22 |website=Quiero música en mi idioma |language=es}}</ref>
+|-
+|2021
+| rowspan="3" |Best Influencer Musician
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{cite web|title=Premios Quiero 2021 - Lista de nominaciones|url=https://www.qmusica.tv/Premios|accessdate=June 23, 2022|website=Q Música TV|date=October 2, 2021|archive-url=https://web.archive.org/web/20211002023407/https://www.qmusica.tv/Premios|archive-date=October 2, 2021}}</ref>
+|-
+|2022
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Música, Vivo, shows, CNCO, Axel, Lali, Maluma, Luis Fonsi, Tini, Ricky Martin, Abel Pintos, Airbag, Abraham Mateo, Daddy Yankee |url=http://www.qmusica.tv/ |access-date=2022-11-12 |website=Quiero música en mi idioma |language=es}}</ref>
+|-
+|2023
+|{{Nominated}}
+|<ref>{{Cite web |last=DSNET |title=Música, Vivo, shows, CNCO, Axel, Lali, Maluma, Luis Fonsi, Tini, Ricky Martin, Abel Pintos, Airbag, Abraham Mateo, Daddy Yankee |url=http://www.qmusica.tv/ |access-date=2023-10-03 |website=Quiero música en mi idioma |language=es}}</ref>
+|-
+! rowspan="11" scope="row" | [[Premios Tu Música Urbano]]
+| 2019
+| International Female Artist
+| {{Nominated}}
+| style="text-align:center;" |<ref>{{Cite magazine |date=15 January 2019 |title=Tu Música Urban Awards Announce First-Ever Nominees |url=https://www.billboard.com/music/latin/tu-musica-urban-awards-nominees-8493640/ |magazine=Billboard |access-date=2 February 2019}}</ref>
+|-
+| 2020
+| Top Female New Generation
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite magazine|title=Daddy Yankee, Ozuna Win Big at Premios Tu Música Urbano 2020: See Full Winners List|url=https://www.billboard.com/articles/news/awards/9329307/daddy-yankee-premios-tu-musica-urbano-2020-winners-list|access-date=16 January 2021|magazine=Billboard|language=en}}</ref>
+|-
+| rowspan="4"|[[2022 Premios Tu Música Urbano|2022]]
+| Top Artist — Female
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{cite magazine |last1=Roiz |first1=Jessica |title=Karol G Wins Big at 2022 Premios Tu Musica Urbano: Complete Winners List |url=https://www.billboard.com/music/latin/premios-tu-musica-urbano-2022-winners-list-1235104067/ |magazine=[[Billboard (magazine)|Billboard]] |access-date=June 25, 2022 |date=June 23, 2022}}</ref>
+|-
+| Top Social Artist
+| {{nom}}
+|-
+|Top Artist — Pop Urban
+|{{Won}}
+|-
+| "[[Envolver]]"
+| Song of the Year
+| {{nom}}
+|-
+| rowspan="3"| [[2023 Premios Tu Música Urbano|2023]]
+| Anitta
+| Top Artist — Female
+| {{Nominated}}
+| rowspan="3" style="text-align:center;"| <ref>{{cite magazine|url=https://www.billboard.com/espanol/musica/rauw-alejandro-premios-tu-musica-urbano-2023-nominaciones-lista-completa-1235320367/|title=Rauw Alejandro lidera nominaciones a Premios Tu Música Urbano 2023: Lista completa|magazine=[[Billboard (magazine)|Billboard]]|first=Jessica|last=Roiz|date=May 2, 2023|accessdate=May 3, 2023|language=es}}</ref>
+|-
+| "[[La Loto]]" {{Small|(with [[Tini (singer)|Tini]] and [[Becky G]])}}
+| Video of the Year
+| {{Nominated}}
+|-
+| ''[[Versions of Me]]''
+| rowspan="2" | Album of the Year – Female Artist
+| {{Nominated}}
+|-
+| rowspan="2" |2025
+|''[[Funk Generation]]''
+|{{Pending}}
+| rowspan="2" |<ref>{{Cite web |title=Premios Tu Música Urbano 2025 |url=https://www.premiostumusicaurbano.com/ |access-date=2025-04-25 |website=PTMU2025 |language=en}}</ref>
+|-
+| rowspan="2" |Anitta
+|Artist of the Year
+|{{Pending}}
+|-
+! rowspan="1" scope="row" | [[Pure Charts|Pure Charts Awards]]
+|2023
+|Internacional Female Artist of the Year
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Purecharts Awards 2023 : les trophées musicaux 100% digitaux! |url=https://awards.chartsinfrance.net/ |access-date=2023-01-12 |website=awards.chartsinfrance.net}}</ref>
+|-
+! rowspan="2" scope="row" | [[Queerty|Queerties Awards]]  {{Anchor|Q}}
+|2023
+|"[[Boys Don't Cry (Anitta song)|Boys Don't Cry]] (Live)" {{small|(with [[Miley Cyrus]])}}
+|Anthem
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |last=Kreidler |first=Marc |title=The 2023 Queerties Awards |url=https://www.queerty.com/queerties |access-date=2023-01-26 |website=Queerty}}</ref>
+|-
+|2024
+|"[[Mil Veces]]"
+|Music Video
+|{{Nominated}}
+|<ref>{{Cite web |title=Vote for the 2024 Queerties Winners |url=https://www.queerty.com/queerties/vote |access-date=2024-02-08 |website=Queerty}}</ref>
+|-
+!scope="row" rowspan="2" |Quem de Música Awards
+|2014
+| rowspan="4" | Anitta
+| rowspan="2" |Best Female Singer
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Premio QUEM 2014 |date=25 August 2022 |url=https://revistaquem.globo.com/Premio-QUEM-2014/noticia/2015/03/premio-quem-2014-conheca-os-vencedores-na-categoria-musica.html}}</ref>
+|-
+|2015
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Premio QUEM 2015 |date=26 August 2022 |url=https://revistaquem.globo.com/Premio-QUEM-2015/noticia/2016/03/confira-lista-de-vencedores-do-premio-quem-2015.html}}</ref>
+|-
+!scope="row" rowspan="21" |Rádio Music Awards Brasil   {{Anchor|R}}
+| rowspan="5" |2013
+|Best Female Singer
+|{{Won}}
+| rowspan="5"  style="text-align:center;" |<ref>{{Cite web |title=2013 |url=https://radiomusicawardsbr.wixsite.com/radiomusicawardsbr/2013 |access-date=2022-11-12 |website=radiomusicawardsbr |language=pt}}</ref>
+|-
+|Revelation
+|{{Won}}
+|-
+| rowspan="2" |"[[Show das Poderosas]]"
+|Best Music
+|{{Won}}
+|-
+|Best Clip
+|{{Won}}
+|-
+|[[Anitta (album)|''Anitta'']]
+| rowspan="2" |Best Album
+|{{Nominated}}
+|-
+| rowspan="4" |2014
+|''[[Ritmo Perfeito]]''
+|{{Won}}
+| rowspan="4"  style="text-align:center;" |<ref>{{Cite web |title=Radio Music Awards BR 2014 |url=https://radiomusicawardsbr.wixsite.com/radiomusicawardsbr/2014}}</ref>
+|-
+| rowspan="2" |"Cobertor" {{small|(with Projota)}}
+|Best Music
+|{{Won}}
+|-
+|Best Clip
+|{{Nominated}}
+|-
+| rowspan="2" |Anitta 
+| rowspan="2" |Best Female Singer
+|{{Won}}
+|-
+| rowspan="6" |2015
+|{{Won}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite web |title=2015 |url=https://radiomusicawardsbr.wixsite.com/radiomusicawardsbr/2015 |access-date=2022-11-12 |website=radiomusicawardsbr |language=pt}}</ref>
+|-
+| rowspan="5" |"[[Bang (Anitta song)|Bang]]"
+|Best Choreography
+|{{Nominated}}
+|-
+|Best Album
+|{{Nominated}}
+|-
+|Best Music Project Online
+|{{Nominated}}
+|-
+|Best Clip
+|{{Nominated}}
+|-
+| rowspan="2" |Best Music
+|{{Nominated}}
+|-
+| rowspan="6" |2016
+| rowspan="3" |"[[Sim ou Não]]" {{small|(featuring [[Maluma]])}}
+|{{Nominated}}
+| rowspan="6"  style="text-align:center;" |<ref>{{Cite web |title=2016 |url=https://radiomusicawardsbr.wixsite.com/radiomusicawardsbr/2016 |access-date=2022-11-12 |website=radiomusicawardsbr |language=pt}}</ref>
+|-
+|Best Clip
+|{{Nominated}}
+|-
+|Best Choreography
+|{{Won}}
+|-
+|Bang Tour
+|Best Tour
+|{{Won}}
+|-
+| rowspan="2" | Anitta
+|Best Female Singer
+|{{Nominated}}
+|-
+|Artist of the Year
+|{{Won}}
+|-
+!scope="row" rowspan="1" | [[SEAT Music Awards]] {{Anchor|S}}
+|2021
+|"Paloma" {{small|(with [[Fred de Palma]])}}
+|Single Multi-Platinum Award
+| {{yes2|Honored}}
+|<ref>{{Cite web |title=Seat Music Awards 2021: da Ligabue a Baglioni, Zucchero e Achille Lauro live all'Arena di Verona |url=https://www.veronasera.it/attualita/seat-music-awards-arena-verona-ospiti-concerto-rai9-10-settembre-2021.html |access-date=2023-07-05 |website=VeronaSera |language=it}}</ref>
+|-
+! rowspan="27" scope="row" |SEC Awards   
+| rowspan="2" |2019
+|"[[Onda Diferente]]" {{small|(with [[Ludmilla (singer)|Ludmilla]] and [[Snoop Dogg]])}}
+|National Song of the Year
+|{{Nominated}}
+| rowspan="2" |<ref>{{Cite web |last=admin |date=2020-11-03 |title=Relembre todos os ganhadores da primeira edição do SEC Awards |url=https://seriesemcena.com.br/secawards/relembre-todos-os-ganhadores-da-primeira-edicao-do-sec-awards/ |access-date=2023-04-28 |website=SEC Awards 2023 |language=pt-BR}}</ref>
+|-
+|Anitta
+|National Artist of the Year
+|{{Nominated}}
+|-
+| rowspan="2" |2020
+|"Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+|National Song of the Year
+|{{Won}}
+| rowspan="2" |<ref>{{Cite web |last=admin |date=2020-11-03 |title=Conheça os ganhadores do SEC Awards 2020 |url=https://seriesemcena.com.br/secawards/conheca-os-ganhadores-do-sec-awards-2020/ |access-date=2023-04-28 |website=SEC Awards 2023 |language=pt-BR }}{{Dead link|date=December 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|-
+|Anitta
+|National Artist of the Year
+|{{Won}}
+|-
+| rowspan="7" |2021
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+| rowspan="2" |National Song of the Year
+|{{Nominated}}
+| rowspan="7" |<ref>{{Cite web |last=admin |date=2021-05-07 |title=Conheça todos os indicados do SEC Awards 2021 |url=https://seriesemcena.com.br/secawards/conheca-todos-os-indicados-do-sec-awards-2021/ |access-date=2023-04-28 |website=SEC Awards 2023 |language=pt-BR}}</ref>
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|{{Nominated}}
+|-
+|Anitta
+|National Female Artist of the Year
+|{{Nominated}}
+|-
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+| rowspan="2" |Best National Clip of the Year
+|{{Nominated}}
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|{{Nominated}}
+|-
+|[[Anitters]]
+|Best Fandom of the Year
+|{{Nominated}}
+|-
+|''[[Anitta: Made in Honório]]''
+|Best Documentary
+|{{Nominated}}
+|-
+| rowspan="5" |2022
+|"[[Envolver]]"
+|Song of the Year
+|{{Nominated}}
+| rowspan="5" |<ref>{{Cite web |last=admin |date=2022-04-29 |title=SEC Awards 2022: conheça os indicados a premiação |url=https://seriesemcena.com.br/secawards/sec-awards-2022-conheca-os-indicados-a-premiacao/ |access-date=2023-04-28 |website=SEC Awards 2023 |language=pt-BR |archive-date=2023-05-01 |archive-url=https://web.archive.org/web/20230501233605/https://seriesemcena.com.br/secawards/sec-awards-2022-conheca-os-indicados-a-premiacao/ |url-status=dead }}</ref>
+|-
+|"[[Boys Don't Cry (Anitta song)|Boys Don't Cry]]"
+|Clip of the Year
+|{{Nominated}}
+|-
+|Anitta
+|Female Artist of the Year
+|{{Nominated}}
+|-
+|"[[Faking Love (Anitta song)|Faking Love]]" {{Small|(with [[Saweetie]])}}
+|International Feat of the Year
+|{{Nominated}}
+|-
+|[[Anitters]]
+|Fandom of the Year
+|{{Nominated}}
+|-
+| rowspan="5" |2023
+|''À Procura da Anitta Perfeita''
+|National Album/EP of the Year
+|{{Nominated}}
+| rowspan="5" |<ref>{{Cite web |title=SEC Awards 2023 |url=https://seriesemcena.com.br/secawards/ |access-date=2023-04-28 |website=SEC Awards 2023 |language=pt-BR}}</ref>
+|-
+|Anitta
+|National Female Artist of the Year
+|{{Nominated}}
+|-
+| rowspan="3" |"Pilantra" {{Small|(with [[Jão]])}}
+|Song of the Year
+|{{Nominated}}
+|-
+|National Feat of the Year
+|{{Nominated}}
+|-
+|Favorite Clip of the Year
+|{{Nominated}}
+|-
+| rowspan="6" |2024
+|"[[Joga Pra Lua|Joga pra Lua]]"  {{Small|(with [[Pedro Sampaio]])}}
+|Brazilian Feat of the Year
+|{{Nominated}}
+| rowspan="6" |<ref>{{Cite web |title=SEC Awards 2024 |url=https://seriesemcena.com.br/secawards/ |access-date=2024-04-23 |website=SEC Awards |language=pt-BR}}</ref>
+|-
+| rowspan="3" |"[[Bellakeo]]"  {{Small|(with [[Peso Pluma]])}}
+|International Song of the Year
+|{{Nominated}}
+|-
+|Favorite Clip of the Year
+|{{Nominated}}
+|-
+|International Feat of the Year
+|{{Nominated}}
+|-
+|"[[Funk Rave]]"
+|Gum Hit of the Year
+|{{Nominated}}
+|-
+|Anitta
+|Latin Artist of the Year
+|{{Won}}
+|-
+!scope="row" |[[SESAC|SESAC Latina Music Awards]]
+|2023
+|"[[Envolver]]" {{Small|(Written [[Lenny Tavárez]])}}
+|Song of the Year Pop/Latin Rhythm
+|{{Won}}
+|<ref>{{Cite web |last=SESAC |date=2023-06-28 |title=2023 SESAC Latina Music Awards |url=https://www.sesac.com/2023-sesac-latina-music-awards/ |access-date=2023-07-01 |website=SESAC |language=en-US}}</ref>
+|-
+! rowspan="14" scope="row" |Splash Awards
+| rowspan="5" |2020
+|Anitta Dentro da Casinha
+|Best TV Show
+|{{Nominated}}
+| rowspan="5"  style="text-align:center;" |<ref>{{Cite web |title=Splash Awards já tem vencedores! Veja os melhores de 2020 eleitos por vocês |url=https://www.uol.com.br/splash/noticias/2020/12/22/splash-awards-veja-a-lista-de-vencedores.htm |access-date=2022-12-21 |website=www.uol.com.br |language=pt-br}}</ref>
+|-
+|Anitta and [[Ludmilla (singer)|Ludmilla]]
+|Best Gossip on the Internet
+|{{Nominated}}
+|-
+| rowspan="2" |"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|Best International Song of the Year
+|{{Nominated}}
+|-
+|Best National Videoclip
+|{{Nominated}}
+|-
+| rowspan="2" | Anitta
+|Best Artist of the Year
+|{{Nominated}}
+|-
+| rowspan="3" |2021
+|Best Gossip Icon
+|{{Nominated}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=É hora de festa. Splash Awards elege os melhores da cultura pop em 2021 |url=https://www.uol.com.br/splash/noticias/2021/12/15/e-hora-de-festa-splash-awards-elege-os-melhores-da-cultura-pop-em-2021.htm |access-date=2022-12-21 |website=www.uol.com.br |language=pt-br}}</ref>
+|-
+|"[[Girl from Rio (song)|Girl from Rio]]"
+|Best Music Video
+|{{Nominated}}
+|-
+| rowspan="2" | Anitta
+|Best Musical Artist
+|{{Nominated}}
+|-
+| rowspan="3" |2022
+|Singer of the Year
+|{{Won}}
+| rowspan="3"  style="text-align:center;" |<ref>{{Cite web |title=TV, cinema, reality, séries: quais os vencedores do Splash Awards 2022? |url=https://www.uol.com.br/splash/noticias/2022/12/19/tv-cinema-reality-series-quais-os-vencedores-do-splash-awards-2022.htm |access-date=2022-12-21 |website=www.uol.com.br |language=pt-br}}</ref>
+|-
+|"[[Envolver]]"
+|Hit of the Year
+|{{Won}}
+|-
+|"[[Boys Don't Cry (Anitta song)|Boys Don't Cry]]"
+|Best Music Video
+|{{Nominated}}
+|-
+| rowspan="2" |2023
+| rowspan="2" |Anitta
+|Best Podcast Guest on a Talk Show
+|{{Nominated}}
+| rowspan="2" |<ref>{{Cite web |title=Conheça os vencedores |url=https://www.uol.com.br/splash/reportagens-especiais/splash-award-vencedores/#page10 |access-date=2025-01-29 |website=www.uol.com.br |language=pt-br}}</ref>
+|-
+|Best Singer
+|{{Won}}
+|-
+|2024
+|''[[Funk Generation]]''
+|Best Album of the Year
+|{{Won}}
+|<ref>{{Cite web |date=2024-12-04 |title=Splash Awards 2024: confira quem são os artistas vencedores da premiação |url=https://www.uol.com.br/splash/noticias/2024/12/04/splash-awards-2024-confira-vencedores.htm |access-date=2025-01-29 |website=UOL |language=pt-br}}</ref>
+|-
+!scope="row" rowspan="1"| [[Teen Choice Awards]]  {{Anchor|T}}
+| [[2018 Teen Choice Awards|2018]]
+| rowspan="3" Herself | Anitta
+| Choice Music Web Star
+| {{Nominated}}
+| style="text-align:center;" |<ref>{{cite magazine |last1=Douglas |first1=Esme |title=Teen Choice Awards 2018: See the full list of winners |url=https://ew.com/awards/2018/08/12/teen-choice-awards-winners-list/ |magazine=[[Entertainment Weekly|EW]] |archive-url=https://web.archive.org/web/20180813151232/https://ew.com/awards/2018/08/12/teen-choice-awards-winners-list/ |archive-date=August 13, 2018 |access-date=August 13, 2018}}</ref>
+|-
+!scope="row" rowspan="1"| [[Telehit Awards]]
+|2018
+|Presentation titles in TeleHit's 25-year history
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |date=2018-11-08 |title=Anitta faz pocket show em programa de TV no México – veja vídeo - POPline |url=https://portalpopline.com.br/anitta-faz-pocket-show-em-programa-de-tv-no-mexico-veja-video/ |access-date=2022-11-12 |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="2" |TikTok Awards
+| rowspan="2" |2022
+|TikTok Artist
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |title=TikTok Awards Brasil: Anitta, Pedro Sampaio e outros artistas premiados na edição de 2022 |url=https://www.estadao.com.br/emais/gente/tiktok-awards-brasil-anitta-pedro-sampaio-e-outros-artistas-premiados-na-edicao-de-2022/ |access-date=2022-12-14 |website=Estadão |language=pt-br}}</ref>
+|-
+|"[[Envolver]]"
+|A Hit is a Hit
+|{{Nominated}}
+|-
+!scope="row" rowspan="3" |The LUKAS Awards
+| rowspan="3" |2019
+| Anitta
+|International Artist of the Year
+|{{Nominated}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=The LUKAS Awards |url=https://www.thelukas.co.uk/awards |access-date=2022-11-12 |website=LUKAS The Latin UK Awards 2019 |language=en}}</ref>
+|-
+|[[Anitta (singer)|Anitta]] @ South Bank
+|Concert by International Artist of the Year
+|{{Nominated}}
+|-
+|"[[Downtown (Anitta and J Balvin song)|Downtown]]" <small>(with [[J. Balvin]])</small>
+|International Song of the Year
+|{{Nominated}}
+|-
+!scope="row" rowspan="3" |The Pop Hub Awards
+|2018
+| rowspan="2" |Anitta
+|Najlepsza Gwiazda Latynoska (Best Latin Star)
+|{{Won}}
+|
+|-
+|2019
+|Ulabiona Gwiazda Latynoska (Favorite Latin Artist)
+|{{Won}}
+|
+|-
+|2022
+|"[[Envolver]]"
+|Najlepsza Choreografia (Best Choreography)
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=The Pop Hub Awards {{!}} Głosowanie |url=https://vote.tphnews.pl/vote/najlepsza-choreografia/ |access-date=2022-11-30 |website=vote.tphnews.pl}}</ref>
+|-
+!scope="row" rowspan="4" |TodaTeen Awards
+| rowspan="2" |2020
+| Anitta
+|National Female Singer
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |date=2020-11-20 |title=Prêmio TodaTeen 2020: Veja a lista completa dos indicados (Votação Encerrada!) |url=https://todateen.com.br/noticias/premio-todateen-2020-indicados.phtml |access-date=2022-11-11 |website=TodaTeen |language=pt-BR}}</ref>
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| rowspan="2" |Feat of the Year
+|{{Nominated}}
+|-
+| rowspan="2" |2021
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|{{Won}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite web |last=Ferreira |first=Caroline |date=2021-12-09 |title=Prêmio todateen 2021: confira a lista completa de ganhadores! |url=https://todateen.com.br/noticias/premio-todateen-2021-confira-a-lista-completa-de-ganhadores.phtml |access-date=2022-11-11 |website=TodaTeen |language=pt-BR}}</ref>
+|-
+|[[Anitters]] - [[Anitta (singer)|Anitta]] fans
+|Fandom of the Year
+|{{Nominated}}
+|-
+! rowspan="31" scope="row" |Top 50 Music Awards
+| rowspan="9" |2019
+|[[Kisses (album)|Kisses]]
+|Best Album - International Categories
+|{{Won}}
+| rowspan="9" style="text-align:center;" |<ref>{{Cite web |title=Lola Indigo encabeza las nominaciones a los Top 50 Music Awards 2019, seguida de Camila Cabello y Aitana « Top 50 |url=https://top50oficial.com/2019/12/14/lola-indigo-encabeza-las-nominaciones-a-los-top-50-music-awards-2019-seguida-de-camila-cabello-y-aitana/ |access-date=2022-11-12 |language=es}}</ref><ref>{{Cite web |title=Ganadores Top 50 Music Awards: Natalia Lacunza y Cepeda se llevan 5 premios cada uno « Top 50 |url=https://top50oficial.com/2020/03/01/ganadores/ |access-date=2022-11-12 |language=es}}</ref>
+|-
+|Best Video - International Categories
+|"[[Veneno (song)|Veneno]]"
+|{{Won}}
+|-
+| rowspan="4" | Anitta
+|Best Female Act
+|{{Nominated}}
+|-
+|Best Latin Act
+|{{Nominated}}
+|-
+|Best American Act
+|{{Nominated}}
+|-
+|Biggest Fans
+|{{Nominated}}
+|-
+| rowspan="2" |"[[R.I.P. (Sofía Reyes song)|R.I.P.]]" {{small|(with [[Sofia Reyes]] and [[Rita Ora]])}}
+|Best Collaboration - International Categories
+|{{Nominated}}
+|-
+| rowspan="2" |Best Summer Hit
+|{{Nominated}}
+|-
+|"[[Banana (Anitta song)|Banana]]" {{small|(with [[Becky G]])}}
+|{{Nominated}}
+|-
+| rowspan="11" |2020
+|"Contando Lunares" (Remix)
+|Best Song - National Categories
+|{{Nominated}}
+| rowspan="11" style="text-align:center;" |<ref>{{Cite web |last=Styles |first= Harry |title=Anitta lidera las nominaciones a los Top 50 Music Awards, seguida de Louis Tomlinson y Natalia Lacunza « Top 50 |url=https://top50oficial.com/2021/02/26/anitta-lidera-las-nominaciones-a-los-top-50-music-awards-2020-con-11-seguida-de-louis-tomlinson-y-natalia-lacunza/ |access-date=2022-11-12 |language=es}}</ref>
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| rowspan="2" |Best Song - International Categories
+|{{Nominated}}
+|-
+| rowspan="2" |"[[Fuego (DJ Snake, Sean Paul and Anitta song)|Fuego]]"
+|{{Nominated}}
+|-
+|Best Video - International Categories
+|{{Nominated}}
+|-
+| Anitta
+|Biggest Fans
+|{{Nominated}}
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+| rowspan="2" |Best Collaboration - International Categories
+|{{Nominated}}
+|-
+|"Paloma" {{small|(with [[Fred de Palma]])}}
+|{{Nominated}}
+|-
+| rowspan="7" | Anitta
+|Artist on the Rise
+|{{Nominated}}
+|-
+|Best Latin Act
+|{{Nominated}}
+|-
+|Best American Act
+|{{Nominated}}
+|-
+|Best Female Act
+|{{Nominated}}
+|-
+| rowspan="5" |2021
+|Best Act or Group
+|{{Nominated}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |title=Top 50 Music Awards 2021 « Top 50 |url=https://top50oficial.com/votar/ |access-date=2022-11-12 |language=es}}</ref>
+|-
+|Best Latin Act
+|{{Nominated}}
+|-
+|Biggest Fans
+|{{Nominated}}
+|-
+| rowspan="2" |"Modo Turbo" {{small|(with Luísa Sonza and [[Pabllo Vittar]])}}
+|Best Song
+|{{Nominated}}
+|-
+|Best Collaboration
+|{{Nominated}}
+|-
+| rowspan="6" |2023
+| rowspan="2" |Anitta
+|Best Latin Act
+|{{Nominated}}
+| rowspan="6" |<ref>{{Cite web |title=TOP 50 MUSIC AWARDS 2023 « Top 50 |url=https://top50oficial.com/votar/ |access-date=2023-04-28 |language=es}}</ref>
+|-
+|Best Act or Group
+|{{Nominated}}
+|-
+|"[[Envolver]]"
+|Best Song
+|{{Nominated}}
+|-
+|''[[Versions of Me]]''
+|Best Album
+|{{Nominated}}
+|-
+|"[[La Loto]]" {{Small|(with [[Tini (singer)|Tini]] and [[Becky G]])}}
+|Best Collaboration
+|{{Nominated}}
+|-
+|"Boys Don't Cry"
+|Best Video
+|{{Nominated}}
+|-
+!scope="row" rowspan="17" |Tudo Information Awards
+| rowspan="4" |2018
+| rowspan="2" |Anitta
+|Brazilian Artist of the Year
+|{{Nominated}}
+| rowspan="4" |
+|-
+|Latin Artist
+|{{Won}}
+|-
+|"[[Medicina (song)|Medicina]]"
+|Video of the Year
+|{{Nominated}}
+|-
+|[[Anitters]]
+|Brazilian Fandom
+|{{Nominated}}
+|-
+|2019
+|"Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+|Brazilian Hit
+|{{Nominated}}
+|
+|-
+| rowspan="3" |2020
+|[[Anitters]]
+|Brazilian Fandom
+|{{Won}}
+| rowspan="3" |
+|-
+|"Bellaquita Remix"
+|Feat of the Year
+|{{Won}}
+|-
+|"Rave de Favela" <small>(with MC Lan, BEAM and [[Major Lazer]])</small>
+|Funk Hit
+|{{Won}}
+|-
+| rowspan="4" |2021
+|Anitta
+|Brazilian Singer of the Year
+|{{Won}}
+| rowspan="4" |
+|-
+|"Modo Turbo" {{small|(with [[Luísa Sonza]] and [[Pabllo Vittar]])}}
+|Brazilian Feat
+|{{Won}}
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|Internacional Feat
+|{{Won}}
+|-
+|[[Anitters]]
+|Brazilian Fandom
+|{{Nominated}}
+|-
+| rowspan="5" |2022
+|Anitta
+|Brazilian Singer of the Year
+|{{Won}}
+| rowspan="5" |
+|-
+|"No Chão Novinha" {{small|(with Pedro Sampaio)}}
+|Brazilian Hit
+|{{Nominated}}
+|-
+|"[[Envolver]]"
+|Internacional Hit
+|{{Nominated}}
+|-
+|[[Anitters]]
+|Brazilian Fandom
+|{{Nominated}}
+|-
+|"[[Boys Don't Cry (Anitta song)|Boys Don't Cry]]"
+|Music Video of the Year (Brazil)
+|{{Won}}
+|-
+!scope="row" rowspan="4" |[[Los 40|Urban Music Awards]]  {{Anchor|U}}
+| rowspan="4" |2019
+| Anitta
+|Best Fan Club
+|{{Pending}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite web |date=2019-10-04 |title=Confira os indicados ao Urban Music Awards |url=https://portalreggaeton.com.br/pt/confira-os-indicados-ao-urban-music-awards/ |access-date=2022-11-12 |website=Portal Reggaeton |language=pt-BR}}</ref>
+|-
+|[[Kisses (album)|''Kisses'']]
+|Album of the Year
+|{{Pending}}
+|-
+|"Rosa"
+|Best Video
+|{{Pending}}
+|-
+|"Jacuzzi"
+|Best Collaboration
+|{{Pending}}
+|-
+!scope="row" rowspan="1" |[[Variety (magazine)|Variety's Power of Women]]{{Anchor|V}}
+|2024
+|Anitta
+|Finds New Notes do Hit
+|{{Yes2|Honored}}
+|<ref>{{Cite web |last1=Shanfeld |first1=Thania Garcia, Ethan |last2=Garcia |first2=Thania |last3=Shanfeld |first3=Ethan |date=2024-05-02 |title=Anitta Reflects on Dreaming Big in Brazil and Breaking the 'Rules' of Being a Woman: 'I Wanted to Shake My Ass. I Wanted to Be Free' |url=https://variety.com/2024/music/news/anitta-speech-power-of-women-1235988611/ |access-date=2024-05-02 |website=Variety |language=en-US}}</ref>
+|-
+!scope="row" rowspan="1" |Vídeo Show Trophy  
+|2017
+|"[[Essa Mina é Louca|Essa Mina É Louca]]"
+|Hottest song of 2017
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title='Troféu Vídeo Show 2017': conheça os candidatos e vote nos seus favoritos! |url=https://gshow.globo.com/programas/video-show/noticia/trofeu-video-show-2017-conheca-os-candidatos-e-vote-nos-seus-favoritos.ghtml |access-date=2022-11-12 |website=gshow |date=December 2017 |language=pt-br}}</ref>
+|-
+!scope="row" |Videoclip Italia Awards
+|2025
+|"[[Get Up Bitch! Shake Ya Ass]]" <small>(with [[Victoria De Angelis]])</small>
+|Migliore Videoclip Elettronica
+|{{Pending}}
+|<ref>{{Cite web |title=Shortlist 2025 – Videoclip Italia Awards |url=https://www.videoclipitaliaawards.com/shortlist-2025/ |access-date=2025-04-20 |language=en-US}}</ref>
+|-
+!scope="row" rowspan="3" |[[Viña del Mar International Song Festival|Viña del Mar Internacional Song Festival]]
+| rowspan="3" |2024
+| rowspan="3" |Anitta
+|Most Popular Artist of the Viña 2024
+|{{Won}}
+| rowspan="3" |<ref>{{Cite web |last=Macías |first=Emilia |date=2024-02-29 |title=Estaba en pijama: ¿por qué Anitta no recibió la Gaviota de Oro? |url=https://www.latercera.com/culto/2024/02/29/estaba-en-pijama-por-que-anitta-no-recibio-la-gaviota-de-oro/ |access-date=2024-02-29 |website=La Tercera}}</ref>
+|-
+|[[Gaviota (award)|Silver Seagull]]
+|{{Yes2|Honored}}
+|-
+|[[Gaviota (award)|Golden Seagull]]
+|{{Pending}}
+|-
+!scope="row" rowspan="1" |Viva Latino - Spotify Playlist 
+|2022
+|"[[Envolver]]"
+|Favorite Song of 2022
+|{{Won}}
+|
+|-
+!scope="row"  rowspan="3" |[[Webby Awards]]   {{Anchor|W}}
+|2023
+|The SIMS 'Spark Something'
+|Advertising, Media & PR - Best Video Editing
+|{{Won}}
+|<ref>{{Cite web |title=NEW Webby Gallery + Index |url=http://winners.webbyawards.com/winners/advertising-media-pr/craft/best-video-editing |access-date=2024-04-23 |website=NEW Webby Gallery + Index |language=en}}</ref>
+|-
+| rowspan="2" |2024
+|Anitta Squad
+|Games - Public Service & Social Impact
+|{{Won}}
+|<ref>{{Cite web |title=Vote for the best of the internet |url=http://vote.webbyawards.com/PublicVoting |access-date=2024-04-07 |website=vote.webbyawards.com |language=en}}</ref>
+|-
+|Powered by Potatoes
+|Video - Viral Marketing 
+|{{Won}}
+|<ref>{{Cite web |title=Vote for the best of the internet |url=http://vote.webbyawards.com/PublicVoting/ |access-date=2024-04-07 |website=vote.webbyawards.com |language=en}}</ref>
+|-
+!scope="row" rowspan="1" |[[WSJ|WSJ. Magazine's Innovator Awards]]
+|2022
+| Anitta
+|Music Innovator
+| {{yes2|Honored}}
+| style="text-align:center;" |<ref>{{Cite web |title=Inside WSJ. Magazine's 2022 Innovator Awards |url=https://www.wsj.com/story/inside-wsj-magazines-2022-innovator-awards-4f5341d4 |access-date=2022-11-10 |website=WSJ}}</ref>
+|-
+! rowspan="13" scope="row" |[[WME Awards|Women's Music Event Awards]]
+| rowspan="5" |2017
+| rowspan="2" |Anitta
+|Best Singer
+|{{Nominated}}
+| rowspan="5" style="text-align:center;" |<ref>{{Cite web |date=2017-10-03 |title=Primeira edição do Women's Music Event Awards by Vevo abre votação popular para premiar mulheres da música brasileira |url=https://premio.womensmusicevent.com.br/2017/sem-categoria/ola-mundo/ |access-date=2022-11-12 |website=Women's Music Events 2017 |language=pt-BR}}</ref>
+|-
+|Best Music Entrepreneur
+|{{Nominated}}
+|-
+|"[[Paradinha (song)|Paradinha]]"
+| rowspan="2" |Best Music
+|{{Nominated}}
+|-
+|"Loka"
+|{{Nominated}}
+|-
+|"[[Sua Cara]]" <small>(with [[Major Lazer]] & [[Pabllo Vittar]])</small>
+|Best Music Video
+|{{Nominated}}
+|-
+|2018
+|"[[Vai Malandra]]" {{small|(with MC Zaac, Maejor, Tropkillaz and DJ Yuri Martins)}}
+|Best Music
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |date=2018-12-05 |title=Veja os vencedores do WME 2018, o Prêmio Mulheres da Música |url=https://kondzilla.com/veja-os-vencedores-do-wme-2018-o-premio-mulheres-da-musica/ |access-date=2022-11-12 |website=KondZilla |language=pt-br}}</ref>
+|-
+|2019
+|"Onda Diferente" {{small|(with [[Ludmilla (singer)|Ludmilla]] and [[Snoop Dogg]])}}
+|Popular Music
+|{{Nominated}}
+| style="text-align:center;" |<ref>{{Cite web |title=Home |url=https://premio.womensmusicevent.com.br/2019/ |access-date=2022-11-12 |website=Women's Music Events 2019 |language=pt-BR}}</ref>
+|-
+| rowspan="3" |2020
+|Anitta
+|Best Singer
+|{{Nominated}}
+| rowspan="3" style="text-align:center;" |<ref>{{Cite web |title=Home |url=https://premio.womensmusicevent.com.br/2020/ |access-date=2022-11-12 |website=Women's Music Events 2020 |language=pt-BR}}</ref>
+|-
+|"Combatchy" {{small|(with [[Lexa (singer)|Lexa]], [[Luísa Sonza]] and Rebecca)}}
+|Best Music Video
+|{{Nominated}}
+|-
+|"[[Me Gusta (Anitta song)|Me Gusta]]" {{small|(featuring [[Cardi B]] and Myke Towers)}}
+|Best Mainstream Music
+|{{Nominated}}
+|-
+|2022
+|"[[Envolver]]"
+|Best Latin Music
+|{{Won}}
+| style="text-align:center;" |<ref>{{Cite web |title=Arquivos Música Latina |url=https://premio.womensmusicevent.com.br/2022/categoria/musica-latam/ |access-date=2022-11-12 |website=Women's Music Events 2022 |language=pt-BR}}</ref>
+|-
+|2023
+|"[[Funk Rave]]"
+| rowspan="2" |Latin American Music
+|{{Won}}
+|<ref>{{Cite web |last=Conference 2023 |first=W. M. E. |title=Login - WME Conference 2023 |url=http://conference.womensmusicevent.com.br/2023/login/ |access-date=2023-11-07 |website=conference.womensmusicevent.com.br |language=pt-BR}}</ref>
+|-
+|2024
+|"[[Mil Veces]]"
+|{{Nominated}}
+|<ref>{{Cite web |title=Home |url=https://premio.womensmusicevent.com.br/2024/ |access-date=2025-01-29 |website=Women's Music Events 2024 |language=pt-BR}}</ref>
+|-
+!scope="row" rowspan="2" |YouTube Carnaval Awards  {{Anchor|Y}}
+|2015
+|"[[Ritmo Perfeito]]"
+|Clip/Summer Hit
+|{{Won}}
+|
+|-
+|2017
+|"Loka"
+|Song of the Year
+|{{Won}}
+|
+|-
+!scope="row" rowspan="2" |You Pop Awards
+| rowspan="2" |2020
+|[[Anitters]]
+|Fandom of the Year
+|{{Won}}
+| rowspan="2" |
+|-
+|Anitta
+|National Singer of the Year
+|{{Nominated}}
+|-
+|}
+
+== Civil honors ==
+
+* '''Motion of applause''' from de Chamber of [[Espírito Santo]] 2022.<ref>{{Cite web|date=2022-03-31 |title=Vereadora do PT de Vitória concede Moção de Aplausos para cantora Anitta |url=https://radar365.com.br/vereadora1-do-pt-de-vitoria-concede-mocao-de-aplausos-para-cantora-anitta/ |access-date=2024-04-23 |website=Radar 365 |language=pt-BR}}</ref>
+
+== Other accolades ==
+
+=== World records ===
+{| class="wikitable" style="font-size:90%;"
+|+Key
+| style="background-color:#CCF6FF" |{{dagger|alt=Indicates a record that was eventually broken}}<!-- Do not remove the dagger; this is a requirement per Wikipedia's guidelines on color. -->
+| Indicates a now former world record holder 
+|}
+{| class="wikitable sortable plainrowheaders"
+|+Name of publication, year the record was awarded, name of the record, and the name of the record holder
+! scope="col"| Publication
+! scope="col"| Year
+! scope="col"| World record
+! scope="col" | Record holder
+!Ref.
+|-
+! scope="row" rowspan="2"| ''[[Guinness World Records]]''
+| rowspan="1" style="text-align:center;"| 2022
+| First solo Latin artist to reach No.1 on Spotify
+| rowspan="1" style="text-align:center;" | [[Anitta (singer)|Anitta]]
+|<ref>{{Cite web |date=2022-07-18 |title=Anitta becomes first solo Latin artist to reach No. 1 on Spotify |url=https://www.guinnessworldrecords.com/news/2022/7/rio-pop-star-anitta-becomes-first-solo-latin-artist-to-reach-no-1-on-spotify-710368 |access-date=2023-02-22 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+| rowspan="1" style="text-align:center;"| 2022
+| First female solo artist to win Best Latin at the MTV Video Music Awards
+| rowspan="1" style="text-align:center;" | Anitta
+|<ref>{{Cite web |title=First female solo artist to win Best Latin at the MTV Video Music Awards |url=https://www.guinnessworldrecords.com/world-records/716826-first-female-solo-artist-to-win-best-latin-at-the-mtv-video-music-awards |access-date=2023-02-22 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+! scope="row" rowspan="1"|World Record Academy
+| 2023
+| World's Most Powerful Potato Battery
+| Anitta and [[Lay's]]
+|<ref>{{Cite web |date=2023-01-24 |title=Most Power Generated by a Potato Battery: world record set in Los Angeles, California |url=https://www.worldrecordacademy.org/2023/1/most-power-generated-by-a-potato-battery-world-record-set-in-los-angeles-california-423110 |access-date=2023-02-22 |website=www.worldrecordacademy.org |language=en}}</ref>
+|-
+|}
+
+=== Listicles ===
+{| class="wikitable sortable plainrowheaders"
+|+'''Name of publisher, name of''' [[listicle]]''', year(s) listed, and placement result'''
+!Publisher
+! scope="col" | Year(s)
+! scope="col" | Listicle
+! scope="col" | Result
+! scope="col" class="unsortable" | {{Abbr|Ref.|Reference(s)}}
+|-
+! rowspan="15" scope="row" |''[[Billboard (magazine)|Billboard]]''
+|2021
+|The Best Red Carpet Photos From the [[MTV Video Music Awards|2021 MTV VMAs]]
+|3rd
+|<ref>{{Cite magazine |last=Regan |first=Jenny |date=2021-09-12 |title=The Best Red Carpet Photos From the 2021 MTV VMAs |url=https://www.billboard.com/photos/2021-vmas-best-red-carpet-looks-pics/ |access-date=2023-02-21 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2021
+|The 25 Best Latin Songs of 2021: Staff List
+|N/A - ''[[Girl from Rio (song)|Girl from Rio]]''
+|<ref>{{Cite magazine |author=Billboard Staff |date=2021-08-05 |title=The 25 Best Latin Songs of 2021 (So Far): Staff Picks |url=https://www.billboard.com/media/lists/best-latin-songs-2021-so-far-9610133/ |access-date=2023-02-05 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|Best Performance at the 2022 [[American Music Awards|AMAs]]
+|3rd
+|<ref>{{Cite magazine |last=Aniftos |first=Rania |date=2022-11-21 |title=All the 2022 AMAs Performances Ranked |url=https://www.billboard.com/lists/2022-amas-performances-ranked/ |access-date=2023-02-21 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|The 100 Best Songs of 2022: Staff List
+|89th - ''[[Envolver]]''
+|<ref>{{Cite magazine |author=Billboard Staff |date=2022-12-07 |title=The 100 Best Songs of 2022: Staff List |url=https://www.billboard.com/lists/best-songs-2022/ |access-date=2023-02-05 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|The trailblazers LGBT+ icons in Latin Music of this generation
+|1st
+|<ref>{{Cite magazine |last=Villa |first=Lucas |date=2022-06-16 |title=The Next Generation of Latin LGBTQ Stars: 10 Artists Blazing New Trails |url=https://www.billboard.com/music/latin/latin-lgbtq-artists-game-changers-1235089075/ |access-date=2023-02-21 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|Best Red Carpet Photos From 2022 VMAs
+|N/A
+|<ref>{{Cite magazine |author=Billboard Staff |date=2022-08-28 |title=Best Red Carpet Photos From 2022 VMAs: See the Best Looks and Outfits |url=https://www.billboard.com/photos/best-red-carpet-outfits-looks-2022-mtv-vmas-1235131864/ |access-date=2023-02-21 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|The 20 Best Pride Albums of 2022: Staff Picks
+|N/A - ''[[Versions of Me]]''
+|<ref>{{Cite magazine |author=Billboard Staff |date=2022-12-12 |title=The 20 Best Pride Albums of 2022: Staff Picks |url=https://www.billboard.com/lists/best-lgbtq-albums-2022/ |access-date=2023-02-05 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|The 22 Best Latin Albums of 2022: Staff Picks
+|N/A - ''[[Versions of Me]]''
+|<ref>{{Cite magazine |author=Billboard Staff |date=2022-06-30 |title=The 22 Best Latin Albums of 2022 So Far: Staff Picks |url=https://www.billboard.com/lists/best-latin-albums-2022-so-far/ |access-date=2023-02-05 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|The 25 Best Pride Songs of 2022 
+|N/A - Boys Don't Cry
+|<ref>{{Cite magazine |author=Billboard Staff |date=2022-12-13 |title=The 25 Best Pride Songs of 2022: Staff Picks |url=https://www.billboard.com/lists/best-lgbtq-songs-2022/ |access-date=2023-02-05 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2022
+|Best Performance of the [[MTV Video Music Awards|VMAs]]
+|3rd
+|<ref>{{Cite magazine |last=Lynch |first=Joe |date=2022-08-29 |title=All the 2022 VMAs Performances, Ranked |url=https://www.billboard.com/lists/best-2022-mtv-vma-performances/ |access-date=2023-02-05 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2023
+|‘[[RuPaul's Drag Race]]’: Every Lip Sync Ranked From [[RuPaul's Drag Race (season 15)|Season 15]]'s ‘Lalaparuza’
+|3rd - Malaysia Babydoll Foxx vs. Marcia Marcia Marcia: Anitta, “Boys Don't Cry”
+|<ref>{{Cite magazine |last=Daw |first=Stephen |date=2023-02-18 |title='RuPaul's Drag Race': Every Lip Sync Ranked From Season 15's 'Lalaparuza' |url=https://www.billboard.com/lists/rupauls-drag-race-season-15-lalaparuza-lip-sync-ranked/ |access-date=2023-04-13 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2023
+|‘[[RuPaul's Drag Race]]’: Every Lip Sync From Season 15, Ranked
+|6th - Malaysia Babydoll Foxx vs. Marcia Marcia Marcia: Anitta, “Boys Don't Cry”
+| style="text-align:center;" |<ref>{{Cite magazine |last=Daw |first=Stephen |date=2023-04-13 |title='RuPaul's Drag Race': Every Lip Sync From Season 15, Ranked |url=https://www.billboard.com/lists/drag-race-lip-sync-for-your-life-season-15-ranked/ |access-date=2023-04-13 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2023
+|11 LGBTQ Latin Artists We're Currently Obsessed With
+|1st
+|<ref>{{Cite magazine |author=Billboard Staff |date=2023-06-01 |title=Latin Pride: Jhonny Caz, Young Miko & More LGBTQ Artists We're Obsessed With |url=https://www.billboard.com/lists/pride-month-2023-latin-lgbtq-artists-jhonny-caz-young-miko-anitta/ |access-date=2023-06-02 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2023
+|65 Top LGBTQ+ Anthems of All Time
+|23rd - Boys Don't Cry
+| style="text-align:center;" |<ref>{{Cite magazine |author=Billboard Staff |date=2023-06-02 |title=65 Top LGBTQ+ Anthems of All Time |url=https://www.billboard.com/lists/lgbtq-anthems-queer-pride-songs/ |access-date=2023-06-13 |magazine=Billboard |language=en-US}}</ref>
+|-
+|2024
+|70 Top LGBTQ+ Anthems of All Time
+|28th - Boys Don't Cry
+|<ref>{{Cite magazine |last1=Dailey |first1=Billboard Staff, Joe Lynch, Stephen Daw, Hannah |last2=Staff |first2=Billboard |last3=Lynch |first3=Joe |last4=Daw |first4=Stephen |last5=Dailey |first5=Hannah |date=2024-06-06 |title=70 Top LGBTQ+ Anthems of All Time |url=https://www.billboard.com/lists/lgbtq-anthems-queer-pride-songs/ |access-date=2024-06-10 |magazine=Billboard |language=en-US}}</ref>
+|-
+!scope="row"| ''BIRDYE''
+|2023
+|The Best Dressed Celebrities at the 2023 Grammys
+|6th
+|<ref>{{Cite web |title=The Best Dressed Celebrities at the 2023 Grammys |url=https://www.byrdie.com/grammys-2023-best-dressed-7105085 |access-date=2023-02-21 |website=Byrdie |language=en}}</ref>
+|-
+! rowspan="2" scope="row" | ''[[Bloomberg News|Bloomberg Linea]]''
+|2022
+|Most Influential people in Latin America in 2022
+|N/A
+|<ref>{{Cite web |title=The 500 people who move Latin America's business and economy |url=https://www.bloomberglinea.com/english/reports/500-most-influential-people-in-latin-america-2022/ |access-date=2023-02-21 |website=Bloomberg Línea |language=en-US}}</ref>
+|-
+|2023
+|Impact Women in Latin America 2023
+|N/A
+|<ref>{{Cite web |title=Las 50 mujeres de impacto en América Latina en 2023 |url=https://www.bloomberglinea.com/especiales/50-mujeres-latinoamerica-2023/ |access-date=2023-03-08 |website=Bloomberg Línea |language=es}}</ref>
+|-
+!scope="row"| ''[[CNN]]''
+|2022
+|Best Dressed acts at the VMas 2022
+|N/A
+|<ref>{{Cite web |first=Megan C. |last=Hills |others= Austin Steele (photo editor) |title=MTV Video Music Awards 2022: Best fashion from the red carpet |url=https://www.cnn.com/style/article/2022-vmas-red-carpet/index.html |access-date=2023-02-21 |website=CNN |date=28 August 2022 |language=en}}</ref>
+|-
+! rowspan="2" scope="row" | ''[[Cosmopolitan (magazine)|Cosmopolitan]]''
+|2022
+|55 Sexiest Music Videos of all time
+|N/A - ''[[Envolver]]''
+|<ref>{{Cite web |last=Sullivan |first=Corinne |date=2022-12-26 |title=Your Attention, Pls: These Are the Sexiest Music Videos of All. Damn. Time. |url=https://www.cosmopolitan.com/entertainment/music/g38954293/sexiest-music-videos-of-all-time/ |access-date=2023-02-05 |website=Cosmopolitan |language=en-US}}</ref>
+|-
+|2023
+|The 18 Best- and Worst-Dressed Celebrities at the [[65th Annual Grammy Awards|2023 Grammy Awards]]
+|7th 
+|<ref>{{Cite web |date=2023-02-06 |title=The 18 Best- and Worst-Dressed Celebrities at the 2023 Grammy Awards |url=https://www.cosmopolitan.com/entertainment/celebs/g42770342/best-worst-dressed-grammys-2023/ |access-date=2023-02-21 |website=Cosmopolitan |language=en-US}}</ref>
+|-
+! rowspan="2" scope="row" |''Eolor''
+|2021
+|Best Brazilian Music Video of 2021
+|5th - ''[[Girl from Rio (song)|Girl from Rio]]''
+|<ref>{{Cite web |date=2021-07-26 |title=Melhores Clipes do Brasil em 2021 |url=https://www.revistaeolor.com/post/melhores-clipes-do-brasil-em-2021 |access-date=2023-02-05 |website=eolor |language=pt}}</ref>
+|-
+|2022
+|Best Clips from Brazil in 2022
+|4th - Boys Don't Cry
+|<ref>{{Cite web |date=2022-12-16 |title=Melhores clipes do Brasil em 2022 |url=https://www.revistaeolor.com/post/melhores-clipes-do-brasil-em-2022 |access-date=2023-02-05 |website=eolor |language=pt}}</ref>
+|-
+! rowspan="2" scope="row" | ''[[Forbes]]''
+|2022
+|Most Admired Woman in Brazil
+|2nd
+|<ref>{{Cite web |last=Almeida |first=Fernanda |date=2022-03-07 |title=Fernanda Montenegro é eleita a mulher mais admirada do Brasil |url=https://forbes.com.br/forbes-mulher/2022/03/fernanda-montenegro-e-eleita-a-mulher-mais-admirada-do-brasil/ |access-date=2023-02-21 |website=Forbes Brasil |language=pt-br}}</ref>
+|-
+|2023
+|Most Admired Woman in Brazil
+|4th
+|<ref>{{Cite web |last=Almeida |first=Fernanda |date=2023-03-16 |title=Fernanda Montenegro é – de novo – a mulher mais admirada do país |url=https://forbes.com.br/forbes-mulher/2023/03/fernanda-montenegro-e-de-novo-a-mulher-mais-admirada-do-pais/ |access-date=2023-03-16 |website=Forbes Brasil |language=pt-br}}</ref>
+|-
+!scope="row"| ''[[G1 (website)|G1]]''
+|2022
+|20 Most Anticipated Albums of 2022
+|N/A - ''[[Versions of Me]]''
+|<ref>{{Cite web |title=Os álbuns mais esperados de 2022: de Iza a Ozzy, veja grandes lançamentos previstos |url=https://g1.globo.com/pop-arte/musica/noticia/2022/01/06/os-albuns-mais-esperados-de-2022-de-iza-a-ozzy-veja-grandes-lancamentos-previstos.ghtml |access-date=2023-02-21 |website=G1 |date=6 January 2022 |language=pt-br}}</ref>
+|-
+!scope="row"| ''[[Harper's Bazaar|Harpers Bazaar]]''
+|2023
+|The 15 Best-Dressed Stars at the 65th Annual Grammys
+|8th
+|<ref>{{Cite magazine |date=2023-02-06 |title=The 15 Best-Dressed Stars at the 65th Annual Grammys |url=https://www.harpersbazaar.com/celebrity/red-carpet-dresses/g42672327/best-dressed-red-carpet-fashion-grammys-2023/ |access-date=2023-02-21 |magazine=Harper's BAZAAR |language=en-US}}</ref>
+|-
+!scope="row"| [[Hits Daily Double|HITS Daily Double]]
+|2023
+|Hits List Elevates - Who's hoppin' right now? 
+|4th
+|<ref>{{Cite web |title=HITS Daily Double : HitsList 04-14-2023 |url=https://hitsdailydouble.com/hits_list_chart&date=2023-04-14 |access-date=2023-04-14 |website=HITS Daily Double |language=en}}</ref>
+|-
+! scope="row" | ''[[¡Hola!]]''
+|2022
+|15 Latin Hits That Made Us Dance and Sing in 2022
+|N/A - ''[[Envolver]]''
+|<ref>{{Cite web |date=2022-12-29 |title=15 Latin hits that made us dance and sing in 2022 |url=https://www.hola.com/us/celebrities/20221229340938/15-latin-hits-that-made-us-dance-and-since-in-2022/ |access-date=2023-02-05 |website=HOLA |language=en-US}}</ref>
+|-
+! rowspan="2" scope="row" | ''[[Infobae]]''
+|2022
+|The 100 Best Songs to Receive New Year 2023
+|19th - ''[[Envolver]]''
+|<ref>{{Cite web |date=December 28, 2022 |title=Las 100 mejores canciones para recibir el Año Nuevo 2023 |url=https://www.infobae.com/america/peru/2022/12/28/las-mejores-canciones-para-recibir-el-ano-nuevo-2023-playlist-spotify/ |access-date=2023-02-05 |website=infobae |language=es-ES}}</ref>
+|-
+|2023
+|Grammy 2023: quiénes fueron los mejor y peor vestidos
+|N/A
+|<ref>{{Cite web |date=February 6, 2023 |title=Grammy 2023: quiénes fueron los mejor y peor vestidos |url=https://www.infobae.com/tendencias/2023/02/06/grammy-2023-quienes-fueron-los-mejores-y-peores-vestidos/ |access-date=2023-02-21 |website=infobae |language=es-ES}}</ref>
+|-
+!scope="row"| ''[[The Insider (magazine)|Insider]]''
+|2022
+|The most daring looks celebrities wore on the 2022 VMAs red carpet
+|N/A
+|<ref>{{Cite web |last=Konstantinides |first=Anneta |title=The most daring looks celebrities wore on the 2022 VMAs red carpet |url=https://www.insider.com/mtv-video-music-awards-red-carpet-looks-2022-8 |access-date=2023-02-21 |website=Insider |language=en-US}}</ref>
+|-
+! scope="row" | [[Latina (magazine)|''Latina'']]
+|2022
+|Top 20 Songs of 2022
+|11th - ''[[Envolver]]''
+|<ref>{{Cite web |last=Villa |first=Lucas |date=2022-12-31 |title=Top 20 Songs of 2022 by Latina Artists |url=https://latina.com/top-20-songs-of-2022-by-latina-artists/ |access-date=2023-02-05 |website=Latina |language=en-US}}</ref>
+|-
+! rowspan="3" scope="row" | ''[[Los Angeles Times]]''
+|2022
+|The 100 Best Songs of 2022
+|14th - ''[[Envolver]]''
+|<ref>{{Cite web |last1=Brown |first1=August |last2=Draughorne |first2=Kenan |last3=Esposito |first3=Suzy |last4=Wood |first4=Mikael |date=2022-12-04 |title=The 100 best songs of 2022 (complete with playlist!) |url=https://www.latimes.com/entertainment-arts/music/story/2022-12-04/best-2022-100-songs-beyonce-taylor-swift-bad-bunny |url-status=live |archive-url=https://web.archive.org/web/20221204143630/https://www.latimes.com/entertainment-arts/music/story/2022-12-04/best-2022-100-songs-beyonce-taylor-swift-bad-bunny |archive-date=2022-12-04 |access-date=2023-02-05 |website=Los Angeles Times |language=en-US}}</ref>
+|-
+|2023
+|The Best Looks from the 2023 Grammys
+|16th
+|<ref>{{Cite web |date=2023-02-05 |title=The best looks from the 2023 Grammys |url=https://www.latimes.com/entertainment-arts/music/story/2023-02-05/grammys-2023-red-carpet-fashion-photos-best-dressed |access-date=2023-02-21 |website=Los Angeles Times |language=en-US}}</ref>
+|-
+|2023
+|Latinx Files: The Pride Month mixtape edition
+|6th - [[Pabllo Vittar]] and Anitta, “Balinha de Coração”
+|<ref>{{Cite web |last= |last2= |date=2023-06-01 |title=Latinx Files: The Pride Month mixtape edition |url=https://www.latimes.com/world-nation/newsletter/2023-06-01/la-fg-na-latinx-files-pride-month-mixtape-latinx-files |access-date=2023-06-02 |website=Los Angeles Times |language=en-US}}</ref>
+|-
+!scope="row"| ''[[Marie Claire]]''
+|2023
+|The Grammys 2023 Red Carpet: The Best Looks
+|17th
+|<ref>{{Cite web |first=Emma |last=Childs |date=2023-02-05 |title=Cardi B Dominated the Grammys Red Carpet—Again! |url=https://www.marieclaire.com/fashion/grammys-red-carpet-2023/ |access-date=2023-02-21 |website=Marie Claire Magazine |language=en}}</ref>
+|-
+!scope="row"| [[Maxim (magazine)|''Maxim'']]
+|2023
+|Meet the Women of the 2023 MAXIM HOT 100
+|N/A
+|<ref>{{Cite web |date=2023-04-18 |title=Meet The Women Of The 2023 Maxim Hot 100 - Maxim |url=https://www.maxim.com/news/meet-the-women-of-the-2023-maxim-hot-100/ |access-date=2023-04-24 |website=www.maxim.com |language=en-US}}</ref>
+|-
+!scope="row"| [[Most Requested Live|''Most Requested Live with Romeo'']]
+|2023
+|Top 10 Most Requested Songs of 2022 on #MostRequestedLive
+|1st - [[Boys Don't Cry (Anitta song)|Boys Don't Cry]]
+|<ref>{{Cite web |title=Top 10 Most Requested Songs of 2022 on #MostRequestedLive {{!}} Most Requested Live |url=https://mostrequestedlive.iheart.com/featured/most-requested-live/content/2023-01-01-top-10-most-requested-songs-of-2022-on-mostrequestedlive/ |access-date=2023-04-13 |website=Most Requested Live with Romeo |language=en}}</ref>
+|-
+!scope="row"| ''[[Music Times]]''
+|2023
+|Grammy Awards 2023 Biggest Snubs
+|N/A
+|<ref>{{Cite web |title=Grammy Awards 2023 Biggest Snubs: Doja Cat, Adele, Taylor Swift, Anitta? |date=6 February 2023 |url=https://www.musictimes.com/articles/90071/20230206/grammy-awards-2023-biggest-snubs-doja-cat-adele-taylor-swift.htm}}</ref>
+|-
+!scope="row"| [[O Globo]]
+|2020
+|Most influential personality in politics in Brazil in 2020
+|3rd
+|<ref>{{Cite web |date=2020-03-06 |title=O que faz Felipe Neto e Anitta terem peso comparável ao de Bolsonaro nas redes |url=https://blogs.oglobo.globo.com/sonar-a-escuta-das-redes/post/o-que-faz-felipe-neto-e-anitta-terem-peso-comparavel-ao-de-bolsonaro-nas-redes.html |access-date=2023-06-02 |website=Sonar - A Escuta das Redes - O Globo |language=pt-br}}</ref>
+|-
+! rowspan="2" scope="row" | ''[[People (magazine)|People]]''
+|2022
+|Best Moments of the VMAs 2022
+|9th
+|<ref>{{Cite web |title=The 12 Best Moments of the 2022 MTV VMAs |url=https://people.com/music/2022-vmas-best-moments/ |access-date=2023-02-21 |website=Peoplemag |language=en}}</ref>
+|-
+|2023
+|Best Dressed at the 2023 Grammys
+|9th
+|<ref>{{Cite web |title=Best Dressed at the 2023 Grammys |url=https://people.com/style/grammys-2023-best-dressed/ |access-date=2023-02-21 |website=Peoplemag |language=en}}</ref>
+|-
+! rowspan="2" scope="row" | ''[[People en Español]]''
+|2019
+|Boss Ladies: The World of Reggaeton Queens
+|2nd
+|<ref>{{Cite web |date=June 26, 2019 |first=Lena |last=Hansen |title=The World of Female Reggaeton Singers |url=https://peopleenespanol.com/chica/the-lives-of-reggaeton-queens/ |access-date=2023-02-21 |website=People en Español |language=es |archive-date=2023-02-21 |archive-url=https://web.archive.org/web/20230221173103/https://peopleenespanol.com/chica/the-lives-of-reggaeton-queens/ |url-status=dead }}</ref>
+|-
+|2022
+|Las mejor vestidas de los premios Grammy 2023
+|2nd
+|<ref>{{Cite web |date=February 6, 2023 |first=Pilar |last=Sopeséns |title=¡Espectacular! Mira las mejor vestidas de los premios Grammy 2023 |url=https://peopleenespanol.com/ponte-bella/grammys-2023-mejor-vestidas-jennifer-lopez-cardi-b/ |access-date=2023-02-21 |website=People en Español |language=es}}</ref>
+|-
+!scope="row"| ''[[Remezcla]]''
+|2023
+|Favorite [[Super Bowl LVII]] Commercials
+|9th
+|<ref>{{Cite web |title=Our Favorite Super Bowl LVII Commercials Featuring JLo, Diana Flores & More |url=https://remezcla.com/lists/film/our-favorite-super-bowl-lvii-commercials-featuring-jlo-diana-flores-more/ |access-date=2023-02-22 |website=Remezcla |date=13 February 2023 |language=en-US}}</ref>
+|-
+! rowspan="4" scope="row" | ''[[Rolling Stone]]''
+|2022
+|The 100 Best Albums of 2022
+|31st - ''[[Versions of Me]]''
+|<ref>{{Cite magazine |date=2022-12-01 |title=The 100 Best Albums of 2022 |url=https://www.rollingstone.com/music/music-lists/best-albums-2022-list-1234632387/ |access-date=2023-02-05 |magazine=Rolling Stone |language=en-US}}</ref>
+|-
+|2022
+|Coachella 2022 - The 24 Best Things We Saw
+|N/A
+|<ref>{{Cite magazine |last1=Chan |first1=Tomás Mier, Ethan Millman, Tim |last2=Mier |first2=Tomás |last3=Millman |first3=Ethan |last4=Chan |first4=Tim |date=2022-04-18 |title=Coachella 2022: The 24 Best Things We Saw |url=https://www.rollingstone.com/music/music-features/coachella-2022-best-sets-1338953/ |access-date=2023-02-21 |magazine=Rolling Stone |language=en-US}}</ref>
+|-
+|2022
+|100 Greatest Reggaeton Songs of All Time
+|81st - ''[[Envolver]]''
+|<ref>{{Cite magazine |last1=Caraballo |first1=Ecleen Luzmila |last2=Dolan |first2=Jon |last3=Durán |first3=Ricardo |last4=Eccleston |first4=Katelina |last5=Bayetti Flores |first5=Verónica |last6=Lopez |first6=Julyssa |last7=Mendez II |first7=Moises |last8=Mota |first8=Jennifer |first9=Gary |last9=Suarez |first10=Lucas |last10=Villa |date=2022-08-26 |title=100 Greatest Reggaeton Songs of All Time |url=https://www.rollingstone.com/music/music-lists/best-reggaeton-songs-1234579826/ |access-date=2023-02-21 |magazine=Rolling Stone |language=en-US}}</ref>
+|-
+|2023
+|2023 Grammy Awards Red Carpet: The Wildest Looks From Music's Biggest Night
+|10th
+|<ref>{{Cite magazine |first1=Tim |last1=Chan |first2=Tomás |last2=Mier |first3=Griffin |last3=Lotz |date=2023-02-05 |title=2023 Grammy Awards Red Carpet: The Wildest Looks From Music's Biggest Night |url=https://www.rollingstone.com/music/music-pictures/grammy-awards-2023-red-carpet-photo-gallery-1234673408/ |access-date=2023-02-21 |magazine=Rolling Stone |language=en-US}}</ref>
+|-
+!scope="row"| ''[[SheKnows|Sheknows]]''
+|2023
+|Best-Dressed Celebrities at the 2023 Grammys
+|16th
+|<ref>{{Cite web |last=Gray |first=Delilah |date=2023-02-06 |title=Taylor Swift, Kacey Musgraves, & More Best-Dressed Celebrities at the 2023 Grammys |url=https://www.sheknows.com/entertainment/slideshow/2714383/2023-grammys-best-dressed-stars-red-carpet-photos/ |access-date=2023-02-21 |website=SheKnows |language=en-US}}</ref>
+|-
+! scope="row" | ''[[Stereogum]]''
+|2022
+|The 10 Best Pop Albums of 2022
+|5th - ''[[Versions of Me]]''
+|<ref>{{Cite web |date=2022-12-12 |title=The 10 Best Pop Albums Of 2022 |url=https://www.stereogum.com/2208107/the-10-best-pop-albums-of-2022/columns/chained-to-the-rhythm/ |access-date=2023-02-05 |website=Stereogum |language=en}}</ref>
+|-
+!scope="row"| ''[[Teen Vogue]]''
+|2023
+|Best Dressed from the Grammys 2023
+|5th
+|<ref>{{Cite web |date=2023-02-07 |title=These Are Our Best Dressed from the Grammys |url=https://www.teenvogue.com/gallery/best-dressed-grammys-2023 |access-date=2023-02-21 |website=Teen Vogue |language=en-US}}</ref>
+|-
+!scope="row"| ''[[Telemundo]]'' 
+|2022
+|Queens of Urban Music 
+|N/A
+|<ref>{{Cite web |title=Ellas son las 'reinas del género urbano' que están dejando huella en la música |url=https://www.telemundo.com/shows/latin-american-music-awards/famosos/las-cantantes-de-reggaeton-que-estan-dejando-huella-en-la-musica-rcna19088 |access-date=2023-02-21 |website=telemundo.com |date=8 March 2022 |language=es}}</ref>
+|-
+!scope="row"| ''[[The Independent]]''
+|2023
+|Grammys 2023: The best-dressed stars on the red carpet
+|N/A
+|<ref>{{Cite web |date=2023-02-06 |title=The best red carpet looks at the 2023 Grammys |url=https://www.independent.co.uk/life-style/fashion/grammys-2023-red-carpet-best-dressed-b2276974.html |access-date=2023-02-21 |website=The Independent |language=en}}</ref>
+|-
+! scope="row" | [[Lawton Constitution|''The Lawton Constitution'']]
+|2022
+|The 100 Best Songs of 2022
+|14th - ''[[Envolver]]''
+|
+|-
+! rowspan="4" scope="row" |''[[Tidal (service)|Tidal]]''
+|2021
+|Best Reggaeton Song of 2021
+|31st - ''[[Envolver]]''
+|
+|-
+|2021
+|Best Latin Video of 2021
+|42nd - ''[[Girl from Rio (song)|Girl from Rio]]''
+|
+|-
+|2022
+|Best Latin Song of 2022
+|7th - ''[[Envolver]]''
+|
+|-
+|2022
+|Best Songs of 2022
+|57th - ''[[Envolver]]''
+|<ref>{{Cite web |title=Best Songs of 2022 on TIDAL |date=24 November 2022 |url=https://tidal.com/browse/playlist/72be6422-2e07-40a2-b464-d48c88f6728f}}</ref>
+|-
+!scope="row"| ''[[USA Today]]''
+|2022
+|Best Performance of the [[MTV Video Music Awards|VMAs]]
+|4th
+|<ref>{{Cite web |last=Ryan |first=Patrick |title=Brutally honest reviews of every MTV VMAs performance, including Nicki Minaj and Lizzo |url=https://www.usatoday.com/story/entertainment/music/2022/08/28/mtv-vmas-2022-brutally-honest-ranking-every-performance/7925531001/ |access-date=2023-02-05 |website=USA TODAY |language=en-US}}</ref>
+|-
+! rowspan="3" scope="row" |''[[UPROXX]]''
+|2022
+|The Best Songs of 2022
+|N/A - ''[[Envolver]]''
+|<ref>{{Cite web |date=2022-12-05 |title=The Best Songs Of 2022 |url=https://uproxx.com/music/best-songs-of-2022-list/ |access-date=2023-02-05 |website=UPROXX |language=en-US}}</ref>
+|-
+|2022
+|The Best Latin Albums of 2022
+|N/A - ''[[Versions of Me]]''
+|<ref>{{Cite web |date=2022-12-06 |title=The Best Latin Albums Of 2022 |url=https://uproxx.com/pop/best-latin-albums-of-2022-list/ |access-date=2023-02-05 |website=UPROXX |language=en-US}}</ref>
+|-
+|2022
+|The Best Pop Albums of 2022
+|N/A - ''[[Versions of Me]]''
+|<ref>{{Cite web |date=2022-11-30 |title=The Best Pop Albums Of 2022 |url=https://uproxx.com/pop/best-pop-albums-of-2022-list/ |access-date=2023-02-05 |website=UPROXX |language=en-US}}</ref>
+|-
+!scope="row"| ''[[Vanity Fair (magazine)|Vanity Fair]]''
+|2023
+|The Best-Dressed Celebrities at the 2023 Grammys
+|11th
+|<ref>{{Cite magazine |date=2023-02-06 |title=The Best-Dressed Celebrities at the 2023 Grammys |url=https://www.vanityfair.com/style/photos/2023/02/the-best-dressed-celebrities-at-the-2023-grammys |access-date=2023-02-21 |magazine=Vanity Fair |language=en-US}}</ref>
+|-
+! rowspan="4" scope="row" | [[Variety (magazine)|''Variety'']]
+|2022
+|The 10 Best Latin Albums of 2022
+|9th - ''[[Versions of Me]]''
+|<ref>{{Cite web |last=Garcia |first=Thania |date=2022-12-14 |title=The 10 Best Latin Albums of 2022 |url=https://variety.com/lists/best-latin-albums-2022-anitta-bad-bunny/ |access-date=2023-02-05 |website=Variety |language=en-US}}</ref>
+|-
+|2022
+|Best Dressed 2022 MTV Video Music Awards
+|N/A
+|<ref>{{Cite web |last=Earl |first=William |date=2022-08-28 |title=2022 MTV VMAs Red Carpet: Blackpink, Lizzo, Lil Nas X and More |url=https://variety.com/gallery/2022-mtv-vmas-red-carpet-fashion-best-dressed/ |access-date=2023-02-21 |website=Variety |language=en-US}}</ref>
+|-
+|2023
+|Variety's Impactful Internacional Women of 2023
+|7th
+|<ref>{{Cite web |last1=Vourlias |first1=Alexis Benveniste, Nick Clement, Anna Marie de la Fuente, Shalini Dore, Sharareh Drury, Charna Flam, Diane Garrett, John Hopewell, Karen Idelson, Todd Longwell, Julia MacCary, Lily Moayeri, Tariq Raouf, Katie Reul, Mark Sutherland, Christopher |last2=Benveniste |first2=Alexis |last3=Clement |first3=Nick |last4=Fuente |first4=Anna Marie de la |last5=Dore |first5=Shalini |last6=Drury |first6=Sharareh |last7=Flam |first7=Charna |last8=Garrett |first8=Diane |last9=Hopewell |first9=John |date=2023-03-01 |title=From Abby Ajayi to Rosalía: Meet Variety's Impactful International Women of 2023 |url=https://variety.com/lists/abby-ajayi-kerry-condon-rosalia-international-women-impact-report/ |access-date=2023-03-02 |website=Variety |language=en-US}}</ref>
+|-
+|2023
+|Red carpet's best dressed Grammy 2023
+|N/A
+|<ref>{{Cite web |last1=Reul |first1=Ellise Shafer, Katie |last2=Shafer |first2=Ellise |last3=Reul |first3=Katie |date=2023-02-05 |title=Grammys 2023 Red Carpet Arrivals (Photos) |url=https://variety.com/gallery/grammys-2023-red-carpet-photos/ |access-date=2023-02-21 |website=Variety |language=en-US}}</ref>
+|-
+! rowspan="4" scope="row" |  [[Vogue (magazine)|Vogue]]
+|2022
+|The Best Beauty Looks from the MTV VMAs 2022
+|4th
+|<ref>{{Cite web |date=2022-08-29 |title=The Best Beauty Looks From the MTV VMAs 2022 |url=https://www.vogue.com/slideshow/vmas-2022-best-beauty |access-date=2023-06-02 |website=Vogue |language=en-US}}</ref>
+|-
+|2023
+|The Best Dressed Stars at the 2023 Grammy Awards
+|11th - Anitta in Vintage Versace
+|<ref>{{Cite web |date=2023-02-06 |title=The Best Dressed Stars at the 2023 Grammy Awards |url=https://www.vogue.com/slideshow/grammy-awards-2023-vogue-best-dressed |access-date=2023-06-02 |website=Vogue |language=en-US}}</ref>
+|-
+|2023
+|The Best Jewelry Moments From the 2023 Met Gala
+|4th - Anitta in Roger Dubuis's Velvet Platinum 38MM watch, valued at $1.1 million
+|<ref>{{Cite web |date=2023-05-02 |title=The Best Jewelry Moments From the 2023 Met Gala |url=https://www.vogue.com/slideshow/met-gala-2023-best-jewelry-moments |access-date=2023-06-02 |website=Vogue |language=en-US}}</ref>
+|-
+|2023
+|The Best Dressed Stars at the 2023 Grammy Awards
+|29th
+|<ref>{{Cite web |date=2023-05-02 |title=The Best Dressed Stars From the 2023 Met Gala |url=https://www.vogue.com/slideshow/best-dressed-stars-met-gala-2023 |access-date=2023-06-02 |website=Vogue |language=en-US}}</ref>
+|-
+!scope="row"| ''[[Vogue India]]''
+|2023
+|Best-dressed list from the 2022 MTV VMA Red Carpet
+|4th
+|<ref>{{Cite web |date=2022-08-29 |title=Vogue India's best-dressed list from the 2022 MTV VMA red carpet |url=https://www.vogue.in/fashion/gallery/vogue-indias-best-dressed-list-from-the-2022-mtv-vma-red-carpet |access-date=2023-02-21 |website=Vogue India |language=en-IN}}</ref>
+|-
+! rowspan="2" scope="row" | ''[[British Vogue|Vogue UK]]''
+|2022
+|The Best Beauty Looks From The MTV VMAs 2022
+|4th
+|<ref>{{Cite web |date=2022-08-29 |title=The Best Beauty Looks From The MTV VMAs 2022 |url=https://www.vogue.co.uk/beauty/gallery/vmas-2022-best-beauty |access-date=2023-02-21 |website=British Vogue |language=en-GB}}</ref>
+|-
+|2023
+|The Best Dressed Stars At The 2023 Grammy Awards
+|11th
+|<ref>{{Cite web |date=2023-02-06 |title=The Best Dressed Stars At The 2023 Grammy Awards |url=https://www.vogue.co.uk/fashion/gallery/grammy-awards-2023-best-dressed |access-date=2023-02-21 |website=British Vogue |language=en-GB}}</ref>
+|-
+!scope="row"| ''[[Vogue Singapore]]''
+|2023
+|The Best red carpet looks from the MTV VMAs 2022
+|5th
+|<ref>{{Cite web |date=2022-08-29 |title=The best red carpet looks from the MTV VMAs 2022 |url=https://vogue.sg/mtv-vmas-looks-2022/ |access-date=2023-02-21 |website=Vogue Singapore |language=en-US}}</ref>
+|-
+! scope="row" | [[Yardbarker|''YardBarker'']]
+|2022
+|The Best Songs that Defined 2022
+|N/A - Lobby
+|<ref>{{Cite web |date=2022-12-29 |title=Say goodbye to 2022 with this playlist |url=https://www.yardbarker.com/entertainment/articles/say_goodbye_to_2022_with_this_playlist/s1__38235589 |access-date=2023-02-05 |website=Yardbarker |language=en}}</ref>
+|-
+|}
+
+== See also ==
+
+* [[Anitta discography|Anitta Discography]]
+* [[List of Anitta live performances|Anitta Live Performances]]
+
+== References ==
+{{reflist}}
+
+{{Anitta}}
+
+{{DEFAULTSORT:Awards and nominations received by Anitta}}
+[[Category:Lists of awards received by Brazilian musician|Anitta]]
+[[Category:Anitta (singer)]]

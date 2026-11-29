@@ -1,0 +1,947 @@
+{{Use mdy dates|date=October 2021}}
+{{Short description|None}}
+{{Infobox artist discography
+| Artist          = [[Summer Walker]]
+| Image           = SW2025.jpg
+| Caption         = Walker in 2025
+| Alt             =
+| Studio          = 3
+| Singles         = 30
+| Music videos    = 
+| Option          = 1
+| Option name     = Mixtapes 
+| 1Option         = 3
+| 1Option name    = EPs 
+| 2Option         = 2
+| 2Option name    = Compilations
+}}
+
+American singer [[Summer Walker]] has released three [[studio album]]s, three [[extended play]]s, one [[mixtape]], thirty [[Single (music)|singles]], and multiple [[music video]]s.
+
+== Albums ==
+=== Studio albums ===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+ List of albums, with selected chart positions
+! scope="col" rowspan="2" style="width:10em;"| Title
+! scope="col" rowspan="2" style="width:20em;"| Details
+! scope="col" colspan="10" | Peak chart position
+! scope="col" rowspan="2" | Certifications
+|-
+! scope="col" style="width:2.5em;font-size:90%;"| [[Billboard 200|US]]<br /><ref name="BB200">{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/tlp/|title=Summer Walker – Chart History: Billboard 200|magazine=Billboard|accessdate=November 25, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Top R&B/Hip-Hop Albums|US<br />R&B<br />/HH]]<br /><ref name="R&BHH-Albums">{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/blp/|title=Summer Walker – Chart History: Top R&B/Hip-Hop Albums|magazine=Billboard|accessdate=November 25, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Top R&B Albums|US<br />R&B]]<br /><ref name="R&BAlbums">{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/rbl/|title=Summer Walker – Chart History: Top R&B Albums|magazine=Billboard|accessdate=November 25, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[ARIA Charts|AUS]]<br /><ref name="ARIA">Peak chart positions in Australia:
+*All except noted: {{cite web|url=https://australian-charts.com/showinterpret.asp?interpret=Summer+Walker|title=Discography Summer Walker|publisher=Hung Medien|website=australian-charts.com|accessdate=April 6, 2020}}
+*"Girls Need Love": {{cite web|url=https://www.auspop.com.au/2019/3/aria-chart-watch-516/|title=ARIA Chart Watch #516|work=auspOp |date=March 16, 2019|accessdate=March 16, 2019 |author1=Auspop }}
+*"Playing Games": {{cite web|url=https://www.auspop.com.au/2019/10/aria-chart-watch-546/|title=ARIA Chart Watch #546|work=auspOp |date=October 12, 2019|accessdate=October 12, 2019 |author1=Auspop }}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Canadian Albums Chart|CAN]]<br /><ref name="CAN-Albums">{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/cna/|title=Summer Walker – Chart History: Billboard Canadian Albums|magazine=Billboard|accessdate=November 25, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Irish Albums Chart|IRE]]<br /><ref name="IRE">{{cite web|url=http://irish-charts.com/showinterpret.asp?interpret=Summer+Walker|archive-url=https://web.archive.org/web/20200607112806/http://irish-charts.com/showinterpret.asp?interpret=Summer+Walker|url-status=dead|archive-date=June 7, 2020|title=Discography Summer Walker|publisher=Hung Medien|website=irish-charts.com|accessdate=April 6, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Dutch Album Top 100|NLD]]<br /><ref>{{cite web|url=https://dutchcharts.nl/showinterpret.asp?interpret=Summer+Walker|title=Discografie Summer Walker|work=Dutch Charts NL|accessdate=November 22, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Official New Zealand Music Chart|NZ]]<br /><ref>{{cite web|url=https://aotearoamusiccharts.co.nz/archive/singles/2019-10-11|title=NZ Top 40 Singles Chart|publisher=[[Recorded Music NZ]]|date=October 14, 2019|access-date=October 12, 2019}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[UK Albums Chart|UK]]<br /><ref name="UK">{{cite web|url=https://www.officialcharts.com/artist/55187/summer-walker/|title=Summer Walker {{!}} full Official Chart History|publisher=[[Official Charts Company]]|accessdate=November 22, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[UK R&B Chart|UK<br />R&B]]<br /><ref name="UK"/>
+|-
+! scope="row"| ''[[Over It (album)|Over It]]''
+|
+* Released: October 4, 2019
+* Labels: [[Love Renaissance|LVRN]], [[Interscope Records|Interscope]]
+* Formats: [[Compact disc|CD]], [[LP record|LP]], [[Music download|digital download]], [[Streaming media|streaming]]
+| 2 || 1 || 1 || 17 || 4 || 32 || 14 || 16 || 7 || 7
+|
+* [[Recording Industry Association of America|RIAA]]: 3× Platinum<ref name="RIAA">{{cite certification|region=United States|artist=Summer Walker|access-date=November 14, 2025}}</ref>
+* [[Australian Recording Industry Association|ARIA]]: Gold<ref name="ARIA23">{{cite certification|region=Australia|certyear=2023|access-date=June 18, 2024}}</ref>
+* [[British Phonographic Industry|BPI]]: Platinum<ref name="BPI">{{cite certification|region=United Kingdom|artist=Summer Walker|access-date=October 23, 2026}}</ref>
+* [[Music Canada|MC]]: Platinum<ref name="MC-Cert">{{cite web|url=https://musiccanada.com/gold-platinum/?_gp_search=Summer%20Walker|title=Gold/Platinum – Summer Walker |publisher=[[Music Canada]]|access-date=October 12, 2022}}</ref>
+* [[Recorded Music NZ|RMNZ]]: Platinum<ref name="Radioscope Albums">{{cite certification|region=New Zealand|type=album|artist=Summer Walker|source=radioscope|access-date=May 25, 2025}}</ref>
+|-
+! scope="row"| ''[[Still Over It]]''
+|
+* Released: November 5, 2021
+* Labels: LVRN, Interscope
+* Formats: CD, LP, digital download, streaming
+| 1 || 1 || 1 || 18 || 3 || 22 || 8 || 13 || 5 || 3
+|
+* RIAA: Platinum<ref name="RIAA" />
+* BPI: Gold<ref name="BPI"/>
+* RMNZ: Gold<ref name="Radioscope Albums"/>
+|-
+! scope="row"| ''[[Finally Over It]]''
+|
+* Released: November 14, 2025
+* Labels: LVRN, Interscope
+* Formats: CD, LP, digital download, streaming
+| 2 || 1 || 1 || 19<br /><ref>{{cite web|url=https://www.aria.com.au/charts/albums-chart/2025-11-24|title=ARIA Top 50 Albums Chart|publisher=[[Australian Recording Industry Association]]|date=November 24, 2025|access-date=November 21, 2025}}</ref> || 12 || 90<br /><ref>{{cite web|url=http://irma.ie/index.cfm?page=irish-charts&chart=Albums|title=IRMA – Irish Charts (Week 47, 2025)|publisher=[[Irish Recorded Music Association]]|access-date=November 22, 2025}}</ref> || 20 || 16<br /><ref>{{cite web|url=https://aotearoamusiccharts.co.nz/archive/albums/2025-11-21|title=NZ Top 40 Albums Chart|publisher=[[Recorded Music NZ]]|date=November 21, 2025|access-date=November 21, 2025}}</ref> || 13 || 4
+|
+|}
+
+=== Mixtapes ===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of mixtapes, with selected chart positions
+! scope="col" rowspan="2" style="width:10em;"| Title
+! scope="col" rowspan="2" style="width:19em;"| Details
+! scope="col" colspan="4"| Peak chart position
+! rowspan="2" |Certifications
+|-
+! scope="col" style="width:2.5em;font-size:90%;"| [[Billboard 200|US]]<br /><ref name="BB200" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Top R&B/Hip-Hop Albums|US<br />R&B<br />/HH]]<br /><ref name="R&BHH-Albums" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Top R&B Albums|US<br />R&B]]<br /><ref name="R&BAlbums" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Canadian Albums Chart|CAN]]<br /><ref name="CAN-Albums" />
+|-
+! scope="row"| ''[[Last Day of Summer (mixtape)|Last Day of Summer]]''
+|
+*Released: October 19, 2018<ref>{{cite web|url=https://music.apple.com/ca/album/last-day-of-summer/1438765128|title=Last Day of Summer|website=iTunes|date=October 19, 2018 }}</ref>
+* Labels: LVRN, Interscope
+* Formats: LP, digital download, streaming
+| 44 || 25 || 6 || 72
+|
+* RIAA: Platinum<ref name="RIAA" />
+* BPI: Gold<ref name="BPI"/>
+* RMNZ: Platinum<ref name="Radioscope Albums" />
+|}
+
+===Compilation albums===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of mixtapes, with selected chart positions
+! scope="col" rowspan="2" style="width:10em;"| Title
+! scope="col" rowspan="2" style="width:19em;"| Details
+! scope="col" colspan="1"| Peak chart position
+|-
+! scope="col" style="width:2.5em;font-size:90%;"| [[Top Album Sales|US<br>Sales]]<br /><ref>{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/tsl|title=Summer Walker Chart history (Top Album Sales)|magazine=Billboard|access-date=May 10, 2022}}</ref>
+|-
+! scope="row"| ''Last Day of Summer + Clear''
+|
+*Released: September 26, 2020
+* Labels: LVRN, Interscope
+* Formats: LP
+| 79
+|-
+!scope="row"| ''Clear: The Series''
+|
+*Released: June 23, 2023
+* Labels: LVRN, Interscope
+* Formats: CD, LP, cassette
+| —
+|-
+| colspan="8" style="font-size:85%;"|"—" denotes items which were not released in that country or failed to chart.
+|}
+
+== Extended plays ==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of extended plays, with selected chart positions
+! scope="col" rowspan="2" style="width:10em;"| Title
+! scope="col" rowspan="2" style="width:18em;"| Details
+! scope="col" colspan="4" | Peak chart position
+|-
+! scope="col" style="width:2.5em;font-size:90%;"| [[Billboard Hot 200|US]]<br /><ref name="BB200" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Top R&B/Hip-Hop Albums|US<br />R&B<br />/HH]]<br /><ref name="R&BHH-Albums" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Top R&B Albums|US<br />R&B]]<br /><ref name="R&BAlbums" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Canadian Albums Chart|CAN]]<br /><ref name="CAN-Albums" />
+|-
+! scope="row" | ''Clear''
+|
+* Released: January 25, 2019<ref>{{cite web|url=https://music.apple.com/ca/album/clear-ep/1449750474|title=CLEAR – EP|website=iTunes|date=January 25, 2019 }}</ref>
+* Label: LVRN, Interscope
+* Format: Digital download, streaming
+| — || — || 23 || —
+|-
+!scope="row" | ''Life on Earth''
+|
+* Released: July 10, 2020<ref>{{cite web|url=https://hypebeast.com/2020/6/summer-walker-life-on-earth-ep-announcement-cover-art|title=Summer Walker Announces New 'Life on Earth' EP|work=Hypebeast|last=Ingvaldsen|first=Torsten|date=June 29, 2020|accessdate=July 3, 2020}}</ref>
+* Label: LVRN, Interscope
+* Format: Digital download, streaming
+| 8 || 6 || 1 || 57
+|-
+!scope="row" | ''Clear 2: Soft Life''
+|
+* Released: May 19, 2023<ref>{{cite web |last1=Samuels |first1=Keith |title=Summer Walker Announces New EP 'Clear 2: Soft Life' |url=https://ratedrnb.com/2023/04/summer-walker-announces-new-ep-clear-2-soft-life/ |website=Rated R&B |date=April 3, 2023 |access-date=3 April 2023}}</ref>
+* Label: LVRN, Interscope
+* Format: Digital download, streaming
+| 26 || 7 || 4 || —
+|-
+| colspan="11" style="font-size:85%;"|"—" denotes items which were not released in that country or failed to chart.
+|}
+
+== Singles ==
+=== As lead artist ===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of singles as lead artist, with selected chart positions, showing year released and album name
+! scope="col" rowspan="2"| Title
+! scope="col" rowspan="2"| Year
+! scope="col" colspan="10"| Peak chart positions
+! scope="col" rowspan="2"| Certifications
+! scope="col" rowspan="2"| Album
+|-
+! scope="col" style="width:2.5em;font-size:90%;"| [[Billboard Hot 100|US]]<br /><ref name="Hot-100">{{cite magazine |url=https://www.billboard.com/artist/summer-walker/chart-history/hsi/|title=Summer Walker – Chart History: Hot 100|magazine=Billboard|accessdate=November 25, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Hot R&B/Hip-Hop Songs|US<br />R&B<br />/HH]]<br /><ref name="R&B/HH-Singles">{{cite magazine |url=https://www.billboard.com/artist/summer-walker/chart-history/bsi/|title=Summer Walker – Chart History: R&B/Hip-Hop Songs |magazine=Billboard |accessdate=November 25, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Hot R&B Songs|US<br />R&B]]<br /><ref name="R&B-Songs">{{cite magazine |url=https://www.billboard.com/artist/summer-walker/chart-history/bst/|title=Summer Walker – Chart History: Hot R&B Songs|magazine=Billboard|accessdate=November 25, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[ARIA Charts|AUS]]<br /><ref name="ARIA" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Canadian Hot 100|CAN]]<br /><ref name="CAN-singles">{{cite magazine |url=https://www.billboard.com/artist/summer-walker/chart-history/can/|title=Summer Walker – Chart History: Canadian Hot 100 |magazine=Billboard |accessdate=April 6, 2020}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Irish Singles Chart|IRE]]<br /><ref name="IRE" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Official New Zealand Music Chart|NZ Hot]]<br /><ref name="NZ">Peaks on the NZ Hot Singles Chart:
+*"Girls Need Love": {{cite web |url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2019-03-08|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=March 11, 2019|access-date=March 8, 2019}}
+*"Playing Games", "Come Thru", "I'll Kill You" and "Body": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2019-10-11|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=October 14, 2019|access-date=October 12, 2019}}
+*"Something Real": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2019-11-29|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=December 2, 2019|access-date=November 30, 2019}}
+* "Secret": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2020-04-24|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=April 27, 2020|access-date=May 1, 2020}}
+* "Eleven": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2020-05-08|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=May 11, 2020|access-date=May 14, 2020}}
+* "Back Home": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2020-05-15|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=May 18, 2020|access-date=May 15, 2020}}
+* "My Affection" and "Let It Go": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2020-07-17|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=July 20, 2020|access-date=July 17, 2020}}
+* "Ex for a Reason", "Bitter", "No Love" and "Throw It Away": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2021-11-12|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=November 15, 2021|access-date=November 13, 2021}}
+* "To Summer, from Cole (Audio Hug)" and "New Type": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2023-05-26|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=May 29, 2023|access-date=May 27, 2023}}
+* "Good Good": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2023-09-08|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=August 14, 2023|access-date=August 15, 2023}}
+* "Songs About U": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2024-06-07|title=NZ Hot Singles Chart|publisher=Recorded Music NZ|date=June 10, 2024|access-date=June 7, 2024}}
+* "Heart of a Woman": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2024-11-01|title=Hot 40 Singles|publisher=Recorded Music NZ|date=November 1, 2024|access-date=November 1, 2024}}
+* "Pookie's Requiem": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2025-01-31|title=Hot 40 Singles|publisher=Recorded Music NZ|date=January 31, 2025|access-date=January 31, 2025}}
+* "Spend It": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2025-05-09|title=Hot 40 Singles|publisher=Recorded Music NZ|date=May 9, 2025|access-date=April 10, 2025}}
+* "Dead": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2025-09-26|title=Hot 40 Singles|publisher=Recorded Music NZ|date=September 26, 2025|access-date=September 26, 2025}}
+* "FMT", "Robbed You", "No" and "Baby": {{cite web|url=https://aotearoamusiccharts.co.nz/archive/hot-singles/2025-11-21|title=Hot 40 Singles|publisher=Recorded Music NZ|date=November 21, 2025|access-date=November 22, 2025}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[UK Singles Chart|UK]]<br /><ref name="UK" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[UK R&B Chart|UK<br />R&B]]<br /><ref>Peak chart positions for singles on the UK R&B singles chart:
+*"Girls Need Love": {{cite web|url=https://www.officialcharts.com/charts/r-and-b-singles-chart/20190308/114/|title=Official R&B Singles Chart Top 40: 08 March 2019 – 14 March 2019|publisher=Official Charts Company|accessdate=March 1, 2020}}
+*"Playing Games" and "Come Thru": {{cite web|url=https://www.officialcharts.com/charts/r-and-b-singles-chart/20191011/114/|title=Official R&B Singles Chart Top 40: 11 October 2019 – 17 October 2019|publisher=Official Charts Company|accessdate=March 1, 2020}} 
+*"I Want to Come Home for Christmas": {{cite web|url=https://www.officialcharts.com/charts/r-and-b-singles-chart/20211210/114/|title=Official R&B Singles Chart Top 40: 10 December 2019 – 16 December 2021|publisher=Official Charts Company|accessdate=December 11, 2021}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Billboard Global 200|WW]]<br /><ref name="WW">{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/glo/|title=Summer Walker – Chart History: Global 200|magazine=Billboard|accessdate=November 14, 2023}}</ref>
+|-
+! scope="row"| "Session 32"<ref>{{cite web|url=https://music.apple.com/us/album/session-32/1365643641|title=Session 32 – Single by Summer Walker|work=Apple Music|date=April 5, 2018|accessdate=April 6, 2020}}</ref>{{efn|group=upper-alpha|"Session 32" Re-release Live Version in ''Over It – Complete Set'' and ''Finally Over It (Cocktail Hour)''}}
+| rowspan="3"| 2018
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: 2× Platinum<ref name="RIAA" />
+* ARIA: Platinum<ref name="ARIA23"/>
+* BPI: Gold<ref name="BPI" />
+* MC: Gold<ref name="MC-Cert"/>
+* RMNZ: Platinum<ref name=Radioscope>{{cite certification|region=New Zealand|type=single|artist=Summer Walker|source=radioscope|access-date=August 7, 2026}}</ref>
+| {{Non-album single}}
+|-
+! scope="row"| "CPR"
+| — || — || — || — || — || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+* RMNZ: Gold<ref name=Radioscope/>
+| rowspan="2" | ''Last Day of Summer''
+|-
+! scope="row"| "[[Girls Need Love]]"<ref>{{cite web|title=Girls Need Love |url=https://music.apple.com/ca/album/girls-need-love/1438765128?i=1438765134 |website=iTunes| date=October 19, 2018 }}</ref>
+| —{{efn|group=upper-alpha|"Girls Need Love" did not enter the [[Billboard Hot 100|''Billboard'' Hot 100]] chart, but peaked at number six on the [[Bubbling Under Hot 100]] chart.<ref name="BubblingUnderHot100">{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/hbu/|title=Summer Walker – Chart History: Bubbling Under Hot 100|magazine=Billboard|accessdate=November 25, 2025}}</ref>}}  || —{{efn|group=upper-alpha|"Girls Need Love" did not enter the [[Hot R&B/Hip-Hop Songs]] chart, but peaked at number one on the [[Bubbling Under R&B/Hip-Hop Singles]] chart.<ref name="BBUHH">{{cite magazine|url=https://www.billboard.com/music/summer-walker/chart-history/RBU|archive-url=https://web.archive.org/web/20200103153838/https://www.billboard.com/music/summer-walker/chart-history/RBU|url-status=dead|archive-date=January 3, 2020|title=Summer Walker – Chart History: Bubbling Under R&B/Hip-Hop Songs|magazine=Billboard|accessdate=April 6, 2020}}</ref>}} || 8 || — || — || — || 25 || — || — || —
+|
+* RIAA: 9× Platinum<ref name="RIAA" />
+* RMNZ: 4× Platinum<ref name=Radioscope/>
+|-
+! scope="row"| "[[Girls Need Love#Remix|Girls Need Love (Remix)]]"<br /><span style="font-size:85%;">(with [[Drake (musician)|Drake]])</span>
+| rowspan="5"| 2019
+| 37 || 16 || 2 || 78 || 45 || 70 || 8 || 41 || 18 || —
+|
+* ARIA: 3× Platinum<ref name="ARIA23"/>
+* BPI: 2× Platinum<ref name="BPI" />
+* MC: 3× Platinum<ref name="MC-Cert"/>
+|''Last Day of Summer'' & ''Over It''
+|-
+! scope="row"| "[[Playing Games]]"<ref>{{cite web|url=https://music.apple.com/us/album/playing-games/1477144535?i=1477144537|title=Playing Games by Summer Walker|website=Apple Music|accessdate=August 23, 2019}}</ref><br /><span style="font-size:85%;">(solo or featuring [[Bryson Tiller]])</span>
+| 16 || 9 || 2 || 83 || 43 || 76 || 15 || 24 || 16 || —
+|
+* RIAA: 6× Platinum<ref name="RIAA" />
+* ARIA: 2× Platinum<ref name="ARIA23"/>
+* BPI: Platinum<ref name="BPI" />
+* MC: 2× Platinum<ref name="MC-Cert"/>
+* RMNZ: 3× Platinum<ref name=Radioscope/>
+| rowspan="3"| ''Over It''
+|-
+! scope="row"| "[[Stretch You Out]]"<ref>{{cite web|url=https://music.apple.com/tr/album/stretch-you-out-feat-a-boogie-wit-da-hoodie-single/1480613263|title=Stretch You Out (feat. A Boogie wit da Hoodie) – Single by Summer Walker|website=[[iTunes]]|accessdate=September 26, 2019}}</ref><br /><span style="font-size:85%;">(featuring [[A Boogie wit da Hoodie]])</span><br />
+| 68 || 33 || 8 || — || — || — || — || 70 || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+* MC: Gold<ref name="MC-Cert"/>
+|-
+! scope="row"| "[[Come Thru]]"<ref>{{cite magazine|url=https://www.rollingstone.com/music/music-news/summer-walker-usher-come-thru-video-934577/|title=Summer Walker, Usher Release Steamy 'Come Thru' Video|magazine=Rolling Stone|author=Claire Shaffer|date=January 7, 2020|accessdate=October 7, 2020}}</ref><br /><span style="font-size:85%;">(with [[Usher (musician)|Usher]])</span>
+| 42 || 23 || 5 || — || 65 || — || 12 || 42 || 28 || —
+|
+* RIAA: 2× Platinum<ref name="RIAA" />
+* ARIA: Platinum<ref name="ARIA23"/>
+* BPI: Gold<ref name="BPI" />
+* MC: Platinum<ref name="MC-Cert"/>
+* RMNZ: Platinum<ref name=Radioscope/>
+|-
+! scope="row"| "[[Something Real (Summer Walker song)|Something Real]]"<br /><span style="font-size:85%;">(with [[Chris Brown]] and [[London on da Track]])</span>
+| —{{efn|group=upper-alpha|"Something Real" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 20 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Something Real" did not enter the [[Hot R&B/Hip-Hop Songs]] chart, but peaked at number 23 on the [[R&B/Hip-Hop Digital Song Sales]] chart.<ref>{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/rbt/|title=Summer Walker – Chart History: R&B/Hip-Hop Digital Song Sales|magazine=Billboard|accessdate=April 6, 2020}}</ref>}} || 19 || — || — || — || 17 || 99 || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+* RMNZ: Gold<ref name=Radioscope/>
+| {{Non-album single}}
+|-
+! scope="row"| "Love Cycle"<br />{{small|(with [[Toosii]])}}
+| 2020
+| —{{efn|group=upper-alpha|"Love Cycle" did not enter the ''Billboard'' Hot 100 chart, but peaked at number seven on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 44 || — || — || — || — || — || — || — || — 
+|
+* RIAA: Platinum<ref name=":0">{{cite certification | region=United States | artist=Toosii | title=Love Cycle | type=single | accessdate=January 14, 2021}}</ref>
+| ''Poetic Pain''
+|-
+! scope="row"| "Bullshit"<br />{{small|(with Young Rog)}}
+| rowspan="3"| 2021
+| — || — || — || — || — || — || — || — || — || —
+|
+| ''Boy Next Door''
+|-
+! scope="row"| "[[Ex for a Reason]]"<ref>{{cite tweet|user=IAMSUMMERWALKER|number=1448000734394474497|title="Still over it" is a story…. And every story has its beginning! Ex for a reason w/ @thegirljt out this Friday 10/15!|date=October 12, 2021|access-date=October 13, 2021}}</ref><br />{{small|(with [[JT (rapper)|JT]] of [[City Girls]])}}
+| 33 || 12 || 6 || — || 75 || — || 18 || 42 || 20 || 51
+|
+* RIAA: Gold<ref name="RIAA" />
+* RMNZ: Gold<ref name=Radioscope/>
+| ''Still Over It''
+|-
+! scope="row"| "I Want to Come Home for Christmas"
+| — || — || — || — || — || — || — || 94 || 25 || —
+|
+| {{Non-album single}}
+|-
+! scope="row"| "[[No Love (Summer Walker and SZA song)|No Love]]"<ref>{{cite web|url=https://www.allaccess.com/top40-rhythmic/future-releases|title=Top 40/Rhythmic Future Releases|website=All Access|access-date=March 4, 2022}}</ref><br />{{small|(original with [[SZA]] or extended version also with [[Cardi B]])}}
+| 2022
+| 13 || 5 || 2 || — || 37 || — || 5 || 24 || 5 || 17
+|
+* RIAA: 2× Platinum<ref name="RIAA" />
+* ARIA: Gold<ref name="ARIA23"/>
+* BPI: Silver<ref name="BPI" />
+* MC: Gold<ref name="MC-Cert"/>
+* RMNZ: Platinum<ref name=Radioscope/>
+|''Still Over It''
+|-
+! scope="row"| "[[Good Good (Usher, Summer Walker and 21 Savage song)|Good Good]]" <br />{{small|(with Usher and [[21 Savage]])}}
+| 2023
+| 25 || 7 || 3 || — || — || —  || 7 || — || — || — 
+|
+* RMNZ: Gold<ref name=Radioscope/>
+| ''[[Coming Home (Usher album)|Coming Home]]''
+|-
+! scope="row"| "Songs About U" <br />{{small|(with [[Tink (musician)|Tink]])}}
+| rowspan="3"| 2024
+| — || —{{efn|group=upper-alpha|"Songs About U" did not enter the ''Billboard'' Hot R&B/Hip-Hop Songs chart, but peaked at number 15 on the [[Mainstream R&B/Hip-Hop Airplay]] chart.<ref>{{cite web |url=https://www.billboard.com/charts/mainstream-r-and-b-hip-hop/2024-09-28/ |title=Mainstream R&B/Hip-Hop Airplay Chart|magazine=Billboard |date=September 24, 2024 |access-date=December 22, 2024}}</ref>}} || 11 || — || — || — || 28 || — || — || —
+|
+| ''[[Winter's Diary 5]]'' 
+|-
+! scope="row"| "[[Prove It (21 Savage and Summer Walker song)|Prove It]]"<br />{{small|(with [[21 Savage]])}}
+| 43 || 19 || — || — || 41 || — || 19 || — || — || 65
+|
+* RIAA: Platinum<ref name="RIAA" />
+* BPI: Silver<ref name="BPI"/>
+* MC: Gold<ref>{{cite certification|region=Canada|artist=21 Savage|title=Prove It|access-date=November 4, 2025}}</ref>
+* RMNZ: Platinum<ref name=Radioscope/>
+| ''[[American Dream (21 Savage album)|American Dream]]''
+|-
+! scope="row"| "[[Heart of a Woman (song)|Heart of a Woman]]"
+| 57 || 14 || 8 || — || — || — || 11 || 83 || — || 150
+|
+* RIAA: Platinum<ref name="RIAA" />
+* RMNZ: Gold<ref name=Radioscope />
+| ''Finally Over It''
+|-
+! scope="row"| "[[Spend It (Summer Walker song)|Spend It]]"{{efn|group=upper-alpha|"Spend It" was included on physical editions of ''Finally Over It''.}}
+| rowspan="2"| 2025
+| — || 30 || 12 || — || — || — || 32 || — || — || —
+|
+| {{Non-album single}}
+|-
+! scope="row"| "[[FMT (song)|FMT]]"
+| 79 || — || — || — || — || — || 9 || 93 || — || —
+|
+| rowspan="2" | ''Finally Over It''
+|-
+! scope="row"| "[[Go Girl (Summer Walker, Latto and Doja Cat song)|Go Girl]]"<br />{{small|(with [[Latto]] and [[Doja Cat]])}}
+| 2026
+| 60 || 11 || 7 || — || — || — || — || — || — || —
+|
+|-
+| colspan="15" style="font-size:85%"| "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+=== As featured artist ===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of singles as lead artist, with selected chart positions, showing year released and album name
+! scope="col" rowspan="2"| Title
+! scope="col" rowspan="2"| Year
+! scope="col" colspan="7"| Peak chart positions
+! scope="col" rowspan="2"| Certifications
+! scope="col" rowspan="2"| Album
+|-
+! scope="col" style="width:2.5em;font-size:90%;"| [[Bubbling Under Hot 100|US]]<br /><ref name="Hot-100"/>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Hot R&B Songs|US<br />R&B]]<br /><ref name="R&B-Songs" />
+! scope="col" style="width:2.5em;font-size:85%;"| [[Hot R&B/Hip-Hop Airplay|US<br />R&B/HH<br />Air.]]<br /><ref name="R&B/HH-Airplay">{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/rbm/|title=Summer Walker – Chart History: R&B/Hip-Hop Airplay|magazine=Billboard|accessdate=August 15, 2023}}</ref>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Canadian Hot 100|CAN]]<br /><ref name="CAN-singles"/>
+! scope="col" style="width:2.5em;font-size:90%;"| [[Official New Zealand Music Chart|NZ<br />Hot]]<br /><ref name="NZ" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[UK Singles Chart|UK]]<br /><ref name="UK" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Global 200|WW]]<br /><ref name="WW" />
+|-
+! scope="row"| "No Lames"<br />{{small|([[Kash Doll]] featuring Summer Walker)}}
+| 2019
+| — || — || — || — || 16 || — || —
+|
+| ''[[Stacked (Kash Doll album)|Stacked]]''
+|-
+! scope="row"| "Secret"<br />{{small|([[21 Savage]] featuring Summer Walker)}}
+| rowspan="4"| 2020
+| — || — || — || — || 16 || — || —
+|
+* RIAA: Gold<ref name="RIAAft">{{cite certification|region=United States|title=Summer Walker|access-date=November 4, 2025}}</ref>
+| rowspan="2" {{Non-album singles}}
+|-
+! scope="row"| "[[Eleven (Khalid song)|Eleven]]" (Remix)<br />{{small|([[Khalid (American singer)|Khalid]] featuring Summer Walker)}}
+| — || — || — || — || 10 || — || —
+|
+|-
+! scope="row"| "[[Mood Swings (Pop Smoke song)|Mood Swings]]" (Remix)<br />{{small|([[Pop Smoke]] featuring [[Lil Tjay]] and Summer Walker)}}
+| — || — || — || — || — || — || —
+|
+| ''Mood Swings'' – EP
+|-
+! scope="row"| "Back Home"<br />{{small|([[Trey Songz]] featuring Summer Walker)}}
+| — || 8 || 12 || — || 22 || — || —
+|
+| ''[[Back Home (Trey Songz album)|Back Home]]''
+|-
+! scope="row"| "Ready"<br />{{small|([[Fredo (rapper)|Fredo]] featuring Summer Walker)}}
+| rowspan="2" | 2021
+| — || — || — || — || — || 21 || —
+|
+* BPI: Silver<ref name=BPI/>
+| ''Money Can't Buy Happiness''
+|-
+! scope="row"| "[[You Will Be Found]]"<br />{{small|([[Sam Smith]] featuring Summer Walker)}}
+| — || — || — || — || — || — || —
+|
+| ''[[Dear Evan Hansen (film)#Music|Dear Evan Hansen: Original Motion Picture Soundtrack]]''
+|-
+! scope="row"| "[[Better Thangs]]" <br />{{small|([[Ciara]] featuring Summer Walker)}}
+| 2022
+| — || — || 35 || — || — || — || —
+|
+| {{Non-album single}}
+|-
+! scope="row"| "[[Hell n Back#Remix|Hell n Back]]" (Remix)<br />{{small|([[Bakar (musician)|Bakar]] featuring Summer Walker)}}
+| 2023
+| 53 || — || — || 47 || — || — || 54
+|
+| ''[[Halo (Bakar album)|Halo]]''
+|-
+! scope="row"| "Your Friends" (Remix)<br />{{small|([[Hunxho]] featuring Summer Walker)}}
+| rowspan="2" | 2024
+| — || — || — || — || — || — || —
+|
+| {{Non-album single}}
+|-
+! scope="row"| "You're Stuck"<br />{{small|(Odeal featuring Summer Walker)}}
+| — || — || — || — || — || — || —
+|
+| ''Lustropolis''
+|-
+! scope="row"| "[[Pookie's Requiem]]" <br />{{small|([[Sailorr]] featuring Summer Walker)}}
+| 2025
+| — || — || — || — || 24 || — || —
+|
+| ''[[From Florida's Finest|From Florida's Finest: Delu/xxx For My Delusional Ex]]''
+|-
+! scope="row"| "Slick" (Remix) <br />{{small|([[Victony]] featuring [[Don Toliver]] and Summer Walker)}}
+| 2026
+| — || — || — || — || — || — || —
+|
+| {{Non-album single}}
+|-
+| colspan="13" style="font-size:85%"| "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+=== Promotional singles ===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+ List of promotional singles, showing year released and album name
+! scope="col"| Title
+! scope="col"| Year
+! scope="col"| Album
+|-
+! scope="row"| "Queen Space"<br />{{small|(with [[Ari Lennox]])}}
+| 2022
+| ''[[Away Message]]'' and ''[[Age/Sex/Location (album)|Age/Sex/Location]]''
+|-
+|}
+
+== Other charted and certified songs ==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of other charted and certified songs, with selected chart positions
+! scope="col" rowspan="2"| Title
+! scope="col" rowspan="2"| Year
+! scope="col" colspan="7"| Peak chart positions
+! scope="col" rowspan="2"| Certifications
+! scope="col" rowspan="2"| Album
+|-
+! scope="col" style="width:2.5em;font-size:90%;"| [[Billboard Hot 100|US]]<br /><ref name="Hot-100" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Hot R&B/Hip-Hop Songs|US<br />R&B<br />/HH]]<br /><ref name="R&B/HH-Singles" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Hot R&B Songs|US<br />R&B]]<br /><ref name="R&B-Songs" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Canadian Hot 100|CAN]]<br /><ref name="CAN-singles" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Official New Zealand Music Chart|NZ<br />Hot]]<br /><ref name="NZ" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[UK Singles Chart|UK]]<br /><ref name="UK" />
+! scope="col" style="width:2.5em;font-size:90%;"| [[Billboard Global 200|WW]]<br /><ref>{{cite magazine|url=https://www.billboard.com/artist/summer-walker/chart-history/glo/|title=Summer Walker Chart History: Global 200|magazine=Billboard|access-date=November 16, 2021}}</ref>
+|-
+! scope="row"| "Deep"
+| rowspan="3"|2018
+| — || — || — || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+* ARIA: Gold<ref name="ARIA23"/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Platinum<ref name=Radioscope/>
+| rowspan="3"|''Last Day of Summer''
+|-
+! scope="row"| "Baby"
+| — || — || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Karma"
+| —{{efn|group=upper-alpha|"Karma" did not enter the ''Billboard'' Hot 100 chart, but peaked at number five on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100"/>}} || 31 || — || — || — || — || —
+|
+* RIAA: 2× Platinum<ref name="RIAA" />
+* ARIA: Gold<ref name="ARIA23"/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name=Radioscope/>
+|-
+! scope="row"| "Riot"
+| rowspan="15"| 2019
+| — || — || 23 || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+| ''Clear''
+|-
+! scope="row"| "Summer Reign"<br />{{small|([[Rick Ross]] featuring Summer Walker)}}
+| —{{efn|group=upper-alpha|"Summer Reign" did not enter the ''Billboard'' Hot 100, but peaked at number six on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || — || — || — || — || — || —
+|
+| ''[[Port of Miami 2]]''
+|-
+! scope="row"| "Over It"
+| 80 || 40 || 11 || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+| rowspan="13"| ''Over It''
+|-
+! scope="row"| "Body"
+| 73 || 36 || 9 || — || 35 || — || —
+|
+* RIAA: 3× Platinum<ref name="RIAA" />
+* ARIA: Gold<ref name="ARIA23"/>
+* BPI: Silver<ref name="BPI"/>
+* MC: Gold<ref name="MC-Cert"/>
+* RMNZ: Gold<ref name=Radioscope/>
+|-
+! scope="row"| "Drunk Dialing...LODT"
+| 79 || 39 || 10 || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+|-
+! scope="row"| "Potential"
+| 92 || 46 || 13 || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+|-
+! scope="row"| "Fun Girl"
+| —{{efn|group=upper-alpha|"Fun Girl" did not enter the ''Billboard'' Hot 100, but peaked at number three on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Fun Girl" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number three on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || 18 || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Tonight"
+| —{{efn|group=upper-alpha|"Tonight" did not enter the ''Billboard'' Hot 100, but peaked at number two on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Tonight" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number two on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || 17 || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name=Radioscope/>
+|-
+! scope="row"| "Me"
+| —{{efn|group=upper-alpha|"Me" did not enter the ''Billboard'' Hot 100, but peaked at number 11 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Me" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number seven on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || 23 || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Like It"<br />{{small|(with [[6lack]])}}
+| —{{efn|group=upper-alpha|"Like It" did not enter the ''Billboard'' Hot 100, but peaked at number four on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Like It" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number four on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || 19 || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Just Might"<br />{{small|(featuring [[PartyNextDoor]])}}
+| —{{efn|group=upper-alpha|"Just Might" did not enter the ''Billboard'' Hot 100, but peaked at number one on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Just Might" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number one on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || 16 || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name=Radioscope/>
+|-
+! scope="row"| "Off of You"
+| —{{efn|group=upper-alpha|"Off of You" did not enter the ''Billboard'' Hot 100, but peaked at number six on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Off of You" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number eight on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Anna Mae"
+| —{{efn|group=upper-alpha|"Anna Mae" did not enter the ''Billboard'' Hot 100, but peaked at number 18 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Anna Mae" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number ten on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "I'll Kill You"<br />{{small|(featuring [[Jhené Aiko]])}}
+| 61 || 29 || 7 || — || 27 || — || —
+|
+* RIAA: 2× Platinum<ref name="RIAA" />
+* ARIA: Gold<ref name="ARIA23"/>
+* BPI: Silver<ref name="BPI"/>
+* MC: Gold<ref name="MC-Cert"/>
+* RMNZ: Gold<ref name=Radioscope/>
+|-
+! scope="row"| "Nobody Else"
+| —{{efn|group=upper-alpha|"Nobody Else" did not enter the ''Billboard'' Hot 100, but peaked at number 10 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || —{{efn|group=upper-alpha|"Nobody Else" did not enter the Hot R&B/Hip-Hop Songs chart, but peaked at number six on the Bubbling Under R&B/Hip-Hop Singles chart.<ref name="BBUHH" />}} || 22 || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Let It Go"
+| rowspan="5"| 2020
+| 84 || 44 || 5 || — || 36 || 88 || —
+|
+* RIAA: Gold<ref name="RIAA" />
+| rowspan="5"| ''Life on Earth''
+|-
+! scope="row"| "SWV"<br />{{small|(with No1-Noah)}}
+| —{{efn|group=upper-alpha|"SWV" did not enter the ''Billboard'' Hot 100, but peaked at number one on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || — || 8 || — || — || — || —
+|
+|-
+! scope="row"| "My Affection"<br />{{small|(with PartyNextDoor)}}
+| 86 || 45 || 6 || — || 17 || 77 || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+|-
+! scope="row"| "White Tee"<br />{{small|(with No1-Noah)}}
+| —{{efn|group=upper-alpha|"White Tee" did not enter the ''Billboard'' Hot 100, but peaked at number three on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || — || 9 || — || — || — || —
+|
+* RIAA: Platinum<ref name="RIAA" />
+* ARIA: Gold<ref name="ARIA23"/>
+* BPI: Silver<ref name="BPI"/>
+* RMNZ: Gold<ref name=Radioscope/>
+|-
+! scope="row"| "Deeper"
+| —{{efn|group=upper-alpha|"Deeper" did not enter the ''Billboard'' Hot 100, but peaked at number eight on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || — || 10 || — || — || — || —
+|
+|-
+! scope="row"| "Bitter"<br />{{small|(with [[Cardi B]])}}
+| rowspan="18"| 2021
+| 25 || 9 || 5 || 76 || 20 || 48 || 36
+|
+* RIAA: Gold<ref name="RIAA" />
+| rowspan="18"| ''Still Over It''
+|-
+! scope="row"| "Throw It Away"
+| 41 || 14 || 7 || 82 || 26 || — || 48
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Reciprocate"
+| 44 || 15 || 8 || 93 || — || — || 54
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "You Don't Know Me"
+| 50 || 19 || 12 || — || — || — || 68
+|
+|-
+! scope="row"| "Circus"
+| 54 || 22 || 15 || — || — || — || 87
+|
+|-
+! scope="row"| "Insane"
+| 52 || 20 || 13 || — || — || — || 75
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Constant Bullshit"
+| 49 || 18 || 11 || — || — || — || 69
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Switch a Nigga Out"
+| 59 || 27 || 19 || — || — || — || 92
+|
+|-
+! scope="row"| "Unloyal"<br />{{small|(with [[Ari Lennox]])}}
+| 48 || 17 || 10 || — || — || — || 59
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Closure"
+| 60 || 28 || 20 || — || — || — || 95
+|
+|-
+! scope="row"| "Toxic"<br />{{small|(featuring [[Lil Durk]])}}
+| 45 || 16 || 9 || — || — || — || 58
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Dat Right There"<br />{{small|(with [[Pharrell Williams]])}}
+| 77 || 36 || 24 || — || — || — || 144
+|
+|-
+! scope="row"| "Screwin"<br />{{small|(with [[Omarion]])}}
+| 73 || 33 || 22 || — || — || — || 150
+|
+|-
+! scope="row"| "Broken Promises"
+| 50 || 35 || 23 || — || — || — || 156
+|
+|-
+! scope="row"| "Session 33"
+| 68 || 32 || 21 || — || — || — || 123
+|
+|-
+! scope="row"| "4th Baby Mama (Prelude)"
+| —{{efn|group=upper-alpha|"4th Baby Mama (Prelude)" did not enter the ''Billboard'' Hot 100 chart, but peaked at number five on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100"/>}} || — || — || — || — || — || —
+|
+|-
+! scope="row"| "4th Baby Mama"
+| 56 || 24 || 17 || 94 || — || — || 94
+|
+* RIAA: Gold<ref name="RIAA" />
+|-
+! scope="row"| "Ciara's Prayer"<br />{{small|(with [[Ciara]])}}
+| —{{efn|group=upper-alpha|"Ciara's Prayer" did not enter the ''Billboard'' Hot 100 chart, but peaked at number one on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100"/>}} || 49 || — || — || — || — || —
+|
+|-
+! scope="row"| "Difference Is"<br />{{small|(Lil Durk featuring Summer Walker)}}
+| rowspan="2"| 2022
+| 73 || 27 || — || — || — || — || —
+|
+* RIAA: Gold<ref name="RIAAft"/>
+| ''[[7220]]''
+|-
+! scope="row"| "Purple Hearts"<br />{{small|(with [[Kendrick Lamar]] and [[Ghostface Killah]])}}
+| 22 || 14 || — || 27 || — || — || 24
+|
+| ''[[Mr. Morale & the Big Steppers]]''
+|-
+! scope="row"| "To Summer, from Cole (Audio Hug)"<br />{{small|(with [[J. Cole]])}}
+|rowspan="9"|2023
+| 63 || 17 || — || — || 8 || — || —
+|
+* RIAA: Gold<ref name="RIAA" />
+* RMNZ: Gold<ref name=Radioscope/>
+| rowspan="7"| ''Clear 2: Soft Life''
+|-
+! scope="row"| "Hardlife"
+| — || 44 || 16 || — || — || — || —
+|
+|-
+! scope="row"| "How Does It Feel"
+| — || — || 20 || — || — || — || —
+|
+|-
+! scope="row"| "Mind Yo Mouth"
+| — || — || 22 || — || — || — || —
+|
+|-
+! scope="row"| "Pull Up"
+| — || — || 21 || — || — || — || —
+|
+|-
+! scope="row"| "New Type"<br />{{small|(featuring [[Childish Gambino]])}}
+| —{{efn|group=upper-alpha|"New Type" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 24 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100"/>}} || 41 || 14 || — || 40 || — || —
+|
+|-
+! scope="row"| "Finding Peace"
+| — || — || 25 || — || — || — || —
+|
+|-
+! scope="row"| "Stressed"<br />{{small|([[Lil Tjay]] featuring Summer Walker)}}
+| — || — || — || — || 21 || — || —
+|
+| ''[[222 (Lil Tjay album)|222]]''
+|-
+! scope="row"| "Stay Long"<br />{{small|(with [[Sean Combs|Diddy]])}}
+| — || — || 13 || — || — || — || —
+|
+| ''[[The Love Album: Off the Grid]]''
+|-
+! scope="row"| "Dead"<br />{{small|([[Cardi B]] featuring Summer Walker)}}
+| rowspan="17"| 2025
+| 47 || 12 || — || — || 19 || — || —
+|
+| rowspan="2"| ''[[Am I the Drama?]]''
+|-
+! scope="row"| "Shower Tears"<br />{{small|(Cardi B featuring Summer Walker)}}
+| 81 || 22 || — || — || — || — || —
+|
+|-
+! scope="row"| "Scars"
+| —{{efn|group=upper-alpha|"Scars" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 4 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 26 || 13 || — || — || — || —
+|
+| rowspan="15"| ''Finally Over It''
+|-
+! scope="row"| "[[Robbed You]]"<br />{{small|(with [[Mariah the Scientist]])}}
+| 58 || 10 || 7 || — || 16 || — || —
+|
+|-
+! scope="row"| "[[No (Summer Walker song)|No]]"
+| 69 || 16 || 10 || — || 22 || — || —
+|
+|-
+! scope="row"| "[[Baby (Summer Walker and Chris Brown song)|Baby]]"<br />{{small|(with [[Chris Brown]])}}
+| 68 || 15 || 9 || — || 11 || — || —
+|
+|-
+! scope="row"| "1-800-Heartbreak"<br />{{small|(with [[Anderson .Paak]])}}
+| 80 || 19 || 11 || — || — || — || —
+|
+|-
+! scope="row"| "Situationship"
+| —{{efn|group=upper-alpha|"Situationship" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 8 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 29 || 16 || — || — || — || —
+|
+|-
+! scope="row"| "Give Me a Reason"<br />{{small|(with [[Bryson Tiller]])}}
+| —{{efn|group=upper-alpha|"Give Me a Reason" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 2 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 25 || 12 || — || — || — || —
+|
+|-
+! scope="row"| "How Sway"<br />{{small|(with [[Sailorr]])}}
+| —{{efn|group=upper-alpha|"How Sway" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 10 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 33 || 17 || — || — || — || —
+|
+|-
+! scope="row"| "Baller"<br />{{small|(with [[GloRilla]], [[Sexyy Red]] and [[Monaleo]])}}
+| 96 || 23 || — || — || — || — || —
+|
+|-
+! scope="row"| "Don't Make Me Do It/Tempted"
+| —{{efn|group=upper-alpha|"Don't Make Me Do It/Tempted" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 11 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 34 || 18 || — || — || — || —
+|
+|-
+! scope="row"| "Get Yo Boy"<br />{{small|(with [[21 Savage]])}}
+| —{{efn|group=upper-alpha|"Get Yo Boy" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 5 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 27 || 14 || — || — || — || —
+|
+|-
+! scope="row"| "Number One"<br />{{small|(with [[Brent Faiyaz]])}}
+| —{{efn|group=upper-alpha|"Number One" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 13 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 35 || 19 || — || — || — || —
+|
+|-
+! scope="row"| "Stitch Me Up"
+| —{{efn|group=upper-alpha|"Stitch Me Up" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 16 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 37 || 20 || — || — || — || —
+|
+|-
+! scope="row"| "Allegedly"<br />{{small|(featuring [[Teddy Swims]])}}<ref>{{Cite web|url=https://www.sixloaded.com/summer-walker-allegedly-ft-teddy-swims/|title=Allegedly |website=Six Loaded|date=November 14, 2025|access-date=November 24, 2025}}</ref>
+| —{{efn|group=upper-alpha|"Allegedly" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 17 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 40 || 22 || — || — || — || —
+|
+|-
+! scope="row"| "Finally Over It"
+| —{{efn|group=upper-alpha|"Finally Over It" did not enter the ''Billboard'' Hot 100 chart, but peaked at number 6 on the Bubbling Under Hot 100 chart.<ref name="BubblingUnderHot100" />}} || 28 || 15 || — || — || — || —
+|
+|-
+| colspan="13" style="font-size:85%"| "—" denotes a recording that did not chart or was not released in that territory.
+|}
+
+== Guest appearances ==
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|+List of guest appearances, with other artists
+! scope="col"| Title
+! scope="col"| Year
+! scope="col"| Other artist(s)
+! scope="col"| Album
+|-
+! scope="row"| "Summer Reign"
+| rowspan="4"| 2019
+| [[Rick Ross]]
+| ''[[Port of Miami 2]]''
+|-
+! scope="row"|"Superstar"
+| [[Jacquees]]
+| ''[[King of R&B (album)|King of R&B]]''
+|-
+! scope="row"|"D&G"
+| [[Davido]]
+| ''[[A Good Time]]''
+|-
+! scope="row"| "Triggered" {{small|(remix)}}
+| [[Jhené Aiko]], [[21 Savage]]
+| {{n/a}}
+|-
+! scope="row"| "Real Luv"
+| rowspan="7"| 2020
+| [[Moneybagg Yo]]
+| ''[[Time Served (album)|Time Served]]''
+|-
+! scope="row"| "[[I'm Gonna Love You Just a Little More Baby]]"
+| {{N/A}}
+| ''[[Birds of Prey (soundtrack)|Birds of Prey: The Album]]''
+|-
+! scope="row"| "Calm Down (Bittersweet)"
+| [[A Boogie wit da Hoodie]]
+| ''[[Artist 2.0]]''
+|-
+! scope="row"| "[[Falling (Trevor Daniel song)|Falling]]" {{small|(remix)}}
+| [[Trevor Daniel (singer)|Trevor Daniel]]
+| {{N/a}}
+|-
+! scope="row"| "[[Yummy (Justin Bieber song)#Summer Walker Remix|Yummy]]" {{small|(remix)}}
+| [[Justin Bieber]]
+| ''[[Changes (Justin Bieber album)|Changes]]''
+|-
+! scope="row"| "'Flawless' Do It Well, Pt. 3"
+| [[dvsn]]
+| ''[[A Muse in Her Feelings]]''
+|-
+! scope="row"| "Easy"
+| [[Aminé (rapper)|Aminé]]
+| ''[[Limbo (Aminé album)|Limbo]]''
+|-
+! scope="row"| "All Pride Aside"
+| 2021
+| [[Shelley FKA DRAM]]
+| ''Shelley FKA DRAM''
+|-
+! scope="row"| "Difference Is"
+| rowspan="3"| 2022
+| [[Lil Durk]]
+| ''[[7220]]''
+|-
+! scope="row"| "Purple Hearts"
+| [[Kendrick Lamar]], [[Ghostface Killah]]
+| ''[[Mr. Morale & the Big Steppers]]''
+|-
+|-
+! scope="row"| "Queen Space"
+| [[Ari Lennox]]
+| ''[[Away Message]]'' and ''[[Age/Sex/Location (album)|Age/Sex/Location]]''
+|-
+! scope="row"| "Stressed"
+| rowspan="4"| 2023
+| [[Lil Tjay]]
+| ''[[222 (album)|222]]''
+|-
+! scope="row"| "Stay Long"
+| [[Sean Combs|Diddy]]
+| ''[[The Love Album: Off the Grid]]''
+|-
+! scope="row"| "I Might"
+| [[Sexyy Red]]
+| ''[[Hood Hottest Princess|Hood Hottest Princess (Deluxe)]]''
+|-
+! scope="row"| "Deserve Me"
+| [[Kali Uchis]]
+| ''[[Red Moon in Venus]]''
+|-
+!scope="row"|"Dead"
+| rowspan="2" |2025
+| rowspan="2" |[[Cardi B]]
+| rowspan="2" |''[[Am I the Drama?]]''
+|-
+!scope="row"|"Shower Tears"
+|-
+! scope="row"|"Last night at ATL"
+| rowspan="1" |2026
+| [[Gucci Mane]]
+| ''[[Against All Odds (Gucci Mane album)|Against All Odds]]''
+|-
+|}
+
+== Notes ==
+{{notelist-ua}}
+
+== References ==
+{{reflist}}
+{{reflist|group=upper-alpha}}
+
+== External links ==
+* {{Official website|http://www.summerwalkermusic.com/}}
+* {{Discogs artist|Summer Walker}}
+{{Summer Walker}}
+{{Authority control}}
+
+{{DEFAULTSORT:Walker, Summer}}
+[[Category:Rhythm and blues discographies]]
+[[Category:Discographies of American artists]]

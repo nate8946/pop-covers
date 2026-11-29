@@ -1,0 +1,2289 @@
+{{Short description|none}}
+{{pp-semi-protected|small=yes}}
+{{Use American English|date=November 2021}}
+{{Use mdy dates|date=December 2014}}
+{{Infobox awards list
+| name = [[Miley Cyrus]]
+| image = Miley Cyrus 2010 MMVA (Straighten Crop).jpg
+| caption = Cyrus at the [[2010 MuchMusic Video Awards]] with her award for [[MuchMusic Video Award for Best International Artist Video|Best International Artist Video]]
+| wins = 134
+| nominations = 415
+| award1 = [[American Music Awards]]
+| award1W = 0
+| award1N = 2
+| award2 = [[Billboard Music Awards|''Billboard'' Music Awards]]
+| award2W = 5
+| award2N = 20
+| award3 = [[Golden Globe Awards]]
+| award3W = 0
+| award3N = 3
+| award4 = [[Grammy Awards]]
+| award4W = 3
+| award4N = 10
+| award5 = [[MTV Europe Music Awards]]
+| award5W = 2
+| award5N = 20
+| award9 = [[MTV Movie Awards]]
+| award9W = 1
+| award9N = 2
+| award10 = [[MTV Video Music Awards]]
+| award10W = 3
+| award10N = 26
+| award13 = [[People's Choice Awards]]
+| award13W = 1
+| award13N = 11
+| award14 = [[Satellite Awards]]
+| award14W = 1
+| award14N = 2
+| award15 = [[Teen Choice Awards]]
+| award15W = 19
+| award15N = 50
+| award16 = [[World Music Awards]]
+| award16W = 4
+| award16N = 16
+| award17 = [[Young Artist Award]]
+| award17W = 1
+| award17N = 4
+}}
+
+[[Miley Cyrus]] is an American singer, songwriter, and actor. Cyrus rose to prominence for starring as the title character in the Disney Channel series ''[[Hannah Montana]]''. Cyrus has released eight studio albums ''[[Meet Miley Cyrus]]'' (2007), ''[[Breakout (Miley Cyrus album)|Breakout]]'' (2008), ''[[Can't Be Tamed]]'' (2010), ''[[Bangerz]]'' (2013), ''[[Miley Cyrus & Her Dead Petz]]'' (2015), ''[[Younger Now]]'' (2017), [[Plastic Hearts|''Plastic'' ''Hearts'']] (2020), and ''[[Endless Summer Vacation]]'' (2023) and she released the EP ''[[The Time of Our Lives (EP)|The Time of Our Lives]]'' (2009). In 2008, Cyrus was nominated for a [[Golden Globe Awards|Golden Globe]] for [[66th Golden Globe Awards|Best Original Song]] and won the [[MTV Movie Award]] for [[2009 MTV Movie Awards|Best Song From A Movie]] with her song "[[The Climb (Miley Cyrus song)|The Climb]]" in 2009. She received 16 nominations at the [[World Music Awards]] in 2014 and 50 [[Teen Choice Award]] nominations from 2006 to 2014, making her the most nominated person in the history of the Teen Choice Awards. In 2024, she won her first two [[Grammy Awards]] at the [[66th Annual Grammy Awards]].
+
+== Major associations ==
+=== Golden Globe Awards ===
+{| class=wikitable
+|-
+! scope="col" style="width:4em;"| Year
+! scope="col" style="width:25em;"| Category
+! scope="col" style="width:28em;"| Nominated Work
+! scope="col" style="width:5em;"| Result
+! {{Abbr|Ref.|References}}
+|-
+| align="center"| [[66th Golden Globe Awards|2009]]
+| "[[I Thought I Lost You]]"
+| rowspan="3" | [[Golden Globe Award for Best Original Song|Best Original Song]]
+| {{nom}}
+| rowspan="3" style="text-align:center;" | <ref>{{cite web|url=https://www.goldenglobes.com/person/miley-cyrus|title=Miley Cyrus|publisher=[[Golden Globe Awards]]|access-date=December 8, 2025|url-status=live|archive-url=https://web.archive.org/web/20251208173119/https://goldenglobes.com/person/miley-cyrus/|archive-date=December 8, 2025}}</ref>
+|-
+| align="center"| [[82nd Golden Globe Awards|2025]]
+| "[[Beautiful That Way (Miley Cyrus song)|Beautiful That Way]]" 
+| {{nom}}
+|-
+| align="center" | [[83rd Golden Globe Awards|2026]]
+| "[[Dream as One|Dream As One]]"
+| {{nom}}
+|}
+
+=== Grammy Awards ===
+{| class=wikitable
+|-
+! scope="col" style="width:4em;"| Year
+! scope="col" style="width:25em;"| Category
+! scope="col" style="width:28em;"| Nominated Work
+! scope="col" style="width:5em;"| Result
+! {{Abbr|Ref.|References}}
+|-
+| align="center"| [[57th Annual Grammy Awards|2015]]
+| ''[[Bangerz]]''
+| [[Grammy Award for Best Pop Vocal Album|Best Pop Vocal Album]]
+| {{nom}}
+| style="text-align:center;" rowspan="10" | <ref>{{cite web|url=https://www.grammy.com/artists/miley-cyrus/18384|title=Miley Cyrus|publisher=[[The Recording Academy]]|access-date=August 15, 2026|url-status=live|archive-url=https://web.archive.org/web/20250521190828/https://www.grammy.com/artists/miley-cyrus/18384|archive-date=May 21, 2025}}</ref>
+|-
+| align="center"| [[64th Annual Grammy Awards|2022]]
+| ''[[Montero (album)|Montero]]''{{efn|As a featured artist and songwriter.}}
+| [[Grammy Award for Album of the Year|Album of the Year]]
+| {{nom}}
+|-
+| rowspan="6" align="center"| [[66th Annual Grammy Awards|2024]]
+| rowspan="3"|"[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[Grammy Award for Record of the Year|Record of the Year]]
+| {{won}}
+|-
+| [[Grammy Award for Song of the Year|Song of the Year]]
+| {{nom}}
+|-
+| [[Grammy Award for Best Pop Solo Performance|Best Pop Solo Performance]]
+| {{won}}
+|-
+| rowspan="2"|''[[Endless Summer Vacation]]''
+| Album of the Year
+| {{nom}}
+|-
+| Best Pop Vocal Album
+| {{nom}}
+|-
+| "Thousand Miles" <small>(featuring [[Brandi Carlile]])</small>
+| [[Grammy Award for Best Pop Duo/Group Performance|Best Pop Duo/Group Performance]]
+| {{nom}}
+|-
+| align="center"| [[67th Annual Grammy Awards|2025]]
+| "[[II Most Wanted]]" <small>(with [[Beyoncé]])</small>
+| [[Grammy Award for Best Country Duo/Group Performance|Best Country Duo/Group Performance]]
+| {{won}}
+|-
+| align="center"| [[68th Annual Grammy Awards|2026]]
+| ''[[Something Beautiful (Miley Cyrus album)|Something Beautiful]]''
+| Best Pop Vocal Album
+| {{nom}}
+|}
+
+== Other associations ==
+{{Compact TOC|left=yes|name=no|e=|f=|k=|o=|x=|z=|allowtoc=yes}}
+{{sticky header}}
+{| class="wikitable sortable plainrowheaders sticky-header" style="width: 100%;"
+|+
+|-
+! scope="col" | Award
+! scope="col" | Year{{efn|Indicates the year of ceremony. Each year is linked to the article about the awards held that year, wherever possible.}}
+! scope="col" | Recipient(s) and nominee(s)
+! scope="col" | Category
+! scope="col" style="width: 7%;" | Result
+! scope="col" class="unsortable" |{{Abbr|Ref.|References}}
+|-
+! scope="row" rowspan="2" | [[American Music Awards]] {{anchor|A}}
+| rowspan="2"| [[American Music Awards of 2009|2009]] 
+| ''[[Hannah Montana: The Movie (soundtrack)|Hannah Montana: The Movie Soundtrack]]''
+| rowspan="2" | [[American Music Award for Top Soundtrack|Favorite Soundtrack]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite web|url=http://abc.go.com/shows/american-music-awards/nominations |title=Nominations of 2009 American Music Awards |work=[[American Broadcasting Company|ABC]] |access-date=2009-11-07 |archive-url=https://web.archive.org/web/20091203030557/http://abc.go.com/shows/american-music-awards/nominations |archive-date=3 December 2009 |url-status=dead }}</ref>
+|-
+| ''[[Hannah Montana 3|Hannah Montana Season 3 Soundtrack]]''
+| {{nom}}
+|-
+! scope="row" | [[AmfAR]]
+| 2015
+| [[Miley Cyrus]]
+| Inspiration Award
+| {{won}}
+| style="text-align:center;" |<ref>{{cite magazine |url=https://variety.com/2015/biz/news/miley-cyrus-andy-cohen-amfar-gala-1201469849/|magazine=[[Variety (magazine)|magazine]]|title=amfAR to Fete Miley Cyrus, Andy Cohen at Inspiration Gala|date=April 9, 2015 | access-date=March 18, 2023}}</ref>
+|-
+! scope="row" rowspan="2"| [[APRA Awards (Australia)|APRA Music Awards]]
+| [[APRA Music Awards of 2020|2020]]
+| "[[Nothing Breaks Like a Heart]]" <small>([[Mark Ronson]] featuring Miley Cyrus)</small>
+| rowspan="2" |[[APRA Music Awards of 2020#Most Performed International Work|Most Performed International Work]]
+| {{nom}}
+| style="text-align:center;" |<ref>{{Cite web|title=Tones and I Leads Nominations for 2020 Virtual APRA Awards|url=https://www.noise11.com/news/tones-and-i-leads-nominations-for-2020-virtual-apra-awards-20200407|last=Cashmere|first=Paul|date=2020-04-06|website=Noise11.com|language=en-US|access-date=2020-05-21}}</ref>
+|-
+| [[APRA Music Awards of 2024|2024]]
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |title=2024 APRA Music Awards |url=https://www.apraamcos.com.au/about/supporting-the-industry/awards/apra-music-awards-2024#_451515|website=apraamcos.com.au|language=en-US |access-date=2024-08-28}}</ref>
+|-
+! scope="row" rowspan="2"| [[ARIA Music Awards]]
+| scope="row" rowspan="2"| [[2021 ARIA Music Awards|2021]]
+| ''[[Plastic Hearts]]''
+| [[ARIA Award for Best International Artist|Best International Artist]]
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite web |url=https://themusicnetwork.com/2021-aria-awards-nominees/ |title=ARIA Awards nominees revealed: Amy Shark & Genesis Owusu lead the charge |work=[[The Music Network]] |date=October 20, 2021 |access-date=October 24, 2021 |author=Kelly, Vivienne |archive-url=https://web.archive.org/web/20211020000045/https://themusicnetwork.com/2021-aria-awards-nominees/ |archive-date=October 20, 2021 |url-status=live}}</ref>
+|-
+| "[[Without You (The Kid Laroi song)|Without You]]" <small>(with [[The Kid Laroi]])</small>
+| [[ARIA Award for Single of the Year|Song of the Year]]
+| {{nom}}
+|-
+! scope="row" | [[Australian Commercial Radio Awards]]
+| 2023
+| "[[Flowers (Miley Cyrus song)|Flowers]]" 
+| Most Played New Song on Commercial Radio 
+| {{win}}
+| style="text-align:center;" |<ref>{{Cite web|title=2023 ACRA Award winners announced! Jonesy & Amanda Best On Air Team |url=https://www.commercialradio.com.au/Industry-Resources/Media-Releases/2023/2023-10-14-2023-ACRA-Award-winners-announced!-Jone|date=2023-10-14|website=commercialradio.com.au|language=en-US|access-date=2024-08-28}}</ref>
+|-
+! scope="row"| [[Bambi Award]] {{anchor|B}}
+| 2013
+| Miley Cyrus
+| Best International Pop 
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web |url=http://www.bambi.de/detail/bambi-fuer-miley-cyrus/156 |title=BAMBI für Miley Cyrus &#124; BAMBI2013 |publisher=Bambi |date= |access-date=May 27, 2014 |archive-url=https://web.archive.org/web/20140226203200/http://www.bambi.de/detail/bambi-fuer-miley-cyrus/156 |archive-date=February 26, 2014 |url-status=dead }}</ref>
+|-
+! scope="row" rowspan="2"| [[BBC Radio 1|BBC Radio 1's Lockdown Awards]]
+| rowspan="2"| 2020
+| Miley Cyrus covering [[Billie Eilish]] in the Live Lounge
+| Best Live Performance
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|url=https://www.bbc.co.uk/programmes/articles/yDb94RcJD7SMPF3ChqFTYn/meet-the-2020-lockdown-awards-winners |title=Meet the 2020 Lockdown Awards winners |publisher=[[BBC Radio 1]] |access-date=March 18, 2023}}</ref>
+|-
+| Miley Cyrus' bad internet connection
+| Zoom Fail
+| {{nom}}
+|-
+!scope="row" rowspan="4"| [[Billboard (magazine)|Billboard.com Mid-Year Music Awards]]
+| rowspan="3"| 2013
+| "[[We Can't Stop]]"
+| Best Music Video
+| {{won}}
+| rowspan="3" style="text-align:center;"| <ref>{{cite magazine|date=July 1, 2013|url=https://www.billboard.com/music/music-news/taylor-swift-rules-billboardcoms-2013-mid-year-music-awards-1568739/|title=Taylor Swift Rules Billboard.com's 2013 Mid-Year Music Awards|magazine=Billboard|access-date=March 18, 2023|url-status=live|archive-url=https://web.archive.org/web/20160105051336/http://www.billboard.com/articles/columns/pop-shop/1568739/taylor-swift-rules-billboardcoms-2013-mid-year-music-awards|archive-date=January 5, 2016}}</ref>
+|-
+| rowspan="3"| Miley Cyrus
+| Best Comeback
+| {{won}}
+|-
+| rowspan="2"| Best Style
+| {{won}}
+|-
+| 2014
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite magazine|date=June 19, 2014|url=https://www.billboard.com/music/music-news/mid-year-poll-billboard-2014-beyonce-coldplay-iggy-azalea-6128510/|title=Billboard.com's 2014 Mid-Year Music Poll: Vote Now!|magazine=Billboard|access-date=March 18, 2023}}</ref>
+|-
+! scope="row" rowspan="20" | [[Billboard Music Award|''Billboard'' Music Awards]]
+| rowspan="9"| [[2014 Billboard Music Awards|2014]]
+| rowspan="2"|"[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| [[Billboard Music Award for Top Hot 100 Song|Top Hot 100 Song]]
+| {{nominated}}
+| style="text-align:center;" rowspan="9"|<ref>{{cite web|last=Blake|first=Emily|date=May 18, 2014|url=http://www.mtv.com/news/1827275/billboard-music-awards-2014-full-winners-list/|title=Billboard Music Awards 2014: Full Winners List|publisher=MTV News|access-date=March 18, 2023|url-status=dead|archive-url=https://web.archive.org/web/20150717102250/http://www.mtv.com/news/1827275/billboard-music-awards-2014-full-winners-list/|archive-date=July 17, 2015}}</ref>
+|-
+| rowspan="2"| [[Billboard Music Award for Top Streaming Song (Video)|Top Streaming Song (Video)]]
+| {{won}}
+|-
+| "[[We Can't Stop]]"
+| {{nominated}}
+|- 
+| rowspan="6"| Miley Cyrus
+| [[Billboard Music Award for Top Artist|Top Artist]]
+| {{nominated}}
+|-
+| [[Billboard Music Award for Top Female Artist|Top Female Artist]]
+| {{nominated}}
+|-
+| [[Billboard Music Award for Top Hot 100 Artist|Top Hot 100 Artist]]
+| {{nominated}}
+|-
+| Top Digital Songs Artist
+| {{nominated}}
+|-
+| [[Billboard Music Award for Top Streaming Artist|Top Streaming Artist]]
+| {{won}}
+|-
+| rowspan="2"| [[Billboard Music Award for Top Social Artist|Top Social Artist]]
+| {{nominated}}
+|-
+| [[2015 Billboard Music Awards|2015]] 
+| Miley Cyrus
+| {{nominated}}
+| style="text-align:center;" |<ref>{{cite magazine|url=https://www.billboard.com/articles/events/bbma-2015/6524277/billboard-music-awards-2015-finalists|title=Billboard Music Awards 2015: See the Full List of Finalists |magazine=Billboard|date=April 7, 2015|access-date=July 30, 2016}}</ref>
+|-
+| [[2021 Billboard Music Awards|2021]] 
+| ''[[Plastic Hearts]]''
+| Top Rock Album
+| {{nominated}}
+| style="text-align:center;"| <ref>{{Cite web|title=2021 Finalists|url=https://www.billboardmusicawards.com/2021-finalists/|access-date=April 29, 2021|website=Billboard Music Awards|language=en|archive-date=April 29, 2021|archive-url=https://web.archive.org/web/20210429213744/https://www.billboardmusicawards.com/2021-finalists/|url-status=dead}}</ref>
+|-
+| rowspan="9"|[[2023 Billboard Music Awards|2023]]
+| rowspan="3"|Miley Cyrus
+| [[Billboard Music Award for Top Female Artist|Top Female Artist]]
+| {{nominated}}
+| style="text-align:center;" rowspan="9" | <ref>{{Cite magazine |last1=Irvin |first1=Jack |last2=Michaud |first2=Sarah |date=November 19, 2023 |title=''Billboard'' Music Awards 2023: See the Complete Winners List! |url=https://people.com/billboard-music-awards-2023-complete-winners-list-8401953 |magazine=People |access-date=November 19, 2023}}</ref>
+|-
+| [[Billboard Music Award for Top Radio Songs Artist|Top Radio Songs Artist]]
+| {{nominated}}
+|-
+| [[Billboard Music Award for Top Song Sales Artist|Top Song Sales Artist]]
+| {{nominated}}
+|-
+| rowspan="6"|"[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[Billboard Music Award for Top Hot 100 Song|Top Hot 100 Song]]
+| {{nominated}}
+|-
+| [[Billboard Music Award for Top Streaming Song (Audio)|Top Streaming Song]]
+| {{nominated}}
+|-
+| [[Billboard Music Award for Top Radio Song|Top Radio Song]]
+| {{won}}
+|-
+| [[Billboard Music Award for Top Selling Song|Top Selling Song]]
+| {{nominated}}
+|-
+| Top ''Billboard'' Global 200 Song
+| {{won}}
+|-
+| Top ''Billboard'' Global (Excl. U.S.) Song
+| {{won}}
+|-
+! scope="row"| [[Billboard Touring Awards|''Billboard'' Touring Awards]]
+| 2008
+| Miley Cyrus
+| Breakthrough Act
+| {{won}}
+| style="text-align:center;"|<ref>{{cite magazine|title=Springsteen, Chesney Rule Billboard Touring Awards|url=https://www.billboard.com/articles/news/1043438/springsteen-chesney-rule-billboard-touring-awards|magazine=Billboard|access-date=May 19, 2014|date=November 20, 2008}}</ref>
+|-
+!scope="row" | [[BMI Awards|BMI London Awards]]
+| 2011
+| "[[Can't Be Tamed (song)|Can't Be Tamed]]"
+| Award-Winning Songs {{efn|name=Writer|Awards and nominations Cyrus has received as songwriter.}}
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|url=https://www.bmi.com/press/entry/553018|title=BMI London Awards: Press Release and Winners List|publisher=BMI|date=October 4, 2011|access-date=September 9, 2024}}</ref>
+|-
+!scope="row" rowspan="9" | [[BMI Awards|BMI Pop Awards]]
+| 2009
+| "[[See You Again (Miley Cyrus song)|See You Again]]"
+| rowspan="5"| Most-Performed Songs of the Year{{efn|name=Writer}}
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|url=https://www.bmi.com/press/entry/538580|title=2009 BMI Pop Awards Award Winning Songs|publisher=[[Broadcast Music, Inc.]]|date=May 20, 2009|access-date=March 18, 2023|url-status=dead|archive-url=https://web.archive.org/web/20160404015055/http://www.bmi.com/press/entry/538580|archive-date=April 4, 2016}}</ref>
+|-
+| 2015
+| "[[We Can't Stop]]"
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|url=http://www.bmi.com/news/entry/2015_bmi_pop_awards|title=P!nk Receives President's Award at 63rd Annual BMI Pop Awards|publisher=Broadcast Music, Inc.|date=May 13, 2015|access-date=March 18, 2023|url-status=live|archive-url=https://web.archive.org/web/20160408002639/http://www.bmi.com/news/entry/2015_bmi_pop_awards|archive-date=April 8, 2016}}</ref>
+|-
+| 2018
+| "[[Malibu (Miley Cyrus song)|Malibu]]"
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.bmi.com/news/entry/2018-bmi-pop-awards|title=Mark Ronson Receives the BMI Champion Award at the 66th BMI Pop Awards|publisher=Broadcast Music, Inc.|date=May 8, 2018|access-date=March 18, 2023|url-status=live|archive-url=https://web.archive.org/web/20180509155757/https://www.bmi.com/news/entry/2018-bmi-pop-awards|archive-date=May 9, 2018}}</ref>
+|-
+| rowspan="2"| 2021
+| "[[Midnight Sky]]"
+| {{won}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite web|url=https://www.bmi.com/award-shows/pop-2022/|title=2022 BMI Pop Awards|publisher=Broadcast Music, Inc.|access-date=March 18, 2023}}</ref>
+|-
+| "[[Without You (The Kid Laroi song)|Without You]]"
+| {{won}}
+|-
+| rowspan="3"| 2024
+| rowspan="2"| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Song of the Year
+| {{won}}
+| rowspan="3" style="text-align:center;"| <ref>{{cite web|url=https://www.bmi.com/award-shows/pop-2024/|title=2024 BMI Pop Awards|publisher=Broadcast Music, Inc.|access-date=June 5, 2024}}</ref>
+|-
+| rowspan="3"| Most-Performed Songs of the Year{{efn|name=Writer}}
+| {{won}}
+|-
+| "[[Jaded (Miley Cyrus song)|Jaded]]"
+| {{won}}
+|-
+| 2025
+| "[[Used to Be Young]]"
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.bmi.com/award-shows/pop-2025/|title=2025 BMI Pop Music Awards|publisher=Broadcast Music, Inc.|date=May 13, 2025|access-date=January 7, 2026|url-status=live}}</ref>
+|-
+!scope="row" | [[BMI Awards|BMI R&B/Hip-Hop Awards]]
+| 2015
+| "[[23 (Mike Will Made It song)|23]]"
+| Most Performed R&B/Hip-Hop Songs{{efn|name=Writer|Awards and nominations Cyrus has received as songwriter.}}
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|url=https://www.bmi.com/news/entry/2015_bmi_rb_hip_hop_awards|title=Nile Rodgers Honored as BMI Icon at the 2015 BMI R&B/Hip-Hop Awards|publisher=[[Broadcast Music, Inc.]]|date=August 29, 2015|access-date=March 18, 2023}}</ref>
+|-
+! scope="row" rowspan="18" | [[Bravo Otto]]
+| 2007
+| rowspan="15" | Miley Cyrus
+| TV star female 
+| {{won|place=Bronze}}
+| style="text-align:center;" |<ref>{{cite web|url=https://bravo-archiv.de/auswahl.php?link=ottosieger2007.php |title=Die Sieger der Otto-Wahl 2007|trans-title=The winners of the 2007 Otto Awards|publisher=[[Bravo (magazine)|The digital Bravo archiv]] |access-date=March 18, 2023|language=German}}</ref>
+|-
+| rowspan="2" |2008
+| Singer
+| {{won|place=Gold}}
+| style="text-align:center;" rowspan="2" | <ref>{{cite web|url=https://bravo-archiv.de/auswahl.php?link=ottosieger2008.php |title=Die Sieger der Otto-Wahl 2008|trans-title=The winners of the 2008 Otto Awards|publisher=The digital Bravo archiv |access-date=March 18, 2023|language=German}}</ref>
+|-
+| TV Star
+| {{won|place=Silver}}
+|-
+| rowspan="3"|2009
+| Super Singer
+| {{won|place=Bronze}}
+| style="text-align:center;" rowspan="3" |<ref>{{cite web|url=https://bravo-archiv.de/auswahl.php?link=ottosieger2009.php |title=Die Sieger der Otto-Wahl 2009|trans-title=The winners of the 2009 Otto Awards|publisher=The digital Bravo archiv |access-date=January 18, 2023|language=German}}</ref>
+|-
+| Super TV Star
+| {{won|place=Gold}}
+|-
+| Super Movie Star
+| {{nom}}
+|-
+| rowspan="3" | 2010
+| Super Female Singer
+| {{nom}}
+| style="text-align:center;" rowspan="3" |<ref>{{cite web|url=https://bravo-archiv.de/auswahl.php?link=ottosieger2010.php |title=Die Sieger der Otto-Wahl 2010|trans-title=The winners of the 2010 Otto Awards|publisher=[[Bravo (magazine)|The digital Bravo archiv]] |access-date=March 13, 2023|language=German}}</ref>
+|-
+| Super Movie Star
+| {{won|place=Gold}}
+|-
+| Super Female TV Star
+| {{nom}}
+|-
+| rowspan="3" | 2011
+| Super Female Singer
+| {{nom}}
+| style="text-align:center;" rowspan="3" |<ref>{{cite web|url=https://www.bravo-archiv.de/auswahl.php?link=ottosieger2011.php |title=Die Sieger der Otto-Wahl 2011|trans-title=The winners of the 2011 Otto Awards|publisher=The digital Bravo archiv |access-date=October 27, 2016|language=German}}</ref>
+|-
+| Super Female TV Star
+| {{nom}}
+|-
+| rowspan="2" | Super Female Movie Star
+| {{nom}}
+|-
+| 2012
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://bravo-archiv.de/auswahl.php?link=ottosieger2012.php |title=Die Sieger der Otto-Wahl 2012|trans-title=The winners of the 2012 Otto Awards|publisher=The digital Bravo archiv|access-date=March 18, 2023|language=German}}</ref>
+|-
+| rowspan="3" | 2013
+| Superstar
+| {{nom}}
+| style="text-align:center;" rowspan="3" |<ref>{{cite web|url=https://bravo-archiv.de/auswahl.php?link=ottosieger2013.php |title=Die Sieger der Otto-Wahl 2013|trans-title=The winners of the 2013 Otto Awards|publisher=The digital Bravo archiv|access-date=March 18, 2023|language=German}}</ref>
+|-
+| Sexy Babe
+| {{nom}}
+|-
+| Miley Cyrus & [[Britney Spears]]
+| Super-BFFs
+| {{nom}}
+|-
+| 2019
+| rowspan="2" |Miley Cyrus
+| International Female Singer
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://bravo-archiv.de/auswahl.php?link=ottosieger2019.php |title=Die Sieger der Otto-Wahl 2019|trans-title=The winners of the 2019 Otto Awards|publisher=The digital Bravo archiv|access-date=March 18, 2023|language=German}}</ref>
+|-
+| 2023
+| International Artist
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.bravo.de/bravo-otto-wahl-2023-403030.html |title=BRAVO Otto Wahl 2023: Vote für deinen Star!|date=November 7, 2023 |trans-title=BRAVO Otto Voting: Vote for your star!|publisher=Bravo|access-date=September 9, 2024|language=German}}</ref>
+|-
+! scope="row" rowspan="4"| [[Brit Awards]]
+| [[Brit Awards 2020|2020]]
+| "[[Nothing Breaks Like a Heart]]" <small>([[Mark Ronson]] featuring Miley Cyrus)</small>
+| [[Brit Award for Song of the Year|Song of the Year]]
+| {{nominated}}
+| style="text-align:center;"|<ref>{{cite news|url=https://www.forbes.com/sites/hughmcintyre/2020/01/11/brit-award-nominations-2020-full-list-of-nominees-updating-live/|title=Brit Award Nominations 2020: Full List Of Nominees|first=Hugh|last=McIntyre|date=January 11, 2020|access-date=July 30, 2020|work=[[Forbes]]}}</ref>
+|-
+| [[Brit Awards 2021|2021]]
+| rowspan="2"|Miley Cyrus
+| [[Brit Award for International Female Solo Artist|International Female Solo Artist]]
+| {{nominated}}
+| style="text-align:center;"|<ref>{{Cite news|url=https://www.officialcharts.com/chart-news/brit-awards-2021-nominations-in-full-joel-corry-jessie-ware-young-t-bugsey-and-more__32806/|title=BRIT Awards 2021 nominations|work=Official Charts}}</ref>
+|-
+| rowspan="2"|[[Brit Awards 2024|2024]]
+| [[Brit Award for International Artist|International Artist of the Year]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{Cite web |date=2024-03-02 |title=Who won what at the Brit Awards - the full list |url=https://www.bbc.com/news/entertainment-arts-68458923 |access-date=2024-03-03 |publisher=[[BBC News]]}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[Brit Award for International Song|Best International Song]]
+| {{won}}
+|-
+! scope="row" rowspan="3"| [[British LGBT Awards]]
+| 2015
+| rowspan="2" |Miley Cyrus
+| rowspan="2" |Music Artists
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |title=Top 10 LGBT+ Music artists 2015 |url=https://britishlgbtawards.com/top-10-lgbt-music-artists-2015/?_gl=1*17vai52*_ga*MTUwMDM3MzE4NS4xNzI1OTEzMzA3*_ga_K263BWT4Y5*MTcyNTkxMzMwNi4xLjEuMTcyNTkxMzMzOC4wLjAuMA.. |website=britishlgbtawards.com | date=January 18, 2019 |access-date=9 September 2024}}</ref>
+|-
+| rowspan="2"| 2017
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{cite web |last1=Smith |first1=Car |title=BRITs nominations 2024: RAYE, J Hus, Dave, Central Cee and Olivia Dean lead nominees list |url=https://www.officialcharts.com/chart-news/brits-nominations-2024-nominees/ |website=[[OfficialCharts.com]] |publisher=[[British Phonographic Industry]] |access-date=24 January 2024}}</ref>
+|-
+| [[Happy Hippie Foundation]]
+| Top 10 Solidarity initiatives 
+| {{nom}}
+|-
+! scope="row"| Buenos Aires Music Video Festival
+| 2021
+| "[[Midnight Sky]]"
+| Video Pop
+| {{nominated}}
+| style="text-align:center;"|<ref>{{cite news|url=https://www.bamvfest.com/post/lista-de-videos-ganadores-bamv-fest-2021|title=LISTA COMPLETA DE GANADORES DE BUENOS AIRES MUSIC VIDEO FESTIVAL 2021|date=December 16, 2021|access-date=September 9, 2024}}</ref>
+|-
+! scope="row" | [[City of Hope National Medical Center|City of Hope]] {{Anchor|C}}
+| 2009
+| Miley Cyrus
+| Spirit of Life Award
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://youtube.com/gr_vV-rhvVI?si=h_YLao3FVmUS0Td8|title=Miley Cyrus City of Hope|publisher=[[YouTube]]|date=July 28, 2010|access-date=September 9, 2024}}</ref>
+|-
+! scope="row" rowspan="2"| [[Clio Awards]] 
+| 2014
+| VEVO Tour Exposed: [[Miley Cyrus]]-''[[Bangerz]]''
+| Music Marketing
+| {{won|place=Bronze}}
+| style="text-align:center;" |<ref>{{cite web|title=VEVO Tour Exposed: Miley Cyrus - Bangerz|date=November 2024 |url=https://clios.com/awards/winner/3398|publisher=[[Clio Awards]]}}</ref>
+|-
+| 2020
+| "[[Mother's Daughter (song)|Mother's Daughter]]"
+| Music Videos 
+| {{won|place=Bronze}}
+| style="text-align:center;" |<ref>{{cite web|title=Miley Cyrus Mother's Daughter|work=Clios|url=https://clios.com/music/winner/film-video/miley-cyrus/mother-s-daughter-93626|access-date=June 11, 2021|publisher=[[Clio Awards]]|archive-date=September 26, 2021|archive-url=https://web.archive.org/web/20210926104617/https://clios.com/music/winner/film-video/miley-cyrus/mother-s-daughter-93626|url-status=dead}}</ref>
+|-
+! scope="row" rowspan="2"| [[Critics' Choice Movie Awards]]
+| [[14th Critics' Choice Awards|2009]]
+| "[[I Thought I Lost You]]" <small> (with [[Jeffrey Steele]])</small>
+| rowspan="2" |[[Broadcast Film Critics Association Award for Best Song|Best Song]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite magazine|last=Kay|first=Jeremy|title=Milk, Benjamin Button lead nominations for BFCA Awards|url=https://www.screendaily.com/milk-benjamin-button-lead-nominations-for-bfca-awards/4042313.article|magazine=Screen Daily|access-date=May 28, 2014|date=December 9, 2008}}</ref>
+|-
+| [[30th Critics' Choice Awards|2025]]
+| "Beautiful That Way"
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |url=https://deadline.com/2024/12/critics-choice-awards-2024-film-nominations-1236201448/ |title=''Conclave'' And ''Wicked'' Lead Critics Choice Awards Film Nominations – Full List |last=Evans |first=Greg |work=[[Deadline Hollywood]] |date=December 12, 2024 |access-date=December 12, 2024}}</ref>
+|-
+! scope="row" rowspan="2"| [[Danish Music Awards]] {{Anchor|D}}
+| rowspan="2"|2023
+| ''[[Endless Summer Vacation]]''
+| International Album of the Year
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{Cite magazine |last=Nowack |first=Simone |date=November 10, 2023 |title=OG DE NOMINEREDE ER: Pop og rap dominerer DMA 2023 |url=https://gaffa.dk/nyheder-fra-gaffa/2023/november/og-de-nominerede-er-pop-og-rap-dominerer-dma-2023/ |magazine=[[Gaffa (magazine)|Gaffa]] |access-date=November 17, 2023 |language=da-DK}}</ref><br /><ref>{{Cite magazine |last=Strunk |first=Espen |date=November 16, 2023 |title=Danish Music Awards 2023: Og vinderne er... |url=https://gaffa.dk/nyheder-fra-gaffa/2023/november/danish-music-awards-2023-og-vinderne-er/ |magazine=[[Gaffa (magazine)|Gaffa]] |access-date=November 17, 2023 |language=da-DK}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| International Hit of the Year
+| {{won}}
+|-
+! scope="row" | [[Disney Legends]]
+| 2024
+| Miley Cyrus
+| Disney Legend
+| {{won}}
+| style="text-align:center;"|<ref>{{Cite news |last=Blackwelder |first=Carson |date=March 20, 2024 |title=2024 Disney Legends lineup revealed: Angela Bassett, Miley Cyrus, Kelly Ripa and more |url=https://abcnews.go.com/GMA/Culture/2024-disney-legends-lineup-revealed/story?id=108307484 |publisher=[[ABC News (United States)|ABC News]] |access-date=June 5, 2024}}</ref>
+|-
+! scope="row" | [[Do Something Awards]]
+| 2012
+| Miley Cyrus
+| Twitter
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=http://www.vh1.com/shows/events/do_something_awards/2012/twitter|title=DO SOMETHING Twitter|publisher=[[DoSomething]]|access-date= March 18, 2023|url-status=dead|archive-url=https://web.archive.org/web/20120712150230/http://www.vh1.com/shows/events/do_something_awards/2012/twitter|archive-date=July 12, 2012}}</ref>
+|-
+! scope="row" | [[Emma Gaala]]
+| 2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]" 
+| Most Streamed International Song of the Year 
+| {{win}}
+| style="text-align:center;" |<ref>{{Cite web|title=EMMA-PALKINTOJEN 2023 VOITTAJAT – EMMA GAALA 2024 |url=https://emmagaala.fi/wp-content/uploads/2024/02/Emma-palkintojen-2023-voittajat.pdf|website=emmagaala.fi|language=fi|access-date=2024-08-28}}</ref>
+|-
+! scope="row" rowspan="3" |[[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Denmark)]]  {{Anchor|G}}
+| 2013
+| Miley Cyrus 
+| International Female Artist of the Year
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|title=GAFFA-Prisen: Og de nominerede er…|trans-title=GAFFA Award: And the nominees are...|url=https://gaffa.dk/nyhed/78567/gaffa-prisen-og-de-nominerede-er/|work=[[Gaffa (magazine)|Gaffa]]|language=da|date=November 25, 2013|access-date=March 18, 2023|url-status=live|archive-url=https://web.archive.org/web/20210509161845/https://gaffa.dk/nyhed/78567/gaffa-prisen-og-de-nominerede-er/|archive-date=May 9, 2021}}</ref>
+|-
+| rowspan="2"| 2024
+| ''[[Endless Summer Vacation]]''
+| International Album of the Year
+| {{won}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite web|title=Tusindvis af GAFFA-læsere har stemt, og vi kan nu afsløre vinderne af GAFFA-Prisen 2024|url=https://gaffa.dk/nyheder-fra-gaffa/2024/februar/gaffa-prisen-og-vinderne-er/|work=[[Gaffa (magazine)|Gaffa]]|language=da|date=February 29, 2024|access-date=March 3, 2024}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| International Hit of the Year
+| {{won}}
+|-
+! scope="row" rowspan="2" | [[Gaffa (magazine)#GAFFA Awards|''GAFFA'' Awards (Sweden)]]
+| rowspan="1"| 2013
+| Miley Cyrus
+| International New Artist of the Year
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|url=https://gaffa.se/nyheter/2014/februari/vinnarna-av-gaffa-priset-2013/|title=GAFFAs läsare har sagt sitt – här är artisterna som har stått för de största musikaliska insatserna 2013.
+|trans-title=GAFFA's readers have had their say - here are the artists who have been responsible for the biggest musical efforts of 2013.|work=Gaffa|language=sv|date=January 8, 2014|access-date=March 18, 2023}}</ref>
+|-
+| 2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| International Song of the Year
+| {{nom}}
+| style="text-align:center"| <ref>{{Cite web |date=February 16, 2024 |title=GAFFA-PRISET 2024: Här är de nominerade – nu börjar andra omgången av omröstningen |url=https://gaffa.se/nyheter/2024/februari/gaffa-priset-2024-har-ar-de-nominerade-nu-borjar-andra-omgangen-av-omrostningen/ |access-date=March 11, 2024 |magazine=[[Gaffa (magazine)|Gaffa Sweden]] |language=sv}}</ref>
+|-
+! scope="row" | [[Gaygalan Awards]] 
+| 2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Song of the Year
+| {{nom}}
+| style="text-align:center"| <ref>{{Cite web |date=November 29, 2023 |title=Dags att nominera till QX-Galan 2024! |url=https://www.qx.se/noje/qx-galan/255308/dags-att-nominera-till-qx-galan-2024/ |access-date=September 8, 2024 |magazine=[[QX (magazine)|QX]] |language=sv}}</ref>
+|-
+! scope="row" rowspan="4"| [[GLAAD Media Awards]]
+| [[27th GLAAD Media Awards|2016]]
+| ''[[Miley Cyrus & Her Dead Petz]]''
+| rowspan="4"| [[GLAAD Media Award for Outstanding Music Artist|Outstanding Music Artist]]
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite magazine|first1=Maane|last1=Khatchatourian|url=https://variety.com/2016/film/awards/glaad-awards-nominations-2016-nominees-full-list-1201689856/|title='Carol,' 'Danish Girl,' 'Empire' Nab GLAAD Media Awards Nominations|magazine=Variety|date=March 18, 2023|access-date=January 27, 2016}}</ref>
+|-
+| [[29th GLAAD Media Awards|2018]]
+| ''[[Younger Now]]''
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web |url= https://variety.com/2018/film/awards/glaad-media-awards-nominees-2018-list-1202668763/|title=GLAAD Media Awards Nominees: Full List|work=Variety|date=January 19, 2018}}</ref>
+|-
+| [[32nd GLAAD Media Awards|2021]]
+| ''[[Plastic Hearts]]''
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite magazine|url=https://www.billboard.com/culture/pride/2021-glaad-media-awards-nominations-9517735/|title=Sam Smith, Lady Gaga, Halsey & More Receive 2021 GLAAD Media Awards Nominations|magazine=[[Billboard (magazine)|Billboard]]|date=January 28, 2021}}</ref>
+|-
+| [[32nd GLAAD Media Awards|2024]]
+| ''[[Endless Summer Vacation]]''
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite magazine |last=Grein |first=Paul |date=March 15, 2024 |title=Reneé Rapp, David Archuleta Win in Music Categories at 2024 GLAAD Media Awards: Full Winners List |url=https://www.billboard.com/music/awards/2024-glaad-media-awards-full-winners-list-renee-rapp-david-archuleta-1235634759/ |access-date=March 21, 2024 |magazine=Billboard}}</ref>
+|-
+! scope="row" rowspan="3"| [[Global Awards]]
+| rowspan="3"| [[2024 Global Awards|2024]]
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Best Song
+| {{nom}}
+| style="text-align:center;" rowspan="3"| <ref>{{Cite web |date=March 4, 2024 |title=The Global Awards Are Back For 2024 |url=https://www.capitalfm.com/news/the-global-awards-are-back-for-2024/ |access-date=March 4, 2024 |publisher=[[Capital (radio network)|Capital]]}}</ref>
+|-
+| rowspan="2"|Miley Cyrus
+| Best Female
+| {{nom}}
+|-
+| Best Pop
+| {{nom}}
+|-
+! scope="row" | Global Action Awards
+| 2011
+| Miley Cyrus
+| Global Action Youth Leadership Award
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.huffpost.com/entry/miley-cyrus-global-action_n_825910|title=Miley Cyrus: Global Action Youth Leadership Award Winner|publisher=[[HuffPost]]|date=February 21, 2011|access-date=November 8, 2024}}</ref>
+|-
+! scope="row" rowspan="2"|[[Golden Raspberry Awards]]
+| [[29th Golden Raspberry Awards|2009]]
+| ''[[Hannah Montana: The Movie]]''
+| rowspan="2"| [[Golden Raspberry Award for Worst Actress|Worst Actress]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=http://goldderby.latimes.com/awards_goldderby/2010/01/razzie-awards-razzies-nominations-7594106284-news-story-article.html#more |title=Razzie Award nominations: Can Sandra Bullock win worst AND best actress? |work=[[Los Angeles Times]] |date=February 1, 2010 |access-date=March 10, 2010 |last=O'Neil |first=Tom| archive-url= https://web.archive.org/web/20100324130603/http://goldderby.latimes.com/awards_goldderby/2010/01/razzie-awards-razzies-nominations-7594106284-news-story-article.html| archive-date=March 24, 2010 | url-status= dead}}</ref>
+|-
+| [[30th Golden Raspberry Awards|2010]]
+| ''[[The Last Song (2010 film)|The Last Song]]''
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.telegraph.co.uk/culture/film/film-news/8350573/Ashton-Kutcher-and-Sarah-Jessica-Parker-awarded-worst-actor-Razzies.html|title=Ashton Kutcher and Sarah Jessica Parker awarded worst actor Razzies |date=2011-02-26|work=Daily Telegraph|access-date=2011-02-28| archive-url= https://web.archive.org/web/20110310145016/http://www.telegraph.co.uk/culture/film/film-news/8350573/Ashton-Kutcher-and-Sarah-Jessica-Parker-awarded-worst-actor-Razzies.html| archive-date=March 10, 2011| url-status= live}}</ref>
+|-
+! scope="row" rowspan="2" | [[Gracie Awards]]
+| 2008
+| rowspan="2"|''[[Hannah Montana]]''
+| rowspan="2"|Outstanding Female Lead - Comedy Series (Children/Adolescent)
+| {{won}}
+| style="text-align:center;" |{{cn|date=July 2024}}
+|-
+| 2009
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|title=2009 Gracie Award Winners Announced|url=https://www.allaccess.com/net-news/archive/story/53597/2009-gracie-award-winners-announced|publisher=allaccess.com|access-date=March 18, 2023|date=February 24, 2009}}</ref>
+|-
+! scope="row"| [[Guild of Music Supervisors Awards]]
+| 2020
+| "[[Don't Call Me Angel]]" {{small|(with [[Ariana Grande]] and [[Lana Del Rey]])}}
+| Song Written and/or Recorded for a Film
+| {{nom}}
+| style="text-align:center;'| <ref>{{cite magazine|url=https://www.hollywoodreporter.com/lists/guild-music-supervisors-awards-2020-winners-list-full-1275905/films-budgeted-under-5-million-2/|title=Guild of Music Supervisors Awards: 'Once Upon a Time,' 'Queen & Slim' Among Winners|date=February 7, 2020|magazine=[[The Hollywood Reporter]]|access-date=December 29, 2021}}</ref>
+|-
+! scope="row" rowspan="5" | [[China Radio International|Hit FM Music Awards]] {{anchor|H}}
+| rowspan="3" |2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| rowspan="2" |Top 10 Singles
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite news |date=February 3, 2024 |title=HitFMLive |url=https://m.weibo.cn/detail/4997421515932796 |access-date=September 8, 2024}}</ref>
+|-
+| "[[Used to Be Young]]"
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{Cite news |title=2024 HMA |url=https://grajqw.fanqier.cn/f/xvraf1nx/readonly |access-date=September 8, 2024}}</ref>
+|-
+| Miley Cyrus
+| Female Artist of the Year
+| {{nom}}
+|-
+| rowspan="2" |2025
+| rowspan="2" |"[[II Most Wanted]]" <small>(with [[Beyoncé]])</small>
+| Collaboration of the Year
+| {{nom}}
+| rowspan="2" style="text-align:center;" |<ref>{{Cite news |title=2025 HMA |url=https://grajqw.fanqier.cn/f/xzq2ojtc?continueFlag=4abf1b7994dcaaee427c557d85985fad |access-date=January 18, 2025}}</ref>
+|-
+| Top 10 Singles
+| {{nom}}
+|-
+! scope="row" rowspan="2" | [[Hollywood Music in Media Awards]]
+| [[15th Hollywood Music in Media Awards|2024]]
+| "Beautiful That Way"
+| [[Hollywood Music in Media Award for Best Original Song in an Independent Film|Best Original Song in an Independent Film]]
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite web |last=Pedersen |first=Erik |date=November 21, 2024 |title=Hans Zimmer & 'Emilia Pérez' Lead 2024 Hollywood Music In Media Awards Winners |url=https://deadline.com/2024/11/hollywood-music-in-media-awards-2024-winners-1236183019/ |access-date=November 21, 2024 |website=Deadline}}</ref>
+|-
+| [[16th Hollywood Music in Media Awards|2025]]
+| "Dream As One"
+| [[Hollywood Music in Media Award for Best Original Song in a Feature Film|Best Original Song in a Feature Film]]
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://variety.com/2025/artisans/news/hollywood-music-in-media-awards-nominations-2025-1236570806/|title='Wicked: For Good,' 'Sinners,' 'F1' Lead Hollywood Music in Media Awards Nominations|website=[[Variety (magazine)|Variety]]|first=Leia|last=Mendoza|date=November 5, 2025|accessdate=November 6, 2025}}</ref>
+|-
+! scope="row"| [[Houston Film Critics Society]]
+| rowspan="1"| [[Houston Film Critics Society Awards 2008|2008]]
+| "[[I Thought I Lost You]]" <small> (with [[Jeffrey Steele]])</small>
+| Best Original Song
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|title=2008 Official Awards Ballot with winners in bold|url=http://www.houstonfilmcritics.com:80/files/HFCS%202008%20Awards%20Ballot.pdf|publisher=Houston Film Critics Society|access-date=March 18, 2023|archiveurl=https://web.archive.org/web/20110712223446/http://www.houstonfilmcritics.com/files/HFCS%202008%20Awards%20Ballot.pdf|archivedate=12 July 2011|url-status=dead}}</ref>
+|-
+! scope="row" | [[Hungarian Music Awards]]
+| 2024
+| "[[Endless Summer Vacation]]"
+| International Modern Pop/Rock Album or Recording of the Year
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite news |date=April 27, 2024 |title=Nyertesek 2024 |url=https://fonogram.hu/nyertesek |access-date=September 8, 2024}}</ref>
+|-
+! scope="row" | [[International Federation of the Phonographic Industry|IFPI Awards]]
+| 2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[List of best-selling singles#Best-selling singles by year worldwide|IFPI Global Single Award of 2023]]
+| {{won}}
+| style="text-align:center;" |<ref name="IFPI">{{cite web|url=https://www.ifpi.org/miley-cyrus-flowers-confirmed-by-ifpi-as-biggest-selling-global-single-of-the-year/|title=Miley Cyrus' Flowers Confirmed by IFPI as Biggest-Selling Global Single of the Year|date=February 26, 2024 |publisher=[[International Federation of the Phonographic Industry|IFPI]]|archive-url=https://web.archive.org/web/20240226154905/https://www.ifpi.org/miley-cyrus-flowers-confirmed-by-ifpi-as-biggest-selling-global-single-of-the-year/|archive-date=February 26, 2024|access-date=February 26, 2024}}</ref>
+|-
+! scope="row" rowspan="14" | [[iHeartRadio Music Awards]] {{anchor|I}}
+| [[1st iHeartRadio Music Awards|2014]]
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| Best Lyrics
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web |url=http://news.iheart.com/awards/highlights.html?article=12310600 |title=iHeartRadio Music Awards winners |publisher=iHeart News |date=May 1, 2014 |access-date=May 27, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140506052132/http://news.iheart.com/awards/highlights.html?article=12310600 |archive-date=May 6, 2014 |df=mdy-all }}</ref>
+|-
+| rowspan="3" | [[2018 iHeartRadio Music Awards|2018]]
+| "[[Malibu (Miley Cyrus song)|Malibu]]"
+| [[IHeartRadio Music Award for Best Music Video|Best Music Video]]
+| {{nom}}
+| rowspan="3" style="text-align:center;"|<ref>{{cite news|url=https://variety.com/2018/music/news/rihanna-taylor-swift-ed-sheeran-lead-iheartradio-music-awards-nominees-1202659491/|title=Rihanna, Taylor Swift, Ed Sheeran Lead iHeartRadio Music Award Nominees|work=Variety|date=January 10, 2018|access-date=January 10, 2018|url-status=live|archive-url=https://web.archive.org/web/20180110175338/http://variety.com/2018/music/news/rihanna-taylor-swift-ed-sheeran-lead-iheartradio-music-awards-nominees-1202659491/|archive-date=January 10, 2018}}</ref>
+|-
+| Pig Pig
+| Cutest Musician's Pet
+| {{nom}}
+|-
+| [[Miley Cyrus]]
+| Best Fan Army
+| {{nom}}
+|-
+| [[2020 iHeartRadio Music Awards|2020]]
+| "[[Black Dog (Led Zeppelin song)|Black Dog]]"
+| rowspan="3" | Best Cover Song
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web  | last1 = Cohen | first1 = Jess | url=https://www.eonline.com/news/1109286/iheartradio-music-awards-2020-the-complete-list-of-nominations | title=iHeartRadio Music Awards 2020: The Complete List of Nominations | publisher=[[E!]] | date=January 8, 2020 | access-date=January 8, 2020}}</ref>
+|-
+| [[2021 iHeartRadio Music Awards|2021]]
+| "[[Heart of Glass (song)|Heart of Glass]]"
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|last=Fields|first=Taylor|url=https://www.iheart.com/content/2021-04-07-2021-iheartradio-music-awards-see-the-full-list-of-nominees/|title=2021 iHeartRadio Music Awards: See The Full List of Nominees|date=April 7, 2021|publisher=[[iHeartRadio]]|access-date=April 7, 2021}}</ref>
+|-
+| [[2022 iHeartRadio Music Awards|2022]]
+| "[[Nothing Else Matters]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite magazine  |last1 = Grein|first1 = Paul| url=https://www.billboard.com/music/awards/2022-iheartradio-music-awards-nominations-1235023596/ | title=Justin Bieber Leads 2022 iHeartRadio Music Awards Nominations | magazine=Billboard | date=January 27, 2022 | access-date=March 13, 2023}}</ref>
+|-
+| rowspan="6"|[[2024 iHeartRadio Music Awards|2024]]
+| rowspan="2"|Miley Cyrus
+| [[iHeartRadio Music Award for Artist of the Year|Artist of the Year]]
+| {{nom}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite magazine |last=Atkinson |first=Katie |date=April 1, 2024 |title=Here Are the 2024 iHeartRadio Music Awards Winners |url=https://www.billboard.com/music/awards/2024-iheartradio-music-awards-winners-list-1235646726/ |access-date=April 2, 2024 |magazine=Billboard}}</ref>
+|-
+| Pop Artist of the Year
+| {{nom}}
+|-
+| rowspan="4"|"[[Flowers (Miley Cyrus song)|Flowers]]"
+| Song of the Year
+| {{nom}}
+|-
+| Pop Song of the Year
+| {{won}}
+|-
+| [[iHeartRadio Music Award for Best Music Video|Best Music Video]]
+| {{nom}}
+|-
+| Best Lyrics
+| {{nom}}
+|-
+| [[2026 iHeartRadio Music Awards|2026]]
+| Miley Cyrus
+| iHeartRadio Innovator
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=March 11, 2026 |title=Miley Cyrus to Receive Innovator Award at 2026 iHeartRadio Music Awards |url=https://www.billboard.com/music/awards/2026-iheartradio-music-awards-ludacris-miley-cyrus-1236197496/ |access-date=March 19, 2026 |magazine=[[Billboard (magazine)|Billboard]] |archive-url=https://web.archive.org/web/20260313134014/https://www.billboard.com/music/awards/2026-iheartradio-music-awards-ludacris-miley-cyrus-1236197496/ |archive-date=March 13, 2026 |url-status=live}}</ref>
+|-
+! scope="row" | [[iHeartRadio|iHeartRadio Titanium Award]]
+| 2023
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| 1 Billion Total iHeartRadio Audience Spins
+| {{won}}
+| style="text-align:center;"|<ref>{{cite news|url=https://x.com/MileyCyrusBz/status/1733223204007625006|title=Miley Cyrus honored with iHeartRadio TITANIUM award for 1 BILLION spins!|work=Twitter|date=December 8, 2023|access-date=September 8, 2024}}</ref>
+|-
+! scope="row" | [[Japan Gold Disc Awards]] {{anchor|J}}
+| 2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Song of the Year by Streaming (Western music)
+| {{won}}
+| style="text-align:center;" |<ref>{{Cite news |last=Hicap |first=Jonathan |date=March 13, 2024 |title=Winners at 38th Japan Gold Disc Award announced |url=https://mb.com.ph/2024/3/13/winners-at-38th-japan-gold-disc-award-announced |access-date=March 17, 2024 |work=[[Manila Bulletin]]}}</ref>
+|-
+! scope="row" | [[KKBox|KKBox Music Awards]] {{Anchor|K}}
+| 2024
+| Miley Cyrus
+| 100 Top Artists
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://kma.kkbox.com/awards/top100|title=年度百大風雲歌手 |publisher=[[KKBox]]|access-date=September 8, 2024}}</ref>
+|-
+! scope="row"| [[Las Vegas Film Critics Society]]  {{Anchor|L}}
+| 2024
+| "Beautiful That Way" 
+| Best Song
+| {{won}}
+| style="text-align:center;'| <ref>{{cite web|url=https://awardswatch.com/2024-las-vegas-film-critics-society-lvfcs-nominations/|title=2024 Las Vegas Film Critics Society (LVFCS) Nominations|date=December 10, 2024|website=Awards Watch|access-date=January 7, 2026}}</ref>
+|-
+! scope="row" | [[LiveOne|LiveXLive's Lockdown Awards]]{{efn|The Lockdown Awards presented by [[LiveXLive]] is an award focuses on performances that took place virtually or in large outdoor areas during the [[COVID-19 pandemic]].<ref name="thelockdownawards">{{Cite web|last=Countryman|first=Eli|url=https://variety.com/2020/music/news/livexlive-lockdown-awards-nominees-1234794294/|title=Camila Cabello, John Legend, Yungblud Among Nominees for LiveXLive's Lockdown Awards|date=October 6, 2020 |work=Variety |access-date=March 19, 2023}}</ref>}} {{anchor|L}}
+| 2020
+| Talk Show Host “BrightMinded”
+| Musicians Not Playing Music
+| {{nom}}
+| style="text-align:center;" |<ref name="thelockdownawards"/>
+|-
+! scope="row" rowspan="7" | [[LOS40 Music Awards]]
+| rowspan="2" | [[Los Premios 40 Principales 2014|2014]]
+| rowspan="2" | "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| [[Premios 40 Principales for Best International Song|Best International Song]]
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite web |first1=Hugo |last1=Fernández | url = https://www.lahiguera.net/musicalia/noticias/23409.html|title=Nominaciones a los Premios 40 Principales 2014|trans-title=Nominations for the Los Premios 40 Principales 2014|publisher=lahiguera.net|access-date= March 18, 2023|language=Spanish|date= October 10, 2014}}</ref>
+|-
+| [[Los Premios 40 Principales for Best International Video|Best International Video]]
+| {{nom}}
+|-
+| [[LOS40 Music Awards 2019|2019]]
+| Miley Cyrus
+| [[Premios 40 Principales for Best International Artist|International Artist of the Year]]
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web| url = https://los40.com/especiales/los40-music-awards/2019/nominados/|title=LOS40 Music Awards 2019: artistas nominados|trans-title=LOS40 Music Awards 2019: Nominated Artists |publisher=Los 40|access-date= March 18, 2023|language=Spanish}}</ref>
+|-
+| rowspan="3" | [[Los 40 Music Awards 2023|2023]]
+| Miley Cyrus
+| [[Premios 40 Principales for Best International Artist|Best International Artist]]
+| {{nom}}
+| style="text-align:center;" rowspan="3" |<ref>{{Cite magazine |date=November 3, 2023 |title=Manuel Turizo y Feid triunfan en LOS 40 Music Awards 2023: Lista completa de ganadores |url=https://www.billboard.com/espanol/musica/los40-music-awards-2023-lista-completa-de-ganadores-1235463195/ |magazine=Billboard Español |language=ES-es |access-date=November 5, 2023}}</ref>
+|-
+| ''[[Endless Summer Vacation]]''
+| [[Premios 40 Principales for Best International Album|Best International Album]]
+| {{nom}}
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[Premios 40 Principales for Best International Song|Best International Song]]
+| {{nom}}
+|-
+| [[LOS40 Music Awards 2025|2025]]
+| Miley Cyrus
+| [[Premios 40 Principales for Best International Artist|Best International Artist]]
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web| url =https://los40.com/los40_music_awards/2025/ganadores/|title=Ganadores 2025 |publisher=Los 40|access-date= January 7, 2026|language=Spanish}}</ref>
+|-
+!scope="row" rowspan="2"| [[Los Premios MTV Latinoamérica]]
+| rowspan="2"| [[Los Premios MTV Latinoamérica 2009|2009]]
+| rowspan="2" | Miley Cyrus
+| Best Pop Artist — International
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite web|url=https://www.oidossucios.com/site/anuncian-nominados-para-los-premios-mtv-latinoamerica-2009/|title=Anuncian nominados para los Premios MTV Latinoamérica 2009|trans-title=Nominees announced for the 2009 MTV Latin America Awards|publisher=oidossucios.com|access-date=March 19, 2023|date=September 1, 2009|language=es}}</ref>
+|-
+| Fashionista Award — Female
+| {{nom}}
+|-
+! scope="row" | [[Lunas del Auditorio]]
+| 2015
+| Miley Cyrus
+| Best Foreign Pop
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.starmedia.com/entretenimiento/lista-nominados-lunas-auditorio-2015/|title=Lista de nominados Lunas del Auditorio 2015|publisher=[[Starmedia]]|date=September 7, 2015|access-date=March 18, 2023}}</ref>
+|-
+! scope="row" | [[Make-A-Wish Foundation]] {{Anchor|M}}
+| 2012
+| Miley Cyrus
+| World Wish Day Star Award
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.businesswire.com/news/home/20120426006669/en/Make-A-Wish%C2%AE-America-Honors-Miley-Cyrus-with-First-Annual-World-Wish-Day-Award|title=Make-A-Wish® America Honors Miley Cyrus with First Annual World Wish Day Award|publisher=[[Business Wire]]|date=April 26, 2012|access-date=March 18, 2023}}</ref>
+|-
+! scope="row" | [[MTV Africa Music Awards]]
+| [[MTV Africa Music Awards 2014|2014]]
+| Miley Cyrus
+| Best International Act
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web | url=http://www.mtvbase.com/news/2014-mama-best-international-nominees-revealed/ | title=MTV News – 2014 MAMA Best International Nominees Revealed! | publisher=[[MTV Base (United Kingdom and Ireland)|MTV Base]] | date=May 28, 2014 | access-date=March 18, 2023|url-status=dead|archive-url=https://web.archive.org/web/20170302121808/http://www.mtvbase.com/news/2014-mama-best-international-nominees-revealed/df8sw6|archive-date=March 2, 2017}}</ref>
+|-
+! scope="row" rowspan="20" | [[MTV Europe Music Awards]]
+| [[2008 MTV Europe Music Awards|2008]]
+| rowspan="7"| Miley Cyrus
+| [[MTV Europe Music Award for Best New Act|Best New Act]]
+| {{nom}}
+| style="text-align:center;"|<ref>
+{{cite web|title=Duffy leads nominations for MTV Europe Music Awards|url=https://www.irishexaminer.com/lifestyle/arid-30379575.html |publisher=MTV |access-date=March 18, 2023 |date=September 29, 2008}}</ref>
+|-
+| rowspan="2"| [[2010 MTV Europe Music Awards|2010]]
+| [[MTV Europe Music Award for Best Female|Best Female]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{cite web|first1=Naomi|last1=Rainey|url=https://www.digitalspy.com/music/a277895/in-full-mtv-emas-2010-nominations/|title=In full: MTV EMAs 2010 nominations|publisher=[[Digital Spy]]|access-date=March 18, 2023|date=September 20, 2010}}</ref>
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+|-
+| rowspan="5"| [[2013 MTV Europe Music Awards|2013]]
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+| rowspan="5" style="text-align:center;"|<ref>{{cite news|url=http://www.mtv.com/news/1717181/ema-winners-list-2013/ |title=2013 MTV EMA: The Complete Winners List |publisher=MTV News |date=November 10, 2013 |access-date=May 13, 2015 |url-status=dead |archive-url=https://web.archive.org/web/20141216075525/http://www.mtv.com/news/1717181/ema-winners-list-2013/ |archive-date=December 16, 2014 }}</ref>
+|-
+| [[MTV Europe Music Award for Best Female|Best Female]]
+| {{nom}}
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{Won}}
+|-
+| [[MTV Europe Music Award for Best North American Act|Best North American Act]]
+| {{nom}}
+|-
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| {{Won}}
+|-
+| [[2014 MTV Europe Music Awards|2014]]
+| rowspan="5" | Miley Cyrus
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|last1=Fletcher |first1=Harry |title=MTV Europe Music Awards 2014 - All this year's nominees and winners |url=http://www.digitalspy.co.uk/music/news/a608880/mtv-europe-music-awards-2014-all-this-years-nominees-and-winners.html#~p4lPeQy1IzQDvU |access-date=February 15, 2015 |website=[[Digital Spy]] |date=November 9, 2014 |url-status=live |archive-url=https://web.archive.org/web/20150119073440/http://www.digitalspy.co.uk/music/news/a608880/mtv-europe-music-awards-2014-all-this-years-nominees-and-winners.html |archive-date=January 19, 2015 }}</ref>
+|-
+| [[2015 MTV Europe Music Awards|2015]]
+| [[MTV Europe Music Award for Best Female|Best Female]]
+| {{nom}} 
+| align="center"| <ref>{{cite magazine|url=https://www.billboard.com/music/pop/mtv-emas-2015-nominations-6699532/|title=Taylor Swift Leads MTV EMAs With 9 Nominations|date=September 15, 2015|access-date=March 18, 2023|magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| rowspan="2" | [[2017 MTV Europe Music Awards|2017]]
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| {{nom}}
+| rowspan="2" align="center"| <ref>{{cite magazine|url=https://www.billboard.com/music/awards/mtv-ema-2017-winners-list-8031341/|title=Here Are All the Winners From the 2017 MTV EMAs|date=November 12, 2017|access-date=March 18, 2023|magazine=Billboard}}</ref>
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}}
+|-
+| rowspan="2" | [[2019 MTV Europe Music Awards|2019]]
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| {{nom}}
+| rowspan="2" align="center"| <ref>{{cite magazine|url=https://www.billboard.com/music/awards/mtv-emas-2019-winners-list-8542367/|title=Here Are All the Winners From the 2019 MTV EMAs|date=November 3, 2019|access-date=March 18, 2023|magazine=Billboard}}</ref>
+|-
+| "[[Nothing Breaks Like a Heart]]" <small>(with Mark Ronson)</small>
+| [[MTV Europe Music Award for Best Collaboration|Best Collaboration]]
+| {{nom}}
+|-
+| rowspan="2" | [[2020 MTV Europe Music Awards|2020]]
+| rowspan="4" | Miley Cyrus
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| {{nom}}
+| rowspan="2" style='text-align:center;"| <ref>{{Cite web|last1=Dupre|first1=Elyse|title=2020 MTV EMA Nominations: See the Complete List|url=https://www.eonline.com/news/1195297/2020-mtv-ema-nominations-see-the-complete-list|publisher=E!|access-date=March 18, 2023|date=October 6, 2020|language=en}}</ref>
+|-
+| [[MTV Europe Music Award for Best US Act|Best US Act]]
+| {{nom}}
+|-
+| rowspan="4" | [[2023 MTV Europe Music Awards|2023]]
+| [[MTV Europe Music Award for Best Artist|Best Artist]]
+| {{nom}} 
+| rowspan="4" style='text-align:center;"| <ref>{{Cite magazine |last=Kaufman |first=Gil |date= October 4, 2023 |title=Taylor Swift, Olivia Rodrigo and SZA Lead 2023 MTV EMAs Nominations: See List |url=https://www.billboard.com/music/awards/2023-mtv-emas-nominations-list-1235432723/ |access-date=October 4, 2023 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| [[MTV Europe Music Award for Best Pop|Best Pop]]
+| {{nom}} 
+|-
+| rowspan="2"|"[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[MTV Europe Music Award for Best Song|Best Song]]
+| {{nom}} 
+|-
+| [[MTV Europe Music Award for Best Video|Best Video]]
+| {{nom}} 
+|-
+! scope="row" rowspan="9" | [[MTV Italian Music Awards]]
+| rowspan="3" | 2014
+| rowspan="2" | Miley Cyrus
+| Wonder Woman
+| {{nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{cite news|title=Mtv Awards 2014: le migliori esibizioni e i vincitori |url=http://www.panorama.it/musica/mtv-awards-2014-guarda/ |access-date=December 14, 2015 |work=[[Panorama (magazine)|Panorama]] |date=June 21, 2014 |language=it |url-status=live |archive-url=https://web.archive.org/web/20151024094257/http://www.panorama.it/musica/mtv-awards-2014-guarda/ |archive-date=October 24, 2015 }}</ref>
+|-
+| Twitstar
+| {{nom}}
+|-
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| Best Video
+| {{nom}}
+|-
+| 2014
+| rowspan="6"| Miley Cyrus
+| Artist Saga
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=http://mtvawards.mtv.it/news/al-via-le-votazioni/|title=Vota ora per Gli MTV Awards 2014!|publisher=[[MTV (Italian TV channel)|MTV Italy]]|access-date=March 18, 2023|date=May 12, 2014 |language=Italian|archive-url=https://web.archive.org/web/20161026231805/http://mtvawards.mtv.it/news/al-via-le-votazioni/|archive-date=October 26, 2016|url-status=dead}}</ref>
+|-
+| rowspan="2"|2015
+| Top Instagram Star
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|url=http://news.mtv.it/musica/mtv-awards-2015-scopri-tutte-categorie-sostieni-i-tuoi-artisti-preferiti/|title=MTV Awards 2015: Via al Voto! Scopri tutte le categorie e sostieni i tuoi artisti preferiti!!!|work=News Mtv Italia |publisher=MTV Italy|access-date=March 18, 2023|date=May 4, 2015|language=Italian|archive-url=https://web.archive.org/web/20180207010534/http://news.mtv.it/musica/mtv-awards-2015-scopri-tutte-categorie-sostieni-i-tuoi-artisti-preferiti/|archive-date=February 7, 2018}}</ref>
+|-
+| rowspan="3" | Artist Saga
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|url=http://news.mtv.it/musica/mtv-awards-2015-via-lartist-saga/|title=MTV Awards 2015: al via l'Artist Saga|publisher=MTV Italy|access-date=March 18, 2023|date=May 12, 2015|language=Italian|archive-url=https://web.archive.org/web/20150826050803/http://news.mtv.it/musica/mtv-awards-2015-via-lartist-saga/|archive-date=August 26, 2015|url-status=dead}}</ref>
+|-
+| 2016
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=http://news.mtv.it/musica/mtv-awards-artist-saga-i-32-finalisti/|title=MTV Awards Artist Saga, ecco i 32 finalisti|work=News Mtv Italia |date=May 4, 2016 |publisher=MTV Italy|language=Italian|access-date=December 27, 2020|archive-url=https://web.archive.org/web/20160505195837/http://news.mtv.it/musica/mtv-awards-artist-saga-i-32-finalisti/|archive-date=May 5, 2016}}</ref>
+|-
+| rowspan="2" | 2017
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=http://news.mtv.it/musica/artist-saga-2017-primo-round/|title=Artist Saga 2017 primo round, vota il tuo preferito!|publisher=MTV Italy|access-date=March 18, 2023|date=May 5, 2017 |language=Italian|url-status=dead|archive-url=https://web.archive.org/web/20181007165533/http://news.mtv.it/musica/artist-saga-2017-primo-round/|archive-date=October 7, 2018}}</ref>
+|-
+| MTV Awards Star
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=http://news.mtv.it/musica/tim-mtv-awards-vota-50-artisti-gara-categoria-mtvawardsstar/|title=TIM MTV Awards: vota i 50 artisti in gara nella categoria #MTVAwardsStar!|publisher=MTV Italy|access-date=March 18, 2023 |date=May 18, 2017|language=Italian|url-status=dead|archive-url=https://web.archive.org/web/20181007165203/http://news.mtv.it/musica/tim-mtv-awards-vota-50-artisti-gara-categoria-mtvawardsstar/|archive-date=October 7, 2018}}</ref>
+|-
+! scope="row" rowspan="4" | [[MTV MIAW Awards]]
+| 2014
+| Miley Cyrus
+| Global Instagram Star
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web|first1=Armando|last1=Tinoco|url=https://www.latintimes.com/mtv-millennial-awards-2014-winners-list-dulce-maria-maluma-cd9-among-fan-favorites-200298|title=MTV Millennial Awards 2014 Winners List: Dulce María, Maluma, CD9 Among Fan Favorites!|work=[[IBT Media|Latin Times]]|date=August 13, 2014|access-date=March 18, 2023}}</ref>
+|-
+| rowspan="2" | 2015
+| Miley and the Mexican Flag
+| Epic Fail
+| {{nom}}
+| style="text-align:center;"rowspan="2" | <ref>{{cite web|first1=Armando|last1=Tinoco|url=https://www.latintimes.com/mtv-millennial-awards-2015-nominations-dulce-maria-cd9-maluma-score-miaw-nods-plus-314670|title=MTV Millennial Awards 2015 Nominations: Dulce María, CD9, Maluma Score MIAW Nods, Plus Full List!|work=Latin Times|date=May 7, 2015|access-date=March 18, 2023}}</ref>
+|-
+| Miley Cyrus
+| Instagramer of the Year
+| {{nom}}
+|-
+| [[2023 MTV MIAW Awards|2023]]
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Global Hit of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite web |last=Ortiz |first=Viviana |date=July 3, 2023 |title=Wendy Guevara medirá su popularidad con Javier Ibarreche, IBAI y Chingu Amiga |url=https://www.publimetro.com.mx/entretenimiento/2023/07/03/mtv-miaw-2023-conoce-a-los-nominados-y-te-decimos-como-votar/ |access-date=July 5, 2023 |publisher=Publimetro |language=es}}</ref>
+|-
+! scope="row" rowspan="2" | [[MTV Millennial Awards Brazil]]
+| rowspan="2"| 2021
+| "[[Midnight Sky]]"
+| Global Hit
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite web|url=https://www.uol.com.br/splash/noticias/2021/08/23/indicacoes-e-categorias-mtv-miaw-2021.htm|title=Luísa Sonza, Anitta, Pabllo Vittar: confira os indicados do 'MTV MIAW 2021'|trans-title=Luísa Sonza, Anitta, Pabllo Vittar: check out the 'MTV MIAW 2021' nominees|publisher=[[Universo Online|UOL]]|language=pt|date=August 23, 2021|access-date=August 23, 2021}}</ref>
+|-
+| "[[Prisoner (Miley Cyrus song)|Prisoner]]" {{small|(featuring [[Dua Lipa]])}}
+| International Collaboration
+| {{nom}}
+|-
+! scope="row" rowspan="2" | [[MTV Movie & TV Awards]]
+| rowspan="2"| [[2009 MTV Movie Awards|2009]]
+| "[[The Climb (Miley Cyrus song)|The Climb]]"
+| [[MTV Movie Award for Best Song from a Movie|Best Song From A Movie]]
+| {{won}}
+| rowspan="2" style="text-align:center;"|<ref>{{cite web|url=https://screenrant.com/2009-mtv-movie-awards-winners-the-twilight-saga-kofi-11072/ |title=Twilight Sweeps The 2009 MTV Movie Awards |website=Screen Rant |date=June 1, 2009 |access-date=April 16, 2020 |archive-date=November 17, 2020 |archive-url=https://web.archive.org/web/20201117025635/https://screenrant.com/2009-mtv-movie-awards-winners-the-twilight-saga/ |url-status=live }}</ref>
+|-
+| ''[[Hannah Montana: The Movie]]''
+| [[MTV Movie Award for Best Breakthrough Performance|Breakthrough Performance Female]]
+| {{nom}}
+|-
+! rowspan="26" scope="row" | [[MTV Video Music Awards]]
+| [[2008 MTV Video Music Awards|2008]]
+| rowspan="2"|"[[7 Things]]"
+| [[MTV Video Music Award for Best New Artist|Best New Artist]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite news|url=https://www.bustle.com/articles/106354-miley-cyrus-first-vmas-outfit-from-2008-is-quite-the-throwback-for-the-binary-bending-star|title=Miley's First VMA Outfit Is Quite The Throwback|first=Sebastian|last=Zulch|date=August 25, 2015|access-date=July 30, 2020|work=[[Bustle (magazine)|Bustle]]}}</ref>
+|-
+| [[2009 MTV Video Music Awards|2009]]
+| rowspan="2"| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite news|url=http://www.mtv.com/news/2294168/vmas-2009-the-nominations-have-been-announced-lady-gaga-beyonce-9-nominations-trump-britneys-7/|archive-url=https://web.archive.org/web/20151207171459/http://www.mtv.com/news/2294168/vmas-2009-the-nominations-have-been-announced-lady-gaga-beyonce-9-nominations-trump-britneys-7/|url-status=dead|archive-date=December 7, 2015|title=VMAs 2009: The Nominations Have Been Announced! Lady Gaga & Beyonce 9 Nominations Trump Britney's 7|first=Tamar|last=Anitai|date=August 4, 2009|access-date=July 30, 2020|work=[[MTV News]]}}</ref>
+|-
+| rowspan="4"| [[2013 MTV Video Music Awards|2013]]
+| rowspan="4"|"[[We Can't Stop]]"
+| {{nom}}
+| style="text-align:center;" rowspan="4" |<ref>{{cite web|last1=McGovern|first1=Kyle|url=http://www.spin.com/2013/08/mtv-video-music-awards-2013-winners-vma/ |title=MTV VMA 2013 Winners List: Justin Timberlake, Taylor Swift, Pink, and More|work=[[Spin (magazine)|Spin]]|access-date=October 23, 2016|date=August 26, 2013}}</ref>
+|-
+| [[MTV Video Music Award for Best Pop Video|Best Pop Video]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Female Video|Best Female Video]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Song of Summer|Song of Summer]]
+| {{nom}}
+|-
+| rowspan="2"| [[2014 MTV Video Music Awards|2014]]
+| rowspan="2"|"[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| {{won}}
+| style="text-align:center;"rowspan="2" |<ref>{{cite web|last1=Kaufman |first1=Gil |title=2014 MTV Video Music Awards Nominations: Get The Full List |url=http://www.mtv.com/news/1870248/2014-video-music-awards-nominations-full-list/ |publisher=MTV |access-date=February 14, 2015 |date=July 17, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20150206130653/http://www.mtv.com/news/1870248/2014-video-music-awards-nominations-full-list/ |archive-date=February 6, 2015 }}</ref>
+|-
+| [[MTV Video Music Award for Best Direction|Best Direction]]
+| {{nom}}
+|-
+| [[2017 MTV Video Music Awards|2017]]
+| "[[Malibu (Miley Cyrus song)|Malibu]]"
+| [[MTV Video Music Award for Best Pop Video|Best Pop Video]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite news|url=http://www.mtv.com/news/3027132/2017-vma-nominations/?xrs=_s.fb_news|archive-url=https://web.archive.org/web/20180221095956/http://www.mtv.com/news/3027132/2017-vma-nominations/?xrs=_s.fb_news|url-status=dead|archive-date=February 21, 2018|title= Behold: Your 2017 VMA Nominations Are Here |publisher=MTV |first=Madeline |last=Roth |access-date=July 25, 2017}}</ref>
+|-
+| rowspan="2"| [[2019 MTV Video Music Awards|2019]]
+| rowspan="4"| "[[Mother's Daughter (song)|Mother's Daughter]]"
+| Best Power Anthem
+| {{nom}}
+| style="text-align:center;"rowspan="2"|<ref>{{cite magazine|url=https://www.billboard.com/articles/news/8527728/2019-vmas-pre-show-performers-exclusive|title=2019 VMAs Reveal Three New Fan-Voted Categories, Pre-Show Performers: Exclusive|date=August 19, 2019|access-date=July 30, 2020|magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| [[MTV Video Music Award for Song of Summer|Best Song of the Summer]]
+| {{nom}}
+|-
+| rowspan="3" | [[2020 MTV Video Music Awards|2020]]
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{Won}}
+| rowspan="3" style="text-align:center;" |<ref>{{cite magazine|last1=Ginsberg|first1=Gab|url=https://www.billboard.com/articles/news/awards/9427019/2020-mtv-vma-nominations-full-list |title=Ariana Grande & Lady Gaga Lead 2020 MTV VMA Nominations: See Full List |magazine=Billboard |access-date=July 30, 2020|date=July 30, 2020}}</ref>
+|-
+| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{Won}}
+|-
+| "[[Midnight Sky]]"
+| [[MTV Video Music Award for Song of Summer|Best Song of the Summer]]
+| {{nom}}
+|-
+| rowspan="2"| [[2021 MTV Video Music Awards|2021]]
+| rowspan="2"| "[[Prisoner (Miley Cyrus song)|Prisoner]]" {{small|(featuring [[Dua Lipa]])}}
+| [[MTV Video Music Award for Best Collaboration|Best Collaboration]]
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{cite magazine|url=https://www.rollingstone.com/music/music-news/2021-mtv-vmas-nominees-justin-bieber-megan-thee-stallion-1210729/|title=2021 MTV VMAs: Justin Bieber, Megan Thee Stallion, Olivia Rodrigo Lead Nominations|magazine=Rolling Stone|last=Martoccio|first=Angie|date=August 11, 2021|access-date=August 11, 2021}}</ref>
+|-
+| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+|-
+| rowspan="6" | [[2023 MTV Video Music Awards|2023]]
+| rowspan="4" | "[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[MTV Video Music Award for Video of the Year|Video of the Year]]
+| {{nom}}
+| rowspan="6" style="text-align:center;" |<ref>{{Cite magazine |last=Stenzel |first=Wesley |date=September 13, 2023 |title=2023 VMAs winners: See the full list |url=https://ew.com/mtv-video-music-awards/2023-vmas-winners-see-the-full-list/ |magazine=[[Entertainment Weekly]] |access-date=November 5, 2023}}</ref>
+|-
+| [[MTV Video Music Award for Song of the Year|Song of the Year]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Pop Video|Best Pop]]
+| {{nom}}
+|-
+| [[MTV Video Music Award for Best Cinematography|Best Cinematography]]
+| {{nom}}
+|-
+| "[[River (Miley Cyrus song)|River]]"
+| [[MTV Video Music Award for Best Editing|Best Editing]]
+| {{nom}}
+|-
+| ''[[Endless Summer Vacation]]''
+| [[MTV Video Music Award for Album of the Year|Album of the Year]]
+| {{nom}}
+|-
+| rowspan="4" | [[2025 MTV Video Music Awards|2025]]
+| Miley Cyrus
+| Best Pop Artist
+| {{nom}}
+| rowspan="4" style="text-align:center;" |<ref>{{Cite magazine |last=Grein |first=Paul |date=August 5, 2025 |title=Lady Gaga & Bruno Mars Are 1-2 in Nominations for 2025 MTV VMAs (Full List) |url=https://www.billboard.com/music/awards/2025-mtv-vmas-full-nominations-list-analysis-lady-gaga-1236035884/ |magazine=[[Billboard (magazine)|Billboard]] |access-date=August 5, 2025 |url-status=live |archive-url=https://web.archive.org/web/20250805164610/https://www.billboard.com/music/awards/2025-mtv-vmas-full-nominations-list-analysis-lady-gaga-1236035884/ |archive-date=August 5, 2025}}</ref>
+|-
+| ''[[Something Beautiful (film)|Something Beautiful]]''
+| [[MTV Video Music Award for Best Long Form Video|Best Long Form Video]]
+| {{nom}}
+|-
+| "[[Easy Lover (Miley Cyrus song)|Easy Lover]]"
+| [[MTV Video Music Award for Best Cinematography|Best Cinematography]]
+| {{nom}}
+|-
+| "[[End of the World (Miley Cyrus song)|End of the World]]"
+| [[MTV Video Music Award for Best Art Direction|Best Art Direction]]
+| {{nom}}
+|-
+! scope="row" rowspan="2" | [[MTV Video Music Awards Japan]]
+| rowspan="2"|2014
+| "[[We Can't Stop]]"
+| Best Female Video
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web |url=http://www.mtvjapan.com/vmaj2014/winners/ |title=WINNERS: The MTV VMAJ 2014 winners have been announced. |publisher=MTV Japan |date= |access-date=June 14, 2014 |archive-url=https://archive.today/20140815145338/http://www.mtvjapan.com/vmaj2014/winners/ |archive-date=August 15, 2014 |url-status=dead }}</ref>
+|-
+| "[[Ashtrays and Heartbreaks]]" {{small|(with [[Snoop Lion]])}}
+| Best Reggae Video
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |url=http://www.mtvjapan.com/vmaj2014/best-reggae-video/ |title=Best Reggae Video &#124; MTV VMAJ 2014 |publisher=MTV Japan |date= |access-date=May 27, 2014 |archive-url=https://web.archive.org/web/20140605230341/http://www.mtvjapan.com/vmaj2014/best-reggae-video/ |archive-date=June 5, 2014 |url-status=dead }}</ref>
+|-
+! scope="row" rowspan="6" | [[MuchMusic Video Awards]]
+| [[2008 MuchMusic Video Awards|2008]]
+|  "[[Start All Over]]"
+| rowspan="3"| [[MuchMusic Video Award for Best International Artist Video|Best International Artist Video]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|title=Hedley Tops 2008 MMVA Nominations|url=https://www.thegate.ca/spotlight/01416/hedley-tops-2008-mmva-nominations/|publisher=[[TheGATE.ca]]|access-date=March 18, 2023|date=May 22, 2008}}</ref>
+|-
+| [[2009 MuchMusic Video Awards|2009]]
+| "[[The Climb (Miley Cyrus song)|The Climb]]"
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=http://mmva.muchmusic.com/category/nominees|title=MuchMusic Video Awards 2009 Nominees|publisher=[[Much (TV channel)|MuchMusic]]|access-date=March 18, 2023|archive-url=https://web.archive.org/web/20090530064813/http://mmva.muchmusic.com/category/nominees|archive-date=May 30, 2009}}</ref>
+|-
+| rowspan="2"| [[2010 MuchMusic Video Awards|2010]]
+| rowspan="2"| "[[Party in the U.S.A.]]"
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|url=http://mmva.muchmusic.com/awards|title=2010 MuchMusic Video Awards|publisher=MuchMusic|access-date=March 18, 2023|archive-url=https://web.archive.org/web/20100628155056/http://mmva.muchmusic.com/awards|archive-date=June 28, 2010}}</ref>
+|-
+| Ur Fave International Video 
+| {{nom}}
+|-
+| rowspan="2"| [[2014 MuchMusic Video Awards|2014]]
+| Miley Cyrus
+| [[MuchMusic Video Award for Peoples Choice: Favourite International Artist|Your Fave International Artist/Group]]
+| {{nom}}
+| style="text-align:center;"rowspan="2"|<ref>{{cite web|author=Ostroff, Joshua|url=https://www.huffpost.com/archive/ca/entry/mmvas-nominees-pharrell-drake-5-seconds-of-summer-hedley-up_n_5364987 |title=MMVAs Nominees: Pharrell, Drake, 5 Seconds Of Summer, Hedley Up For MuchMusic Video Awards|work=[[HuffPost]]|access-date=March 18, 2023|date=May 21, 2014}}</ref>
+|-
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| [[MuchMusic Video Award for Best International Artist Video|International Video of the Year – Artist]]
+| {{nom}}
+|-
+! scope="row" rowspan="2" | [[Latin Songwriters Hall of Fame|Musa Awards]]
+| rowspan="2" | 2023
+| Miley Cyrus
+| International Anglo Act of the Year
+| {{nom}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web |date=December 8, 2023 |title=Los Bunkers triunfan en Premios MUSA 2023: revisa la lista completa de ganadores por categoría |url=https://www.tvn.cl/especiales/premios-musa/noticias/los-bunkers-triunfan-en-premios-musa-2023-revisa-lista-ganadores |access-date=December 9, 2023 |publisher=[[Televisión Nacional de Chile]] |language=es-CL}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| International Anglo Song of the Year
+| {{won}}
+|-
+! scope="row" |[[Music Week|Music Week Awards]]
+| rowspan="1"|2024
+| rowspan="1"|Miley Cyrus & [[RCA Records|RCA]]/[[Sony Music]]
+| Artist Marketing Campaign
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite news|url=https://www.musicweek.com/media/read/music-week-awards-2024-finalists-revealed-across-24-categories-ahead-of-ceremony-on-may-2/089317|title=Music Week Awards 2024 finalists revealed across 24 categories ahead of ceremony on May 2 |date=February 22, 2024|access-date=November 24, 2024|work=[[Music Week]]}}</ref>
+|-
+! scope="row" rowspan="3" | [[MYX Music Awards]]
+| 2009
+| "[[7 Things]]"
+| Favorite International Music Video
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.philstar.com/entertainment/2009/01/23/433628/myx-music-awards-2009-nominees |title=The MYX Music Awards 2009 nominees |publisher=Philstar.com |date=January 23, 2009|access-date=March 18, 2023}}</ref>
+|-
+| 2010
+| "[[The Climb (Miley Cyrus song)|The Climb]]"
+| Favorite International Video
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=http://www.myxph.com/features/1551/the-myx-music-awards-2010-winners/ |title=The MYX Music Awards 2010 Winners |publisher=[[Myx|MYX]] |access-date=January 25, 2015 |url-status=live |archive-url=https://web.archive.org/web/20150119153121/http://myxph.com/features/1551/the-myx-music-awards-2010-winners/ |archive-date=January 19, 2015 }}</ref>
+|-
+| 2014
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| Favorite International Video
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.rappler.com/entertainment/54013-full-list-winners-nominees-myx-music-awards-2014/ |title=Full list: Winners and nominees, MYX Music Awards 2014 |publisher=[[Rappler]] |date= March 27, 2014|access-date=March 18, 2023}}</ref>
+|-
+! scope="row" | [[Nickelodeon Argentina Kids' Choice Awards]] {{anchor|N}}
+| 2011
+| Miley Cyrus
+| Favorite International Singer
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://exitoina.perfil.com/noticias/de-pasillo/2011-08-22-67363-todos-los-nominados-a-los-kids-choice-awards-argentina.phtml |title=Todos los nominados a los Kids' Choice Awards Argentina |publisher=exitoina.perfil.com |date= August 22, 2011|access-date=March 18, 2023}}</ref>
+|-
+! scope="row" rowspan="7" | [[Nickelodeon Australian Kids' Choice Awards]]
+| rowspan="2"| [[Nickelodeon Australian Kids' Choice Awards 2008|2008]]
+| rowspan="4"| Miley Cyrus
+| Fave International Singer
+| {{won}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|title=Australia: Winners at the 2008 Nickelodeon Kid's Choice Awards|date=September 20, 2009 |url=https://www.tvtonight.com.au/2009/09/2009-kids-choice-awards-nominees.html|publisher=emusicality.com|access-date=March 18, 2023}}</ref>
+|-
+| rowspan="2"| Fave International TV Star
+| {{won}}
+|-
+| rowspan="2"|2009
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|last1=Knox|first1=David|title=2009 Kid's Choice Awards: Nominees |url=https://www.tvtonight.com.au/2009/09/2009-kids-choice-awards-nominees.html|publisher=[[TV Tonight]]|access-date=March 18, 2023|date=September 20, 2009}}</ref>
+|-
+| Fave International Singer
+| {{nom}}
+|-
+| rowspan="3"|[[Nickelodeon Australian Kids' Choice Awards 2010|2010]]
+| ''[[The Last Song (2010 film)|The Last Song]]''
+| Fave Movie Star
+| {{won}}
+| style="text-align:center;"rowspan="2"|<ref>{{cite web|url=https://tvtonight.com.au/2010/10/2010kids-choice-awards-winners.html |title=2010 Kid's Choice Awards: winners|publisher=TV Tonight|access-date=March 18, 2023 |date=October 9, 2010}}</ref>
+|-
+| ''[[The Last Song (2010 film)|The Last Song]]'' <small>(with [[Liam Hemsworth]])</small>
+| Fave Kiss
+| {{won}}
+|-
+| Miley Cyrus and [[Liam Hemsworth]]
+| Cutest Couple 
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://tvtonight.com.au/2010/08/kids-choice-awards-2010-nominees.html |title=Kids' Choice Awards: 2010 Nominees|publisher=TV Tonight|access-date=March 18, 2023 |date=August 16, 2010}}</ref>
+|-
+! scope="row" rowspan="20" | [[Nickelodeon Kids' Choice Awards]]
+| [[2007 Kids' Choice Awards|2007]]
+| rowspan="2"|''[[Hannah Montana]]''
+| [[2007 Kids' Choice Awards#Favorite TV Actress|Favorite TV Actress]]
+| {{won}}
+| style="text-align:center;"| <ref name="KCA">{{cite web|url=http://www.nick.com/kids-choice-awards/all-winners |title=All Winners |publisher=[[Nickelodeon]] |access-date=March 18, 2023 |url-status=dead |archive-url=https://web.archive.org/web/20180623141549/http://www.nick.com/kids-choice-awards/all-winners |archive-date=June 23, 2018 }}</ref>
+|-
+| rowspan="2"| [[2008 Kids' Choice Awards|2008]]
+| [[Kids' Choice Award for Favorite TV Actress|Favorite TV Actress]]
+| {{won}}
+| style="text-align:center;" rowspan="2" |<ref name="KCA"/>
+|-
+| rowspan="2"| Miley Cyrus
+| rowspan="2"| [[Kids' Choice Award for Favorite Female Singer|Favorite Female Singer]]
+| {{won}}
+|-
+| rowspan="3"| [[2009 Kids' Choice Awards|2009]]
+| {{won}}
+| style="text-align:center;" |<ref name="KCA"/>
+|-
+| ''[[Bolt (2008 film)|Bolt]]''
+| Favorite Voice from an Animated Movie
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite magazine |last1=Bruno |first1=Mike |title=2009 Kids' Choice Awards nominees |url=https://ew.com/article/2009/02/06/2009-kids-choic/ |magazine=[[Entertainment Weekly]] |access-date=March 18, 2023 |date=February 6, 2009 |archive-date=January 31, 2020 |archive-url=https://web.archive.org/web/20200131084153/https://ew.com/article/2009/02/06/2009-kids-choic/ |url-status=dead }}</ref>
+|-
+| rowspan="2"|''[[Hannah Montana]]''
+| rowspan="2"| [[Kids' Choice Award for Favorite TV Actress|Favorite TV Actress]]
+| {{nom}}
+|-
+| rowspan="4"| [[2010 Kids' Choice Awards|2010]]
+| {{nom}}
+| style="text-align:center;"rowspan="2" |<ref name="KCA2010">{{cite magazine|last1=Andreeva |first1=Nellie |title=Kevin James to host Kids' Choice Awards |magazine=The Hollywood Reporter|url=https://www.hollywoodreporter.com/business/business-news/kevin-james-host-kids-choice-20724/ |access-date=March 18, 2023 |date=February 16, 2010}}</ref>
+|-
+| "[[Party in the U.S.A.]]"
+| [[Kids' Choice Award for Favorite Song|Favorite Song]]
+| {{nom}}
+|-
+| ''[[Hannah Montana: The Movie]]''
+| Favorite Movie Actress
+| {{won}}
+| style="text-align:center;" |<ref name="KCA"/>
+|-
+| rowspan="2"| Miley Cyrus
+| rowspan="2"| [[Kids' Choice Award for Favorite Female Singer|Favorite Female Singer]]
+| {{nom}}
+| style="text-align:center; |<ref name="KCA2010" />
+|-
+| rowspan="3"| [[2011 Kids' Choice Awards|2011]]
+| {{nom}}
+| style="text-align:center;"rowspan="2" |<ref>{{cite web|last1=Grundy |first1=Kim |title=Nickelodeon Kids' Choice Awards 2011 nominees |url=http://www.sheknows.com/entertainment/articles/824257/nickelodeon-kids-choice-awards-2011-nominees |access-date=March 18, 2023 |date=February 10, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20150630075624/http://www.sheknows.com/entertainment/articles/824257/nickelodeon-kids-choice-awards-2011-nominees |archive-date=June 30, 2015 }}</ref>
+|-
+| ''[[Hannah Montana]]''
+| [[Kids' Choice Award for Favorite TV Actress|Favorite TV Actress]]
+| {{nom}}
+|-
+| ''[[The Last Song (2010 film)|The Last Song]]''
+| Favorite Movie Actress
+| {{won}}
+| style="text-align:center;" |<ref name="KCA"/>
+|-
+| [[2014 Kids' Choice Awards|2014]]
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| [[Kids' Choice Award for Favorite Song|Favorite Song]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite magazine|url=https://www.hollywoodreporter.com/news/kids-choice-awards-2014-nominees-681858|title=Nickelodeon's Kids' Choice Awards Nominations Revealed|date=February 24, 2014|access-date=July 16, 2015|magazine=The Hollywood Reporter|url-status=live|archive-url=https://web.archive.org/web/20140228133250/http://www.hollywoodreporter.com/news/kids-choice-awards-2014-nominees-681858|archive-date=February 28, 2014}}</ref>
+|-
+| rowspan="4"| [[2024 Kids' Choice Awards|2024]]
+| Miley Cyrus
+| [[Kids' Choice Award for Favorite Female Artist|Favorite Female Artist]]
+| {{nom}}
+| style="text-align:center;" rowspan="4"| <ref>{{cite magazine|last=Grein|first=Paul|url=https://www.billboard.com/music/awards/2024-kids-choice-awards-nominations-1235698356/|title=Taylor Swift, 'Barbie' Lead Nominations for 2024 Kids' Choice Awards (Full List)|date=June 4, 2024|access-date=June 5, 2024|magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| [[Kids' Choice Award for Favorite Song|Favorite Song]]
+| {{nom}}
+|-
+| ''[[Endless Summer Vacation]]''
+| Favorite Album
+| {{nom}}
+|-
+| "[[Doctor (Work It Out)]]"
+| Favorite Music Collaboration
+| {{nom}}
+|-
+| rowspan="2"| [[2026 Kids' Choice Awards|2026]]
+| Miley Cyrus
+| [[Kids' Choice Award for Favorite Female Artist|Favorite Female Artist]]
+| {{pending}}
+| style="text-align:center;" rowspan="2"| <ref>{{cite magazine|last=Grein|first=Paul|url=https://www.billboard.com/lists/kids-choice-awards-2026-nominations-list-taylor-swift/music-categories-9/|title=Cue the Slime: Taylor Swift, Ariana Grande & Sabrina Carpenter Lead 2026 Kids’ Choice Awards Nominations (Full List)|date=October 8, 2026|access-date=October 10, 2026|magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| "[[Dream as One]]"
+| Favorite Song from a Movie
+| {{pending}}
+|-
+! scope="row" rowspan="3" | [[Nickelodeon Mexico Kids' Choice Awards]]
+| 2010
+| ''[[Hannah Montana]]''
+| Favorite International Female Character
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://tvnotiblog.com/nominados-a-los-kids-choice-awards-mexico-2010/ |title=Nominados Kids Choice Awards México 2010 |trans-title= Nominees for the Kids Choice Awards Mexico 2010|publisher=tvnotiblog.com |access-date=March 18, 2023|date=July 6, 2010|language=Spanish}}</ref>
+|-
+| rowspan="2"|2023
+| Miley Cyrus
+| Favourite Global Artist
+| {{nom}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite magazine |last=Rodríguez |first=Alejandra |date=June 27, 2023 |title=Kids Choice Awards 2023: nominados, fecha y más |url=https://www.glamour.mx/articulos/kids-choice-awards-2023-nominados-fecha-y-todo-lo-que-debes-saber |url-status=live |archive-url=https://web.archive.org/web/20230627233439/https://www.glamour.mx/articulos/kids-choice-awards-2023-nominados-fecha-y-todo-lo-que-debes-saber |archive-date=June 27, 2023 |access-date=July 3, 2023 |magazine=[[Glamour (magazine)|Glamour México y Latinoamérica]] |language=es-MX}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Global Hit of the Year
+| {{nom}}
+|-
+! scope="row" rowspan="2" | [[Nickelodeon UK Kids' Choice Awards]]
+| [[Nickelodeon UK Kids Choice Awards 2007|2007]]
+| rowspan="2"|''[[Hannah Montana]]''
+| Best TV Actress
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.nickalive.net/2017/10/nickelodeon-kids-choice-awards-uk-2007.html|title=Nickelodeon Kids' Choice Awards UK 2007|date=October 20, 2017|access-date=March 18, 2023|publisher=nickalive.net}}</ref>
+|-
+| [[Nickelodeon UK Kids Choice Awards 2008|2008]]
+| Favorite Female TV Star
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|first1=Nick|last1=Levine|url=https://www.digitalspy.com/tv/a130199/ant-and-dec-scoop-kca-hat-trick/|title=Ant and Dec scoop KCA hat-trick|publisher=Digital Spy|access-date=March 18, 2023|date=September 13, 2008}}</ref>
+|-
+! scope="row" rowspan="3" | [[New Music Weekly|New Music Awards]]
+| rowspan="1"|2009
+| rowspan="3"|Miley Cyrus
+| rowspan="2"|AC Female Artist of the Year
+| {{won}}
+| style="text-align:center;"|<ref>{{cite news|url=https://newmusicweekly.com/2009-new-music-awards/|title=2009 New Music Awards Winners|access-date=November 24, 2024|publisher=New Music Weekly}}</ref>
+|-
+| rowspan="2"|2024
+| {{nom}}
+| rowspan="2" style="text-align:center;"|<ref>{{cite news|url=https://newmusicawards.com/nma-ballot/|title=New Music Awards Ballot|access-date=November 24, 2024|publisher=New Music Weekly}}</ref>
+|-
+| Top40/CHR Female Artist of the Year
+| {{nom}}
+|-
+! scope="row" | [[NewNowNext Awards]]
+| rowspan="1"|2013
+| rowspan="1"|Miley Cyrus
+| Best New 'Do
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite news|url=https://www.mtv.com/news/c20e7u/newnownext-awards-nominations-2013|archive-url=https://web.archive.org/web/20230318210107/https://www.mtv.com/news/c20e7u/newnownext-awards-nominations-2013|url-status=dead|archive-date=March 18, 2023|title=One Direction, 'Catfish' Earn Logo NewNowNext Nominations|date=March 15, 2013|access-date=March 18, 2023|publisher=MTV}}</ref>
+|-
+! scope="row" |[[NME Awards|''NME'' Awards]]
+| rowspan="1"|2014
+| rowspan="1"|Miley Cyrus
+| Villain of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite news|url=https://www.digitalspy.co.uk/music/news/a544038/nme-awards-2014-all-the-nominees-in-full.html|title=NME Awards 2014: All the nominees in full|first=Jamie|last=Harris|date=January 15, 2014|access-date=July 30, 2020|work=[[NME]]}}</ref>
+|-
+! scope="row" rowspan="9" | [[NRJ Music Awards]]
+| rowspan="2"|2013
+| Miley Cyrus
+| Best Female International
+| {{nom}}
+| style="text-align:center;"rowspan="2" |<ref>{{cite magazine|url=https://www.monacomatin.mc/culture/miley-cyrus-viendra-t-elle-a-cannes-pour-les-nrj-music-awards-357516|title=Miley Cyrus viendra-t-elle à Cannes pour les NRJ Music Awards?|date=December 12, 2013|access-date=March 18, 2023|magazine=[[Monaco-Matin]]|archive-date=March 18, 2023|archive-url=https://web.archive.org/web/20230318210111/https://www.monacomatin.mc/culture/miley-cyrus-viendra-t-elle-a-cannes-pour-les-nrj-music-awards-357516|url-status=dead}}</ref>
+|-
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| Best Video of the Year
+| {{nom}}
+|-
+| 2017
+| rowspan="3" | Miley Cyrus
+| rowspan="3" | International Female Artist of the Year
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.nrj.fr/music-awards/actualites/artiste-feminine-internationale-quelles-sont-les-chanteuses-nommees-351430|title=NRJ Music Awards 2017 - «Artiste Féminine Internationale»: quelles sont les chanteuses nommées?|date=September 28, 2017|access-date=March 18, 2023|publisher=[[NRJ]]}}</ref>
+|-
+| 2020
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.nrj.fr/music-awards/actualites/decouvrez-tous-les-nommes-71346692|title=NRJ Music Awards 2020 - Découvrez tous les nommés|date=October 26, 2020|access-date=March 18, 2023|publisher=NRJ}}</ref>
+|-
+| rowspan="3"|2023
+| {{nom}}
+| style="text-align:center;"rowspan="3" |<ref>{{Cite web |date=October 2, 2023 |title=NRJ Music Awards 2023 - Tous les nommés par catégorie |url=https://www.nrj.fr/music-awards/actualites/tous-les-nommes-par-categorie-2-71360402 |access-date=November 10, 2023 |publisher=[[NRJ]] |language=fr}}</ref><br /><ref>{{Cite web |date=November 11, 2023 |title=NRJ Music Awards 2023 - Les gagnants et résultats par catégorie! |url=https://www.nrj.fr/music-awards/actualites/les-gagnants-et-resultats-par-categorie-1-71358195 |access-date=November 13, 2023 |publisher=[[NRJ]] |language=fr}}</ref>
+|-
+| rowspan="2"|"[[Flowers (Miley Cyrus song)|Flowers]]"
+| International Song of the Year
+| {{won}}
+|-
+| International Video of the Year
+| {{won}}
+|-
+| 2025
+| Miley Cyrus
+| International Female Artist of the Year
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.nrj.fr/music-awards/actualites/tous-les-nommes-par-categories-71365260|title=NRJ Music Awards 2025 - Tous les nommés par catégories |date=September 22, 2025|access-date=January 7, 2026|publisher=[[NRJ]]}}</ref>
+|-
+| 2026
+| "[[Dream as One]]"
+| International Hit of the Year
+| {{pending}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/301744-nrj-music-awards-2026-the-full-list-of-nominees|title=NRJ Music Awards 2026: full list of nominees |date=September 16, 2026|access-date=October 10, 2026|publisher=Sortir a Paris}}</ref>
+|-
+! scope="row" |NR1 Video Müzik Ödülleri
+| rowspan="1"|2026
+| rowspan="1"|Miley Cyrus
+| Best Foreign Artist
+| {{pending}}
+| style="text-align:center;"|<ref>{{cite news|url=https://www.numberone.com.tr/nr1-video-muzik-odulleri-2026/|title=Yılın En İyilerini Sen Belirle!|access-date=March 31, 2026|work=Number1}}</ref>
+|-
+! scope="row" | [[People's Choice Country Awards]] {{anchor|P}}
+| [[2024 People's Choice Country Awards|2024]]
+| "[[II Most Wanted]]" <small>(with [[Beyoncé]])</small>
+| The Crossover Song of 2024
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite magazine |last=Grein |first=Paul |date=August 14, 2024 |title=Zach Bryan, Beyoncé & More Lead 2024 People's Choice Country Awards Nominations: Full List |url=https://www.billboard.com/music/awards/2024-peoples-choice-country-awards-nominations-list-zach-bryan-beyonce-1235752506/ |access-date=August 14, 2024 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+! scope="row"| [[Palm Springs International Film Festival]]
+| [[37th Palm Springs International Film Festival|2026]]
+| "[[Dream as One]]"
+| Outstanding Artistic Achievement Award
+| {{won}}
+| align="center"| <ref>{{cite web |url=https://variety.com/2025/film/news/miley-cyrus-palm-springs-international-film-awards-1236612377/ |title=Miley Cyrus to Receive Outstanding Artistic Achievement Honor at Palm Springs International Film Awards |last=Turkeltaub |first=Payton |website=[[Variety (magazine)|Variety]] |date=December 19, 2025 |access-date=December 20, 2025}}</ref>
+|-
+! scope="row" rowspan="11" | [[People's Choice Awards]]
+| rowspan="2" | [[36th People's Choice Awards|2010]]
+| rowspan="2" | Miley Cyrus
+| Favorite Breakout Movie Actress
+| {{Won}}
+| style="text-align:center;" rowspan="2"| <ref>{{cite web|url=http://www.peopleschoice.com/pca/awards/nominees/index.jsp|title=Winners of People's Choice Awards 2010!|publisher=People's Choice Awards|access-date=March 18, 2023|url-status=dead|archive-url=https://web.archive.org/web/20100209061423/http://www.peopleschoice.com/pca/awards/nominees/index.jsp|archive-date=February 9, 2010}}</ref>
+|-
+| Favorite Web Celeb
+| {{nom}}
+|-
+| rowspan="2"| [[40th People's Choice Awards|2014]]
+| ''[[Bangerz]]''
+| Favorite Album
+| {{nom}}
+| style="text-align:center;" rowspan="2"|<ref>{{cite web|title=Nominees & Winners |url=http://www.peopleschoice.com/pca/awards/nominees/?year=2014 |publisher=People's Choice Awards |access-date=March 18, 2023 |url-status=dead |archive-url=https://web.archive.org/web/20160306195635/http://www.peopleschoice.com/pca/awards/nominees/?year=2014 |archive-date=March 6, 2016 }}</ref>
+|-
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| Favorite Music Video
+| {{nom}}
+|-
+| rowspan="2"| [[45th People's Choice Awards|2019]]
+| rowspan="5"| Miley Cyrus
+| [[People's Choice Award for Favorite Female Artist|Female Artist of the Year]]
+| {{nom}}
+| style="text-align:center;" rowspan="2"| <ref>{{Cite web|url=https://deadline.com/2019/09/e-peoples-choice-awards-finalists-complete-list-1202710461/|title=E! People's Choice Awards Finalists Announced; Voting Open Through Oct. 18 – Complete List|last1=Evans|first1=Greg|date=September 4, 2019|website=[[Deadline Hollywood]]|language=en|access-date=September 6, 2019}}</ref>
+|-
+| Social Celebrity of the Year
+| {{nom}}
+|-
+| [[46th People's Choice Awards|2020]]
+| Female Artist of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web |last1=Jackson|first1=Vannessa| url = https://www.eonline.com/news/1193078/2020-peoples-choice-awards-complete-list-of-nominees|title=2020 People's Choice Awards: Complete List of Nominees|publisher = E!|date=October 1, 2020 |access-date= March 18, 2023}}</ref>
+|-
+| rowspan="4"| [[49th People's Choice Awards|2024]]
+| The Female Artist of the Year
+| {{nom}}
+| style="text-align:center;" rowspan="4"| <ref>{{cite magazine|url=https://www.billboard.com/music/awards/2024-peoples-choice-awards-nominations-list-taylor-swift-travis-kelce-1235579930/|title=Taylor Swift & Travis Kelce Are Both Nominated for 2024 People's Choice Awards: Full List|last=Grein|first=Paul|date=January 11, 2024|magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+|-
+| The Pop Artist of the Year
+| {{nom}}
+|-
+| ''[[Endless Summer Vacation]]''
+| The Album of the Year
+| {{nom}}
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| The Song of the Year
+| {{nom}}
+|-
+! scope="row" rowspan="2"| [[People for the Ethical Treatment of Animals|PETA's Libby Awards]]
+| 2016
+| rowspan="2"| Miley Cyrus
+| rowspan="2"| Best Voice for Animals
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.billboard.com/music/rock/blink-182-miley-cyrus-animal-rights-peta2-libby-awards-7625282/|title=Blink-182, Miley Cyrus & More Honored for Animal Rights Activism at peta2's Libby Awards|magazine=Billboard |access-date=December 15, 2016}}</ref>
+|-
+| 2017
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://www.peta.org/media/news-releases/miley-noah-cyrus-blink-182-nab-peta2-awards/|title=Miley and Noah Cyrus, blink-182, and More Nab peta2 Awards|publisher=[[People for the Ethical Treatment of Animals]] |date=December 19, 2017|access-date=March 18, 2023}}</ref>
+
+|-
+! scope="row" | [[Population Matters|Population Matters Awards]]
+| 2024
+| Miley Cyrus
+| Family Choice Champion 
+| {{win}}
+| style="text-align:center;" |<ref>{{Cite web|last1=Stallworthy |first1=Ben |title=World Population Day 2024: Change Champions |url=https://populationmatters.org/news/2024/07/world-population-day-2024-change-champions/ |date=2024-07-10|website=populationmatters.org|language=en-US|access-date=2024-08-28}}</ref>
+|-
+! scope="row" | [[Premios Odeón]]
+| 2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]" 
+| Best International Song
+| {{win}}
+| style="text-align:center;" |<ref>{{Cite web|title=Los ganadores de los Premios Odeón 2024 |url=https://www.wizinkcenter.es/noticia?id=1347&cat=Actualidad&tit=Los-ganadores-de-los-Premios-Ode%C3%B3n-2024|date=2024-03-13|website=svt.se|language=es|access-date=2024-08-28}}</ref>
+|-
+! scope="row" | [[Qmusic (Belgium)|Qmusic Q-Pop Awards]]
+| 2023
+| "[[Flowers (Miley Cyrus song)|Flowers]]" 
+| International Hit of the Year
+| {{win}}
+| style="text-align:center;" |<ref>{{Cite web|title=Pommelien Thijs wint Qmusic Award voor 'Hit van het Jaar Nationaal' tijdens Q-Pop |url=https://tvvisie.be/nieuws/radio/pommelien-thijs-wint-qmusic-award-voor-hit-van-het-jaar-nationaal-tijdens-q-pop-_125927/|date=2023-12-10|website=tvvisie.be|language=nl|access-date=2024-09-09}}</ref>
+|-
+! scope="row" | [[Qmusic (Netherlands)|Qmusic Top 40 Awards]]
+| 2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]" 
+| Biggest International Hit 
+| {{win}}
+| style="text-align:center;" |<ref>{{Cite web|title=Dit waren de Qmusic Top 40 Awards Live (2024) |url=https://qmusic.nl/qmusic-top-40-awards-2024|date=2024-02-03|website=qmusic.nl|language=nl|access-date=2024-08-28}}</ref>
+|-
+! scope="row" rowspan="2"| [[Queerty|Queerties Awards]] {{anchor|Q}}
+| 2023
+| "Boys Don't Cry (Live)" <small>([[Anitta (singer)|Anitta]] with [[Miley Cyrus]])</small>
+| Anthem
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite web |last=Grey |first=Charlie |title=#queerties Rock out to the certified bops nominated for Anthem in the 2023 Queerties |url=https://www.queerty.com/rock-out-to-the-certified-bops-nominated-for-anthem-in-the-2023-queerties-20230215 |access-date=March 18, 2023 |date=February 15, 2023 |website=[[Queerty]]}}</ref>
+|-
+| 2024
+| "[[River (Miley Cyrus song)|River]]" 
+| Music Video
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite web |title=Music Video award winners in the 2024 Queerties|url=https://www.queerty.com/promos/queerties-2024/vote-category_id-2412.html |access-date=August 28, 2024 |website=[[Queerty]]}}</ref>
+|-
+! scope="row" rowspan="10" | [[Radio Disney Music Awards]] {{anchor|R}}
+| rowspan="7"| [[2006 Radio Disney Music Awards|2006]]
+| "[[The Best of Both Worlds (song)|The Best of Both Worlds]]"
+| Best Song
+| {{won}}
+| style="text-align:center;" rowspan="7"|<ref>{{cite web|url=https://www.shineon-media.com/2006/11/16/vote-for-the-radio-disney-awards/|title=Vote for the Radio Disney Awards!!!|publisher=Shine On Media|date=August 23, 2006 |access-date=December 29, 2011}}<br>{{cite web|title=2006 Radio Disney Music Awards |url=http://radio.disney.go.com/speak/music_awards.html |archiveurl=https://web.archive.org/web/20070211004901/http://radio.disney.go.com/speak/music_awards.html |publisher=Radio Disney |access-date=August 14, 2016 |archivedate=February 11, 2007 |url-status=dead }}</ref>
+|-
+| rowspan="2"| Miley Cyrus
+| Best New Artist
+| {{won}}
+|-
+| Best Female Singe
+| {{won}}
+|-
+| "[[I Got Nerve]]"
+| Best Song to Listen to While Getting Ready for School
+| {{won}}
+|-
+| rowspan="2"| Miley Cyrus
+| Favorite TV Star Who Sings
+| {{won}}
+|-
+| Most Stylish Singer
+| {{won}}
+|-
+| "[[The Best of Both Worlds (song)|The Best of Both Worlds]]"
+| Best Song to Put on Repeat
+| {{won}}
+|-
+| rowspan="3"| [[2007 Radio Disney Music Awards|2007]]
+| Miley Cyrus
+| Best Female Artist
+| {{nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{cite web|url=https://portalpontopop.wixsite.com/pontopop/single-post/2016/04/19/Confira-a-lista-dos-vencedores-do-Radio-Disney-Music-Awards-2007|title=Confira os vencedores do Radio Disney Music Awards de 2007|date=December 23, 2007 |publisher=Ponto Pop|access-date=March 18, 2023}}</ref>
+|-
+| "[[See You Again (Miley Cyrus song)|See You Again]]"
+| Best Song
+| {{nom}}
+|-
+| Miley Cyrus
+| Most Stylish Singer
+| {{nom}}
+|-
+! scope="row" | [[Rockbjörnen]]
+| 2023
+| "[[Flowers (Miley Cyrus song)|Flowers]]" 
+| International Song of the Year
+| {{win}}
+| style="text-align:center;" |<ref>{{Cite news|title=Hooja storvinnare på Rockbjörnen trots bojkott |url=https://www.svt.se/nyheter/lokalt/norrbotten/hooja-storvinnare-pa-rockbjornen-trots-bojkott--zyu72a|date=2023-09-05|newspaper=SVT Nyheter|language=sv|access-date=2024-08-28 |last1=Nyheter |first1=S. V. T. }}</ref>
+|-
+!scope="row" rowspan="6" | [[Top Ten Chinese Gold Songs Award#International Pop Poll Awards|RTHK International Pop Poll Awards]]
+| 2019
+| "[[Nothing Breaks Like a Heart]]" <small>([[Mark Ronson]] featuring Miley Cyrus)</small>
+| Top Ten International Gold Songs
+| {{nom}}
+| style="text-align:center;"| <ref>{{cite web|url=https://app4.rthk.hk/special/poppoll30/|title=30th International Pop Poll Awards – RTHK|publisher=[[RTHK]]|access-date=March 19, 2023|archive-date=April 16, 2019|archive-url=https://web.archive.org/web/20190416225904/https://app4.rthk.hk/special/poppoll30/|url-status=dead}}</ref>
+|-
+| rowspan="3"|2023
+| Miley Cyrus
+| Top Female Singers
+| {{won|place=Bronze}}
+| style="text-align:center;" rowspan="3"| <ref>{{cite web|url=https://app7.rthk.hk/special/poppoll34/|title=香港電台網站: 第三十四屆國際流行音樂大獎 RTHK 34th International Pop Poll Awards|publisher=[[RTHK]]|access-date=March 14, 2024|archive-date=November 16, 2023|archive-url=https://web.archive.org/web/20231116080702/https://app7.rthk.hk/special/poppoll34/|url-status=dead}}</ref><ref>{{cite web|url=https://app7.rthk.hk/special/poppoll34/|title=香港電台網站: 第三十四屆國際流行音樂大獎 RTHK 34th International Pop Poll Awards|publisher=[[RTHK]]|access-date=March 14, 2024|archive-date=December 30, 2023|archive-url=https://web.archive.org/web/20231230112242/https://app7.rthk.hk/special/poppoll34/|url-status=live}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| rowspan="2"|Top Ten International Gold Songs
+| {{won}}
+|-
+| "[[Used to Be Young]]"
+| {{nom}}
+|-
+| rowspan="2"|2024
+| Miley Cyrus
+| Top Female Singers
+| {{nom}}
+| style="text-align:center;" rowspan="2"| <ref>{{cite web|url=https://app7.rthk.hk/special/poppoll35/index.php|title=由香港電台主辦的「第三十五屆國際流行音樂大獎」公眾投票已經完成。結果將於2024年12月公佈。|publisher=[[RTHK]]|access-date=November 24, 2024}}</ref>
+|-
+| "[[II Most Wanted]]"
+| rowspan="1"|Top Ten International Gold Songs
+| {{nom}}
+|-
+! scope="row" rowspan="2"| [[Satellite Awards]] {{anchor|S}}
+| [[24th Satellite Awards|2019]]
+| "[[Don't Call Me Angel]]" {{small|(with [[Ariana Grande]] and [[Lana Del Rey]])}}
+| rowspan="2"| [[Satellite Award for Best Original Song|Best Original Song]]
+| {{nom}}
+| style="text-align:center;"| <ref>{{Cite web |url=https://www.pressacademy.com/2019-ipa-awards/ |title=Nominees & Winners – Satellite™ Awards 2019 (24th Annual Satellite™ Awards) |publisher=[[International Press Academy]]. [[Satellite Awards]] |url-status=live |archive-url=https://web.archive.org/web/20200402145910/https://www.pressacademy.com/2019-ipa-awards/ |archive-date=April 2, 2020 |access-date=March 1, 2020}}</ref>
+|-
+| [[30th Satellite Awards|2026]]
+| "[[Dream as One]]"
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web |url=https://www.pressacademy.com/news/ipa-set-to-celebrate-the-30th-annual-satellite-awards/ |title=IPA set to Celebrate the 30th Annual Satellite Awards |publisher=[[International Press Academy]] |date=December 16, 2025 |access-date=December 16, 2025 |url-status=live |archive-url=https://web.archive.org/web/20251217112022/https://www.pressacademy.com/news/ipa-set-to-celebrate-the-30th-annual-satellite-awards/ |archive-date=December 17, 2025}}</ref>
+|-
+! scope="row" rowspan="7"| [[Shorty Awards]]
+| rowspan="3" | [[4th Shorty Awards|2012]]
+| rowspan="5" | Miley Cyrus
+| Celebrity
+| {{nom}}
+| style="text-align:center;" rowspan="2" | <ref>{{cite web|last1=Ngak|first1=Chenda|url=https://www.cbsnews.com/news/shorty-awards-honors-social-media-nasa-bloomberg/ |title=Shorty Awards honors social media, NASA, Bloomberg|publisher=[[CBS News]]|access-date=October 26, 2016|date=March 18, 2023}}</ref>
+|-
+| Actress
+| {{nom}}
+|-
+| Singer
+| {{nom}}
+|align="center" |<ref>{{cite web|url=http://shortyawards.com/category/music/|title=Best Music in Social Media – The Shorty Awards|publisher=[[Shorty Awards]]|access-date=March 19, 2023|url-status=dead|archive-url=https://web.archive.org/web/20131126100349/http://shortyawards.com/category/music|archive-date=26 November 2013}}</ref>
+|-
+| [[5th Shorty Awards|2013]]
+| rowspan="2" | Celebrity
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite magazine|last1=Carlson|first1=Erin|url=https://www.hollywoodreporter.com/news/general-news/felicia-day-host-2013-shorty-429966/|title=Felicia Day to Host 2013 Shorty Awards (Exclusive) |magazine=The Hollywood Reporter|access-date=March 19, 2023|date=March 20, 2013}}</ref>
+|-
+| [[10th Shorty Awards|2018]]
+| {{nom}}
+| style="text-align:center;" | <ref>{{cite web|date=16 January 2018|last=Ramos|first=Dino-Ray|title=Shorty Awards Nominees: Tiffany Haddish, Lena Waithe Among Those Recognized For Social Media Excellence|url=https://deadline.com/2018/01/shorty-awards-tiffany-hadish-lena-waithe-tracee-ellis-ross-cardi-b-lebron-james-1202243565/|website=Deadline Hollywood|access-date=20 May 2018|archive-url=https://web.archive.org/web/20180227034448/http://deadline.com/2018/01/shorty-awards-tiffany-hadish-lena-waithe-tracee-ellis-ross-cardi-b-lebron-james-1202243565/|archive-date=27 February 2018|url-status=live}}</ref>
+|-
+| rowspan="2" |2022
+| rowspan="2" |[[Chipotle Mexican Grill]] X Miley Cyrus
+| TikTok Partnership
+| {{win}}
+| style="text-align:center;" rowspan="2" | <ref>{{cite web|title=Chipotle Mexican Grill x Miley Cyrus|url=https://shortyawards.com/14th/chipotle-mexican-grill-x-miley-cyrus|access-date=3 October 2024}}</ref>
+|-
+| Real Time Response
+| {{won|place=Bronze}}
+|-
+! scope="row" | [[Society of Composers & Lyricists|Society of Composers & Lyricists Awards]]
+| [[6th Society of Composers & Lyricists Awards|2025]]
+| "Beautiful That Way"
+| Outstanding Original Song for a Dramatic or Documentary Visual Media Production 
+| {{nom}}
+| style="text-align:center;"|<ref>{{Cite news |last=Pedersen |first=Erik |date=December 18, 2024 |title=Society Of Composers & Lyricists Cues Up 2025 SCL Awards Nominations |url=https://deadline.com/2024/12/scl-awards-nominations-2025-society-of-composers-and-lyricists-1236209367/ |publisher=Deadline|access-date=January 9, 2025}}</ref>
+|-
+! scope="row" rowspan="2"| [[Swiss Music Awards]]
+| rowspan="2" | 2024
+| Miley Cyrus
+| Best Solo Act – International
+| {{won}}
+| style="text-align:center;" rowspan="2" | <ref>{{Cite news |last=Sergi |first=Gina |date=May 8, 2024 |title=Baschi «bringt en hei»: Er gewinnt erstmals einen Swiss Music Award |trans-title=Baschi “brings it hot”: He wins a Swiss Music Award for the first time |url=https://www.20min.ch/story/sma-17-ausgabe-baschi-bringt-en-hei-er-gewinnt-erstmals-einen-swiss-music-award-103098835 |access-date=May 9, 2024 |work=[[20 Minuten]] |language=de}}</ref>
+|-
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Best Hit – International
+| {{won}}
+|-
+! scope="row" rowspan="50" | [[Teen Choice Awards]] {{anchor|T}}
+| [[2006 Teen Choice Awards|2006]]
+| rowspan="3"| ''[[Hannah Montana]]''
+| Choice TV: Breakout Star
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite magazine|last1 = Ng|first1 = Philiana |url=https://www.hollywoodreporter.com/gallery/how-miley-cyrus-teen-choice-awards-fashion-has-evolved-years-1028205/ |title=How Miley Cyrus' Teen Choice Awards Fashion Has Evolved Over the Years |magazine=The Hollywood Reporter |access-date=March 18, 2023}}</ref>
+|-
+| rowspan="1"|[[2007 Teen Choice Awards|2007]]
+| [[Teen Choice Award for Choice TV Actress Comedy|Choice TV Actress: Comedy]]
+| {{won}}
+| style="text-align:center;"|<ref>{{cite web|title=List of Teen Choice Awards Winners|url=https://www.ocregister.com/2007/08/27/list-of-teen-choice-awards-winners/|publisher=MediaNews Group|access-date=March 18, 2023|date=August 27, 2007}}</ref>
+|-
+| rowspan="5"|[[2008 Teen Choice Awards|2008]]
+| [[Teen Choice Award for Choice TV Actress Comedy|Choice TV Actress: Comedy]]
+| {{won}}
+| style="text-align:center;"rowspan="5"|<ref>{{cite web|url=http://theenvelope.latimes.com/env-2008-teen-choice-awards-scorecard17jun17,0,2603341.htmlstory|title=2008 Teen Choice Awards winners and nominees|work=Los Angeles Times|date=June 17, 2008|access-date=March 18, 2023|url-status=dead |archive-url=https://web.archive.org/web/20120223053742/http://theenvelope.latimes.com/env-2008-teen-choice-awards-scorecard17jun17,0,2603341.htmlstory |archive-date=February 23, 2012}}</ref>
+|-
+| rowspan="2"| Miley Cyrus
+| [[Teen Choice Award for Choice Music - Female Artist|Choice Music: Female Artist]]
+| {{won}}
+|-
+| Choice Most Fanatic Fans
+| {{nom}} 
+|-
+| "[[See You Again (Miley Cyrus song)|See You Again]]"
+| [[Teen Choice Award for Choice Music – Single|Choice Music: Single]]
+| {{nom}}
+|-
+| "[[7 Things]]"
+| [[Teen Choice Award for Choice Music – Summer Song|Choice Summer: Song]]
+| {{nom}}
+|-
+| rowspan="10"| [[2009 Teen Choice Awards|2009]]
+| "[[The Time of Our Lives (EP)|Before the Storm]]"
+| [[Teen Choice Award for Choice Music – Summer Song|Choice Summer: Single]]
+| {{won}}
+| rowspan="10" style="text-align:center;" |<ref>{{cite web|title=Announcing the Winners of the 2009 Teen Choice Awards! |url=http://www.popsugar.com/entertainment/Winners-2009-Teen-Choice-Awards-3904879 |publisher=[[PopSugar]] |access-date=March 18, 2023 |date=August 9, 2008 |url-status=dead |archive-url=https://web.archive.org/web/20150630060545/http://www.popsugar.com/entertainment/Winners-2009-Teen-Choice-Awards-3904879 |archive-date=June 30, 2015 }}
+* {{cite news|title=Teen Choice Awards 2009 nominees |url=http://latimesblogs.latimes.com/awards/2009/06/teen-choice-awards-2009-nominees.html |access-date=March 18, 2023 |work=Los Angeles Times |date=June 15, 2009 |url-status=live |archive-url=https://web.archive.org/web/20121005190507/http://latimesblogs.latimes.com/awards/2009/06/teen-choice-awards-2009-nominees.html |archive-date=October 5, 2012 }}<br>{{cite web|last1=Finn|first1=Natalie|title=Vampires Don't Suck at Teen Choice Awards (Neither Do Justin Bieber, Sandra Bullock or the Kardashians)|url=http://www.eonline.com/uberblog/b194304_vampires_dont_suck_teen_choice_awards.html|publisher=E!|access-date=March 18, 2023|archive-url=https://web.archive.org/web/20110629201820/http://www.eonline.com/uberblog/b194304_vampires_dont_suck_teen_choice_awards.html|archive-date=June 29, 2011|date=August 8, 2010}}</ref>
+|-
+| rowspan="1"| Miley Cyrus
+| [[Teen Choice Award for Choice Music - Female Artist|Choice Music: Female Artist]]
+| {{nom}}
+|-
+| ''[[Hannah Montana]]''
+| [[Teen Choice Award for Choice TV Actress Comedy|Choice TV Actress – Comedy]]
+| {{won}}
+|-
+|rowspan="3"| ''[[Hannah Montana: The Movie]]''
+| Choice Movie: Liplock
+| {{nom}}
+|-
+| |Choice Movie Actress: Music/Dance
+| {{won}}
+|-
+| [[Teen Choice Award for Choice Hissy Fit|Choice Movie: Hissy Fit]]
+| {{won}}
+|-
+| rowspan="3"| Miley Cyrus
+| [[Teen Choice Award for Choice Female Hottie|Choice Female Hottie]]
+| {{nom}}
+|-
+| Choice Celebrity Dancer: Female
+| {{nom}}
+|-
+| Choice Red Carpet Icon: Female
+| {{nom}}
+|-
+| "[[The Climb (Miley Cyrus song)|The Climb]]"
+| [[Teen Choice Award for Choice Music – Single|Choice Music: Single]]
+| {{won}}
+|-
+| rowspan="12"| [[2010 Teen Choice Awards|2010]]
+| rowspan="4"|''[[The Last Song (2010 film)|The Last Song]]''
+| Choice Movie Actress: Drama
+| {{won}}
+| style="text-align:center;"rowspan="12" |<ref>{{cite web|url=https://www.buddytv.com/complete-list-of-2010-teen-choice-award-nominees/|title=Complete List of 2010 Teen Choice Award Nominees|publisher=buddytv.com|date=August 2, 2010|access-date=March 18, 2023}}</ref>
+|-
+| Choice Movie: Chemistry
+| {{nom}}
+|-
+| Choice Movie: Liplock
+| {{nom}}
+|-
+| [[Teen Choice Award for Choice Hissy Fit|Choice Movie: Hissy Fit]]
+| {{won}}
+|-
+| ''[[The Last Song (2010 film)|The Last Song]]'' <small>(with [[Liam Hemsworth]])</small>
+| Choice Movie: Dance
+| {{nom}}
+|-
+| Miley Cyrus and [[Max Azria]]
+| Choice Fashion: Celebrity Fashion Line
+| {{won}}
+|-
+| rowspan="3"| Miley Cyrus
+| Choice Red Carpet Fashion Icon: Female
+| {{nom}}
+|-
+| Choice Fanatic Fans
+| {{nom}}
+|-
+| [[Teen Choice Award for Choice Music - Female Artist|Choice Music: Female Artist]]
+| {{nom}}
+|-
+| "[[When I Look at You]]"
+| [[Teen Choice Award for Choice Music - Love Song|Choice Music: Love Song]]
+| {{won}}
+|-
+| "[[Can't Be Tamed (song)|Can't Be Tamed]]"
+| [[Teen Choice Award for Choice Music – Single|Choice Music: Single]]
+| {{nom}}
+|-
+| Miley Cyrus
+| [[Teen Choice Award for Choice Summer Music Star: Female|Choice Music: Female Summer Artist]]
+| {{nom}}
+|-
+| rowspan="2"| [[2011 Teen Choice Awards|2011]]
+| ''[[Hannah Montana]]''
+| [[Teen Choice Award for Choice TV Actress Comedy|Choice TV Actress – Comedy]]
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite magazine|last1 = Ng|first1 = Philiana |url=https://www.hollywoodreporter.com/news/teen-choice-awards-2011-pretty-212996 |title=Teen Choice Awards 2011: 'Pretty Little Liars,' Rebecca Black Added to List of Nominees |magazine=The Hollywood Reporter |date=July 17, 2011 |access-date=March 18, 2023}}</ref>
+|-
+| rowspan="4"| Miley Cyrus
+| Choice Red Carpet Icon: Female
+| {{nom}}
+|-
+| rowspan="4"| [[2012 Teen Choice Awards|2012]]
+| [[Teen Choice Award for Choice Female Hottie|Choice Female Hottie]]
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|title=Teen Choice Awards 2012: Complete Winners List |url=http://www.mtv.com/news/1690174/teen-choice-awards-winners-list/ |publisher=MTV |access-date=March 18, 2023|date=July 22, 2012 |url-status=dead |archive-url=https://web.archive.org/web/20150702121854/http://www.mtv.com/news/1690174/teen-choice-awards-winners-list/ |archive-date=July 2, 2015 }}</ref>
+|-
+| Choice Twit
+| {{nom}}
+| style="text-align:center;" rowspan="3"|<ref>{{cite web|last1 = Kaufman|first1 = Amy|url=https://www.huffingtonpost.com/2012/05/18/teen-choice-awards-nominees-2012_n_1528233.html |title=Teen Choice Award Nominees 2012 |work=[[Huffington Post]] |date=May 18, 2012 |access-date=March 18, 2023}}</ref>
+|-
+| Choice Fashion Icon: Female
+| {{nom}}
+|-
+| ''[[LOL (2012 film)|LOL]]''
+| [[2012 Teen Choice Awards|Actress Romance]]
+| {{nom}}
+|-
+| rowspan="7"| [[2013 Teen Choice Awards|2013]]
+| rowspan="4"| Miley Cyrus
+| [[Teen Choice Award for Choice Female Hottie|Choice Female Hottie]]
+| {{nom}}
+| style="text-align:center;" rowspan="7" |<ref>{{cite web|title=2013 Teen Choice Awards: The Winners List|url=http://www.mtv.com/news/1712166/teen-choice-awards-2013-winners/|archive-url=https://web.archive.org/web/20140605053401/http://www.mtv.com/news/1712166/teen-choice-awards-2013-winners/|url-status=dead|archive-date=June 5, 2014|publisher=MTV|date=August 11, 2013|access-date=March 18, 2023}}</ref>
+|-
+| Candie's Choice Style Icon
+| {{won}}
+|-
+| [[Teen Choice Award for Choice Summer Music Star: Female|Choice Summer Music Star: Female]]
+| {{nom}}
+|-
+| Candie's Fashion Trendsetter
+| {{won}}
+|-
+| rowspan="2"|"[[We Can't Stop]]"
+| [[Teen Choice Award for Choice Music – Single|Choice Single: Female Artist]]
+| {{nom}}
+|-
+| [[Teen Choice Award for Choice Music – Summer Song|Choice Summer Song]]
+| {{won}}
+|-
+| ''[[Two and a Half Men]]''
+| Choice TV Female Scene Stealer
+| {{won}}
+|-
+| rowspan="2"| [[2014 Teen Choice Awards|2014]]
+| rowspan="5"| Miley Cyrus
+| [[Teen Choice Award for Choice Music - Female Artist|Choice Female Artist]]
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite magazine|last1 = Nordyke|first1 = Kimberly |url=https://www.hollywoodreporter.com/news/teen-choice-awards-2014-winners-724423 |title=Teen Choice Awards: The Complete Winners List |magazine=The Hollywood Reporter|date=August 10, 2014 |access-date=March 18, 2023}}</ref>
+|-
+| Choice Instagrammer
+| {{won}}
+|-
+| rowspan="6" | [[2017 Teen Choice Awards|2017]]
+| Ultimate Choice Award
+| {{won}}
+| style="text-align:center;"rowspan="1"| <ref>{{cite news|last1=Rubin|first1=Rebecca|last2=Knapp|first2=JD|title=Teen Choice Awards 2017: 'Riverdale,' Fifth Harmony Shut Out Competition|url=https://variety.com/2017/tv/awards/teen-choice-awards-2017-tcas-fox-winners-list-riverdale-fifth-harmony-1202526197/|access-date=March 18, 2023|work=Variety|date=August 14, 2017|url-status=live|archive-url=https://web.archive.org/web/20170816144937/http://variety.com/2017/tv/awards/teen-choice-awards-2017-tcas-fox-winners-list-riverdale-fifth-harmony-1202526197/|archive-date=August 16, 2017}}</ref>
+|-
+| [[Teen Choice Award for Choice Music - Female Artist|Choice Female Artist]]
+| {{nom}}
+| style="text-align:center;"rowspan="5"| <ref>{{cite web|last1 = Mahjouri|first1 = Shakiel|url=http://etcanada.com/news/247604/2017-teen-choice-awards-winners-list/|archive-url=https://web.archive.org/web/20170816021903/http://etcanada.com/news/247604/2017-teen-choice-awards-winners-list/|url-status=dead|archive-date=August 16, 2017|title=2017 Teen Choice Awards Winners List!|publisher=[[Entertainment Tonight Canada|ET Canada]]|date=August 13, 2017|access-date=August 15, 2017}}</ref>
+|-
+| [[Teen Choice Award for Choice Summer Music Star: Female|Choice Summer Female Artist]]
+| {{nom}}
+|-
+| rowspan="2"|"[[Malibu (Miley Cyrus song)|Malibu]]"
+| [[Teen Choice Award for Choice Music – Single|Choice Female Song]]
+| {{nom}}
+|-
+| [[Teen Choice Award for Choice Music – Summer Song|Choice Summer Song]]
+| {{nom}}
+|-
+| Miley Cyrus
+| Choice Fandom
+| {{nom}}
+|-
+! scope="row" rowspan="4" | [[Telehit Awards]]
+| 2011
+| rowspan="2" | Miley Cyrus
+| International Youth Artist
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |url=https://www.entertainmentaffair.com/2011/11/internationally-celebrated-superstars-at-premios-telehit-2011/#.YIG4c2czZPY |title=Internationally Celebrated Superstars At "Premios Telehit 2011" |work=Entertainment Affair |publisher=entertainmentaffair.com |date=November 14, 2011 |access-date=March 19, 2023 |archive-date=March 19, 2023 |archive-url=https://web.archive.org/web/20230319030657/https://www.entertainmentaffair.com/2011/11/internationally-celebrated-superstars-at-premios-telehit-2011/#.YIG4c2czZPY |url-status=dead }}</ref>
+|-
+| rowspan="2" | 2013
+| Most Popular Artist on Telehit
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite web |url=https://www.dondehayferia.com/13-de-noviembre-premios-telehit-2013-en-el-foro-sol |title=13 de noviembre, Premios Telehit 2013 en el Foro Sol |publisher=dondehayferia.com |access-date=March 19, 2023|url-status=dead |archive-url=https://web.archive.org/web/20131110080016/https://www.dondehayferia.com/13-de-noviembre-premios-telehit-2013-en-el-foro-sol |archive-date=November 10, 2013}}</ref>
+|-
+| "[[We Can't Stop]]"
+| rowspan="2" | Most Popular Video on Telehit
+| {{nom}}
+|-
+| 2014
+| "[[Adore You (Miley Cyrus song)|Adore You]]"
+| {{nom}}
+| style="text-align:center;" |<ref>{{cite web |url=https://www.mundotkm.com/mx/hot-news/7529/la-metamorfosis-de-los-premios-telehit-2014 |title="La Metamorfosis" de los Premios TELEHIT 2014 |work=Mundo Tkm |publisher=mundotkm.com |date=November 5, 2014 |accessdate=March 19, 2023}}</ref>
+|-
+! scope="row" rowspan="2" | [[UK Music Video Awards]] {{Anchor|U}}
+| [[2013 UK Music Video Awards|2013]]
+| "[[We Can't Stop]]"
+| Best Pop Video - International
+| {{nom}}
+|style="text-align:center;" |<ref>{{cite web|url=https://www.promonews.tv/news/2013/10/01/uk-music-video-awards-2013-here-are-nominations/22021|title=UK Music Video Awards 2013: here are the nominations...|website=Promonews|date=October 29, 2013|access-date=March 19, 2023}}</ref>
+|-
+| [[2019 UK Music Video Awards|2019]]
+| "[[Nothing Breaks Like a Heart]]" <small>([[Mark Ronson]] featuring Miley Cyrus)</small>
+| Best Pop Video - UK
+| {{nom}}
+|style="text-align:center;" |<ref>{{cite web|url=https://www.promonews.tv/news/2015/11/06/uk-music-video-awards-2015-all-winners|title=UK Music Video Awards 2015 – all of the winners!|last=Velez|first=Cat|work=promonews.tv|publisher=promonews.tv LCC|date=November 6, 2015|access-date=March 19, 2023}}</ref>
+|-
+! scope="row" |[[Variety (magazine)|''Variety'' Awards]] {{anchor|V}}
+| 2016
+| [[Happy Hippie Foundation]]
+| Power of Women Award
+| {{won}}
+| style="text-align:center;"| <ref>{{cite web |url=https://variety.com/2016/biz/news/power-of-women-scarlett-johansson-ava-duvernay-helen-mirren-laverne-cox-miley-cyrus-1201876033/|title=Variety Announces 2016 Power of Women Honorees |work=Variety |date=October 3, 2016 |access-date=September 3, 2022 }}</ref>
+|-
+!scope="row" rowspan="1" | [[Virgin Media|Virgin Media Music Awards]]
+| 2011
+| "[[Can't Be Tamed]]"
+| Best Video
+| {{won}}
+| style="text-align:center;" | <ref>{{cite news|url=http://www.mtv.com/news/1657642/lady-gaga-christina-aguilera-win-virgin-media-music-awards/|archive-url=https://web.archive.org/web/20140809182508/http://www.mtv.com/news/1657642/lady-gaga-christina-aguilera-win-virgin-media-music-awards/|url-status=dead|archive-date=August 9, 2014|title=Lady Gaga, Christina Aguilera Win Virgin Media Music Awards|first=Jocelyn|last=Vena|work=[[MTV]]|date=February 10, 2011|access-date=March 19, 2023}}</ref>
+|-
+! scope="row" | [[Webby Awards]] {{anchor|W}}
+| [[2020 Webby Awards|2020]]
+| Miley Cyrus
+| Webby Special Achievement
+| {{won}}
+| style="text-align:center;" |<ref>{{cite web|url=https://winners.webbyawards.com/2020/specialachievement/266/miley-cyrus|title=Special Achievement|publisher=[[Webby Awards]]}}</ref>
+|-
+! scope="row" rowspan="16" | [[World Music Awards]]
+| rowspan="16"|2014
+| "[[23 (Mike Will Made It song)|23]]"
+| rowspan="5"| World's Best Song
+| {{nom}}
+| style="text-align:center;"rowspan="10"|<ref name="vote.worldmusicawards.com">{{cite web|url=http://vote.worldmusicawards.com/selectnomination.asp?cat=1 |title=Select nomination |publisher=World Music Awards |access-date=May 27, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20131014154638/http://vote.worldmusicawards.com/selectnomination.asp?cat=1 |archive-date=October 14, 2013 }}</ref>
+|-
+| "[[Adore You (Miley Cyrus song)|Adore You]]"
+| {{nom}}
+|-
+| "[[Fall Down (will.i.am song)|Fall Down]]" <small> (with [[will.i.am]])</small>
+| {{nom}}
+|-
+| "[[We Can't Stop]]"
+| {{nom}}
+|-
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| {{nom}}
+|-
+| ''[[Bangerz]]''
+| World's Best Album
+| {{nom}}
+|-
+| "[[23 (Mike Will Made It song)|23]]"
+| rowspan="5"| World's Best Video
+| {{nom}}
+|-
+| "[[Adore You (Miley Cyrus song)|Adore You]]"
+| {{nom}}
+|-
+| "[[Fall Down (will.i.am song)|Fall Down]]" <small> (with [[will.i.am]])</small>
+| {{nom}}
+|-
+| "[[We Can't Stop]]"
+| {{nom}}
+|-
+| "[[Wrecking Ball (Miley Cyrus song)|Wrecking Ball]]"
+| {{won}}
+| style="text-align:center;"rowspan="6"|<ref name="wma">{{cite news|url=https://www.cosmopolitan.com/entertainment/news/a25870/miley-cyrus-world-music-awards/|title=Miley Cyrus Wins World Music Awards, Looks Just Lovely|first=Alex|last=Rees|date=May 28, 2014|access-date=July 30, 2020|work=[[Cosmopolitan (magazine)|Cosmopolitan]]}}</ref>
+|-
+|rowspan="5"| Miley Cyrus
+| World's Best Female Artist
+| {{won}}
+|-
+| World's Best Pop/Rock Artist
+| {{won}}
+|-
+| World's Best Live Act
+| {{nom}}
+|-
+| World's Best Entertainer of the Year
+| {{nom}}
+|-
+| World's Most Talked About Artist on Facebook
+| {{won}}
+|-
+! scope="row"| [[World Soundtrack Awards]]
+| 2025
+| "Beautiful That Way"
+|Best Original Song
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|url=https://www.billboard.com/music/awards/2025-world-soundtrack-award-winners-list-1236090636/ |title=Love the Music in ‘Severance’? So Did Voters at the 2025 World Soundtrack Awards: Full Winners List |website=Billboard|date= October 15, 2025 |access-date=November 30, 2025}}</ref>
+|-
+! scope="row" rowspan="4" |[[Young Artist Awards]] {{anchor|Y}}
+| rowspan="2"|2008
+| rowspan="4" |''[[Hannah Montana]]''
+| [[Young Artist Award|Best Performance in a TV Series – Leading Young Actress]]
+| {{won}}
+| style="text-align:center;"rowspan="2"|<ref name=yaa>{{cite web|title=29th Annual Young Artist Awards |url=http://www.youngartistawards.org/noms29.html |publisher=Young Artist Awards |access-date=May 29, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20080706161000/http://www.youngartistawards.org/noms29.html |archive-date=July 6, 2008 }}</ref>
+|-
+| [[Young Artist Award|Best Young Ensemble Performance in a TV Series]]<ref name=yaa />
+| {{nom}}
+|-
+| 2009
+| [[Young Artist Award|Best Performance in a TV Series – Leading Young Actress]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|title=30th Annual Young Artist Awards |url=http://www.youngartistawards.org/noms30.html |publisher=Young Artist Awards |access-date=May 29, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20110719205923/http://www.youngartistawards.org/noms30.html |archive-date=July 19, 2011 }}</ref>
+|-
+| 2010
+| [[Young Artist Award|Best Performance in a TV Series – Leading Young Actress]]
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite web|title=31st Annual Young Artist Awards |url=http://www.youngartistawards.org/noms31.html |publisher=Young Artist Awards |access-date=May 29, 2014 |url-status=dead |archive-url=https://web.archive.org/web/20131012070515/http://www.youngartistawards.org/noms31.html |archive-date=October 12, 2013 }}</ref>
+|-
+! scope="row" rowspan="2" |[[YouTube Music Awards]]
+| [[2013 YouTube Music Awards|2013]]
+| "[[We Can't Stop]]"
+| Video of the Year
+| {{nom}}
+| style="text-align:center;"|<ref>{{cite magazine|last=Buli|first=Liv|title=Behind The Data: YouTube Music Awards&nbsp;– Did They Make The Right Nominations?|url=https://www.billboard.com/biz/articles/news/digital-and-mobile/5778121/behind-the-data-youtube-music-awards-did-they-make-the|magazine=Billboard|access-date=November 3, 2013|date=November 2, 2013}}</ref>
+|-
+| [[2015 YouTube Music Awards|2015]]
+| Miley Cyrus
+| 50 Artists to Watch
+| {{won}}
+| style="text-align:center;"|<ref>{{cite AV media|url=https://m.youtube.com/watch?v=IQ52K6Y8JNw |archive-url=https://ghostarchive.org/varchive/youtube/20211221/IQ52K6Y8JNw |archive-date=2021-12-21 |url-status=live |title=Presenting the YouTube Music Awards Winners of 2015|publisher=YouTube|date=March 2, 2015|accessdate=June 8, 2020}}{{cbignore}}</ref>
+|-
+! scope="row" rowspan="2" |[[Žebřík Music Awards]]
+| rowspan="2" |2024
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| Foreign Song
+| {{nom}}
+| style="text-align:center;" rowspan="2" |<ref>{{cite web|title=Žebřík 2023|url=https://www.anketazebrik.cz/vysledky/ |access-date=October 3, 2024|date=April 5, 2024}}</ref>
+|-
+| Miley Cyrus
+| Foreign Female Artist
+| {{won|place=Bronze}}
+|-
+! scope="row" |[[Ziggo Dome|Ziggo Dome Awards]]
+| 2014
+| [[Bangerz Tour]]
+| Best Goosebumps Moment
+| {{won}}
+| style="text-align:center;"|<ref>{{citation |url=https://www.facebook.com/photo.php?fbid=814365355255212&id=299132040111882&set=a.315515441806875&locale=nl_NL |title=Goedemorgen! Jullie hebben er nog een paar van ons tegoed: vandaag Miley Cyrus in de spotlights! Winnares 'Mooiste Kippenvelmoment' - Ziggo Dome Awards 2014! Was je erbij? Benieuwd waar je vanaf september jouw kippenvel moment van kunt krijgen? Check onze agenda op www.zigggodome.nl!|publisher=Ziggo Dome|date=July 16, 2014|accessdate=December 12, 2024}}{{cbignore}}</ref>
+|}
+
+==Other accolades==
+=== World records ===
+{| class="wikitable" style="font-size:90%;"
+|+Key
+| style="background-color:#CCF6FF" |{{dagger|alt=Indicates a record that was eventually broken}}<!-- Do not remove the dagger; this is a requirement per Wikipedia's guidelines on color. -->
+| Indicates a now former world record holder 
+|}
+{| class="wikitable sortable plainrowheaders"
+|+Name of publication, year the record was awarded, name of the record, and the name of the record holder
+! scope="col"| Publication
+! scope="col"| Year
+! scope="col"| World record
+! scope="col" | Record holder
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+! scope="row" rowspan="10" | ''[[Guinness World Records]]''
+| style="text-align:center" rowspan="2"| 2006
+| Most entries simultaneously in the US top 100 in one week
+| [[Hannah Montana|Hannah Montana (Miley Cyrus)]]
+| style="text-align:center;" |<ref>{{Cite web |title=Most entries simultaneously in the US top 100 in one week |url=https://www.guinnessworldrecords.com/world-records/84675-most-entries-simultaneously-in-the-us-top-100-in-one-week |access-date=2022-07-11 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+| style="background-color:#CCF6FF"| {{dagger}} Most new entries in the ''Billboard'' Hot 100
+| Miley Cyrus
+| style="text-align:center;" |<ref>{{Cite web |title=Most new entries in the Billboard Hot 100 |url=https://www.guinnessworldrecords.com/world-records/88613-most-new-entries-in-the-billboard-hot-100 |access-date=2022-07-11 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+| style="text-align:center" rowspan="2"| 2008
+| Highest grossing film of a music tour
+| [[Best of Both Worlds Tour|Hannah (Miley Cyrus): Best of Both Worlds Tour]]
+| style="text-align:center;" |<ref>{{Cite web |title=Highest grossing film of a music tour |url=https://www.guinnessworldrecords.com/world-records/87389-highest-grossing-film-of-a-music-tour |access-date=2022-07-11 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+| Highest annual earnings for a child actor
+| rowspan="3"| Miley Cyrus
+| style="text-align:center;" |<ref>{{Cite web |title=Highest annual earnings for a child actor |url=https://www.guinnessworldrecords.com/world-records/77613-highest-annual-earnings-for-a-child-actor |access-date=2022-07-11 |website=Guinness World Records |language=en-gb}}</ref>
+|-
+| style="text-align:center" |2009
+| Most charted teenager (USA)
+| style="text-align:center;" |<ref>{{Cite web |title=Most charted teenager (USA) |url=https://www.guinnessworldrecords.com/world-records/94221-most-charted-teenager-usa |access-date=2022-07-11 |website=Guinness World Records |language=en-gb|archive-url=https://web.archive.org/web/20220711173913/https://www.guinnessworldrecords.com/world-records/94221-most-charted-teenager-usa|archive-date=July 11, 2022 |url-status=dead }}</ref>
+|-
+| style="text-align:center" |2015
+| Most searched-for Pop Star on the Internet
+| style="text-align:center;" |<ref>{{Cite web |first1=Denny|last1=Directo |title=Celebrities in the 2015 Guinness Book of World Records|url=https://www.etonline.com/news/150704_celebrities_the_2015_guinness_book_of_world_records|date=September 3, 2014|access-date=March 19, 2023|work=[[Entertainment Tonight]]}}</ref>
+|-
+| style="text-align:center" rowspan="2"|2023
+| Most streamed track on Spotify in one week
+| "[[Flowers (Miley Cyrus song)|Flowers]]"
+| style="text-align:center;" |<ref>{{Cite web | last1=Punt| first1=Dominic |title=Miley Cyrus' "Flowers" smashes Spotify record held by Adele|url=https://www.guinnessworldrecords.com/news/2023/1/miley-cyrus-flowers-smashes-spotify-record-held-by-adele-733865 |date= January 23, 2023|access-date=March 19, 2023|website=Guinness World Records}}</ref>
+|-
+| Most monthly listeners on Spotify (female)
+| Miley Cyrus
+| style="text-align:center;" |<ref>{{Cite web |title=Most monthly listeners on Spotify (female)|url=https://www.guinnessworldrecords.com/world-records/641496-most-monthly-listeners-on-spotify-for-a-female |access-date=March 19, 2023|website=Guinness World Records}}</ref>
+|}
+
+=== Listicles ===
+{| class="wikitable plainrowheaders sortable" style="margin-right: 0;"
+|+Name of publisher, name of [[listicle]], year(s) listed, and placement result
+|-
+! scope="col" | Publisher
+! scope="col" | Listicle
+! scope="col" | Year(s)
+! scope="col" | Result
+! scope="col" class="unsortable" | {{Abbr|Ref.|Reference(s)}}
+|-
+! rowspan="15" scope="row"|''[[Billboard (magazine)|Billboard]]''
+| Greatest of All Time ''Billboard'' 200 Women Artists
+| rowspan="4" |2017
+| 9th
+| style="text-align:center;" |<ref>{{Cite magazine |date=November 30, 2017 |title=Greatest of All Time Billboard 200 Women Artists |url=https://www.billboard.com/charts/greatest-billboard-200-women-artists/ |magazine=Billboard |access-date=January 11, 2022}}</ref>
+|-
+| rowspan="2" |The 100 Best Deep Cuts by 21st Century Pop Stars 
+| 49th ("Lighter")
+| style="text-align:center;" rowspan="2" |<ref>{{Cite magazine |date=November 21, 2017 |title=The 100 Best Deep Cuts by 21st Century Pop Stars: Critics' Picks |url=https://www.billboard.com/music/pop/best-pop-album-tracks-21st-century-deep-cuts-8039437/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| 93rd ("Rooting for My Baby")
+|-
+| ''Billboard''{{'}}s 100 Best Songs of 2017
+| 75th ("[[Malibu (Miley Cyrus song)|Malibu]]")
+| style="text-align:center;" |<ref>{{Cite magazine |date=December 13, 2017 |title=Billboard's 100 Best Songs of 2017: Critics' Picks |url=https://www.billboard.com/media/lists/100-best-songs-of-2017-critics-picks-8063600/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| Greatest of All Time Artists
+| rowspan="3" |2019
+| 62nd
+| style="text-align:center;" |<ref>{{Cite magazine|date=November 14, 2019|title=Greatest of All Time Artists|url=https://www.billboard.com/charts/greatest-of-all-time-artists|access-date=November 14, 2019|magazine=Billboard}}</ref>
+|-
+| ''Billboard''{{'}}s Top Artists of the 2010s 
+| 55th
+| style="text-align:center;" |<ref>{{Cite magazine |title=Decade-end Charts Top Artists |url=https://www.billboard.com/charts/decade-end/top-artists/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| The 100 Greatest Albums of the 2010s 
+| 91st ("[[Bangerz]]")
+| style="text-align:center;" |<ref>{{Cite magazine |date=November 19, 2019 |title=The 100 Greatest Albums of the 2010s: Staff Picks |url=https://www.billboard.com/media/lists/best-albums-of-the-2010s-top-100-8543722/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| The 100 Greatest Music Video Artists of All Time
+| 2020
+| 33rd
+| style="text-align:center;" |<ref>{{Cite magazine |date=August 27, 2020 |title=The 100 Greatest Music Video Artists of All Time |url=https://www.billboard.com/media/lists/100-best-music-video-artists-9440075/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| The 100 Greatest Song Bridges of the 21st Century 
+| 2021
+| 43rd ("[[We Can't Stop]]")
+| style="text-align:center;" |<ref>{{Cite magazine |date=May 13, 2021 |title=The 100 Greatest Song Bridges of the 21st Century: Staff Picks |url=https://www.billboard.com/media/lists/greatest-song-bridges-21st-century-top-100-9571438/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| rowspan="3" |The 100 Greatest Disneyverse Songs of All Time
+| rowspan="5" |2023
+| 8th ("[[The Climb (song)|The Climb]]")
+| style="text-align:center;" rowspan="3" |<ref>{{Cite magazine |date=May 13, 2021 |title=The 100 Greatest Song Bridges of the 21st Century: Staff Picks |url=https://www.billboard.com/lists/best-disney-songs-movies-tv/just-around-the-riverbend-pocahontas-1995/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| 58th ("[[The Best of Both Worlds (song)|The Best of Both Worlds]]")
+|-
+| 80th ("[[Send It On (Disney song)|Send It On]]")
+|-
+| rowspan="2" |The 100 Best Songs of 2023
+| 4th ("[[Flowers (Miley Cyrus song)|Flowers]]")
+| style="text-align:center;" rowspan="2"|<ref>{{Cite magazine |date=December 7, 2023 |title=The 100 Best Songs of 2023: Staff Picks |url=https://www.billboard.com/lists/best-songs-2023/ryan-gosling-im-just-ken/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| 81st ("[[Used to Be Young]]")
+|-
+| Greatest Pop Stars of the 21st Century
+| 2024
+| 15th
+| style="text-align:center;" |<ref>{{Cite magazine |date=September 24, 2024 |title=Billboard's Greatest Pop Stars of the 21st Century: No. 15 — Miley Cyrus |url=https://www.billboard.com/music/pop/miley-cyrus-greatest-pop-stars-21st-century-1235782567/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+! rowspan="2" scope="row" |[[Brandwatch]]
+| rowspan="2" |Most Influential People on [[Twitter]]
+| 2019
+| 20th
+| style="text-align:center;" |<ref>{{Cite magazine |date=December 12, 2019 |title=The 50 Most Influential People on Twitter 2019 |url=https://www.brandwatch.com/blog/react-50-most-influential-people-on-twitter-2019/ |magazine=Billboard |access-date=December 12, 2024}}</ref>
+|-
+| 2022
+| 19th
+| style="text-align:center;" |<ref>{{Cite magazine |date=December 12, 2022|title=Brandwatch's 50 Most Influential People on Twitter 2022 |url=https://www.brandwatch.com/blog/50-most-influential-people-twitter/ |magazine=Brandwatch |access-date=December 12, 2024}}</ref>
+|-
+! scope="row" |''[[Comic Book Resources]]''
+| 10 Most Successful Actors From 2000s Kids' Shows
+| 2022
+| 7th
+| style="text-align:center;" |<ref>{{Cite web|last=Espinoza|first=Madisyn|url=https://www.cbr.com/most-successful-2000s-kids-shows-actors/|title=10 Most Successful Actors From 2000s Kids' Shows|publisher=[[Comic Book Resources]]|language=en|date=September 25, 2022}}</ref>
+|-
+! rowspan="2" scope="row" |''[[Forbes]]''
+| rowspan="2" |[[Forbes 30 Under 30|30 Under 30]]
+| 2014
+| Placed
+| style="text-align:center;" |<ref>{{Cite web |last=Macatee |first=Rebecca |date=January 1, 2014 |title=Jennifer Lawrence, Miley Cyrus and Justin Bieber Make Forbes' 30 Under 30 List for 2014 |url=https://www.eonline.com/news/496123/jennifer-lawrence-miley-cyrus-and-justin-bieber-make-forbes-30-under-30-list-for-2014 |access-date=March 10, 2023 |website=[[E!#E! Online|E! Online]]}}</ref>
+|-
+| 2021
+| Placed
+| style="text-align:center;" |<ref>{{Cite magazine |last=Bowenbank |first=Starr |date=January 12, 2021 |title=Miley Cyrus Celebrates Making 2021 Forbes 30 Under 30 List: 'It Was Now or Never' |url=https://www.billboard.com/music/rock/miley-cyrus-2021-forbes-30-under-30-llist-1235004642/ |access-date=March 10, 2023 |magazine=Billboard}}</ref>
+|-
+! scope="row" |''[[Rolling Stone]]''
+| 50 Most Inspirational LGBTQ+ Anthems of All Time
+| 2023
+| 25th ("[[The Climb (song)|The Climb]]")
+| style="text-align:center;" |<ref>{{Cite web|url=https://www.rollingstone.com/music/music-lists/best-inspirational-lgbtq-anthems-pride-songs-1234773829/callum-scott-1234775101/|title=The 50 Most Inspirational LGBTQ Songs of All Time|publisher=[[Rolling Stone]]|language=en|date=June 28, 2023}}</ref>
+|-
+! rowspan="2" scope="row" |''[[Time (magazine)|Time]]''
+| rowspan="2" | [[Time 100|''Time'' 100]]
+| 2008
+| Placed
+| style="text-align:center;" |<ref>{{Cite magazine |last=Osmond |first=Donny |date=May 12, 2008 |title=The 2008 Time 100 – Time |magazine=[[Time (magazine)|Time]] |url=https://content.time.com/time/specials/2007/article/0,28804,1733748_1733752_1734628,00.html |access-date=March 10, 2023 |issn=0040-781X}}</ref>
+|-
+| 2014
+| Placed
+| style="text-align:center;" |<ref>{{Cite web |last=Renshaw |first=David |date=April 24, 2014 |title=Beyonce, Miley Cyrus and Pharrell feature on Time magazine's 'Most Influential' list |url=https://www.nme.com/news/music/various-artists-2518-1228730 |access-date=March 10, 2023 |website=[[NME]]}}</ref>
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Miley Cyrus}}
+
+{{DEFAULTSORT:Cyrus, Miley}}
+[[Category:Miley Cyrus|Awards]]
+[[Category:Lists of awards received by American musician]]
+[[Category:Lists of awards received by American actress]]
