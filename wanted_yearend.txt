@@ -1,0 +1,1813 @@
+# Artists from the Billboard Year-End Hot 100 (1970-2025) with no photo yet
+# Sorted by most recent year-end appearance. Run: python3 fetch_artist_photos.py wanted_yearend.txt
+# Re-run any time: it skips names already in deezer_photos/ or artists/.
+
+# --- 2025 ---
+Lefty Gunplay
+Huntrix
+Myles Smith
+The Marías
+BigXthaPlug
+Doechii
+Avery Anna
+Sam Barber
+AzChike
+Saja Boys
+Bobby Helms
+Russell Dickerson
+Brandon Lake
+Andrew Choi
+Ejae
+Hudson Westbrook
+# --- 2024 ---
+Ernest
+Cris MJ
+Warren Zeiders
+Artemas
+Burl Ives
+Paul Russell
+4Batz
+# --- 2023 ---
+Toosii
+Katelyn Brown
+Yng Lvcas
+Aqua
+070 Shake
+Stephen Sanchez
+Tyler Hubbard
+David Kushner
+Oliver Anthony Music
+Kaliii
+Corey Kent
+Young Nudy
+# --- 2022 ---
+Silk Sonic
+JID
+Gayle
+Dazy
+Nicky Youre
+Em Beihold
+Cole Swindell
+Jessica Darrow
+CKay
+Project Pat
+Mae Muller
+Neiked
+The Anxiety
+Parmalee
+Bomba Estéreo
+Jake Scott
+Scotty McCreery
+Jon Pardi
+Jnr Choi
+Sam Tompkins
+# --- 2021 ---
+24kGoldn
+Iann Dior
+Pink
+DJ Khaled
+Gabby Barrett
+Masked Wolf
+Blackbear
+Machine Gun Kelly
+Jhay Cortez
+6lack
+Pooh Shiesty
+SpotemGottem
+CJ
+Internet Money
+Rod Wave
+Blanco Brown
+Yung Bleu
+Ryan Hurd
+Mooski
+Duncan Laurence
+Niko Moon
+Ritt Momney
+Chase Rice
+BRS Kash
+# --- 2020 ---
+Swae Lee
+Arizona Zervas
+Saint Jhn
+Trevor Daniel
+Tyga
+Jawsh 685
+YG
+Shaed
+JP Saxe
+42 Dugg
+Surfaces
+StaySolidRocky
+Maddie & Tae
+YNW Melly
+Lee Brice
+Carly Pearce
+Benee
+Gus Dapperton
+The Scotts
+ATR Son Son
+Emilee
+Surf Mesa
+# --- 2019 ---
+Billy Ray Cyrus
+Ty Dolla Sign
+Snow
+Bradley Cooper
+Bazzi
+6ix9ine
+Rick Ross
+A Boogie wit da Hoodie
+Brendon Urie
+Blueface
+Sheck Wes
+Calboy
+Lauren Daigle
+Flipp Dinero
+Pinkfong
+YK Osiris
+Social House
+# --- 2018 ---
+Juicy J
+Grey
+BlocBoy JB
+ASAP Rocky
+Murda Beatz
+Portugal. The Man
+gnash
+Willy William
+Zacari
+Lil Dicky
+Max
+Kenny Chesney
+ASAP Ferg
+James Blake
+Jay Rock
+Casper Mágico
+Nio García
+N.E.R.D
+# --- 2017 ---
+French Montana
+Kyle
+Lil Yachty
+DRAM
+Yo Gotti
+Aminé
+Ayo & Teo
+Zay Hilfigerrr & Zayion McCall
+Lauren Alaina
+Skip Marley
+Marian Hill
+Dustin Lynch
+PnB Rock
+YFN Lucci
+# --- 2016 ---
+Kyla
+Desiigner
+Daya
+Fat Joe
+Silentó
+Lukas Graham
+MØ
+DNCE
+Remy Boyz
+Rozes
+Olivia O'Brien
+James Bay
+MNEK
+Kent Jones
+Kiiara
+X Ambassadors
+Kevin Gates
+Elle King
+O.T. Genasis
+Bipolar Sunshine
+Infared
+Young Dolph
+# --- 2015 ---
+Macklemore & Ryan Lewis
+Walk the Moon
+OMI
+Jack Ü
+Rachel Platten
+Kid Ink
+E-40
+Omarion
+Andy Grammer
+Lookas
+Sage the Gemini
+Kool Moe Dee
+R. City
+Natalie La Rose
+Monty
+Rich Homie Quan
+T-Wayne
+AlunaGeorge
+Little Big Town
+Vance Joy
+Jidenna
+Roman GianArthur
+James Newton Howard
+Jennifer Lawrence
+iLoveMakonnen
+iLoveMemphis
+Eric Nally
+Grandmaster Caz
+Melle Mel
+Ella Henderson
+Mr. Probz
+Disciples
+# --- 2014 ---
+Lil Jon
+Lady Antebellum
+R. Kelly
+Robin Thicke
+Magic!
+Jeezy
+A Great Big World
+Idina Menzel
+Too Short
+American Authors
+Descemer Bueno
+Gente de Zona
+Aloe Blacc
+MKTO
+Bobby Shmurda
+Echosmith
+Brantley Gilbert
+Rixton
+Rich Gang
+Dierks Bentley
+Jake Owen
+Naughty Boy
+KONGOS
+Mike Will Made It
+Hollis
+BJ the Chicago Kid
+# --- 2013 ---
+Wanz
+Fun.
+Baauer
+Ray Dalton
+will.i.am
+Nate Ruess
+The Lumineers
+Mikky Ekko
+Anna Kendrick
+Foxes
+Awolnation
+John Martin
+The Script
+Icona Pop
+Capital Cities
+Mary Lambert
+Wale
+Phillip Phillips
+Hunter Hayes
+Darius Rucker
+Tiara Thomas
+Pistol Annies
+Ylvis
+Rocko
+Emeli Sandé
+Ace Hood
+Randy Houser
+# --- 2012 ---
+Kimbra
+T-Pain
+GoonRock
+Lauren Bennett
+LMFAO
+Janelle Monáe
+Train
+B.o.B
+Neon Trees
+Gym Class Heroes
+Pusha T
+Alex Clare
+Owl City
+Neon Hitch
+Cher Lloyd
+Gavin DeGraw
+Karmin
+Toby Keith
+Eli Young Band
+Kirko Bangz
+Havana Brown
+Cash Out
+Kip Moore
+# --- 2011 ---
+Diddy
+Kelly Rowland
+Nayer
+CeeLo Green
+Busta Rhymes
+Taio Cruz
+Jimmy Buffett
+DJ Frank E
+Lupe Fiasco
+Hot Chelle Rae
+Bad Meets Evil
+The Band Perry
+The Cataracs
+Dev
+Far East Movement
+Skylar Grey
+Cory Gunz
+Cobra Starship
+Roscoe Dash
+Waka Flocka Flame
+Sabi
+Edward Maya
+Vika Jigulina
+Eric Turner
+Tinie Tempah
+New Boyz
+Rodney Atkins
+Thompson Square
+Grace Potter
+# --- 2010 ---
+Akon
+Ray J
+Lloyd
+Young Money
+Daughtry
+Uncle Kracker
+Jay Sean
+Fabolous
+Travie McCoy
+Iyaz
+3OH!3
+Sean Kingston
+Kevin Rudolf
+Plies
+La Roux
+Adam Lambert
+Kris Allen
+Mr Hudson
+Orianthi
+Rivers Cuomo
+Kevin McCall
+Shontelle
+Boys Like Girls
+Birdman
+Sugarland
+Cali Swag District
+Jerrod Niemann
+# --- 2009 ---
+Rob Thomas
+Colby O'Donis
+Mario
+Jamie Foxx
+The All-American Rejects
+The Fray
+Juelz Santana
+Sammie
+Soulja Boy
+Maxwell
+Shinedown
+Jesse McCartney
+Jim Jones
+Kid Cudi
+Kardinal Offishall
+Leighton Meester
+Wynter
+Sean Garrett
+The Veronicas
+The-Dream
+Asher Roth
+André 3000
+Billy Currington
+Kristinia DeBarge
+Cherine Anderson
+Michael Franti & Spearhead
+Ron Browz
+# --- 2008 ---
+Static Major
+3 Doors Down
+Wyclef Jean
+Yung Joc
+Kid Rock
+Yung Berg
+The Game
+Chad Kroeger
+Finger Eleven
+Metro Station
+Baby Bash
+Estelle
+John Mayer
+Buckcherry
+Lil Boosie
+Lil Phat
+Webbie
+Bobby Valentino
+David Banner
+Niia
+Secondhand Serenade
+Matthew Santos
+J. Holiday
+David Cook
+Three 6 Mafia
+David Archuleta
+Dwele
+Kidd Kidd
+Trace Adkins
+Gavin Rossdale
+Saving Abel
+2 Pistols
+Tay Dizm
+# --- 2007 ---
+Lifehouse
+Bone Thugs-n-Harmony
+Plain White T's
+Shop Boyz
+Mims
+Patrick Stump
+Bow Wow
+Snow Patrol
+Hinder
+Unk
+Huey
+Elliott Yamin
+Pretty Ricky
+The Red Jumpsuit Apparatus
+Baby Boy da Prince
+Johntá Austin
+Hurricane Chris
+Polow da Don
+Rich Boy
+The D.E.Y.
+Paula DeAnda
+Hellogoodbye
+Crime Mob
+Lil Scrappy
+# --- 2006 ---
+Daniel Powter
+James Blunt
+Chingy
+Gnarls Barkley
+Chamillionaire
+Krayzie Bone
+Slim Thug
+Ying Yang Twins
+Ali & Gipp
+Paul Wall
+Nate Dogg
+Nitti
+Charlay
+Dem Franchize Boyz
+Peanut
+Rascal Flatts
+Cascada
+Tyrese
+Bubba Sparxxx
+Kelis
+Mike Jones
+Fort Minor
+Holly Brook
+Jonah Matranga
+D4L
+YoungBloodZ
+Kandi Girl
+Nick Lachey
+Field Mob
+Cherish
+Young Dro
+Jibbs
+Jermaine Dupri
+Jennifer Nettles
+Blue October
+8Ball & MJG
+Young Buck
+Taylor Hicks
+Teddy Geiger
+# --- 2005 ---
+112
+Ja Rule
+Olivia
+Fatman Scoop
+Will Smith
+Weezer
+Frankie J
+DHT
+Edmee
+Papa Roach
+Howie Day
+Cutty
+Trillville
+Trick Daddy
+Amerie
+Natalie
+Ryan Cabrera
+Mobb Deep
+Big Boi
+Brooke Valentine
+The Click Five
+Bun B
+# --- 2004 ---
+Joe
+OutKast
+Sleepy Brown
+Hoobastank
+Mario Winans
+Petey Pablo
+Terror Squad
+J-Kwon
+Juvenile
+Soulja Slim
+LL Cool J
+Jagged Edge
+Twista
+Lea
+Lil Flip
+Jabba
+Nina Sky
+Christina Milian
+J-Weav
+Kevin Lyttle
+Spragga Benz
+Jaheim
+Cassidy
+Tony! Toni! Toné!
+Los Lonely Boys
+Styles P
+Shawnna
+Five for Fighting
+Syleena Johnson
+Switchfoot
+Houston
+I-20
+Alex Band
+Ruben Studdard
+Jadakiss
+Lloyd Banks
+D12
+Sasha
+Anthony Hamilton
+Avant
+Eamon
+Jet
+Nick Cannon
+Beenie Man
+Ms. Thing
+G-Unit
+Gretchen Wilson
+John Michael Montgomery
+# --- 2003 ---
+Lonestar
+Paul McCoy
+Puddle of Mudd
+Lil Jon & the East Side Boyz
+Murphy Lee
+Dobie Gray
+Flipmode Squad
+Ginuwine
+B2K
+Tamia
+Lil' Mo
+Mike Shorey
+Wayne Wonder
+Dixie Chicks
+Nivea
+Ali
+Kyjuan
+Lumidee
+Charlie Wilson
+Clay Aiken
+Mr. Cheeks
+Trapt
+Lady Saw
+Daniel Bedingfield
+Amanda Perez
+Erykah Badu
+Brooks & Dunn
+Baby
+Common
+Mark Wills
+Young Gunz
+Darryl Worley
+Audioslave
+Floetry
+# --- 2002 ---
+Next
+Faith Evans
+The Calling
+Creed
+Mystikal
+Jimmy Eat World
+Loon
+City High
+Josey Scott
+Default
+Cam'ron
+Vita
+DJ Sammy
+Do
+Yanou
+Bounty Killer
+Craig David
+N.O.R.E.
+Tweet
+Rakim
+Truth Hurts
+Charli Baltimore
+Angie Martinez
+Musiq Soulchild
+Case
+Big Tymers
+Freekey Zekey
+Toya
+Sacario
+Killer Mike
+Dirty Vegas
+Steve Holy
+# --- 2001 ---
+K-Ci & JoJo
+Sugar Ray
+Lenny Kravitz
+Blu Cantrell
+Rikrok
+Shaggy
+Staind
+Rayvon
+City Spud
+Incubus
+The Isley Brothers
+Dream
+Crazy Town
+Lee Ann Womack
+Moby
+O-Town
+Evan and Jaron
+S Club 7
+Sunshine Anderson
+Dave Matthews Band
+Cameo
+3LW
+Chanté Moore
+Lil Romeo
+Jessica Andrews
+Erick Sermon
+Willa Ford
+Diamond Rio
+Travis Tritt
+Debelah Morgan
+Eden's Crush
+Bravehearts
+QB Finest
+Fuel
+# --- 2000 ---
+The Product G&B
+Savage Garden
+Montell Jordan
+Sisqó
+Smash Mouth
+Brian McKnight
+Macy Gray
+Blaque
+Q-Tip
+BBMak
+Sonique
+Nine Days
+98 Degrees
+LFO
+Ruff Endz
+Cheb Mami
+Xscape
+Everclear
+Filter
+UGK
+Son by Four
+Carl Thomas
+Donell Jones
+soulDecision
+Thrust
+DMX
+Jo Dee Messina
+Chad Brock
+Kandi
+Sons of the Desert
+Alice Deejay
+Kevon Edmonds
+Samantha Mumba
+Mary Mary
+# --- 1999 ---
+Kelly Price
+Mase
+Silk
+Deborah Cox
+702
+Sarah McLachlan
+Eagle-Eye Cherry
+Blackstreet
+Pearl Jam
+Dru Hill
+Everlast
+Divine
+Total
+Amil
+Lou Bega
+Naughty by Nature
+Shawn Mullins
+Lil Zane
+Tal Bachman
+Alabama
+JT Money
+Solé
+Jesse Powell
+Jordan Knight
+Zhané
+Eric Benét
+Mark Chesnutt
+Mannie Fresh
+Len
+Mo Thugs
+Blinky Blink
+Joey McIntyre
+Citizen King
+# --- 1998 ---
+Ace of Base
+Paula Cole
+Jennifer Paige
+Public Announcement
+Uncle Sam
+Master P
+Silkk the Shocker
+Robyn
+Jon B.
+LSG
+Chumbawamba
+Lord Tariq
+Peter Gunz
+Sister Hazel
+Five
+Fiend
+Mia X
+Mocha
+Nicole
+Allure
+Voices of Theory
+Billie Myers
+Jimmy Page
+Chill
+Sylk-E. Fyne
+Barenaked Ladies
+Somethin' for the People
+Trina & Tamara
+K. P. & Envyi
+Tatyana Ali
+INOJ
+Jimmy Ray
+Sons of Funk
+Ol' Dirty Bastard
+Pras Michel
+Redman
+Edwin McCain
+Monifah
+The Lox
+The Verve
+Loreena McKennitt
+Big Punisher
+Eric Williams
+Luke
+No Good But So Good
+Nu Flavor
+JD
+Gerald Levert
+TQ
+# --- 1997 ---
+Coolio
+Los del Río
+Seal
+Real McCoy
+SWV
+Donna Lewis
+Mark Morrison
+Keith Sweat
+Michael Bolton
+Peter Cetera
+Meredith Brooks
+Athena Cage
+Duncan Sheik
+Az Yet
+The Verve Pipe
+Warren G
+Rome
+Babyface
+No Mercy
+Changing Faces
+Freak Nasty
+Shawn Colvin
+Gina G
+Merril Bainbridge
+Left Eye
+Magoo
+MC Lyte
+White Town
+40 Thevz
+Heavy D
+B-Rock and the Bizz
+Johnny P.
+Scarface
+Luscious Jackson
+Mr. President
+DJ Kool
+The Blackout All-Stars
+# --- 1996 ---
+L.V.
+Color Me Badd
+Kris Kross
+The Tony Rich Project
+Tracy Chapman
+John Mellencamp
+Quad City DJ's
+Everything but the Girl
+Blues Traveler
+Maxi Priest
+Roger Troutman
+Jann Arden
+La Bouche
+Dishwalla
+Joan Osborne
+Collective Soul
+Natalie Merchant
+Sophie B. Hawkins
+Ronald Isley
+Deep Blue Something
+3T
+Melissa Etheridge
+The Smashing Pumpkins
+CeCe Winans
+Groove Theory
+Robert Miles
+Adam Clayton
+Larry Mullen
+BoDeans
+D'Angelo
+Junior M.A.F.I.A.
+Amber
+Planet Soul
+Ghost Town DJ's
+Do or Die
+Crucial Conflict
+# --- 1995 ---
+All-4-One
+Vanessa Williams
+Van Halen
+Dionne Farris
+Stevie B
+Adina Howard
+Jodeci
+Nicki French
+Des'ree
+Soul Asylum
+Ini Kamoze
+Soul for Real
+Blessid Union of Souls
+Brownstone
+Martin Page
+Luniz
+MoKenStef
+Method Man
+Diana King
+FireHouse
+Crystal Waters
+4 P.M.
+Jamie Walters
+Immature
+After 7
+Corona
+Del Amitri
+Skee-Lo
+Tom Petty
+69 Boyz
+Subway
+20 Fingers
+Gillette
+Annie Lennox
+Raphael Saadiq
+AZ
+Better Than Ezra
+Rednex
+N II U
+# --- 1994 ---
+Tag Team
+Lisa Loeb and Nine Stories
+Jon Secada
+Richard Marx
+Meshell Ndegeocello
+Big Mountain
+Meat Loaf
+Enigma
+Crash Test Dummies
+Tevin Campbell
+DRS
+10,000 Maniacs
+Us3
+Beck
+Bonnie Raitt
+Domino
+Aaron Hall
+Jimmy Cliff
+Erasure
+Gabrielle
+Culture Beat
+Joshua Kadison
+Eternal
+Craig Mack
+Haddaway
+Ahmad
+General Public
+George Clinton
+# --- 1993 ---
+Bobby Brown
+UB40
+Shai
+Wreckx-n-Effect
+Shanice
+H-Town
+Duice
+Exposé
+Robin S.
+Peabo Bryson
+Regina Belle
+Taylor Dayne
+Paperboy
+Snap!
+The Proclaimers
+Spin Doctors
+Arrested Development
+Onyx
+DJ Jazzy Jeff & The Fresh Prince
+P.M. Dawn
+95 South
+4 Non Blondes
+Kenny G
+Dino
+The Heights
+Portrait
+Ugly Kid Joe
+Positive K
+Cypress Hill
+Jeremy Jordan
+Inner Circle
+Boy Krazy
+Go West
+Restless Heart
+Captain Hollywood Project
+Digable Planets
+Super Cat
+Das EFX
+Joey Lawrence
+Green Jellÿ
+# --- 1992 ---
+Sir Mix-a-Lot
+Paula Abdul
+Hi-Five
+Amy Grant
+Atlantic Starr
+Mr. Big
+Right Said Fred
+Technotronic
+Tom Cochrane
+CeCe Peniston
+Marky Mark and the Funky Bunch
+Don Henley
+Patty Smyth
+House of Pain
+Karyn White
+Joe Public
+Ya Kid K
+Shakespears Sister
+Hammer
+KWS
+Mint Condition
+The Cover Girls
+The KLF
+N2Deep
+Kathy Troccoli
+Charles & Eddie
+# --- 1991 ---
+Wilson Phillips
+INXS
+C+C Music Factory
+Poison
+Rick Astley
+Timmy T
+EMF
+Bette Midler
+Extreme
+Surface
+Will to Power
+Damn Yankees
+Warrant
+Jesus Jones
+The Escape Club
+Aaron Neville
+Loleatta Holloway
+Styx
+Tara Kemp
+Nelson
+Ralph Tresvant
+Cathy Dennis
+Londonbeat
+Natural Selection
+R.E.M.
+Scorpions
+Rythm Syndicate
+Tracie Spencer
+Vanilla Ice
+Divinyls
+Suzanne Vega
+DNA
+Another Bad Creation
+Corina
+Tesla
+Michael W. Smith
+Chris Isaak
+Oleta Adams
+Black Box
+Queensrÿche
+Gerardo
+Deee-Lite
+Chesney Hawkes
+Winger
+# --- 1990 ---
+Chicago
+Bell Biv DeVoe
+James Ingram
+Milli Vanilli
+Billy Idol
+Jon Bon Jovi
+Paul Young
+Jody Watley
+Alannah Myles
+Lisa Stansfield
+Calloway
+Johnny Gill
+Glenn Medeiros
+Sweet Sensation
+Jane Child
+Seduction
+Linear
+Bad English
+Tommy Page
+The B-52's
+Caron Wheeler
+Soul II Soul
+Michel'le
+Lou Gramm
+Pebbles
+Skid Row
+Digital Underground
+Tyler Collins
+Kiss
+Faith No More
+D Mob
+The Time
+Biz Markie
+A'me Lorain
+Mötley Crüe
+Jive Bunny and the Mastermixers
+Mellow Man Ace
+Kyper
+# --- 1989 ---
+Donny Osmond
+Tiffany
+Breathe
+Anita Baker
+Boy Meets Girl
+Sheena Easton
+Debbie Gibson
+Fine Young Cannibals
+Simply Red
+Samantha Fox
+Martika
+Mike + The Mechanics
+Tone Loc
+Natalie Cole
+Neneh Cherry
+Sheriff
+Young MC
+Great White
+Michael Damian
+Alice Cooper
+Love and Rockets
+.38 Special
+Eddie Money
+Ann Wilson
+White Lion
+The Jeff Healey Band
+Lita Ford
+Ozzy Osbourne
+When in Rome
+Edie Brickell & New Bohemians
+Boys Club
+Deon Estus
+Sa-Fire
+Robin Zander
+# --- 1988 ---
+George Harrison
+Foreigner
+Daryl Hall & John Oates
+Belinda Carlisle
+Whitesnake
+Bruce Hornsby and the Range
+Robert Palmer
+Steve Winwood
+Terence Trent D'Arby
+Cheap Trick
+Billy Ocean
+Huey Lewis and the News
+Pet Shop Boys
+Eric Carmen
+Johnny Hates Jazz
+Bobby McFerrin
+Patrick Swayze
+Wendy Fraser
+The Jets
+Information Society
+Roger
+Pretty Poison
+Icehouse
+Brenda Russell
+Joe Esposito
+Paul Carrack
+Al B. Sure!
+David Lee Roth
+Brenda K. Starr
+# --- 1987 ---
+Survivor
+Gregory Abbott
+Kenny Loggins
+Starship
+Kool & the Gang
+Robbie Nevil
+Bob Seger
+Los Lobos
+Wang Chung
+Crowded House
+Lisa Lisa and Cult Jam
+Billy Vera and the Beaters
+Chris de Burgh
+Bill Medley
+Jennifer Warnes
+Club Nouveau
+Ready for the World
+Cutting Crew
+Dan Hill
+T'Pau
+Glass Tiger
+Kim Wilde
+The Georgia Satellites
+Siedah Garrett
+Herb Alpert
+Europe
+The System
+Vonda Shepard
+Swing Out Sister
+ABC
+LeVert
+The Whispers
+Bruce Willis
+Breakfast Club
+Beastie Boys
+Pseudo Echo
+# --- 1986 ---
+Klymaxx
+Michael McDonald
+Patti LaBelle
+Mr. Mister
+The Human League
+Eddie Murphy
+Carl Anderson
+Gloria Loring
+The Cars
+Thompson Twins
+Nu Shooz
+Berlin
+Sheila E.
+The Moody Blues
+Level 42
+Howard Jones
+Sly Fox
+Stacey Q
+Orchestral Manoeuvres in the Dark
+Jermaine Stewart
+ZZ Top
+The Outfield
+Scritti Politti
+James Brown
+El DeBarge
+Baltimora
+Timex Social Club
+Dream Academy
+Regina
+Arcadia
+Run-DMC
+Starpoint
+Daryl Hall
+Force MDs
+# --- 1985 ---
+Commodores
+REO Speedwagon
+Philip Bailey
+The Pointer Sisters
+John Parr
+Glenn Frey
+USA for Africa
+Jan Hammer
+Murray Head
+Teena Marie
+Jermaine Jackson
+DeBarge
+The Honeydrippers
+Corey Hart
+Night Ranger
+Jack Wagner
+Marilyn Martin
+Animotion
+Harold Faltermeyer
+Mary Jane Girls
+'Til Tuesday
+Katrina and the Waves
+Julian Lennon
+The Power Station
+Ashford & Simpson
+# --- 1984 ---
+Olivia Newton-John
+Irene Cara
+Rick Springfield
+Yes
+Ray Parker Jr.
+John Waite
+KC and the Sunshine Band
+Deniece Williams
+Christopher Cross
+The Romantics
+Laura Branigan
+The Go-Go's
+The Jacksons
+Rockwell
+Matthew Wilder
+Nena
+Dan Hartman
+Steve Perry
+Shalamar
+Scandal
+Shannon
+Julio Iglesias
+Mike Reno
+Quiet Riot
+Tracey Ullman
+Billy Squier
+Ollie & Jerry
+Ratt
+Christine McVie
+John Cafferty and the Beaver Brown Band
+Peter Schilling
+# --- 1983 ---
+Men at Work
+Bonnie Tyler
+Eddie Rabbitt
+Patti Austin
+Michael Sembello
+Crystal Gayle
+Dexys Midnight Runners
+Quarterflash
+Air Supply
+Sérgio Mendes
+Golden Earring
+Frida
+The Greg Kihn Band
+Eddy Grant
+Thomas Dolby
+Joe Cocker
+After the Fire
+Stephen Bishop
+Taco
+Men Without Hats
+Toni Basil
+Asia
+Little River Band
+Stray Cats
+Champaign
+Naked Eyes
+Kajagoogoo
+Adam Ant
+The Clash
+The Kinks
+Madness
+The Tubes
+Jackson Browne
+Loverboy
+Sammy Hagar
+Joe Jackson
+Moving Pictures
+Musical Youth
+Frank Stallone
+# --- 1982 ---
+The J. Geils Band
+Steve Miller Band
+Soft Cell
+Paul Davis
+Vangelis
+Juice Newton
+Tommy Tutone
+Bertie Higgins
+Melissa Manchester
+Dazz Band
+America
+George Benson
+The Motels
+The Alan Parsons Project
+Dan Fogelberg
+Ronnie Milsap
+Charlene
+Michael Murphey
+Buckner & Garcia
+Lindsey Buckingham
+Crosby, Stills & Nash
+Royal Philharmonic Orchestra
+Karla Bonoff
+Quincy Jones
+A Flock of Seagulls
+Greg Guidry
+# --- 1981 ---
+Andy Gibb
+Kim Carnes
+Don McLean
+A Taste of Honey
+Gary Wright
+Joey Scarbury
+Barry Manilow
+Leo Sayer
+Electric Light Orchestra
+Pablo Cruise
+Raydio
+Grover Washington, Jr.
+Climax Blues Band
+Stars on 45
+Barry Gibb
+The Oak Ridge Boys
+Gino Vannelli
+The Manhattan Transfer
+Marty Balin
+Cliff Richard
+Boz Scaggs
+Franke and the Knockouts
+Steely Dan
+Terri Gibbs
+Tierra
+Dottie West
+Gary U.S. Bonds
+Delbert McClinton
+George Duke
+Stanley Clarke
+John Schneider
+Devo
+Rosanne Cash
+# --- 1980 ---
+Captain & Tennille
+Peaches & Herb
+The Manhattans
+Billy Preston
+Lipps Inc.
+Rupert Holmes
+Gary Numan
+Dr. Hook
+The Spinners
+Syreeta
+Teri DeSario
+Robbie Dupree
+Ambrosia
+Supertramp
+Anne Murray
+The S.O.S. Band
+M
+Ray, Goodman & Brown
+Nitty Gritty Dirt Band
+The Brothers Johnson
+Rocky Burnette
+The Charlie Daniels Band
+JD Souther
+Pete Townshend
+Steve Forbert
+Benny Mardones
+Pure Prairie League
+Charlie Dore
+Mickey Gilley
+Joe Walsh
+# --- 1979 ---
+The Knack
+Chic
+The Emotions
+Village People
+Anita Ward
+Robert John
+David Naughton
+The Doobie Brothers
+England Dan & John Ford Coley
+Amii Stewart
+Hot Chocolate
+Chris Norman
+Suzi Quatro
+Maxine Nightingale
+Randy VanWarmer
+Leif Garrett
+Brooklyn Dreams
+Nicolette Larson
+Bonnie Pointer
+Sister Sledge
+Frank Mills
+John Stewart
+Bad Company
+Bobby Caldwell
+Ace Frehley
+Rickie Lee Jones
+Alicia Bridges
+McFadden & Whitehead
+Cheryl Lynn
+Patrick Hernandez
+Ian Matthews
+GQ
+Al Stewart
+Roger Voudouris
+Rex Smith
+The Babys
+Instant Funk
+Nigel Olsson
+Firefall
+# --- 1978 ---
+Debby Boone
+Exile
+Frankie Valli
+Player
+Paul Simon
+Rita Coolidge
+Carly Simon
+John Travolta
+Samantha Sang
+Sweet
+Yvonne Elliman
+Chuck Mangione
+Nick Gilder
+Gerry Rafferty
+Johnny Mathis
+Peter Brown
+The O'Jays
+Atlanta Rhythm Section
+Donny Hathaway
+Kansas
+Walter Egan
+Randy Newman
+Shaun Cassidy
+John Paul Young
+David Gates
+Heatwave
+Jay Ferguson
+Toby Beau
+The Trammps
+L.T.D.
+Evelyn "Champagne" King
+Jefferson Starship
+Patti Smith Group
+Rick James
+Bob Welch
+LeBlanc & Carr
+Santa Esmeralda
+Michael Johnson
+Chris Rea
+Foxy
+High Inergy
+Odyssey
+Parliament
+Eruption
+# --- 1977 ---
+Glen Campbell
+B.J. Thomas
+Hot
+Joe Tex
+Kenny Nolan
+Thelma Houston
+Alan O'Day
+Mary MacGregor
+Bread
+Helen Reddy
+James Taylor
+Peter McCann
+The Sylvers
+Bill Conti
+Rose Royce
+Marilyn McCoo & Billy Davis Jr.
+David Soul
+Manfred Mann's Earth Band
+Brick
+Peter Frampton
+10cc
+Johnny Rivers
+Andrew Gold
+The Marshall Tucker Band
+Engelbert Humperdinck
+Burton Cummings
+Bay City Rollers
+Sanford-Townsend Band
+Dean Friedman
+Meco
+The Floaters
+Lord David Dundas
+Dr. Buzzard's Original Savannah Band
+London Symphony Orchestra
+C.J. & Company
+# --- 1976 ---
+Kiki Dee
+Johnnie Taylor
+Wild Cherry
+The Miracles
+Walter Murphy & The Big Apple Band
+Starland Vocal Band
+Silver Convention
+Seals and Crofts
+Andrea True Connection
+Dorothy Moore
+The Staple Singers
+Nazareth
+War
+Paul Anka
+Rhythm Heritage
+Ohio Players
+Lou Rawls
+Starbuck
+The Bellamy Brothers
+Vicki Sue Robinson
+Donny & Marie Osmond
+Rufus
+Henry Gross
+Elvin Bishop
+C. W. McCall
+John Sebastian
+Tavares
+Wing and a Prayer Fife and Drum Corps
+Orleans
+Silver
+Keith Carradine
+Harold Melvin & the Blue Notes
+The Who
+Foghat
+Thin Lizzy
+David Ruffin
+Candi Staton
+Larry Groce
+Rick Dees & His Cast of Idiots
+# --- 1975 ---
+Tony Orlando and Dawn
+Freddy Fender
+Grand Funk Railroad
+The Three Degrees
+John Denver
+Ray Stevens
+Minnie Riperton
+Carl Douglas
+Janis Ian
+Average White Band
+Van McCoy & the Soul City Symphony
+Labelle
+Major Harris
+Eddie Kendricks
+Ozark Mountain Daredevils
+Sugarloaf
+Ringo Starr
+Pilot
+Gladys Knight & the Pips
+Harry Chapin
+Jessi Colter
+Hamilton, Joe Frank & Reynolds
+Billy Swan
+Morris Albert
+Sammy Johns
+Bazuka
+The Blackbyrds
+Phoebe Snow
+Ace
+B.T. Express
+Bachman-Turner Overdrive
+Carol Douglas
+Odia Coates
+Joe Simon
+Mike Post
+Jethro Tull
+Dwight Twilley Band
+Amazing Rhythm Aces
+Disco-Tex and the Sex-O-Lettes
+# --- 1974 ---
+Three Dog Night
+Jim Croce
+Terry Jacks
+The Guess Who
+Love Unlimited Orchestra
+Redbone
+MFSB
+Mac Davis
+Maria Muldaur
+The Stylistics
+Al Wilson
+Jim Stafford
+David Essex
+Blue Magic
+Blue Swede
+Bo Donaldson and The Heywoods
+Charlie Rich
+The Hollies
+Gordon Lightfoot
+Andy Kim
+The Main Ingredient
+George McCrae
+The Hues Corporation
+Brownsville Station
+Cat Stevens
+Paper Lace
+Marvin Hamlisch
+The Righteous Brothers
+William DeVaughn
+Johnny Bristol
+Mocedades
+Dave Loggins
+Wet Willie
+Bobby Womack
+Mike Oldfield
+Todd Rundgren
+Tom T. Hall
+Wolfman Jack
+Sister Janet Mead
+Lamont Dozier
+The First Class
+Fancy
+# --- 1973 ---
+Gilbert O'Sullivan
+Kris Kristofferson
+Vicki Lawrence
+Clint Holmes
+Stories
+Billy Paul
+The Edgar Winter Group
+Sly & the Family Stone
+Sylvia Robinson
+Dr. John
+Skylark
+Maureen McGovern
+Stealers Wheel
+King Harvest
+Bobby 'Boris' Pickett
+Bloodstone
+New York City
+Johnny Nash
+Deep Purple
+Loggins and Messina
+Donna Fargo
+Hurricane Smith
+Lobo
+Eric Weissberg & Steve Mandell
+B.W. Stevenson
+Edward Bear
+Focus
+Timmy Thomas
+Tower of Power
+The Allman Brothers Band
+Blue Ridge Rangers
+Jud Strunk
+Deodato
+Albert Hammond
+# --- 1972 ---
+Harry Nilsson
+The Osmonds
+Sammy Davis Jr.
+Melanie
+Wayne Newton
+Looking Glass
+The Chi-Lites
+Gallery
+Cornelius Brothers & Sister Rose
+Luther Ingram
+Mouth & MacNeal
+Hot Butter
+Climax
+The 5th Dimension
+Raspberries
+Jonathan Edwards
+Mel and Tim
+Badfinger
+Daniel Boone
+Dennis Coffey
+Arlo Guthrie
+The Dramatics
+Ricky Nelson
+Betty Wright
+Argent
+The Chakachas
+T. Rex
+Derek and the Dominos
+Commander Cody and His Lost Planet Airmen
+Sonny & Cher
+Apollo 100
+Charley Pride
+The Jimmy Castor Bunch
+Brenda Lee Eager
+Jerry Butler
+Beverly Bremers
+Sailcat
+The New Seekers
+The Detroit Emeralds
+The Hillside Singers
+Love Unlimited
+# --- 1971 ---
+Raiders
+Rare Earth
+Freda Payne
+Honey Cone
+The Undisputed Truth
+Jean Knight
+Lee Michaels
+Joan Baez
+Five Man Electrical Band
+Tom Jones
+The Free Movement
+Jerry Reed
+The Grass Roots
+Ocean
+Daddy Dewdrop
+Sammi Smith
+Lynn Anderson
+The Fuzz
+The Partridge Family
+Tommy James
+Ike & Tina Turner
+The Bells
+The Stampeders
+Brewer & Shipley
+8th Day
+Delaney & Bonnie & Friends
+Freddie Hart
+Mac and Katie Kissoon
+Andy Williams
+The Beginning of the End
+King Floyd
+Bobby Goldsboro
+Matthews Southern Comfort
+Judy Collins
+Dave Edmunds
+The Fortunes
+Denise LaSalle
+The Buoys
+Paul Stookey
+Wilson Pickett
+Richie Havens
+Wadsworth Mansion
+Brenda & the Tabulations
+Perry Como
+# --- 1970 ---
+Edwin Starr
+Vanity Fare
+Eric Burdon & War
+Five Stairsteps
+Norman Greenbaum
+The Moments
+The Poppy Family
+Free
+Bobby Sherman
+Blues Image
+Shocking Blue
+Clarence Carter
+Brook Benton
+Kenny Rogers & The First Edition
+Chairmen of the Board
+Edison Lighthouse
+Marmalade
+Eddie Holman
+The Jaggerz
+Alive N Kickin'
+Charles Wright & the Watts 103rd Street Rhythm Band
+Tyrone Davis
+Mungo Jerry
+R. Dean Taylor
+Frijid Pink
+White Plains
+The Friends of Distinction
+The Brotherhood of Man
+Mark Lindsay
+Gene Chandler
+The Delfonics
+Ronnie Dyson
+Bobbi Martin
+Mountain
+Tee-Set
+The Originals
+Christie
+100 Proof (Aged in Soul)
+The Ides of March
+The Pipkins
+Robin McNamara
+The Sandpipers
+Pacific Gas & Electric
+Crosby, Stills, Nash & Young
+Joe South
+B.B. King
