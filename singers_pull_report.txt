@@ -1,6 +1,6 @@
-Run 2026-12-08 17:30   names=613  saved=550  already fresh=0
+Run 2026-12-09 00:51   names=613  saved=551  already fresh=0
 
-## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (59)
+## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (58)
 Kizz Daniel
 BNXN
 Lojay
@@ -35,7 +35,6 @@ Mas Musiq
 DBN Gogo
 Makhadzi
 Emtee
-Diamond Platnumz
 Bien
 Tamer Hosny
 Muslim
