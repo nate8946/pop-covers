@@ -1,70 +1,10 @@
-Run 2026-12-10 00:49   names=613  saved=551  already fresh=0
+Run 2026-12-10 02:01   names=5  saved=5  already fresh=0
 
-## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (58)
-Kizz Daniel
-BNXN
-Lojay
-Oxlade
-P-Square
-Olamide
-Runtown
-Wande Coal
-Pheelz
-Simi
-Fuse ODG
-Phyno
-Magixx
-Naira Marley
-Teni
-Blaqbonez
-Sjava
-Mafikizolo
-Big Zulu
-King Promise
-Gyakie
-Lasmid
-R2Bees
-Mellow & Sleazy
-De Mthuda
-Felo Le Tee
-Dlala Thukzin
-Kelvin Momo
-Sam Deep
-Lloyiso
-Mas Musiq
-DBN Gogo
-Makhadzi
-Emtee
-Bien
-Tamer Hosny
-Muslim
-Mohamed Ramadan
-NSG
-(G)I-DLE
-WINNER
-BOYNEXTDOOR
-TXT
-Kai
-Crush
-Paul Kim
-10cm
-DEAN
-Jhay Cortez
-Ari Lennox
-Tyrese
-B2K
-Os Barões da Pisadinha
-Mayorkun
-Flavour
-Hassan Shakosh
-Reneé Rapp
-Lucky Daye
+## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (0)
 
-## KWORB FETCH FAILED  (4)
-Zahara (6kw5sT8a7bcS9u7uVckgJq)
-VIXX (5BkB3rXc0qIdUtuEnhbK0A)
-Hwasa (2x328mPRm6fc1nkqEvyrFF)
-Lauryn Hill (3elP7hppV9gTjSKucnXELy)
+
+## KWORB FETCH FAILED  (0)
+
 
 ## NO PHOTO (add manually to approved/<slug>/1.jpg)  (0)
 
