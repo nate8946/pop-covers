@@ -1,10 +1,28 @@
-Run 2026-12-10 02:01   names=5  saved=5  already fresh=0
+Run 2026-12-10 02:16   names=87  saved=67  already fresh=0
 
-## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (0)
+## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (8)
+(G)I-DLE
+Speed Darlington
+DEAN
+Hassan Shakosh
+Jhay Cortez
+Kai
+Mohamed Ramadan
+Tamer Hosny
 
-
-## KWORB FETCH FAILED  (0)
-
+## KWORB FETCH FAILED  (12)
+Hwasa (2x328mPRm6fc1nkqEvyrFF)
+Zlatan (2D8M67OdpjXeCmKGN1w3UY)
+BNXN (2iUBsBspGNuz2R57Uej8Uk)
+Portable (2LBwHrWYq61Wm6iuviNJlV)
+May D (7ahfCquNK3ReYc2UHhugs5)
+Lauryn Hill (3elP7hppV9gTjSKucnXELy)
+Mayorkun (39CW71Je0OSO9DRBFkwxbs)
+Muslim (6eQdvOOIyiwu6kfzdbUnxU)
+NSG (01XJE3Du0gyQZPSjkjUuJ1)
+Simi (2bxwrKkl8eAYAc2MXTfiB0)
+VIXX (5BkB3rXc0qIdUtuEnhbK0A)
+Zahara (6kw5sT8a7bcS9u7uVckgJq)
 
 ## NO PHOTO (add manually to approved/<slug>/1.jpg)  (0)
 
