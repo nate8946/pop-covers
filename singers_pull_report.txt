@@ -1,14 +1,7 @@
-Run 2026-12-10 02:16   names=87  saved=67  already fresh=0
+Run 2026-12-10 02:18   names=16  saved=4  already fresh=0
 
-## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (8)
-(G)I-DLE
-Speed Darlington
-DEAN
-Hassan Shakosh
-Jhay Cortez
-Kai
-Mohamed Ramadan
-Tamer Hosny
+## NO SPOTIFY ID FOUND (add to kworb_ids.json by hand: "Name": ["22charID", ""])  (0)
+
 
 ## KWORB FETCH FAILED  (12)
 Hwasa (2x328mPRm6fc1nkqEvyrFF)
