@@ -1,0 +1,33 @@
+name: Resolve Spotify IDs then pull
+on:
+  workflow_dispatch:
+    inputs:
+      names_file:
+        description: "Names file in the repo root"
+        default: "names_batch3.txt"
+      max_age:
+        description: "Re-pull anything older than N days (0 = everything)"
+        default: "0"
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Resolve IDs
+        run: python3 resolve_ids.py "${{ inputs.names_file }}"
+      - name: Run pull script
+        run: python3 pull_singers.py "${{ inputs.names_file }}" --max-age "${{ inputs.max_age }}"
+      - name: Commit and push results
+        run: |
+          git config user.name "pull-bot"
+          git config user.email "pull-bot@users.noreply.github.com"
+          git add -A kworb_data deezer_photos kworb_ids.json singers_pull_report.txt resolve_report.txt
+          git commit -m "Fresh kworb data + photos ($(date -u +%F))" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push origin HEAD:main
